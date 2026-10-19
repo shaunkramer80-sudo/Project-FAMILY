@@ -1,1 +1,61 @@
-# Project-FAMILY
+# PROJECT FAMILY — Engineering Foundation v0.1
+
+**Status:** Runnable local prototype, **RESEARCH_ONLY**. FORTRESS **HOLD**. VAULT **NO PROMOTION**.
+
+This is a new, minimal code foundation. It does **not** claim to import, replace, or deploy the existing FAMILY research work. It does not place bets or make forecasts. Existing verified code/artifacts must be migrated separately and without overwriting source evidence.
+
+## Start (Python 3.10+)
+
+```bash
+python -m family init
+python -m family status
+python -m unittest discover -s tests -v
+python -m family serve
+```
+
+Open `http://127.0.0.1:8765` **on the same computer** running the server. The dashboard is mobile-width but not remotely deployed. A public iPhone URL needs a separately authenticated hosting setup; **do not** expose this unauthenticated local server to the internet.
+
+## Add a record
+
+```bash
+python -m family evidence --source 'record:original' --description 'Original time-stamped observation'
+python -m family claim --text 'Hypothesis awaiting verification' --class ASSUMPTION
+python -m family verify
+```
+
+For a source file on disk, add `--file /path/to/source` to record the byte-level SHA-256 (not proof of factual accuracy). Observed time must be offset-aware, e.g. `2026-10-19T17:00:00-04:00`.
+
+A `FACT` classification requires a reference to an existing evidence sequence: `--class FACT --evidence 1`. Both the fact claim and evidence remain **UNVERIFIED** until independent source review. Classification is **not** approval.
+
+## What works now
+
+- Standard-library Python CLI and local read-only, iPhone-width status dashboard.
+- Local append-only, SHA-256 linked JSON-lines ledger; does not rewrite prior entries.
+- Source digest, timestamp and evidence classification; no assumption silently becomes a fact.
+- Separate release gates, all **UNVERIFIED** by default; neither test success nor a JSON record promotes a release.
+- Unit tests and GitHub Actions CI for when connected repository access is fixed.
+
+## Important limits
+
+- SHA link-chain detects accidental/local edits, but it does not establish immutable custody or independently authenticated provenance. Local users can replace the entire file.
+- No authenticated people, signatures, access controls, independent audits, ORACLE forecasts, LENS approvals, live data sources or production runtime are connected.
+- The named humans are organizational assignments **on paper**; they are **not** active software agents. JO is RED TEAM War Room director, **not** ethics signer. THE HEARTH (AP/JIRA/MOM) has unresolved formal ethics signing procedure; separate FORTRESS final signer remains unresolved. Both are held.
+- The operator should inspect and authorize code before production deployment. Never put credentials, personal records, or raw proprietary evidence in public GitHub repos.
+
+## Layout
+
+- `family/core.py` — ledger and fail-closed release states
+- `family/__main__.py` — CLI entry point
+- `family/webapp.py` — local dashboard
+- `tests/` — regression tests
+- `docs/` — doctrine and implementation boundaries
+- `.github/workflows/ci.yml` — CI testing, not deployment
+
+## Next production milestones
+
+1. Resolve GitHub installation access to the private `PROJECT-FAMILY` repo and commit this package without overwriting unrelated files.
+2. Restore existing FAMILY executable engines **from verified source archives**; reconcile their actual tests and hashes rather than restarting FL02.
+3. Add verified human identity and independent signed authorizations before any release workflow can become active.
+4. Deploy an authenticated phone-accessible application with backups, observability, and secure credential management.
+
+*Source references for doctrine: FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03, Oct 17, 2026; FAMILY_SHAUN_OPERATOR_PROFILE, Oct 19, 2026; latest FAMILY_MODE_HANDOFF_START_HERE, Oct 19, 2026. The doc references are not imported source files.*
