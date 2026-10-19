@@ -1,0 +1,45 @@
+test_bad_classification (test_engine.FamilyFoundationTests.test_bad_classification) ... ok
+test_bad_hash_detection_blocks (test_engine.FamilyFoundationTests.test_bad_hash_detection_blocks) ... ok
+test_classifications_complete (test_engine.FamilyFoundationTests.test_classifications_complete) ... ok
+test_default_fail_closed (test_engine.FamilyFoundationTests.test_default_fail_closed) ... ok
+test_fact_cannot_use_claim_as_evidence (test_engine.FamilyFoundationTests.test_fact_cannot_use_claim_as_evidence) ... ok
+test_fact_requires_evidence (test_engine.FamilyFoundationTests.test_fact_requires_evidence) ... ok
+test_fact_still_unverified_with_evidence (test_engine.FamilyFoundationTests.test_fact_still_unverified_with_evidence) ... ok
+test_failed_init_on_tampered_data (test_engine.FamilyFoundationTests.test_failed_init_on_tampered_data) ... ok
+test_gates_are_separate (test_engine.FamilyFoundationTests.test_gates_are_separate) ... ok
+test_gates_not_modifiable_by_fake_event (test_engine.FamilyFoundationTests.test_gates_not_modifiable_by_fake_event) ... ok
+test_init_does_not_erase_existing (test_engine.FamilyFoundationTests.test_init_does_not_erase_existing) ... ok
+test_multiple_events_hash_linked (test_engine.FamilyFoundationTests.test_multiple_events_hash_linked) ... ok
+test_no_jo_ethics_signer (test_engine.FamilyFoundationTests.test_no_jo_ethics_signer) ... ok
+test_source_and_digest_recorded_without_trust (test_engine.FamilyFoundationTests.test_source_and_digest_recorded_without_trust) ... ok
+test_timezone_required (test_engine.FamilyFoundationTests.test_timezone_required) ... ok
+test_unknown_source_status (test_engine.FamilyFoundationTests.test_unknown_source_status) ... ok
+test_web_view_does_not_claim_live_betting (test_engine.FamilyFoundationTests.test_web_view_does_not_claim_live_betting) ... ok
+test_http_status_and_html_localhost (test_http.LocalHTTPTests.test_http_status_and_html_localhost) ... ok
+test_caption_timecodes_and_text_preserved (test_mining.MediaAndIdentityGuardTests.test_caption_timecodes_and_text_preserved) ... ok
+test_id_joins_ignore_identical_names_and_hold_duplicate_ids (test_mining.MediaAndIdentityGuardTests.test_id_joins_ignore_identical_names_and_hold_duplicate_ids) ... ok
+test_protected_nfl_cohort_rejected_before_join (test_mining.MediaAndIdentityGuardTests.test_protected_nfl_cohort_rejected_before_join) ... ok
+test_reversed_or_missing_captions_rejected (test_mining.MediaAndIdentityGuardTests.test_reversed_or_missing_captions_rejected) ... ok
+test_scan_intake_does_not_invent_ocr_or_event (test_mining.MediaAndIdentityGuardTests.test_scan_intake_does_not_invent_ocr_or_event) ... ok
+test_all_predeclared_groups_and_misses_retained (test_mining.MiningGuardTests.test_all_predeclared_groups_and_misses_retained) ... ok
+test_contrary_direction_is_not_deleted (test_mining.MiningGuardTests.test_contrary_direction_is_not_deleted) ... ok
+test_current_legacy_module_pins_unchanged (test_mining.MiningGuardTests.test_current_legacy_module_pins_unchanged) ... ok
+test_date_blocks_reproduce_and_keep_shared_days (test_mining.MiningGuardTests.test_date_blocks_reproduce_and_keep_shared_days) ... ok
+test_duplicate_group_rejected (test_mining.MiningGuardTests.test_duplicate_group_rejected) ... ok
+test_http_reads_genuine_mining_store (test_mining.MiningGuardTests.test_http_reads_genuine_mining_store) ... ok
+test_invalid_count_rejected (test_mining.MiningGuardTests.test_invalid_count_rejected) ... ok
+test_missing_group_rejected (test_mining.MiningGuardTests.test_missing_group_rejected) ... ok
+test_missing_store_status_is_read_only (test_mining.MiningGuardTests.test_missing_store_status_is_read_only) ... ok
+test_preserved_genuine_groups_reproduce_exact_counts (test_mining.MiningGuardTests.test_preserved_genuine_groups_reproduce_exact_counts) ... ok
+test_private_model_pins_when_available (test_mining.MiningGuardTests.test_private_model_pins_when_available) ... ok
+test_rate_mismatch_rejected (test_mining.MiningGuardTests.test_rate_mismatch_rejected) ... ok
+test_release_and_probability_forgery_rejected (test_mining.MiningGuardTests.test_release_and_probability_forgery_rejected) ... ok
+test_replay_cannot_open_network (test_mining.MiningGuardTests.test_replay_cannot_open_network) ... ok
+test_report_tamper_rejected (test_mining.MiningGuardTests.test_report_tamper_rejected) ... ok
+test_repository_exact_readback_and_duplicate_import (test_mining.MiningGuardTests.test_repository_exact_readback_and_duplicate_import) ... ok
+test_unknown_archive_cannot_execute (test_mining.MiningGuardTests.test_unknown_archive_cannot_execute) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 1.203s
+
+OK

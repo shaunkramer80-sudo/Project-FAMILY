@@ -1,0 +1,58 @@
+{
+  "mission": "FAST LIGHT production / historical mining increment",
+  "created_utc": "2026-10-19T22:47:38.645742+00:00",
+  "github_baseline": "94e7b97215501b6dcc9f8d7f6b118235f3740e46",
+  "baseline_github_ci_verified": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/39333880675",
+  "foundation_tests_reproduced": 18,
+  "focused_tests_passed": 40,
+  "preserved_fl03_fl07_selected_checks_passed": 133,
+  "full_legacy_suite": "NOT_PASSING_NOT_CERTIFIED",
+  "retained_broad_attempts": [
+    {
+      "tests_run": 787,
+      "failures": 8,
+      "errors": 27
+    },
+    {
+      "tests_run": 764,
+      "failures": 9,
+      "errors": 17
+    }
+  ],
+  "actual_replay_commands": [
+    "restore_inputs.py",
+    "score_study.py",
+    "verify_study.py"
+  ],
+  "original_workers_reproduced": 610,
+  "original_raw_archive_manifest_members_verified": 1640,
+  "new_analysis": "21 original groups; 2000 date-block resamples, seed830;18 positive intervals in both periods",
+  "original_core_python_modules_unchanged": 157,
+  "production_deployment": "NOT_RUN",
+  "independent_human_reviews": "NOT_RECEIVED",
+  "financial_actions": 0,
+  "new_automations": 0,
+  "historical_prices": "MISSING",
+  "next": "Resolve external test/model-source dependencies, then expand dated role/availability and timecoded evidence for retained groups",
+  "mode_recommendation": "Work",
+  "new_github_ci": "PRECOMMIT_VERIFY_ON_GITHUB",
+  "actual_local_http_mining_readback": "PASS",
+  "source_only_focused_tests": {
+    "run": 40,
+    "pass": 39,
+    "skip": 1,
+    "skip_reason": "Private frozen model payloads not exported"
+  },
+  "source_only_selected_compatibility_tests": {
+    "run": 133,
+    "pass": 133
+  },
+  "github_model_payload": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW; excluded from committed tree; local models preserved",
+  "remote_blob_attempts": {
+    "CFB_model": "unreferenced blob created before block",
+    "NBA_model": "unreferenced blob created before block",
+    "NFL_model": "rejected; not uploaded",
+    "NHL_model": "not attempted"
+  },
+  "github_diagnostic_payload": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW; full local logs excluded from committed tree; counts preserved"
+}

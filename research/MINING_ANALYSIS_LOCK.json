@@ -1,0 +1,12 @@
+{
+  "id": "HISTORICAL_GROUP_DATE_BLOCK_01",
+  "scope": "already inspected exploratory 2023/2024 historical records; not untouched evaluation",
+  "groups": "All 21 original sport/position/stat/threshold groups; all 84 original high/low/epoch cells",
+  "opportunity_cuts": "Keep original last-three workload cuts; no optimization or new filtering",
+  "interval": "Resample complete game dates within each original phase; compare high-minus-low observed hit rates",
+  "draws": 2000,
+  "seed": 830,
+  "quantiles": [0.025, 0.975],
+  "empty_sample_policy": "Omit a draw only if a group denominator is zero; report valid draw count",
+  "interpretation": "Descriptive uncertainty, with shared players/games and multiple comparisons retained; no current probability, ROI or causal effect"
+}

@@ -1,11 +1,11 @@
-# RUN FAMILY — execution checklist
+# Start here
 
-**v0.2 bootstrap; not a deployed, synchronized organization.**
+Read the root README and reports/FL01_HISTORICAL_MINING.json, reports/GENUINE_READBACK_PROOF.json and reports/MIGRATION_RECEIPT.json.
 
-1. Verify the right private GitHub repo and confirm it is not public.
-2. Run local tests and inspect for failures.
-3. Check recorded doctrine against newest explicit operator approval and source evidence before changing personnel, forecasts, or design masters.
-4. Preserve source SHA and old revisions; never write 'independently approved' without external proof.
-5. Keep VAULT NO PROMOTION pending independent authenticated authorizations.
+Original GitHub foundation: commit 94e7b97215501b6dcc9f8d7f6b118235f3740e46, all 12 Git blob hashes verified. Current 157 family_edge Python modules and seven companion files were recovered unchanged from FAMILY_ALL_SYSTEMS09.zip; see research/LEGACY_SOURCE_PINS.json.
 
-For the user: Start by opening `README.md`; there is no command-line prerequisite for reading this file. To run the actual code, a computer or hosted Python environment is required.
+The preserved four-sport study runs through python -m family mine. Keep outcomes, prior features, recorded losses and unknown appearances separate. Inspected cohorts never become untouched by renaming them.
+
+Historical FAST_LIGHT_01.txt defines the seven-checkpoint whole-system challenge. FL01 PERSONNEL and FIRST LIGHT research are separate historical missions. This increment connects existing functions; it does not invent completed competition rounds or independent approvals.
+
+Next development: resolve remaining full-suite dependency bindings and add dated role/availability or lawful timecoded evidence to the strongest preserved workload groups. College identities are joined; complete college career histories remain missing.

@@ -1,0 +1,1 @@
+Selected preserved FL03–FL07 software regression tests. Synthetic test fixtures are not real source quotations, forecasts, named-person reviews, financial activity or production release. The attempted broad legacy suite and its missing-dependency failures remain in the migration receipt.

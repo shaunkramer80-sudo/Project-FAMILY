@@ -1,4 +1,4 @@
-name: Foundation tests
+name: FAMILY source and mining checks
 on:
   push:
   pull_request:
@@ -12,8 +12,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run tests
+      - name: Install frozen research dependency
+        run: python -m pip install -r requirements-research.txt
+      - name: Run foundation and mining guards
         run: python -m unittest discover -s tests -v
+      - name: Existing FL03 through FL07 compatibility checks
+        working-directory: compatibility
+        env:
+          PYTHONPATH: '..:tests'
+        run: python -m unittest tests.test_fl03_coa_contract tests.test_guardian_airwing_fl04 tests.test_proving_ground_fl05 tests.test_evidence_bridge_fl06 tests.test_bridge_joint_fl06 tests.test_canonical_bridge_fl07 -v
       - name: Default vault hold smoke test
         run: |
           python -m family --data /tmp/family-ci-data init

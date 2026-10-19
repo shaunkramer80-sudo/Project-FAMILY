@@ -1,61 +1,56 @@
-# PROJECT FAMILY — Engineering Foundation v0.1
+# PROJECT FAMILY — Historical Mining Runtime
 
-**Status:** Runnable local prototype, **RESEARCH_ONLY**. FORTRESS **HOLD**. VAULT **NO PROMOTION**.
+The private repository connects the engineering foundation to preserved FAMILY research code. `family mine` reproduces the four-sport study offline, calculates all declared workload associations with date-block uncertainty, and imports the result through the current append-only GENESIS Repository.
 
-This is a new, minimal code foundation. It does **not** claim to import, replace, or deploy the existing FAMILY research work. It does not place bets or make forecasts. Existing verified code/artifacts must be migrated separately and without overwriting source evidence.
+## Run
 
-## Start (Python 3.10+)
+Python 3.12 and the preserved checkpoint are required:
 
 ```bash
-python -m family init
-python -m family status
+python -m pip install -r requirements-research.txt
+python -m family mine --archive FAMILY_FOUR_SPORT_BACKWARD_03.zip --output-root runtime/mining --store runtime/genesis
+```
+
+The source checkpoint is retained in ChatGPT Library as FAMILY_FOUR_SPORT_BACKWARD_03.zip (libfile_3797b7021ab88191bb14224255f70ba5). Its SHA-256 is pinned in family/mining.py. Raw data, private account records and media files stay out of GitHub. Every execution gets a new runtime directory; original frozen workers, forecasts, losses and missing records remain intact. Replay network access is disabled.
+
+Repeated import of a preserved result is duplicate-safe:
+
+```bash
+python -m family mining-import --report reports/FL01_HISTORICAL_MINING.json --store runtime/genesis
+```
+
+## Actual execution
+
+- 7,369 NFL/NBA/NHL/NCAA-FBS historical games; 610 exact sealed packet/worker reproductions.
+- 491,187 observed threshold rows; 47,703 missing candidate/stat appearances retained separately.
+- All 21 original workload associations and their misses retained. All have a positive direction in both original periods; 18 have positive unadjusted date-block intervals in both periods.
+- Original failed methods retained: workload scaling did not improve player methods. Small turnover/CFB-strength point changes retain intervals spanning no improvement.
+- Actual Repository exact readback and repeated-import proof; earlier reports remain preserved.
+- 727/727 eligible NFL identities linked by exact GSIS ID to public college identity metadata. College career performance tables are not acquired.
+- The supplied 23.1-second recording was hashed and sampled at six exact offsets. Audio measured -91 dB. No new transcription or semantic film review claimed.
+
+These are already inspected retrospective records. Original prior-stat timing uses a next-calendar-day/noon assumption rather than authenticated publication receipts. Historical prices are absent. Counts and intervals describe historical associations, not current player probabilities, causal effects, priced value or ROI. Exact results and failures are in reports/.
+
+## Media
+
+```bash
+python -m family media --file authorized_clip.mp4 --kind video --source original-source-id --frames 0 4 8 --output-root runtime/media --store runtime/genesis
+```
+
+The current FilmDesk.frames and Repository are unmodified. Actual metadata, offsets and hashes are preserved. VTT/SRT captions retain their local media clock. Scans, microfilm and microfiche can be registered as source bytes; OCR or audio understanding is never invented. Event/source-clock bindings remain unknown until supported.
+
+## Checks
+
+```bash
 python -m unittest discover -s tests -v
-python -m family serve
 ```
 
-Open `http://127.0.0.1:8765` **on the same computer** running the server. The dashboard is mobile-width but not remotely deployed. A public iPhone URL needs a separately authenticated hosting setup; **do not** expose this unauthenticated local server to the internet.
+40 local focused checks cover foundation, source/network/timing guards, duplicate-safe storage, caption handling, exact-ID joining and source pins. Separately, 133 preserved FL03–FL07 software checks pass through compatibility/. Their fixtures are synthetic, not real forecasts, offers or named-person reviews. The source-only export runs 40 focused checks with one explicit skip for unavailable private model payloads, plus all 133 compatibility checks.
 
-## Add a record
+Broad old-suite attempts exposed missing renderer/source/model dependencies and import/layout differences. Their counts and limitations remain in reports/MIGRATION_RECEIPT.json. Full diagnostic logs are retained locally with the evidence packet and excluded from GitHub after automatic approval review blocked their upload. The passing focused/selected tests do not certify the entire historical application. The current 157 Python core modules remain byte-identical to their recovered source. Frozen model payloads are retained locally and excluded from the committed source tree after automatic approval review blocked their upload; source pins remain for verification. Earlier CFB/NBA blob objects created before that block are not referenced by the published tree.
 
-```bash
-python -m family evidence --source 'record:original' --description 'Original time-stamped observation'
-python -m family claim --text 'Hypothesis awaiting verification' --class ASSUMPTION
-python -m family verify
-```
+## Runtime boundary
 
-For a source file on disk, add `--file /path/to/source` to record the byte-level SHA-256 (not proof of factual accuracy). Observed time must be offset-aware, e.g. `2026-10-19T17:00:00-04:00`.
+The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.
 
-A `FACT` classification requires a reference to an existing evidence sequence: `--class FACT --evidence 1`. Both the fact claim and evidence remain **UNVERIFIED** until independent source review. Classification is **not** approval.
-
-## What works now
-
-- Standard-library Python CLI and local read-only, iPhone-width status dashboard.
-- Local append-only, SHA-256 linked JSON-lines ledger; does not rewrite prior entries.
-- Source digest, timestamp and evidence classification; no assumption silently becomes a fact.
-- Separate release gates, all **UNVERIFIED** by default; neither test success nor a JSON record promotes a release.
-- Unit tests and GitHub Actions CI for when connected repository access is fixed.
-
-## Important limits
-
-- SHA link-chain detects accidental/local edits, but it does not establish immutable custody or independently authenticated provenance. Local users can replace the entire file.
-- No authenticated people, signatures, access controls, independent audits, ORACLE forecasts, LENS approvals, live data sources or production runtime are connected.
-- The named humans are organizational assignments **on paper**; they are **not** active software agents. JO is RED TEAM War Room director, **not** ethics signer. THE HEARTH (AP/JIRA/MOM) has unresolved formal ethics signing procedure; separate FORTRESS final signer remains unresolved. Both are held.
-- The operator should inspect and authorize code before production deployment. Never put credentials, personal records, or raw proprietary evidence in public GitHub repos.
-
-## Layout
-
-- `family/core.py` — ledger and fail-closed release states
-- `family/__main__.py` — CLI entry point
-- `family/webapp.py` — local dashboard
-- `tests/` — regression tests
-- `docs/` — doctrine and implementation boundaries
-- `.github/workflows/ci.yml` — CI testing, not deployment
-
-## Next production milestones
-
-1. Resolve GitHub installation access to the private `PROJECT-FAMILY` repo and commit this package without overwriting unrelated files.
-2. Restore existing FAMILY executable engines **from verified source archives**; reconcile their actual tests and hashes rather than restarting FL02.
-3. Add verified human identity and independent signed authorizations before any release workflow can become active.
-4. Deploy an authenticated phone-accessible application with backups, observability, and secure credential management.
-
-*Source references for doctrine: FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03, Oct 17, 2026; FAMILY_SHAUN_OPERATOR_PROFILE, Oct 19, 2026; latest FAMILY_MODE_HANDOFF_START_HERE, Oct 19, 2026. The doc references are not imported source files.*
+Protected NFL 2025+, S22/2020 composite and Minnesota–Purdue holdouts stay sealed. MLB/WNBA/college player props remain excluded. No wagers, transfers, purchases, outreach or new automation.

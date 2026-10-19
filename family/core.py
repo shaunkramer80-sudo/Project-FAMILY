@@ -16,7 +16,7 @@ SCHEMA_VERSION = 1
 CLASSIFICATIONS = frozenset({"FACT", "ASSUMPTION", "KNOWN_UNKNOWN", "DISPUTED", "NOT_APPLICABLE", "UNKNOWN_UNKNOWN"})
 GATES = (
     ("evidence", "GENESIS evidence provenance", "SOURCE_REVIEW_PENDING"),
-    ("red_team", "RED TEAM adversarial review", "JONNY / JO WAR ROOM"),
+    ("red_team", "RED TEAM adversarial review", "JO / JERRY WAR ROOM"),
     ("independent_validation", "Independent validation", "BILL"),
     ("audit", "Independent audit", "NOAH"),
     ("lens", "LENS contextual review", "PAULA"),

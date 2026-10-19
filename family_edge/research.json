@@ -1,0 +1,485 @@
+{
+  "policy": {
+    "cutoff_minutes": 60,
+    "minimum_overlap": 0.7,
+    "minimum_support": 12,
+    "minimum_controls": 12,
+    "analog_limit": 40,
+    "maximum_patterns": 200,
+    "miss_points": 14.0,
+    "maximum_shadow_adjustment": 4.0,
+    "pattern_shrinkage": 30.0,
+    "allow_retro_captured_public_evidence": true,
+    "production_release": false,
+    "vault_promotion": false
+  },
+  "features": [
+    {
+      "name": "home_spread",
+      "kind": "numeric",
+      "scale": 14,
+      "weight": 3,
+      "minimum": -100,
+      "maximum": 100,
+      "required": true,
+      "description": "Negative means home favored; timestamped pregame line only."
+    },
+    {
+      "name": "market_total",
+      "kind": "numeric",
+      "scale": 30,
+      "weight": 1.5,
+      "minimum": 0,
+      "maximum": 200
+    },
+    {
+      "name": "market_home_win_probability",
+      "kind": "numeric",
+      "scale": 0.35,
+      "weight": 0.5,
+      "minimum": 0,
+      "maximum": 1,
+      "discover": false
+    },
+    {
+      "name": "home_pass_efficiency",
+      "kind": "numeric",
+      "scale": 5,
+      "weight": 1.5
+    },
+    {
+      "name": "away_pass_efficiency",
+      "kind": "numeric",
+      "scale": 5,
+      "weight": 1.5
+    },
+    {
+      "name": "home_pressure_allowed_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 2
+    },
+    {
+      "name": "away_pressure_allowed_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 2
+    },
+    {
+      "name": "home_defensive_pressure_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 2
+    },
+    {
+      "name": "away_defensive_pressure_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 2
+    },
+    {
+      "name": "home_explosive_pass_rate",
+      "kind": "numeric",
+      "scale": 0.2,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 1.5
+    },
+    {
+      "name": "away_explosive_pass_rate",
+      "kind": "numeric",
+      "scale": 0.2,
+      "minimum": 0,
+      "maximum": 1,
+      "weight": 1.5
+    },
+    {
+      "name": "home_ol_starters_missing",
+      "kind": "numeric",
+      "scale": 3,
+      "minimum": 0,
+      "maximum": 5,
+      "weight": 2
+    },
+    {
+      "name": "away_ol_starters_missing",
+      "kind": "numeric",
+      "scale": 3,
+      "minimum": 0,
+      "maximum": 5,
+      "weight": 2
+    },
+    {
+      "name": "home_qb_changed",
+      "kind": "boolean",
+      "weight": 2
+    },
+    {
+      "name": "away_qb_changed",
+      "kind": "boolean",
+      "weight": 2
+    },
+    {
+      "name": "home_run_success_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "away_run_success_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "home_strength_of_schedule",
+      "kind": "numeric",
+      "scale": 15,
+      "weight": 1.5
+    },
+    {
+      "name": "away_strength_of_schedule",
+      "kind": "numeric",
+      "scale": 15,
+      "weight": 1.5
+    },
+    {
+      "name": "home_rest_days",
+      "kind": "numeric",
+      "scale": 14,
+      "minimum": 0,
+      "maximum": 365
+    },
+    {
+      "name": "away_rest_days",
+      "kind": "numeric",
+      "scale": 14,
+      "minimum": 0,
+      "maximum": 365
+    },
+    {
+      "name": "home_turnover_margin_prior",
+      "kind": "numeric",
+      "scale": 10
+    },
+    {
+      "name": "away_turnover_margin_prior",
+      "kind": "numeric",
+      "scale": 10
+    },
+    {
+      "name": "home_red_zone_td_rate",
+      "kind": "numeric",
+      "scale": 0.4,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "away_red_zone_td_rate",
+      "kind": "numeric",
+      "scale": 0.4,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "home_third_down_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "away_third_down_rate",
+      "kind": "numeric",
+      "scale": 0.3,
+      "minimum": 0,
+      "maximum": 1
+    },
+    {
+      "name": "wind_mph",
+      "kind": "numeric",
+      "scale": 20,
+      "minimum": 0,
+      "maximum": 150
+    },
+    {
+      "name": "surface",
+      "kind": "category"
+    },
+    {
+      "name": "opponent_population",
+      "kind": "category",
+      "weight": 2,
+      "description": "Keep source populations comparable; all/FBS/major-conference are different cohorts."
+    }
+  ],
+  "breakthrough": {
+    "version": "OPERATION_BREAKTHROUGH_14",
+    "roles": {
+      "EDGE": "DAN",
+      "RED_TEAM": "JO_WAR_ROOM / JERRY_TECHNICAL",
+      "PATTERN_SCIENCE": "NED",
+      "INNOVATION": "AYA_UNDER_NED",
+      "ORACLE": "VERNON_EDGE_FORECASTER / JONNY_RED_FORECASTER",
+      "LENS": "PAULA",
+      "VALIDATION_AND_INTEGRATION": "BILL",
+      "INDEPENDENT_AUDIT": "NOAH",
+      "HUMAN_CONTEXT": "SEAN_UNDER_NED",
+      "SCOUT": "PRESTON_UNDER_NED",
+      "WAR_ROOM_EDGE": "JOSH_WITH_DAN",
+      "WAR_ROOM_RED": "JO"
+    },
+    "pipeline": [
+      "GENESIS",
+      "NED_PATTERN_SCIENCE",
+      "DAN_EDGE_DISCOVERY",
+      "ORACLE_FORECASTING",
+      "JONNY_RED_TEAM",
+      "BILL_VALIDATION_INTEGRATION",
+      "INDEPENDENT_VALIDATION",
+      "COA"
+    ],
+    "engines": {
+      "discovery": {
+        "enabled": true,
+        "market_agreement_required": false,
+        "minimum_probability_for_exploration": null,
+        "failed_hypotheses_retained": true
+      },
+      "validation": {
+        "enabled": true,
+        "automatic_promotion": false,
+        "automatic_wagering": false
+      }
+    },
+    "independent_authorities": [
+      "HEARTH_ETHICS_SIGNOFF_PENDING",
+      "CLINT_SECURITY",
+      "FORTRESS_RELEASE",
+      "NOAH_INDEPENDENT_AUDIT"
+    ],
+    "source": "Baseline03+Amendment04+live Jerry/Jonny/removal orders; CB4 task-specific adversarial assignment",
+    "validation_interfaces": [
+      "GENESIS",
+      "NED",
+      "LENS",
+      "ORACLE",
+      "EDGE",
+      "RED_TEAM",
+      "AYA",
+      "NOAH"
+    ]
+  },
+  "shay_bankroll": {
+    "engine": "SHAY_CB2_V1",
+    "priority": "BANKROLL_SIMULATION_BEFORE_NEW_PREDICTION_FEATURES",
+    "interface": "breakthrough-cb2",
+    "functions": [
+      "simulate",
+      "compare",
+      "historical",
+      "recalculate"
+    ],
+    "evidence_owners": {
+      "EDGE": "DAN",
+      "RED_TEAM": "JONNY",
+      "PATTERN_SCIENCE": "NED",
+      "ORACLE": "VERNON",
+      "VALIDATION": "BILL",
+      "CAPITAL_ALLOCATION": "SHAY"
+    },
+    "historical_acceptance_required_windows": 100,
+    "automatic_wagering": false,
+    "release_authorized": false
+  },
+  "original_line_engine": {
+    "version": "CB3_AMENDMENT_01",
+    "owners": [
+      "DAN",
+      "NED",
+      "VERNON"
+    ],
+    "order": [
+      "ORIGINAL_DISTRIBUTION",
+      "IMMUTABLE_SEAL",
+      "PRISM_COMPARISON",
+      "JONNY_CHALLENGE",
+      "BILL_VALIDATION",
+      "SHAY_ALLOCATION_REVIEW"
+    ],
+    "market_agreement_required_for_discovery": false,
+    "minimum_discovery_probability": null,
+    "no_equivalent_market": "RETAIN_AND_GRADE",
+    "source_semantic_independence_requires_audit": true,
+    "release_authorized": false
+  },
+  "forge": {
+    "version": "CB4_FORGE_V1",
+    "continuous_worker": "PERSISTENT_SQLITE_QUEUE_WITH_BOUNDED_WATCH_LOOP",
+    "deployed_service": false,
+    "research_admission": "NO_MARKET_AGREEMENT_OR_PROBABILITY_THRESHOLD",
+    "ned_team": [
+      "AYA",
+      "SEAN",
+      "PRESTON",
+      "SCOUT"
+    ],
+    "human_benefit_safeguards": [
+      "public_request_or_consent",
+      "no_private_beneficiary_inference",
+      "no_contact_or_spending_without_authorization"
+    ],
+    "hearth_members": [
+      "AP",
+      "JIRA",
+      "MOM"
+    ],
+    "ethics_signoff": "PENDING_COMMAND_RULE",
+    "automatic_promotion": false,
+    "automatic_wagering": false,
+    "blind_battle": {
+      "VERNON": "EDGE intelligence and War Room access",
+      "JONNY": "RED TEAM intelligence and War Room access",
+      "cross_side_forecasts_visible_before_both_seals": false,
+      "dual_assignment": false,
+      "adjudicator": "BILL",
+      "isolation": "API scoped; no OS sandbox installed",
+      "prism_input": "ADJUDICATED_BATTLE_RESULT_ONLY",
+      "market_retrieval": "AFTER_BATTLE_HANDOFF_SEAL",
+      "uncertain_result": "RETAIN_BOTH_FOR_RESEARCH_NO_FORCED_WINNER"
+    }
+  },
+  "guardian_airwing_fl04": {
+    "supreme_commander": "SHAUN",
+    "security_commander": "CLINT",
+    "airwing_commander": "RUBY",
+    "gap_analyzer_commander": "ROCKY",
+    "active_nodes": [
+      "CHILI",
+      "GOYA",
+      "HOP",
+      "PONYO",
+      "ROCKY",
+      "RUBY"
+    ],
+    "bird_vantage": {
+      "CHILI": "Cross-system aerial overview across authorized evidence; no physical surveillance or omniscience",
+      "GOYA": "Cross-system aerial overview across authorized evidence; no physical surveillance or omniscience",
+      "HOP": "Cross-system aerial overview across authorized evidence; no physical surveillance or omniscience",
+      "PONYO": "Cross-system aerial overview across authorized evidence; no physical surveillance or omniscience",
+      "RUBY": "Cross-system aerial overview across authorized evidence; no physical surveillance or omniscience"
+    },
+    "command_reporting": {
+      "RUBY": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "ROCKY": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "STAN": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "LULU": [
+        "SHAUN",
+        "CLINT"
+      ]
+    },
+    "information_interfaces": {
+      "RUBY": [
+        "CLINT",
+        "SHAUN"
+      ],
+      "ROCKY": [
+        "BILL",
+        "CLINT",
+        "NOAH",
+        "SHAUN"
+      ],
+      "CHILI": [
+        "RUBY"
+      ],
+      "PONYO": [
+        "DAN",
+        "NED",
+        "RUBY"
+      ],
+      "GOYA": [
+        "BILL",
+        "GENESIS",
+        "JERRY",
+        "RUBY"
+      ],
+      "HOP": [
+        "GOYA",
+        "RUBY"
+      ]
+    },
+    "subordinates": {
+      "RUBY": [
+        "CHILI",
+        "PONYO",
+        "GOYA",
+        "HOP"
+      ]
+    },
+    "hearth": [
+      "AP",
+      "JIRA",
+      "MOM"
+    ],
+    "oracle": [
+      "VERNON",
+      "JONNY"
+    ],
+    "red_team": [
+      "JO",
+      "JERRY"
+    ],
+    "edge": [
+      "DAN",
+      "JOSH"
+    ],
+    "predictive_science": {
+      "lead": "NED",
+      "team": [
+        "AYA",
+        "SEAN",
+        "PRESTON",
+        "SCOUT"
+      ]
+    },
+    "independent_validation": "BILL",
+    "independent_audit": "NOAH",
+    "ethics_gate_owner": null,
+    "fortress_release_preserved": true,
+    "automatic_wagering": false,
+    "personas_are_software": true
+  },
+  "guardian_migration_fl04": {
+    "retired_aliases": {
+      "EAGLE_EYE": "RUBY",
+      "OSPREY": "GENESIS",
+      "FALCON": "GENESIS",
+      "HAWK": "GENESIS",
+      "RAVEN": "GENESIS",
+      "ALBATROSS": "GENESIS",
+      "CONDOR": "GENESIS"
+    },
+    "active_routing": false,
+    "history_preserved": true,
+    "capability_status": "No prior executable guardian/FOB services found in available source; external deployment unresolved"
+  }
+}

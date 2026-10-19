@@ -10,3 +10,14 @@ private/
 *.key
 *.pem
 .DS_Store
+
+# Private source records, local media and generated runtimes stay out of GitHub.
+runtime/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.sqlite3
+*.sqlite3-*
+b24_patterns/
+reports/diagnostics/

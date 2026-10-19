@@ -24,6 +24,26 @@ def main(argv=None):
     claim.add_argument("--evidence", type=int, nargs="*", default=[])
     serve = sub.add_parser("serve", help="Local read-only iPhone-size dashboard (localhost only)")
     serve.add_argument("--port", type=int, default=8765)
+    serve.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
+    mine.add_argument("--archive", type=Path, required=True)
+    mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
+    mine.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    mined = sub.add_parser("mining-import", help="Exact readback and duplicate-safe import of a preserved mining report")
+    mined.add_argument("--report", type=Path, required=True)
+    mined.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    mining_status = sub.add_parser("mining-status", help="Read actual mining-store counts")
+    mining_status.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    media = sub.add_parser("media", help="Preserve local video/audio/timed captions/scan provenance")
+    media.add_argument("--file", type=Path, required=True)
+    media.add_argument("--kind", choices=["video", "audio", "transcript", "scan", "microfilm", "microfiche"], required=True)
+    media.add_argument("--source", required=True)
+    media.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    media.add_argument("--frames", type=float, nargs="*")
+    media.add_argument("--output-root", type=Path, default=Path("runtime/media"))
+    identity = sub.add_parser("college-links", help="Exact-ID college/NFL identity links for the existing safe cohort")
+    identity.add_argument("--players-csv", type=Path, required=True)
+    identity.add_argument("--cohort", type=Path, required=True)
     args = p.parse_args(argv)
     ledger = Ledger(args.data)
     try:
@@ -44,7 +64,25 @@ def main(argv=None):
             print(f"RESEARCH_ONLY claim #{r['sequence']} hash={r['hash']}")
         elif args.command == "serve":
             from .webapp import run
-            run(ledger, args.port)
+            run(ledger, args.port, mining_store=args.store)
+        elif args.command == "mine":
+            from .mining import replay
+            print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))
+        elif args.command == "mining-import":
+            from .mining import import_report
+            from family_edge.storage import Repository
+            print(json.dumps(import_report(Repository(args.store), json.loads(args.report.read_text())), indent=2))
+        elif args.command == "mining-status":
+            from .mining import status_report
+            print(json.dumps(status_report(args.store), indent=2))
+        elif args.command == "media":
+            from .media import register
+            from family_edge.storage import Repository
+            print(json.dumps(register(Repository(args.store), args.file, args.kind, args.source,
+                                      frames=args.frames, output_root=args.output_root), indent=2))
+        elif args.command == "college-links":
+            from .identity import college_links
+            print(json.dumps(college_links(args.players_csv, json.loads(args.cohort.read_text())), indent=2))
     except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1

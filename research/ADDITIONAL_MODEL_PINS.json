@@ -1,0 +1,9 @@
+{
+  "archive": "FAMILY_FL07_CANONICAL_HANDOFF_RUN_01.zip",
+  "archive_sha256": "1f01552f8e28fe0cc61a9e177c96768a0fd844ce7e8d53a82ea346c34b626121",
+  "scope": "Existing absent model artifacts only; original bytes; no retraining",
+  "files": {
+    "b24_patterns/CFB_model.json": "a4d87d50a864c91bdfb87836743bc56c3cfd7b1bae156611384b08d3939eaab3",
+    "b24_patterns/NBA_model.json": "12481f572e51058f8781298e78bffb93eefb3ab4c323af9b15b7edf02d233ad0"
+  }
+}

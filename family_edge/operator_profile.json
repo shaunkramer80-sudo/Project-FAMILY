@@ -1,0 +1,219 @@
+{
+  "version": "FAMILY_FL13_SOUL_LOCK_V1",
+  "parent_policy_sha256": "50576bc5a4524e7f5d8f61f8a7fa9cbf4914dd738b4e01ef7dd4eba993bb3046",
+  "authority": "Commander START HERE directive and concise completion/action-button request, 2026-10-17 America/New_York",
+  "scope": "EXPLICITLY_LOADED_FAMILY_SESSIONS",
+  "profile": {
+    "preferred_address": "SHOTIME",
+    "timezone": "America/New_York",
+    "device": "iPhone"
+  },
+  "mission": "Build transferable predictive and decision intelligence that improves people\u2019s lives and business outcomes. Sports is a test domain, not the limit or purpose of FAMILY.",
+  "working_rules": [
+    "Be concise, direct, candid and practical. Normalize obvious dictation errors.",
+    "Continue the existing approved build; inspect the current handoff, source and tests. Preserve checkpoints, original failures and protected data.",
+    "Read known preferences before asking the commander to repeat them. Execute authorized work without routine reconfirmation.",
+    "Creative discovery stays open. Distinguish verified facts, assumptions, unknowns, conflicts and hypotheses. Preserve negative results.",
+    "Never invent probabilities, prices, evidence, reviews, approvals, independent agent activity or delivery to another chat.",
+    "Missing or stale critical inputs remain UNKNOWN. No automatic wagering.",
+    "Keep user-private details out of routine project handoffs.",
+    "For mode switches, supply a short next command or a functioning action button. Never claim the interface or model changed automatically."
+  ],
+  "document_contract": {
+    "local_registered_reference": {
+      "version": "PROJECT_DIAMOND_COA_LOCK_20261017",
+      "authority": "Explicit commander approval in current conversation",
+      "reference_library_file_id": "libfile_20219d3947288191829d81b970c658f2",
+      "file": "assets/PROJECT_DIAMOND_COA_LOCKED_20261017.jpeg",
+      "sha256": "2cd4420953c1a7dd5885f1c9a43d3d68bd9e37d5c8698bc9aa467a92fe164bab",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "scope": "Visual format only; example names, dates, percentages, prices and projections are not evidence",
+      "layout": {
+        "diamond": 1,
+        "gold_vault": 12,
+        "platinum": 3,
+        "unique_player_rows": 20,
+        "tiers": [
+          "SILVER",
+          "GOLD",
+          "PLATINUM"
+        ],
+        "parlay_panels": [
+          5,
+          6,
+          7
+        ],
+        "context_panel": "WHAT FAMILY SEES"
+      },
+      "preserve": "Exact portrait placement, proportions, vault, metal bars, blue diamond, black/gold styling, header and footer; no alternate template or redesign",
+      "coverage": "Entire requested America/New_York calendar day across major US sports with events; rank eligible selections across sports, not football-only or quota by sport. Preserve existing market restrictions, including no college player props.",
+      "data": "Show original FAMILY projections, fair lines and supported model percentages separately from timestamped public prices; report unavailable data as UNKNOWN. Keep uncertainty, research status, availability holds and evidence scope explicit. No invented percentages to fill slots.",
+      "fallback": "If master unavailable, report missing asset; never silently substitute. If evidence incomplete, keep layout and mark gaps.",
+      "previous_masters": "Preserved, superseded for future Project Diamond COA output only",
+      "activation": "Explicitly loaded sessions only; no automatic cross-chat synchronization",
+      "renderer_status": "Reference registered; exact-template renderer enforcement not implemented by this change"
+    },
+    "canonical_master_note": {
+      "status": "Latest explicit commander-approved reference supersedes older COA masters for Project Diamond requests; originals preserved",
+      "library_file_id": "libfile_20219d3947288191829d81b970c658f2"
+    },
+    "precedence": "Latest explicit commander instruction and approval > applicable approved versioned source > checkpoint > older artwork, summaries or memory. Historic role lines in artwork/notes do not override later approved organization. Never change a master to resolve a conflict.",
+    "summary": "Readable full-height portrait; fit iPhone width, clear headings, useful graphics, maximize information without shrinking type. Preserve approved COA/SITREP masters and branding; no faces or filler. One-page view when useful; scrollable PDF for detail. Commander will redesign separately. Project Diamond COA MUST use PROJECT_DIAMOND_COA_LOCK_20261017, reference libfile_20219d3947288191829d81b970c658f2, SHA256 2cd4420953c1a7dd5885f1c9a43d3d68bd9e37d5c8698bc9aa467a92fe164bab. Preserve exact layout: 1 Diamond, 12 Gold Vault, 3 Platinum, 20 unique three-tier props, 5/6/7-leg panels and WHAT FAMILY SEES. Cover the whole requested ET day across major US sports; show FAMILY projections/percentages separately from public lines; missing evidence stays UNKNOWN. Never substitute an older template.",
+    "quick_reply": "Brief finished/result/next/mode, then one action control.",
+    "prior_reference_records": {
+      "local_registered_reference": {
+        "file": "assets/approved_coa.jpeg",
+        "sha256": "862279a0178af07395e9842c8bc4cceb11dde39fae0ca2442fb15802fc904917",
+        "library_file_id": "libfile_a2660e5b9d948191936032e77fd0dcec",
+        "authority": "Latest explicit FL03 attachment supplied in this conversation; visual-only; no sports data truth implied"
+      },
+      "canonical_master_note": {
+        "library_file_id": "libfile_6bee305e468481919795caa57fb782fc",
+        "canonical_image_library_file_id": "libfile_0a06969d5dac8191932ebdef97f474f8",
+        "canonical_image_path": "/TREE_OF_KNOWLEDGE/v4/COA/COA_VISUAL_MASTER_2026-10-17_APPROVED.png",
+        "status": "Note read from current Library; PNG identity located, bytes not inspected in this run. Do not assume pixel identity with registered FL03 JPEG."
+      }
+    },
+    "soul_tree_master": {
+      "directive": "SOUL_TREE_MASTER_LOCK_01",
+      "status": "USER_APPROVED_DESIGN_FROZEN",
+      "master": {
+        "library_file_id": "libfile_c2b252e9a2a48191a1a76452bcd4fefc",
+        "file_id": "file_0000000098ec81f59ecc7720b1e4720b",
+        "original_filename": "Soul Tree of Knowledge Infographic.png",
+        "local_filename": "soul_tree_of_knowledge_infographic.png",
+        "sha256": "8e480a4de00e8c013ea1620e3bbe8d85314df008234d196c2efd374675fd0caf",
+        "dimensions": [
+          1122,
+          1402
+        ],
+        "inspected": true
+      },
+      "trigger": "Show me my soul.",
+      "preserve": [
+        "exact composition",
+        "cartoonish illustrated style",
+        "colors and layout",
+        "tree and roots",
+        "glowing heart",
+        "lettering",
+        "Florida Keys-inspired scenery"
+      ],
+      "root_labels": [
+        "FAITH",
+        "LOVE",
+        "TRUTH",
+        "COMMUNITY",
+        "RESILIENCE"
+      ],
+      "semantics": {
+        "GREEN": "Faith, peace, love, purpose, community service and spiritual growth",
+        "RED": "Documented choices or patterns conflicting with explicitly stated values; not moral corruption or ordinary imperfection",
+        "UNKNOWN": "Unavailable, ambiguous, disputed or insufficient evidence",
+        "LESSONS_LEARNED": "Falling red leaves; repentance, accountability, improvement and stronger decisions",
+        "heart": "Conscience and spiritual center"
+      },
+      "balance": {
+        "initial_green": 70,
+        "initial_red": 30,
+        "measurement": "ILLUSTRATIVE_NOT_OBJECTIVE",
+        "update": "Only evidence-supported information and relative green/red emphasis; explain reasons and uncertainty",
+        "limits": "No algorithm measures a soul or determines God\u2019s judgment"
+      },
+      "investigation": {
+        "scope": [
+          "Available relevant conversations and saved memories",
+          "FAMILY and Tree of Knowledge records",
+          "Stated Christian convictions, decisions and actions",
+          "Relationships, family responsibilities and commitments",
+          "Community service and charitable efforts",
+          "Spending, finances and gambling behavior",
+          "Recurring challenges, accomplishments and growth",
+          "Relevant emails, calendars, notes and files only with explicit authorization"
+        ],
+        "privacy": [
+          "No assumed whole-phone access",
+          "Supported legitimate permissions only",
+          "No bypass of security or app restrictions",
+          "No unauthorized private third-party information",
+          "Summarize sensitive findings; minimize intimate and identifying details"
+        ],
+        "interpretation": [
+          "Separate facts, assumptions, unknowns and disputes",
+          "No flattery, condemnation or unsupported psychological conclusions",
+          "Happiness is not proof of moral innocence",
+          "Artwork labels are not evidence of current personal traits"
+        ]
+      },
+      "governance": {
+        "TREE_OF_KNOWLEDGE": "Preserve design and documented lessons",
+        "RED_TEAM": "Independent challenge of interpretations, only claim when actually performed",
+        "THE_HEARTH": "Review consistency with stated moral and Christian values",
+        "FORTRESS": "Privacy, authorization and design integrity",
+        "no_assumptions_as_facts": true
+      },
+      "future_workflow": [
+        "Load this policy and retrieve/hash-check approved master",
+        "Review only available authorized sources",
+        "Prepare evidence-linked GREEN/RED/UNKNOWN/LESSONS findings",
+        "Record actual review status; no fictional agent approvals",
+        "Explain illustrative balance and uncertainty",
+        "Edit from approved master, preserving design; save child output without overwriting original"
+      ],
+      "unavailable_master": "Recover exact approved master before rendering; never substitute and claim identical",
+      "implementation_status": "DESIGN_AND_POLICY_REGISTRY_ONLY; automated assessment/review/rendering not implemented",
+      "activation_scope": "This build and future sessions that load updated handoff; no account-wide synchronization claimed"
+    }
+  },
+  "organization": {
+    "version": "FL07_ROLES_V1",
+    "authority": "Baseline03 + subsequent approved FL03/FL04 amendments and direct commander instructions",
+    "ORACLE": [
+      "VERNON",
+      "JONNY"
+    ],
+    "RED_TEAM_WAR_ROOM": [
+      "JO",
+      "JERRY"
+    ],
+    "EDGE_WAR_ROOM": [
+      "DAN",
+      "JOSH"
+    ],
+    "PREDICTIVE_SCIENCE": {
+      "lead": "NED",
+      "team": [
+        "AYA",
+        "SEAN",
+        "PRESTON",
+        "SCOUT"
+      ]
+    },
+    "VALIDATOR": "BILL",
+    "AUDITOR": "NOAH",
+    "HEARTH": [
+      "AP",
+      "JIRA",
+      "MOM"
+    ],
+    "SECURITY": "CLINT",
+    "GUARDIANS": {
+      "airwing": "RUBY",
+      "gaps": "ROCKY"
+    },
+    "ethics_signer": null,
+    "additional_transfers": [],
+    "ethics_authority": "JO",
+    "authority_note": "Latest explicit START HERE directive preserves JO ethics authority; no approval receipt fabricated."
+  },
+  "response_contract": {
+    "summary": "Briefly state what finished, measured tests, next step and recommended mode; provide one execute/copy action. Put detail in the checkpoint.",
+    "next_action_command": true,
+    "button_must_have_real_handler": true,
+    "fake_execute_success_forbidden": true,
+    "mode_switch_is_user_action": true
+  }
+}
