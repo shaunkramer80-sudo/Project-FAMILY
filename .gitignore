@@ -21,3 +21,4 @@ runtime/
 *.sqlite3-*
 b24_patterns/
 reports/diagnostics/
+b23_patterns/

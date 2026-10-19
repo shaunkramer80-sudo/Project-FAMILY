@@ -45,9 +45,17 @@ The current FilmDesk.frames and Repository are unmodified. Actual metadata, offs
 python -m unittest discover -s tests -v
 ```
 
-40 local focused checks cover foundation, source/network/timing guards, duplicate-safe storage, caption handling, exact-ID joining and source pins. Separately, 133 preserved FL03–FL07 software checks pass through compatibility/. Their fixtures are synthetic, not real forecasts, offers or named-person reviews. The source-only export runs 40 focused checks with one explicit skip for unavailable private model payloads, plus all 133 compatibility checks.
+46 local focused checks cover foundation, source/network/timing guards, duplicate-safe storage, caption handling, exact-ID joining and source pins. Separately, 133 preserved FL03–FL07 software checks pass through compatibility/. Their fixtures are synthetic, not real forecasts, offers or named-person reviews. The source-only export runs 46 focused checks with one explicit skip for unavailable private model payloads, plus all 133 compatibility checks.
 
-Broad old-suite attempts exposed missing renderer/source/model dependencies and import/layout differences. Their counts and limitations remain in reports/MIGRATION_RECEIPT.json. Full diagnostic logs are retained locally with the evidence packet and excluded from GitHub after automatic approval review blocked their upload. The passing focused/selected tests do not certify the entire historical application. The current 157 Python core modules remain byte-identical to their recovered source. Frozen model payloads are retained locally and excluded from the committed source tree after automatic approval review blocked their upload; source pins remain for verification. Earlier CFB/NBA blob objects created before that block are not referenced by the published tree.
+The complete preserved FL07 suite now passes: **908 tests, zero failures or errors**, reproduced against the unchanged current core. The missing original B23 NBA model and historical renderer/validation hook were recovered by exact hashes. A fresh source copy started with no private model directories; the recovery command restored all five pinned models and again passed all 908 tests. No assertion, frozen formula or approved design changed. Six new recovery guard tests bring focused local checks to 46. Source-only CI explicitly skips one unavailable private-model dependency check.
+
+```bash
+python -m family legacy-check --models-archive FAMILY_FL07_CANONICAL_HANDOFF_RUN_01.zip --renderer-archive FAMILY_FL16_PORTABLE_REPLAY_01.zip --output-root runtime/compatibility
+```
+
+This command uses already-authorized local checkpoints, preserves changed existing files rather than overwriting them, creates a fresh test workspace, retains complete logs and emits a hash-linked receipt. It does not download, upload, retrain, merge or publish artwork. The two archives remain in the existing checkpoint collection; their exact identities/hashes and actual execution are in reports/DEPENDENCY_REPAIR01.json. Historical FL15 renderer code is a test dependency, not a replacement for the current approved design.
+
+Earlier failed runs remain preserved in private diagnostics; aggregate counts remain in reports/MIGRATION_RECEIPT.json. The newer 1,960-test suite is NOTRUN. Passing these software tests does not establish prediction accuracy or production deployment. The current 157 Python core modules remain byte-identical to their recovered source. Frozen model payloads and full diagnostic logs remain excluded from the GitHub tree after automatic approval review blocked their upload; original local payloads and verification pins remain intact. Earlier CFB/NBA blob objects are unreferenced by the published tree.
 
 ## Runtime boundary
 

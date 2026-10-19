@@ -44,6 +44,10 @@ def main(argv=None):
     identity = sub.add_parser("college-links", help="Exact-ID college/NFL identity links for the existing safe cohort")
     identity.add_argument("--players-csv", type=Path, required=True)
     identity.add_argument("--cohort", type=Path, required=True)
+    legacy = sub.add_parser("legacy-check", help="Restore hash-pinned local dependencies and run all preserved FL07 software tests")
+    legacy.add_argument("--models-archive", type=Path, required=True)
+    legacy.add_argument("--renderer-archive", type=Path, required=True)
+    legacy.add_argument("--output-root", type=Path, default=Path("runtime/compatibility"))
     args = p.parse_args(argv)
     ledger = Ledger(args.data)
     try:
@@ -83,6 +87,11 @@ def main(argv=None):
         elif args.command == "college-links":
             from .identity import college_links
             print(json.dumps(college_links(args.players_csv, json.loads(args.cohort.read_text())), indent=2))
+        elif args.command == "legacy-check":
+            from .compatibility import run
+            result = run(args.models_archive, args.renderer_archive, args.output_root)
+            print(json.dumps(result, indent=2))
+            return 0 if result["status"] == "PASS" else 1
     except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1

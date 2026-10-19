@@ -9,3 +9,5 @@ The preserved four-sport study runs through python -m family mine. Keep outcomes
 Historical FAST_LIGHT_01.txt defines the seven-checkpoint whole-system challenge. FL01 PERSONNEL and FIRST LIGHT research are separate historical missions. This increment connects existing functions; it does not invent completed competition rounds or independent approvals.
 
 Next development: resolve remaining full-suite dependency bindings and add dated role/availability or lawful timecoded evidence to the strongest preserved workload groups. College identities are joined; complete college career histories remain missing.
+
+Current repair: read reports/DEPENDENCY_REPAIR01.json. All 908 preserved FL07 tests pass after exact dependency recovery; legacy-check reproduces this in a fresh workspace. Main merge stays parked. Next research: dated role/availability context for the strongest preserved historical workload group; retain every miss and unknown.
