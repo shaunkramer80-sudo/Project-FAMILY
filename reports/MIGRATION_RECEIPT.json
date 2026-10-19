@@ -54,5 +54,15 @@
     "NFL_model": "rejected; not uploaded",
     "NHL_model": "not attempted"
   },
-  "github_diagnostic_payload": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW; full local logs excluded from committed tree; counts preserved"
+  "github_diagnostic_payload": "BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW; full local logs excluded from committed tree; counts preserved",
+  "initial_remote_ci": {
+    "run_ids": [
+      39339247344,
+      39339267278
+    ],
+    "commit": "0c92d8b93f70b1e8e25f9cb6b87f21d88d036bd1",
+    "focused": "PASS_39_PLUS_1_EXPLICIT_SKIP",
+    "compatibility": "131_PASS_2_ERROR_MISSING_PILLOW",
+    "correction": "Declare Pillow==12.3.0; no test or research-method changes"
+  }
 }
