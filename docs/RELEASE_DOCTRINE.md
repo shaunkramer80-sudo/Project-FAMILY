@@ -9,11 +9,11 @@ Required independent checkpoints (not yet implemented as authenticated sign-offs
 | Gate | Current stated responsibility | State |
 |---|---|---|
 | Evidence | GENESIS provenance, time and source verification | UNVERIFIED |
-| Adversarial | JONNY Red Team analytical commander; JO coordinates RED TEAM War Room | UNVERIFIED |
+| Adversarial | JO directs RED TEAM War Room; JERRY is assigned there; JONNY works alongside VERNON in ORACLE | UNVERIFIED |
 | Independent validator | BILL | UNVERIFIED |
 | Independent audit | NOAH | UNVERIFIED |
 | Context | PAULA / LENS | UNVERIFIED |
-| Ethics | THE HEARTH: AP, JIRA, MOM. **Signer/voting rule unresolved** | UNVERIFIED |
+| Ethics | Latest handoff: AP chair, JIRA, MOM, Aunt Shirlee, Aunt Missy; 3 of 5 equal votes. Authenticated sign-off is not connected. | UNVERIFIED |
 | Security | CLINT independent veto | UNVERIFIED |
 | Final decision | FORTRESS final release. **Signer unresolved** | UNVERIFIED |
 

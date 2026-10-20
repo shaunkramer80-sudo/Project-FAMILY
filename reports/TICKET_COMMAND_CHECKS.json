@@ -1,0 +1,15 @@
+{
+  "feature": "Local append-only Ticket Command",
+  "base_commit": "0d5b764d570f8826ca5dedd0e62c3c3edde3ea4a",
+  "source_checks": {"run": 59, "passed": 58, "skipped": 1, "failed": 0},
+  "compatibility_checks": {"run": 133, "passed": 133, "failed": 0},
+  "skip": "Existing private model dependency is not part of the source checkout.",
+  "new_synthetic_checks": 13,
+  "additional_checks": ["Local HTTP JSON and HTML readback", "Idempotent source import", "JavaScript syntax"],
+  "browser_visual_test": "NOT_RUN",
+  "external_result_feed": "NOT_CONNECTED",
+  "deployment": "LOCAL_ONLY",
+  "private_data_in_change": false,
+  "protected_holdouts_opened": false,
+  "wagers_executed": 0
+}

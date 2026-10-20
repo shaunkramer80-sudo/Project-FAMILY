@@ -1,0 +1,66 @@
+{
+  "task": "FAMILY_DEPENDENCY_REPAIR01",
+  "recorded_utc": "2026-10-19T23:18:00.588244+00:00",
+  "scope": "Preserved FL07 software suite against unchanged current family_edge core; no new historical prediction grading",
+  "before": {
+    "tests_run": 908,
+    "failures": 9,
+    "errors": 6
+  },
+  "after_b23_restored": {
+    "tests_run": 908,
+    "failures": 0,
+    "errors": 2
+  },
+  "after_original_renderer_recovered": {
+    "tests_run": 908,
+    "failures": 0,
+    "errors": 0
+  },
+  "repeatable_cli": {
+    "status": "PASS",
+    "tests_run": 908,
+    "failures": 0,
+    "errors": 0,
+    "stderr_sha256": "0178abfc714e71a0f66b4bece37e0aaffa1db220a9de187c2cca3960c4ad8b00",
+    "assertions_modified": false,
+    "source_models_fitted": false,
+    "current_design_replaced": false
+  },
+  "fresh_source_without_private_models": {
+    "tests_run": 908,
+    "status": "PASS",
+    "models_restored": 5,
+    "stderr_sha256": "27366ab824519cd028fa8ec03e2d1d477e99c9596df16bdbe06c6b2ea746f501"
+  },
+  "focused_local": {
+    "tests_run": 46,
+    "passed": 46
+  },
+  "focused_source_only": {
+    "tests_run": 46,
+    "passed": 45,
+    "skipped": 1,
+    "reason": "Private model dependency absent by design in source checkout"
+  },
+  "clean_copy_first_attempt": "Missing copied tracked report fixture; error retained; corrected to match the real GitHub tree",
+  "source_archives": {
+    "FL07": {
+      "library_file_id": "libfile_3a579818ff2c8191a32a0818a25e69a4",
+      "sha256": "1f01552f8e28fe0cc61a9e177c96768a0fd844ce7e8d53a82ea346c34b626121"
+    },
+    "FL16": {
+      "library_file_id": "libfile_5be09a0c6838819180450a83ebba4c29",
+      "sha256": "b88c1db927291dec2412ac92bf84a09721aca763a9fc8fb0ef2ec54de23f6d52"
+    }
+  },
+  "original_core_modules_unchanged": 157,
+  "original_test_source_files_unchanged": 50,
+  "historical_renderer_current_design": false,
+  "model_payload_uploads": 0,
+  "main_merge_attempts_this_pass": 0,
+  "predictive_improvement": "NOT_ESTABLISHED",
+  "newer_1960_suite": "NOTRUN",
+  "repeat_command": "python -m family legacy-check --models-archive /workspace/scratch/9cd0eb3e1816/fl_acquired/TREE_OF_KNOWLEDGE/v4/FL07/CANONICAL_HANDOFF_RUN_01/FAMILY_FL07_CANONICAL_HANDOFF_RUN_01.zip --renderer-archive /workspace/scratch/9cd0eb3e1816/fl_repair01_acquired/FAMILY_FL16_PORTABLE_REPLAY_01.zip --output-root /workspace/scratch/9cd0eb3e1816/fl_production/runtime/dependency_repair01/repeat",
+  "mode": "Work"
+}

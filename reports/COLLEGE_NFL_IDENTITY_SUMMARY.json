@@ -1,0 +1,13 @@
+{
+  "schema": "FAMILY_COLLEGE_NFL_IDENTITY_V1",
+  "source_sha256": "87495575e01a608a52c453db95faad23bcf3c8e216d90c3cbd9b6a15b25afc6e",
+  "eligible_nfl_players": 727,
+  "scope": "ALMA_MATER_IDENTITY_ONLY",
+  "college_career_stats": "NOT_ACQUIRED",
+  "limitations": [
+    "Alma mater does not establish complete transfer/career history",
+    "No college player props; no feature or frozen model changed"
+  ],
+  "linked": 727,
+  "held": 0
+}

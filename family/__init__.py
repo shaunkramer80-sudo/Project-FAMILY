@@ -1,2 +1,2 @@
-"""PROJECT FAMILY engineering foundation (research-only, fail-closed)."""
-__version__ = "0.1.0"
+"""PROJECT FAMILY engineering and historical mining runtime."""
+__version__ = "0.3.0"

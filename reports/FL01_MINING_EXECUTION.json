@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "68ba07fb7a191f3f489ec33f9fe04f873f32628207181b250a3c28773852a368",
+  "members_verified": 1640,
+  "stages": [
+    {
+      "script": "restore_inputs.py",
+      "started_utc": "2026-10-19T22:42:07.054477+00:00",
+      "ended_utc": "2026-10-19T22:42:32.856182+00:00",
+      "exit_code": 0
+    },
+    {
+      "script": "score_study.py",
+      "started_utc": "2026-10-19T22:42:32.856689+00:00",
+      "ended_utc": "2026-10-19T22:42:53.216584+00:00",
+      "exit_code": 0
+    },
+    {
+      "script": "verify_study.py",
+      "started_utc": "2026-10-19T22:42:53.216881+00:00",
+      "ended_utc": "2026-10-19T22:43:14.172121+00:00",
+      "exit_code": 0
+    }
+  ],
+  "integration": {
+    "stored_record_id": "history-mine:cf06125597132a06f030febb9e75135385ad98eb1d533a73086f25f13ef4f97e",
+    "raw_sha256": "598e1bd26cfe9dbf47d5fa7bf400f134e364b986081f343cd3e432a3e1440ab4",
+    "before": 1,
+    "after": 2,
+    "duplicate_reimport_added": 0,
+    "exact_readback": true,
+    "integration": "CURRENT_REPOSITORY_LOCAL_RUNTIME"
+  },
+  "network": "DISABLED_FOR_REPLAY",
+  "report_sha256": "46637ea7dfa7ba282a2f56f706a30d68a981ccbeb015fa2f6f0fc6581c887b34"
+}

@@ -1,0 +1,19 @@
+{
+  "source_sha256": "43d23f9fc5dbcbef97c13e652041091775043f2c9041315dcd85341065d4bd5f",
+  "duration_seconds": 23.1,
+  "frame_offsets": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0
+  ],
+  "audio_mean_and_max_db": -91,
+  "transcription": "NOT_RUN_EFFECTIVELY_SILENT_SOURCE",
+  "new_semantic_review": "NOT_RUN_PRIOR_REVIEW_RETAINED_IN_CANONICAL_HANDOFF",
+  "original_library_id": "libfile_7827b98bd5d88191be27080c9a304296",
+  "source_clocks": "UNKNOWN",
+  "pregame_eligible": false,
+  "scan_or_microform_sources_processed": 0
+}

@@ -1,0 +1,10 @@
+{
+  "genuine_mining_readback": true,
+  "before_report_replays": 2,
+  "after_report_replays": 2,
+  "genuine_media_readback": true,
+  "before_media_replays": 1,
+  "after_media_replays": 1,
+  "duplicate_additions": 0,
+  "media_frames_checked": 6
+}
