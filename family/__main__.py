@@ -47,6 +47,18 @@ def main(argv=None):
     ticket_evidence.add_argument("--file", type=Path, required=True)
     ticket_evidence.add_argument("--decision-at", required=True, help="Explicit assessment cutoff with timezone")
     ticket_evidence.add_argument("--max-age-hours", type=float, default=24, help="Evidence age policy; not a probability or validation threshold")
+    ticket_bind = sub.add_parser("ticket-bind", help="Verify provider source bytes and link one exact saved player leg; never infer availability")
+    ticket_bind.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_bind.add_argument("--sources", type=Path, required=True, help="Local capture manifest with scoreboard and roster receipts")
+    ticket_bind.add_argument("--ticket", required=True)
+    ticket_bind.add_argument("--leg", type=int, required=True)
+    ticket_bind.add_argument("--event", required=True, help="Exact provider event ID")
+    ticket_bind.add_argument("--player", required=True, help="Exact provider player ID")
+    ticket_bind.add_argument("--decision-at", required=True, help="Offset-aware cutoff for this monitoring assessment")
+    ticket_batch = sub.add_parser("ticket-batch", help="Audit explicit source-backed targets in bulk while retaining every saved leg")
+    ticket_batch.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_batch.add_argument("--targets", type=Path, required=True)
+    ticket_batch.add_argument("--decision-at", required=True)
     mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
     mine.add_argument("--archive", type=Path, required=True)
     mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
@@ -112,6 +124,29 @@ def main(argv=None):
             result = assess(TicketStore(args.store).snapshot(), json.loads(raw),
                             decision_at=args.decision_at, max_age_hours=args.max_age_hours)
             print(json.dumps(result, indent=2))
+        elif args.command == "ticket-bind":
+            from .tickets import TicketStore
+            from .ticket_binding import bind_player
+            result = bind_player(TicketStore(args.store).snapshot(), args.sources,
+                                 ticket_id=args.ticket, leg=args.leg,
+                                 event_id=args.event, player_id=args.player,
+                                 decision_at=args.decision_at)
+            print(json.dumps(result, indent=2))
+        elif args.command == "ticket-batch":
+            from .tickets import TicketStore
+            from .ticket_batch import batch_bind
+            raw = args.targets.read_bytes()
+            if len(raw) > 10_000_000:
+                raise ValueError("Targets exceed 10 MB")
+            targets = json.loads(raw)
+            if isinstance(targets, list):
+                for target in targets:
+                    if isinstance(target, dict) and isinstance(target.get("sources"), str):
+                        path = Path(target["sources"])
+                        if not path.is_absolute():
+                            target["sources"] = str(args.targets.parent / path)
+            print(json.dumps(batch_bind(TicketStore(args.store).snapshot(), targets,
+                                        decision_at=args.decision_at), indent=2))
         elif args.command == "mine":
             from .mining import replay
             print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))

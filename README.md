@@ -74,6 +74,17 @@ changed accepted lines, missing publication clocks, stale or late evidence, and
 unresolved conflicts. It preserves missing coverage and always retains release
 HOLD. This is source-declaration validation, not source authentication or a live feed.
 
+`python -m family ticket-bind` links one saved player leg to captured ESPN
+scoreboard and roster bytes after checking the source hashes, exact IDs,
+opponent, venue direction and time. Read the [binding guide](docs/TICKET_BINDING.md).
+A resolved identity is separate from evidence admission: unknown publication
+clocks, implicit ticket dates and medical availability remain explicit holds.
+
+`python -m family ticket-batch --targets /path/to/targets.json --decision-at 2026-10-20T16:28:00Z`
+runs the same checks across explicit targets while retaining every saved leg,
+including failures and untargeted rows. The [bulk guide](docs/TICKET_BATCH.md)
+explains shared-player/source groups and the separate leg and attempt counts.
+
 ## Runtime boundary
 
 The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.
