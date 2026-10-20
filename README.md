@@ -67,6 +67,13 @@ append-only observation history. Import the existing saved portfolio with
 settlements. No sportsbook or live-result feed is connected; a page refresh
 only reloads saved observations. Private receipt data stays outside Git.
 
+Assess dated injury and role declarations against the exact saved legs with
+`python -m family ticket-evidence --file /path/to/evidence.json --decision-at 2026-10-20T12:00:00-04:00`.
+The offline [evidence contract](docs/TICKET_EVIDENCE.md) rejects mismatched IDs,
+changed accepted lines, missing publication clocks, stale or late evidence, and
+unresolved conflicts. It preserves missing coverage and always retains release
+HOLD. This is source-declaration validation, not source authentication or a live feed.
+
 ## Runtime boundary
 
 The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.

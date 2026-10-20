@@ -42,6 +42,11 @@ def main(argv=None):
     ticket_update.add_argument("--cash-returned")
     ticket_update.add_argument("--correction-of", type=int)
     ticket_update.add_argument("--reason")
+    ticket_evidence = sub.add_parser("ticket-evidence", help="Assess local injury/role evidence against exact saved legs; never grant clearance")
+    ticket_evidence.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_evidence.add_argument("--file", type=Path, required=True)
+    ticket_evidence.add_argument("--decision-at", required=True, help="Explicit assessment cutoff with timezone")
+    ticket_evidence.add_argument("--max-age-hours", type=float, default=24, help="Evidence age policy; not a probability or validation threshold")
     mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
     mine.add_argument("--archive", type=Path, required=True)
     mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
@@ -98,6 +103,15 @@ def main(argv=None):
                 observed_at=args.observed_at, source=args.source, leg=args.leg,
                 cash_returned=args.cash_returned, correction_of=args.correction_of,
                 reason=args.reason), indent=2))
+        elif args.command == "ticket-evidence":
+            from .tickets import TicketStore
+            from .ticket_evidence import assess
+            raw = args.file.read_bytes()
+            if len(raw) > 10_000_000:
+                raise ValueError("Evidence bundle exceeds 10 MB")
+            result = assess(TicketStore(args.store).snapshot(), json.loads(raw),
+                            decision_at=args.decision_at, max_age_hours=args.max_age_hours)
+            print(json.dumps(result, indent=2))
         elif args.command == "mine":
             from .mining import replay
             print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))
