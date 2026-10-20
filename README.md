@@ -90,3 +90,20 @@ explains shared-player/source groups and the separate leg and attempt counts.
 The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.
 
 Protected NFL 2025+, S22/2020 composite and Minnesota–Purdue holdouts stay sealed. MLB/WNBA/college player props remain excluded. No wagers, transfers, purchases, outreach or new automation.
+
+## Measure signal improvement and scenario value
+
+`python -m family signal-value --file synthetic_signal.json --train-season 2023 --test-season 2024`
+compares a training-season baseline and group signal on identical later-season
+cases. [Signal Value](docs/SIGNAL_VALUE.md) documents the JSON array, paired
+Brier/log-loss improvement, retained missing cases and fixed-fit cluster
+intervals. Small positive gains can be measured even when accuracy is unchanged;
+their uncertainty and source timing still matter. Role-outcome probabilities
+do not become ticket-leg probabilities.
+
+`python -m family parlay-value --file synthetic_parlay.json` calculates
+assumption-dependent value or unknown-dependence bounds from supplied exact-leg
+probabilities and a total decimal quote. [Parlay Value](docs/PARLAY_VALUE.md)
+includes a clearly synthetic example and the formula `stake * (p_joint * odds - 1)`.
+Neither command fetches prices, reads protected archives, changes tickets or
+overrides release controls. Both output JSON to stdout and retain `HOLD`.

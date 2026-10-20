@@ -1,10 +1,44 @@
 """CLI: python -m family ..."""
 import argparse
 import json
+import math
 import sys
 import sqlite3
 from pathlib import Path
 from .core import CLASSIFICATIONS, Ledger, LedgerIntegrityError
+
+
+def _read_value_json(path):
+    """Read one unambiguous, finite JSON value without touching runtime stores."""
+    try:
+        raw = path.read_bytes()
+    except OSError as exc:
+        raise ValueError(f"Cannot read value input: {exc}") from exc
+    if len(raw) > 10_000_000:
+        raise ValueError("Value input exceeds 10 MB")
+
+    def reject_constant(value):
+        raise ValueError(f"Non-finite JSON constant is not allowed: {value}")
+
+    def finite_float(value):
+        number = float(value)
+        if not math.isfinite(number):
+            raise ValueError("JSON number exceeds finite arithmetic limits")
+        return number
+
+    def unique_object(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"Duplicate JSON key: {key}")
+            result[key] = value
+        return result
+
+    try:
+        return json.loads(raw, parse_constant=reject_constant,
+                          parse_float=finite_float, object_pairs_hook=unique_object)
+    except RecursionError as exc:
+        raise ValueError("Value JSON nesting exceeds supported depth") from exc
 
 
 def main(argv=None):
@@ -59,6 +93,15 @@ def main(argv=None):
     ticket_batch.add_argument("--store", type=Path, default=Path("runtime/tickets"))
     ticket_batch.add_argument("--targets", type=Path, required=True)
     ticket_batch.add_argument("--decision-at", required=True)
+    signal_value = sub.add_parser("signal-value", help="Compare a frozen train-season signal on the same test-season rows; no release")
+    signal_value.add_argument("--file", type=Path, required=True, help="JSON array of explicitly scoped binary-outcome records")
+    signal_value.add_argument("--train-season", type=int, required=True)
+    signal_value.add_argument("--test-season", type=int, required=True)
+    signal_value.add_argument("--bootstrap-samples", type=int, default=1000)
+    signal_value.add_argument("--seed", type=int, default=20261020)
+    signal_value.add_argument("--outcome-scope", default="UNBOUND_BINARY_OUTCOME")
+    parlay_value = sub.add_parser("parlay-value", help="Calculate scenario value from explicit probabilities, dependence and a total quote; no wagering")
+    parlay_value.add_argument("--file", type=Path, required=True, help="One JSON scenario object; see docs/PARLAY_VALUE.md")
     mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
     mine.add_argument("--archive", type=Path, required=True)
     mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
@@ -147,6 +190,27 @@ def main(argv=None):
                             target["sources"] = str(args.targets.parent / path)
             print(json.dumps(batch_bind(TicketStore(args.store).snapshot(), targets,
                                         decision_at=args.decision_at), indent=2))
+        elif args.command == "signal-value":
+            from .signal_value import evaluate_signal
+            from .value_guardians import guardian_report
+            records = _read_value_json(args.file)
+            if not isinstance(records, list):
+                raise ValueError("Signal input must be a JSON records array")
+            result = evaluate_signal(records, train_season=args.train_season,
+                                     test_season=args.test_season,
+                                     bootstrap_samples=args.bootstrap_samples,
+                                     seed=args.seed, outcome_scope=args.outcome_scope)
+            result["guardians"] = guardian_report(signal_report=result)
+            print(json.dumps(result, indent=2, allow_nan=False))
+        elif args.command == "parlay-value":
+            from .parlay_value import evaluate_parlay
+            from .value_guardians import guardian_report
+            payload = _read_value_json(args.file)
+            if not isinstance(payload, dict):
+                raise ValueError("Parlay input must be one JSON scenario object")
+            result = evaluate_parlay(payload)
+            result["guardians"] = guardian_report(parlay_reports=[result])
+            print(json.dumps(result, indent=2, allow_nan=False))
         elif args.command == "mine":
             from .mining import replay
             print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))

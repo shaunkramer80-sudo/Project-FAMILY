@@ -1,0 +1,37 @@
+{
+  "schema": "FAMILY_VALUE_LAB_CHECKS_V1",
+  "checked_at": "2026-10-20T16:58:19.805780+00:00",
+  "scope": "Generic software diagnostics; no private runtime data in repository",
+  "focused": {
+    "run": 168,
+    "passed": 167,
+    "skipped": 1,
+    "skip": "Existing unavailable private-model payload"
+  },
+  "compatibility": {
+    "run": 133,
+    "passed": 133
+  },
+  "new_test_count": 34,
+  "red_team_unit_checks": 20,
+  "independent_arithmetic_checks": 14,
+  "randomized_arithmetic_scenarios": 200,
+  "core_modules_unchanged": 157,
+  "commands": [
+    "signal-value",
+    "parlay-value"
+  ],
+  "guardian_roster": [
+    "ROCKY",
+    "STAN",
+    "LULU",
+    "RUBY",
+    "CHILI",
+    "PONYO",
+    "GOYA",
+    "HOP"
+  ],
+  "guardian_execution": "ROCKY software gap diagnostics and CHILI same-report triage; other names retain roster/command roles. No legacy route or independent approval.",
+  "release": "HOLD",
+  "automatic_clearance": false
+}
