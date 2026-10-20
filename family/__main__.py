@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+import sqlite3
 from pathlib import Path
 from .core import CLASSIFICATIONS, Ledger, LedgerIntegrityError
 
@@ -25,6 +26,22 @@ def main(argv=None):
     serve = sub.add_parser("serve", help="Local read-only iPhone-size dashboard (localhost only)")
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--store", type=Path, default=Path("runtime/genesis"))
+    serve.add_argument("--tickets", type=Path, default=Path("runtime/tickets"))
+    ticket_import = sub.add_parser("ticket-import", help="Import a saved receipt portfolio without changing its contracts")
+    ticket_import.add_argument("--file", type=Path, required=True)
+    ticket_import.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_status = sub.add_parser("ticket-status", help="Read saved ticket observations and conditional amounts")
+    ticket_status.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_update = sub.add_parser("ticket-observe", help="Append a source-backed observation; never place a wager")
+    ticket_update.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_update.add_argument("--ticket", required=True)
+    ticket_update.add_argument("--status", required=True)
+    ticket_update.add_argument("--source", required=True)
+    ticket_update.add_argument("--observed-at", required=True)
+    ticket_update.add_argument("--leg", type=int)
+    ticket_update.add_argument("--cash-returned")
+    ticket_update.add_argument("--correction-of", type=int)
+    ticket_update.add_argument("--reason")
     mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
     mine.add_argument("--archive", type=Path, required=True)
     mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
@@ -68,7 +85,19 @@ def main(argv=None):
             print(f"RESEARCH_ONLY claim #{r['sequence']} hash={r['hash']}")
         elif args.command == "serve":
             from .webapp import run
-            run(ledger, args.port, mining_store=args.store)
+            run(ledger, args.port, mining_store=args.store, ticket_store=args.tickets)
+        elif args.command == "ticket-import":
+            from .tickets import TicketStore
+            print(json.dumps(TicketStore(args.store).import_file(args.file), indent=2))
+        elif args.command == "ticket-status":
+            from .tickets import TicketStore
+            print(json.dumps(TicketStore(args.store).snapshot(), indent=2))
+        elif args.command == "ticket-observe":
+            from .tickets import TicketStore
+            print(json.dumps(TicketStore(args.store).observe(args.ticket, args.status,
+                observed_at=args.observed_at, source=args.source, leg=args.leg,
+                cash_returned=args.cash_returned, correction_of=args.correction_of,
+                reason=args.reason), indent=2))
         elif args.command == "mine":
             from .mining import replay
             print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))
@@ -92,7 +121,7 @@ def main(argv=None):
             result = run(args.models_archive, args.renderer_archive, args.output_root)
             print(json.dumps(result, indent=2))
             return 0 if result["status"] == "PASS" else 1
-    except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError) as exc:
+    except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError, sqlite3.DatabaseError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     return 0

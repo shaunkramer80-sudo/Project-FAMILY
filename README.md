@@ -57,6 +57,16 @@ This command uses already-authorized local checkpoints, preserves changed existi
 
 Earlier failed runs remain preserved in private diagnostics; aggregate counts remain in reports/MIGRATION_RECEIPT.json. The newer 1,960-test suite is NOTRUN. Passing these software tests does not establish prediction accuracy or production deployment. The current 157 Python core modules remain byte-identical to their recovered source. Frozen model payloads and full diagnostic logs remain excluded from the GitHub tree after automatic approval review blocked their upload; original local payloads and verification pins remain intact. Earlier CFB/NBA blob objects are unreferenced by the published tree.
 
+## Ticket Command — saved slips and result history
+
+The local app now includes `/tickets`: an Army-style board with separate Main
+tickets and Moonshot filters, exact accepted lines, source timestamps and
+append-only observation history. Import the existing saved portfolio with
+`python -m family ticket-import --file /path/to/portfolio.json`, then run
+`python -m family serve`. Read [the guide](docs/TICKET_COMMAND.md) before entering
+settlements. No sportsbook or live-result feed is connected; a page refresh
+only reloads saved observations. Private receipt data stays outside Git.
+
 ## Runtime boundary
 
 The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.

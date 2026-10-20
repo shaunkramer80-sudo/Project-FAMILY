@@ -1,14 +1,14 @@
 {
-  "version": "0.3.0",
-  "build_utc": "2026-10-19T23:18:01.187063+00:00",
-  "source_baseline": "94e7b97215501b6dcc9f8d7f6b118235f3740e46",
-  "mode": "HISTORICAL_MINING_RESEARCH_RUNTIME",
+  "version": "0.4.0",
+  "build_utc": "2026-10-20T14:49:33.147529+00:00",
+  "source_baseline": "0d5b764d570f8826ca5dedd0e62c3c3edde3ea4a",
+  "mode": "HISTORICAL_RESEARCH_AND_LOCAL_TICKET_TRACKING",
   "fortress": "HOLD",
   "vault": "NO_PROMOTION",
   "files": {
     ".github/workflows/ci.yml": "f6a05d33cf660c8a83b472d11d8a546ace2b99fffe8ed231b0c206e1176086aa",
     ".gitignore": "d9b1c712188dc17f3770b99e553f720b13284201e716f09040a4752000a3b943",
-    "README.md": "85bd8dd0c4e4a138a9063365b12dd7fd5d39aa93c161f54d8e14c223ed0b6396",
+    "README.md": "d6df27193bd1e3fff4d711e9339a490b44b49e75f6983df80b5672e201aa9918",
     "compatibility/README.md": "88fa33e833284ebbda1eb2af198720adad8123faaca106186303364a9085bd77",
     "compatibility/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "compatibility/tests/fl07_support.py": "3ce0db9d6dd29bcfea7f5132fb5492d855e43b6b85e7351a30262e0f13bd7037",
@@ -21,13 +21,13 @@
     "docs/RELEASE_DOCTRINE.md": "e1dc3c270a084b11e88dd0f614ec9ca097b31e24ac1ee1b9e45ae608e4a11eb1",
     "docs/START_HERE.md": "33b0e2db2504c168ecf750fee56cea6215becdf7c0a428ae8855093a1a4bdbdc",
     "family/__init__.py": "0a66487a29138f8d247e2cb00ca2d2b4fca54ef5b70ab84b66521fe5eb14ab03",
-    "family/__main__.py": "a10f7c336a803426ba05b0319391da146509c147e01da3dc67afb4df03ea361c",
+    "family/__main__.py": "189769c1fd5af324bbba7f7b5395ad65da4131b646eb94a1456c6ae3e01a871c",
     "family/compatibility.py": "8de3b87df1d3936c169d41f5ffac0fbe080844e31368c1799d7208032ec15941",
     "family/core.py": "58bacb937960466f5518fa154470e234eca6c0bb2ab9d4f521e66c81319baa73",
     "family/identity.py": "c07478055cbe5261f06fe504f1fd8209960fcaae031ab335b7c5bbfec1e41da4",
     "family/media.py": "9ccaf834427a01e09f72b913fbd0fa855a7cbd0c3a5d894610da6eec90ae616d",
     "family/mining.py": "08dfed69d2cd67e1ecefff43df9b94141ad3c3f28ef8d5c8078433caeb7d7447",
-    "family/webapp.py": "3cf9c44dbe8cadfcd52557da9419ed0b4ba96bf64bc30e1b6dee1fa33899900c",
+    "family/webapp.py": "a9e46b5c86f6a1b74d9c1c8f5357e8e6222646248eadf3fe8050be0d54e8a9fa",
     "family_edge/__init__.py": "258820601a81f13a317c53b27201a064303eff906fa94308115edaf568c10e9d",
     "family_edge/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
     "family_edge/adaptive_week.py": "e3adb8a03868d56cd851edd80b1fdeda3d0360ce964372045cbff0754b03e755",
@@ -211,6 +211,11 @@
     "tests/test_compatibility.py": "e0482f3583f1d5666c9f3d283d9729db806218cc412be06839af567d705f8f13",
     "tests/test_engine.py": "7ee83e04b79e9ae846e1ac896a3c168c81e628536073cdb17d29d449175b86d5",
     "tests/test_http.py": "3c952f7ad57e206b52e54f69fa062cbb1ea3a38cda58b809c2d6f4fd98918773",
-    "tests/test_mining.py": "a9262f1ccc0d58bec82f7dc2bb566d965e9642e27ca227a3c656552212117fda"
+    "tests/test_mining.py": "a9262f1ccc0d58bec82f7dc2bb566d965e9642e27ca227a3c656552212117fda",
+    "docs/TICKET_COMMAND.md": "a1cf1bf59d3f77e91b087376e6d06b038cb8386375450b1e5d0b80398d29bf31",
+    "family/ticket_board.py": "78accc0f96980b1f1288bf2df0f65e91562530566286ef71c6310f35eaf67b52",
+    "family/tickets.py": "c14c55c9db46943b884055eda6194064f52594462d1d6b050ff87c9e97bbf711",
+    "reports/TICKET_COMMAND_CHECKS.json": "e6ed0997c4267a1bf7888e3d40d90ed2e5f1a58c9058da5cf59c2d3a7412a7b9",
+    "tests/test_tickets.py": "9a09677fa8938879a93084d3eb119fd33e19eb454ed91504299453c943549c9f"
   }
 }
