@@ -1,0 +1,36 @@
+{
+  "feature": "CLINT OPS 01: offline exact-leg evidence attachment",
+  "source_parent_commit": "79be7e5fd2270a056deef41ce61268cd23a61530",
+  "scope": "NBA/NHL declared source contracts only",
+  "checked_at": "2026-10-20T16:13:45.605175+00:00",
+  "source_checks": {
+    "run": 95,
+    "passed": 94,
+    "skipped": 1,
+    "failed": 0
+  },
+  "compatibility_checks": {
+    "run": 133,
+    "passed": 133,
+    "failed": 0
+  },
+  "new_checks": {
+    "adversarial": 31,
+    "cli": 5,
+    "passed": 36
+  },
+  "skip": "Existing unavailable private-model dependency; unchanged baseline skip",
+  "fixed_defects": [
+    "Very large integer freshness policy now raises ValueError rather than overflowing"
+  ],
+  "source_authenticity": "NOT_VERIFIED",
+  "identity_authenticated": false,
+  "release": "HOLD",
+  "vault": "NO_PROMOTION",
+  "external_result_feed": "NOT_CONNECTED",
+  "deployment": "NONE",
+  "private_raw_data_exported": false,
+  "protected_holdouts_opened": false,
+  "independent_signoffs": "NOT_RECEIVED",
+  "core_modules_changed": 0
+}

@@ -67,8 +67,43 @@ append-only observation history. Import the existing saved portfolio with
 settlements. No sportsbook or live-result feed is connected; a page refresh
 only reloads saved observations. Private receipt data stays outside Git.
 
+Assess dated injury and role declarations against the exact saved legs with
+`python -m family ticket-evidence --file /path/to/evidence.json --decision-at 2026-10-20T12:00:00-04:00`.
+The offline [evidence contract](docs/TICKET_EVIDENCE.md) rejects mismatched IDs,
+changed accepted lines, missing publication clocks, stale or late evidence, and
+unresolved conflicts. It preserves missing coverage and always retains release
+HOLD. This is source-declaration validation, not source authentication or a live feed.
+
+`python -m family ticket-bind` links one saved player leg to captured ESPN
+scoreboard and roster bytes after checking the source hashes, exact IDs,
+opponent, venue direction and time. Read the [binding guide](docs/TICKET_BINDING.md).
+A resolved identity is separate from evidence admission: unknown publication
+clocks, implicit ticket dates and medical availability remain explicit holds.
+
+`python -m family ticket-batch --targets /path/to/targets.json --decision-at 2026-10-20T16:28:00Z`
+runs the same checks across explicit targets while retaining every saved leg,
+including failures and untargeted rows. The [bulk guide](docs/TICKET_BATCH.md)
+explains shared-player/source groups and the separate leg and attempt counts.
+
 ## Runtime boundary
 
 The foundation dashboard remains localhost-only. No authenticated phone-hosted service is deployed. FORTRESS HOLD and VAULT NO PROMOTION remain. Organizational names are responsibilities, not independently executing people. JONNY is alongside VERNON in ORACLE; JO/JERRY are RED TEAM. Current commander corrections and canonical handoff govern over historical registry snapshots.
 
 Protected NFL 2025+, S22/2020 composite and Minnesota–Purdue holdouts stay sealed. MLB/WNBA/college player props remain excluded. No wagers, transfers, purchases, outreach or new automation.
+
+## Measure signal improvement and scenario value
+
+`python -m family signal-value --file synthetic_signal.json --train-season 2023 --test-season 2024`
+compares a training-season baseline and group signal on identical later-season
+cases. [Signal Value](docs/SIGNAL_VALUE.md) documents the JSON array, paired
+Brier/log-loss improvement, retained missing cases and fixed-fit cluster
+intervals. Small positive gains can be measured even when accuracy is unchanged;
+their uncertainty and source timing still matter. Role-outcome probabilities
+do not become ticket-leg probabilities.
+
+`python -m family parlay-value --file synthetic_parlay.json` calculates
+assumption-dependent value or unknown-dependence bounds from supplied exact-leg
+probabilities and a total decimal quote. [Parlay Value](docs/PARLAY_VALUE.md)
+includes a clearly synthetic example and the formula `stake * (p_joint * odds - 1)`.
+Neither command fetches prices, reads protected archives, changes tickets or
+overrides release controls. Both output JSON to stdout and retain `HOLD`.

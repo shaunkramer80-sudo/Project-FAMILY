@@ -1,10 +1,44 @@
 """CLI: python -m family ..."""
 import argparse
 import json
+import math
 import sys
 import sqlite3
 from pathlib import Path
 from .core import CLASSIFICATIONS, Ledger, LedgerIntegrityError
+
+
+def _read_value_json(path):
+    """Read one unambiguous, finite JSON value without touching runtime stores."""
+    try:
+        raw = path.read_bytes()
+    except OSError as exc:
+        raise ValueError(f"Cannot read value input: {exc}") from exc
+    if len(raw) > 10_000_000:
+        raise ValueError("Value input exceeds 10 MB")
+
+    def reject_constant(value):
+        raise ValueError(f"Non-finite JSON constant is not allowed: {value}")
+
+    def finite_float(value):
+        number = float(value)
+        if not math.isfinite(number):
+            raise ValueError("JSON number exceeds finite arithmetic limits")
+        return number
+
+    def unique_object(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"Duplicate JSON key: {key}")
+            result[key] = value
+        return result
+
+    try:
+        return json.loads(raw, parse_constant=reject_constant,
+                          parse_float=finite_float, object_pairs_hook=unique_object)
+    except RecursionError as exc:
+        raise ValueError("Value JSON nesting exceeds supported depth") from exc
 
 
 def main(argv=None):
@@ -42,6 +76,32 @@ def main(argv=None):
     ticket_update.add_argument("--cash-returned")
     ticket_update.add_argument("--correction-of", type=int)
     ticket_update.add_argument("--reason")
+    ticket_evidence = sub.add_parser("ticket-evidence", help="Assess local injury/role evidence against exact saved legs; never grant clearance")
+    ticket_evidence.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_evidence.add_argument("--file", type=Path, required=True)
+    ticket_evidence.add_argument("--decision-at", required=True, help="Explicit assessment cutoff with timezone")
+    ticket_evidence.add_argument("--max-age-hours", type=float, default=24, help="Evidence age policy; not a probability or validation threshold")
+    ticket_bind = sub.add_parser("ticket-bind", help="Verify provider source bytes and link one exact saved player leg; never infer availability")
+    ticket_bind.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_bind.add_argument("--sources", type=Path, required=True, help="Local capture manifest with scoreboard and roster receipts")
+    ticket_bind.add_argument("--ticket", required=True)
+    ticket_bind.add_argument("--leg", type=int, required=True)
+    ticket_bind.add_argument("--event", required=True, help="Exact provider event ID")
+    ticket_bind.add_argument("--player", required=True, help="Exact provider player ID")
+    ticket_bind.add_argument("--decision-at", required=True, help="Offset-aware cutoff for this monitoring assessment")
+    ticket_batch = sub.add_parser("ticket-batch", help="Audit explicit source-backed targets in bulk while retaining every saved leg")
+    ticket_batch.add_argument("--store", type=Path, default=Path("runtime/tickets"))
+    ticket_batch.add_argument("--targets", type=Path, required=True)
+    ticket_batch.add_argument("--decision-at", required=True)
+    signal_value = sub.add_parser("signal-value", help="Compare a frozen train-season signal on the same test-season rows; no release")
+    signal_value.add_argument("--file", type=Path, required=True, help="JSON array of explicitly scoped binary-outcome records")
+    signal_value.add_argument("--train-season", type=int, required=True)
+    signal_value.add_argument("--test-season", type=int, required=True)
+    signal_value.add_argument("--bootstrap-samples", type=int, default=1000)
+    signal_value.add_argument("--seed", type=int, default=20261020)
+    signal_value.add_argument("--outcome-scope", default="UNBOUND_BINARY_OUTCOME")
+    parlay_value = sub.add_parser("parlay-value", help="Calculate scenario value from explicit probabilities, dependence and a total quote; no wagering")
+    parlay_value.add_argument("--file", type=Path, required=True, help="One JSON scenario object; see docs/PARLAY_VALUE.md")
     mine = sub.add_parser("mine", help="Replay pinned historical records offline and mine the original declared groups")
     mine.add_argument("--archive", type=Path, required=True)
     mine.add_argument("--output-root", type=Path, default=Path("runtime/mining"))
@@ -98,6 +158,59 @@ def main(argv=None):
                 observed_at=args.observed_at, source=args.source, leg=args.leg,
                 cash_returned=args.cash_returned, correction_of=args.correction_of,
                 reason=args.reason), indent=2))
+        elif args.command == "ticket-evidence":
+            from .tickets import TicketStore
+            from .ticket_evidence import assess
+            raw = args.file.read_bytes()
+            if len(raw) > 10_000_000:
+                raise ValueError("Evidence bundle exceeds 10 MB")
+            result = assess(TicketStore(args.store).snapshot(), json.loads(raw),
+                            decision_at=args.decision_at, max_age_hours=args.max_age_hours)
+            print(json.dumps(result, indent=2))
+        elif args.command == "ticket-bind":
+            from .tickets import TicketStore
+            from .ticket_binding import bind_player
+            result = bind_player(TicketStore(args.store).snapshot(), args.sources,
+                                 ticket_id=args.ticket, leg=args.leg,
+                                 event_id=args.event, player_id=args.player,
+                                 decision_at=args.decision_at)
+            print(json.dumps(result, indent=2))
+        elif args.command == "ticket-batch":
+            from .tickets import TicketStore
+            from .ticket_batch import batch_bind
+            raw = args.targets.read_bytes()
+            if len(raw) > 10_000_000:
+                raise ValueError("Targets exceed 10 MB")
+            targets = json.loads(raw)
+            if isinstance(targets, list):
+                for target in targets:
+                    if isinstance(target, dict) and isinstance(target.get("sources"), str):
+                        path = Path(target["sources"])
+                        if not path.is_absolute():
+                            target["sources"] = str(args.targets.parent / path)
+            print(json.dumps(batch_bind(TicketStore(args.store).snapshot(), targets,
+                                        decision_at=args.decision_at), indent=2))
+        elif args.command == "signal-value":
+            from .signal_value import evaluate_signal
+            from .value_guardians import guardian_report
+            records = _read_value_json(args.file)
+            if not isinstance(records, list):
+                raise ValueError("Signal input must be a JSON records array")
+            result = evaluate_signal(records, train_season=args.train_season,
+                                     test_season=args.test_season,
+                                     bootstrap_samples=args.bootstrap_samples,
+                                     seed=args.seed, outcome_scope=args.outcome_scope)
+            result["guardians"] = guardian_report(signal_report=result)
+            print(json.dumps(result, indent=2, allow_nan=False))
+        elif args.command == "parlay-value":
+            from .parlay_value import evaluate_parlay
+            from .value_guardians import guardian_report
+            payload = _read_value_json(args.file)
+            if not isinstance(payload, dict):
+                raise ValueError("Parlay input must be one JSON scenario object")
+            result = evaluate_parlay(payload)
+            result["guardians"] = guardian_report(parlay_reports=[result])
+            print(json.dumps(result, indent=2, allow_nan=False))
         elif args.command == "mine":
             from .mining import replay
             print(json.dumps(replay(args.archive, args.output_root, args.store), indent=2))

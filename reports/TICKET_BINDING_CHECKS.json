@@ -1,0 +1,42 @@
+{
+  "feature": "CLINT OPS 02: captured-source binding and bulk audits",
+  "parent_commit": "14a4a340f4cba794737e2a359013d70fcba63af4",
+  "checked_at": "2026-10-20T16:27:50.159560+00:00",
+  "source_checks": {
+    "run": 134,
+    "passed": 133,
+    "skipped": 1,
+    "failed": 0
+  },
+  "new_checks": {
+    "binding": 29,
+    "batch": 8,
+    "cli": 2,
+    "passed": 39
+  },
+  "compatibility_checks": {
+    "run": 133,
+    "passed": 133,
+    "failed": 0
+  },
+  "bulk_protocol": "Frozen explicit targets; every portfolio leg retained; distinct leg and attempt counts; shared players/sources not independent observations",
+  "negative_controls": {
+    "scenarios": 3,
+    "cases": 36,
+    "expected_rejections": 36,
+    "erroneously_accepted": 0,
+    "synthetic_perturbations_not_independent_games": true
+  },
+  "source_fix": "Exact provider full opponent label accepted alongside exact location; at/vs side still required; no fuzzy match",
+  "unchanged_prior_gate": true,
+  "core_modules_changed": 0,
+  "source_bytes_verification": "Against supplied captured-file hashes; not independent network authentication",
+  "publication_time": "UNKNOWN",
+  "medical_availability": "UNKNOWN",
+  "original_placement_evidence": "NOT_ESTABLISHED",
+  "release": "HOLD",
+  "vault": "NO_PROMOTION",
+  "raw_private_data_exported": false,
+  "protected_holdouts_opened": false,
+  "independent_signoffs": "NOT_RECEIVED"
+}
