@@ -2,8 +2,17 @@
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from html import escape
+from pathlib import Path
 from urllib.parse import urlparse
 from .core import Ledger
+
+def artwork_catalog():
+    """Read only the checked-in metadata; never assume image bytes are present."""
+    path = Path(__file__).with_name("artwork_registry.json")
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))["records"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
 
 def render(state):
     bad = state.get("integrity") == "FAIL"
@@ -30,6 +39,17 @@ def render(state):
             escape(str(item.get("kind","UNKNOWN")).replace("_"," ").title()),
             escape(str(item.get("timestamp_utc","")))) for item in reversed(recent)
     ) or "<li>No activity recorded yet.</li>"
+    art = artwork_catalog()
+    grouped = []
+    for status, heading in (("APPROVED_VISUAL","APPROVED DESIGN"),("PENDING_APPROVAL","AWAITING APPROVAL"),("PREVIOUS_VERSION","PREVIOUS VERSION"),("REJECTED","REJECTED")):
+        matching = [a for a in art if a.get("status") == status]
+        rows = "".join('<li><b>{}</b><small>{}</small><small>Original file: {}</small></li>'.format(
+            escape(str(a.get("title", "Untitled"))),
+            escape("Original not yet imported" if not a.get("asset_available") else "Image on file"),
+            escape(str(a.get("filename") or "Filename not recorded"))) for a in matching)
+        grouped.append('<h3>{} ({})</h3><ul class="activity">{}</ul>'.format(
+            heading, len(matching), rows or "<li>No items recorded.</li>"))
+    art_html = "".join(grouped)
     entries = escape(str(state.get("events") if not bad else "UNKNOWN"))
     health = "PROBLEM — CHECK LEDGER" if bad else "LOCAL CHECK ONLY"
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -67,9 +87,10 @@ nav a:focus-visible{{outline:3px solid #edc486}}
 </div></section>
 <section id="systems"><h2>FAMILY Systems</h2>{cards}</section>
 <section id="gates"><h2>Safety & approval checks</h2><small>Every check must be independently verified before any release. These are NOT approvals.</small><ul class="gates">{gates}</ul></section>
+<section id="artwork"><h2>Artwork Library</h2><div class="intro"><b>DESIGN APPROVAL IS NOT DATA APPROVAL.</b><br>These are inventory records. Original images must be recovered and checksum-verified before they appear here.</div>{art_html}</section>
 <section id="activity"><h2>Recent recorded activity</h2><ul class="activity">{activity}</ul></section>
 <footer>This is a local, unauthenticated development interface. Do not publish it on the internet. Status comes from this repository's local ledger, not from connected services or active human signers.</footer>
-</main><nav aria-label="Jump to section"><a href="#home">Home</a><a href="#systems">Systems</a><a href="#gates">Checks</a><a href="#activity">Activity</a></nav>
+</main><nav aria-label="Jump to section"><a href="#home">Home</a><a href="#systems">Systems</a><a href="#gates">Checks</a><a href="#artwork">Art</a><a href="#activity">Activity</a></nav>
 </body></html>"""
 
 def create_local_server(ledger: Ledger, port: int = 0):
