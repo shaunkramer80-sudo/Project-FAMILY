@@ -54,7 +54,7 @@ def render(state):
     health = "PROBLEM — CHECK LEDGER" if bad else "LOCAL CHECK ONLY"
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0a1727"><meta http-equiv="refresh" content="60">
+<meta name="theme-color" content="#0a1727"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FAMILY"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg"><meta http-equiv="refresh" content="60">
 <title>PROJECT FAMILY — Command Center</title><style>
 :root{{font-family:system-ui,-apple-system,sans-serif;background:#081523;color:#eaf1f8;color-scheme:dark}}
 *{{box-sizing:border-box}}html{{scroll-behavior:smooth}}body{{margin:0;padding-bottom:95px}}
@@ -91,15 +91,27 @@ nav a:focus-visible{{outline:3px solid #edc486}}
 <section id="activity"><h2>Recent recorded activity</h2><ul class="activity">{activity}</ul></section>
 <footer>This is a local, unauthenticated development interface. Do not publish it on the internet. Status comes from this repository's local ledger, not from connected services or active human signers.</footer>
 </main><nav aria-label="Jump to section"><a href="#home">Home</a><a href="#systems">Systems</a><a href="#gates">Checks</a><a href="#artwork">Art</a><a href="#activity">Activity</a></nav>
-</body></html>"""
+<script>if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("/sw.js").catch(()=>{});</script></body></html>"""
 
 def create_local_server(ledger: Ledger, port: int = 0):
     """Loopback-only server; no external/public binding."""
+    assets = {"/manifest.webmanifest": ("application/manifest+json", "manifest.webmanifest"), "/icon.svg": ("image/svg+xml", "icon.svg"), "/sw.js": ("text/javascript", "sw.js")}
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             path = urlparse(self.path).path
-            if path not in {"/", "/api/status"}:
+            if path not in {"/", "/api/status", *assets}:
                 self.send_error(404)
+                return
+            if path in assets:
+                mime, filename = assets[path]
+                body = (Path(__file__).parent / "static" / filename).read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", mime)
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.end_headers()
+                self.wfile.write(body)
                 return
             status = ledger.summary()
             body = (json.dumps(status, indent=2).encode("utf-8") if path == "/api/status"
@@ -109,7 +121,7 @@ def create_local_server(ledger: Ledger, port: int = 0):
             self.send_header("Content-Length", str(len(body)))
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
-            self.send_header("Content-Security-Policy", "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'")
+            self.send_header("Content-Security-Policy", "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; manifest-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'")
             self.end_headers()
             self.wfile.write(body)
         def log_message(self, *args):
