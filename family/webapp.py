@@ -61,7 +61,7 @@ nav a:focus-visible{{outline:3px solid #edc486}}
 <main><div class="intro"><b>YOUR NEXT STEP</b><br>Review system readiness below. No live systems are being released, and no bets are placed from this screen.</div>
 <section id="home"><h2>At a glance</h2><div class="stats">
 <div class="tile"><label>FORTRESS</label><strong>{escape(str(state.get("release","HOLD")))}</strong></div>
-<div class="tile"><label>VAULT</label><strong>{escape(str(state.get("vault","NO_PROMOTION")))}</strong></div>
+<div class="tile"><label>VAULT</label><strong>{escape(str(state.get("vault","NO_PROMOTION")).replace("_"," "))}</strong></div>
 <div class="tile"><label>Recorded items</label><strong>{entries}</strong></div>
 <div class="tile"><label>Ledger health</label><strong class="{'fail' if bad else ''}" style="font-size:15px">{health}</strong></div>
 </div></section>
