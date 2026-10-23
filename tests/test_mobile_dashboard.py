@@ -10,7 +10,7 @@ class MobileDashboardTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             html = render(Ledger(Path(tmp)).summary())
         for expected in ('viewport-fit=cover', 'Command Center', 'YOUR NEXT STEP',
-                         'FORTRESS', 'NO_PROMOTION', 'Home</a>', 'Systems</a>',
+                         'FORTRESS', 'NO PROMOTION', 'Home</a>', 'Systems</a>',
                          'Checks</a>', 'Activity</a>', 'PROJECT DIAMOND'):
             self.assertIn(expected, html)
         self.assertIn('href="#gates"', html)
