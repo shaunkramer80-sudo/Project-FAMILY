@@ -91,7 +91,7 @@ nav a:focus-visible{{outline:3px solid #edc486}}
 <section id="activity"><h2>Recent recorded activity</h2><ul class="activity">{activity}</ul></section>
 <footer>This is a local, unauthenticated development interface. Do not publish it on the internet. Status comes from this repository's local ledger, not from connected services or active human signers.</footer>
 </main><nav aria-label="Jump to section"><a href="#home">Home</a><a href="#systems">Systems</a><a href="#gates">Checks</a><a href="#artwork">Art</a><a href="#activity">Activity</a></nav>
-<script>if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("/sw.js").catch(()=>{});</script></body></html>"""
+<script>if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("/sw.js").catch(()=>{{}});</script></body></html>"""
 
 def create_local_server(ledger: Ledger, port: int = 0):
     """Loopback-only server; no external/public binding."""
