@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "PROJECT FAMILY — Command Center",
+  "short_name": "FAMILY",
+  "description": "Private command center prototype — research only",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#081523",
+  "theme_color": "#0a1727",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
