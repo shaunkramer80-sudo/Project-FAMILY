@@ -1,0 +1,11 @@
+# First prospective paper set
+
+Seven unchanged-model conditional forecasts and one abstention were frozen before Oct28 games: NBA MIA at ATL and NHL TOR at SEA. Exact source evidence, pre-registration, individual freezes and paper COA are retained in the canonical state's prospective checkpoint. No outcome was inspected to construct this set. Current role and participation remain unconfirmed; FORTRESS HOLD and VAULT NO PROMOTION remain.
+
+NBA selected the first four alphabetical names across both current rosters. Aaron Wiggins abstains with only three same-team priors; Andrew Wiggins, Asa Newell and Bam Adebayo receive conditional 20+ point forecasts. NHL selected the first four alphabetical Seattle skaters: Adam Larsson, Ben Meyers, Berkly Catton and Bobby McMann receive conditional 3+ shot forecasts. Do not substitute easier cases.
+
+The independent auditor replayed 143 prior rows, 29 source receipt hashes/clocks and all seven frozen coefficient calculations. NHL ESPN UTC dates were corrected to Eastern schedule dates before forecasting; 68 same-team overlapping NHL API rows exactly support shot/time/date mapping. The initial packet and correction receipt remain. NBA history uses actual per-event boxscore team IDs, stricter than the original training provider labels. These input portability limitations require prospective grading.
+
+The V2 master is used with example data masked and factual dynamic content inserted. Tier rates are descriptive Beta(1,1) prior-history rates at NBA 10/15/20 points or NHL 1/2/3 shots; the main slider is frozen logistic probability at the declared primary target. Grade C means role/participation unconfirmed, not a wagering grade. No Diamond, team scores, fair moneylines, market value or parlay joint probability is invented.
+
+For replay, assemble the prior BULK06 source and frozen-model evidence at paths specified in the checkpoint README, and copy research/prospective28 scripts to the extracted evidence tree. Run the independent audit there without contacting outcome endpoints. After games finish, append separately captured final results for every selected case, preserve DNP/void/missing status, and report the full prospective cohort before drawing accuracy conclusions.
