@@ -14,18 +14,18 @@ def render(board,reference,output):
         if d.textlength(value,font=font)>width:raise ValueError('Text overflow: '+value)
         d.text((x,y),value,font=font,fill=color);boxes.append({'x':x,'y':y,'text':value,'size':size})
     panel((948,9,1103,83));text(957,20,'28 OCT 2026',19,width=145);text(957,48,'RESEARCH',19,color='#ffcf53',width=145)
-    panel((22,88,1098,109));text(110,89,'FROZEN BEFORE GAMES / CONDITIONAL ON PLAYING / NO RELEASE',18)
+    panel((22,88,1098,109));text(110,89,'COLLEGE FOOTBALL / NFL / NBA / NHL — ONE CROSS-SPORT DIAMOND',18)
     panel((193,145,1100,198));text(200,149,'NOT ISSUED — FORTRESS HOLD',27,color='#80dcff',width=890)
-    text(200,181,'No earned Diamond. Model forecasts are research estimates.',17,width=890)
+    text(200,181,'Best across all four sports. Football evaluation still pending.',17,width=890)
     panel((721,111,1100,148));text(739,117,'PREGAME PAPER PILOT',24,color='#ffcf53',width=360)
-    panel((22,244,621,551));text(35,248,'TEAM OUTCOMES: NOT ESTIMATED',24,color='#ffcf53',width=575)
-    for i,line in enumerate(['Gold Vault remains unfilled.','No validated team-score model in this pilot.','No fair moneyline or market value claimed.','NBA: MIA at ATL / 6:00 PM Chicago','NHL: TOR at SEA / 9:00 PM Chicago','Selection: first four alphabetical roster names.','Every abstention remains in the paper set.']):
+    panel((22,244,621,551));text(35,248,'FOUR-SPORT DAILY COMPETITION',24,color='#ffcf53',width=575)
+    for i,line in enumerate(['COLLEGE FOOTBALL — team markets / pending','NFL — team + player markets / pending','NBA — 3 paper forecasts + 1 abstention','NHL — 4 conditional paper forecasts','Diamond = best-supported eligible play.','No sport is excluded or guaranteed a slot.','Full comparison incomplete: no winner yet.']):
         text(35,290+i*34,line,20,width=575)
     panel((638,247,1100,379));text(655,256,'NO CLEARED PLATINUM PICKS',22,width=440)
     text(655,298,'7 forecasts / 1 abstention',23,color='#80dcff',width=440)
     text(655,338,'Prospective results: PENDING',21,width=440)
     panel((638,414,1100,552));text(655,419,'WHAT THE EVIDENCE SUPPORTS',21,color='#ffcf53',width=440)
-    for i,line in enumerate(['Frozen logistic; no refitting.','Actual prior workload, same-team history.','Current role not confirmed. Grade C.','Opponent context shown; no matchup uplift.']):
+    for i,line in enumerate(['CFB + NFL belong in the main decision.','Existing football research must be reused.','Current role not confirmed. Grade C.','NBA/NHL pilot is not the full slate.']):
         text(655,454+i*23,line,17,width=440)
     panel((730,590,1100,609));text(794,590,'8 selected / 7 forecasts',17,width=305)
     panel((22,608,1100,1046))
@@ -46,7 +46,7 @@ def render(board,reference,output):
         x=round(x1+(x2-x1)*c['probability']);d.polygon([(x,yy-8),(x-7,yy+4),(x+7,yy+4)],fill='#66d5ff')
     text(365,1013,'0%',16);text(610,1013,'MODEL PROBABILITY',16);text(1030,1013,'100%',16,width=65)
     panel((22,1085,1100,1304));text(38,1094,'NO TICKETS / NO PRICES / NO JOINT PROBABILITY',25,color='#ffcf53')
-    for i,line in enumerate(['Silver/Gold/Platinum are declared research thresholds, not sportsbook ladders.','Grade C = unconfirmed role/participation; grade is evidence completeness only.','NBA: 20+ points. NHL: 3+ shots. Separate sport models; no parlay multiplication.','Seven conditional estimates do not establish calibration or a 90% success rate.','Date correction retained: NHL schedule dates use America/New_York.','All eight selected players remain tracked, including the abstention.']):
+    for i,line in enumerate(['College football, NFL, NBA and NHL compete for the same Diamond of the Day.','Weekly Diamond uses the same four-sport pool; no automatic sport preference.','CFB team moneyline/spread/total markets; existing no-college-player-props rule retained.','Current numeric rows below cover only the preserved NBA/NHL pilot.','Football forecasts and four-sport ranking remain pending evidence integration.','No forced Diamond, invented confidence, prices or parlay joint probability.']):
         text(38,1138+i*25,line,19,width=1040)
     panel((22,1320,1100,1390));text(34,1325,'SHAUN / '+board['frozen_display']+' / FORTRESS HOLD',21,color='#ffcf53')
     text(34,1355,'No wagering clearance. Availability UNKNOWN unless separately evidenced. No forced Diamond.',18)
