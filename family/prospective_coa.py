@@ -46,7 +46,7 @@ def render(board,reference,output):
         x=round(x1+(x2-x1)*c['probability']);d.polygon([(x,yy-8),(x-7,yy+4),(x+7,yy+4)],fill='#66d5ff')
     text(365,1013,'0%',16);text(610,1013,'MODEL PROBABILITY',16);text(1030,1013,'100%',16,width=65)
     panel((22,1085,1100,1304));text(38,1094,'NO TICKETS / NO PRICES / NO JOINT PROBABILITY',25,color='#ffcf53')
-    for i,line in enumerate(['College football, NFL, NBA and NHL compete for the same Diamond of the Day.','Weekly Diamond uses the same four-sport pool; no automatic sport preference.','CFB team moneyline/spread/total markets; existing no-college-player-props rule retained.','Current numeric rows below cover only the preserved NBA/NHL pilot.','Football forecasts and four-sport ranking remain pending evidence integration.','No forced Diamond, invented confidence, prices or parlay joint probability.']):
+    for i,line in enumerate(['College football, NFL, NBA and NHL compete for the same Diamond of the Day.','Weekly Diamond uses the same four-sport pool; no automatic sport preference.','CFB team + player props included per SHAUN; verify scorer and passing-TD markets.','Current numeric rows below cover only the preserved NBA/NHL pilot.','Football forecasts and four-sport ranking remain pending evidence integration.','No forced Diamond, invented confidence, prices or parlay joint probability.']):
         text(38,1138+i*25,line,19,width=1040)
     panel((22,1320,1100,1390));text(34,1325,'SHAUN / '+board['frozen_display']+' / FORTRESS HOLD',21,color='#ffcf53')
     text(34,1355,'No wagering clearance. Availability UNKNOWN unless separately evidenced. No forced Diamond.',18)
