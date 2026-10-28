@@ -1,0 +1,100 @@
+{
+  "status": "PASS_WITH_RESEARCH_SCOPE_LIMITATIONS",
+  "audited_at_utc": "2026-10-28T21:02:52.387109+00:00",
+  "independence": "Separate software audit execution, not named-human or independent governance signature",
+  "checks": {
+    "raw_receipt_hash_and_before_event": 29,
+    "NBA_prior_exact_source_boxscore_replays": 63,
+    "preserved_abstentions": 1,
+    "frozen_probability_replays": 7,
+    "NHL_prior_exact_raw_replays_ET_dates": 80,
+    "NHL_prior_frequency_tier_replays": 12
+  },
+  "sports": {
+    "NBA": {
+      "status": "PASS_RESEARCH_ONLY",
+      "frozen_at_utc": "2026-10-28T21:00:07.720267+00:00",
+      "event_start_utc": "2026-10-28T23:00Z",
+      "cases": [
+        {
+          "name": "Aaron Wiggins",
+          "prior_n": 3,
+          "probability_20plus": null,
+          "status": "ABSTAIN"
+        },
+        {
+          "name": "Andrew Wiggins",
+          "prior_n": 20,
+          "probability_20plus": 0.10106198184654965,
+          "status": "FROZEN_CONDITIONAL_RESEARCH"
+        },
+        {
+          "name": "Asa Newell",
+          "prior_n": 20,
+          "probability_20plus": 0.00995810373822561,
+          "status": "FROZEN_CONDITIONAL_RESEARCH"
+        },
+        {
+          "name": "Bam Adebayo",
+          "prior_n": 20,
+          "probability_20plus": 0.601816827504254,
+          "status": "FROZEN_CONDITIONAL_RESEARCH"
+        }
+      ]
+    },
+    "NHL": {
+      "status": "PASS_RESEARCH_ONLY",
+      "date_semantics": "America/New_York schedule date, consistent with68 archive overlap records",
+      "raw_prior_replays": 80,
+      "frozen_at_utc": "2026-10-28T21:02:23.861148+00:00",
+      "event_start_utc": "2026-10-29T02:00Z",
+      "cases": [
+        {
+          "name": "Adam Larsson",
+          "prior_n": 20,
+          "probability_shots3plus": 0.22480251247012686,
+          "days_since_prior": 4
+        },
+        {
+          "name": "Ben Meyers",
+          "prior_n": 20,
+          "probability_shots3plus": 0.09421479202614177,
+          "days_since_prior": 4
+        },
+        {
+          "name": "Berkly Catton",
+          "prior_n": 20,
+          "probability_shots3plus": 0.2053830184935728,
+          "days_since_prior": 4
+        },
+        {
+          "name": "Bobby McMann",
+          "prior_n": 20,
+          "probability_shots3plus": 0.47884965802972224,
+          "days_since_prior": 4
+        }
+      ]
+    }
+  },
+  "artifact_sha256": {
+    "prospective28/nba/FORECAST_FREEZE.json": "79b0d878c3409851067e443139cf6c003feb2caabe71da9cb53a52f0d1debe31",
+    "prospective28/nba/PREREGISTRATION.json": "60b1f36e3de88880582247ed96dab0e4c198ef50005b4283c00eaf73ae73c166",
+    "build72/NBA_MODEL_FREEZE.json": "997b6be14b2cf047af080ccaa0661399285a3d51b34e1b8b50698bfa6facabc6",
+    "prospective28/nhl/CURRENT_NHL_PACKET_DATE_CORRECTED.json": "66e748528e8acd56d5a73d2dcd5a0b8d5a35bafb9c051002a23374bfb1ecfa50",
+    "prospective28/nhl/SELECTION_PREREGISTRATION.json": "47e1abc6d59a913dff630d76b0adf37cdd5de88eb39336704c15647129144400",
+    "prospective28/nhl/CURRENT_NHL_PACKET.json": "8e2c8773e2ae9bb078eedc88a260b8f78cf6c569da829f12fa7541b02191f6da",
+    "prospective28/nhl/DATE_SEMANTICS_INDEPENDENT_CHECK.json": "2608adc994bb9823ae5e212ea278aad45411a597b5eff9aa7a621f793ce16c97",
+    "prospective28/nhl/FORECAST_FREEZE_DATE_CORRECTED.json": "ce650395e3f1c4463e690bcf7a482e63f10931293b38acab3ffb3094fc8e4463",
+    "build72/NHL_MODEL_FREEZE.json": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+    "repo/family/prospective_player.py": "088c6122033f10117ca36f764198d48ce24a07586a36f631457e530234a6e4fa",
+    "prospective28/independent_prospective_audit.py": "8584c1746592ae03f387c23b49666bb8fb09d6c2fa52dfa45afa5afe19dc25dd"
+  },
+  "limitations": [
+    "Forecasts condition on positive playing time; participation and current lineup are UNKNOWN.",
+    "NBA prospective boxscore team verification is stricter than frozen retrospective provider-team labeling; transport remains unvalidated.",
+    "NHL ESPN stats provider differs from training NHL API;68 overlapping SEA shot/time rows match but not a full provider equivalence proof.",
+    "No authenticated cross-provider identity merge was performed; ESPN source IDs remain their own namespace.",
+    "No outcomes requested or accessed; no sportsbook analysis, model retraining or human gate release."
+  ],
+  "release": "RESEARCH_ONLY / FORTRESS HOLD / NO_WAGER"
+}

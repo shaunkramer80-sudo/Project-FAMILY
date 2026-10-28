@@ -1,0 +1,6 @@
+{
+  "canonical_library_file_id": "libfile_c08479ac664481919b4e510e72c78ce2",
+  "name": "FAMILY_COMMAND_STATE.json",
+  "reload": "Latest Library state first on RUN PROJECT FAMILY, then latest FAMILY_MODE_HANDOFF_START_HERE.md",
+  "scope": "Pointer only; state is not duplicated here; no automatic synchronization"
+}

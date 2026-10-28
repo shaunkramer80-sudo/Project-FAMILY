@@ -1,0 +1,54 @@
+{
+  "status": "PASS_BOUNDED_ARITHMETIC_SOURCE_LABEL_AUDIT",
+  "audited_at_utc": "2026-10-28T21:38:51.819202+00:00",
+  "checks": {
+    "exact_boxscore_numeric_assertions": 28,
+    "summary_hashes": 7,
+    "quote_break_even_and_scope_checks": 17
+  },
+  "source_counts": {
+    "personal_ATD": {
+      "hits": 2,
+      "n": 7,
+      "observed_rate": 0.2857142857142857,
+      "Beta1_1_reference": 0.3333333333333333
+    },
+    "passingTD_over1_5": {
+      "hits": 5,
+      "n": 7,
+      "observed_rate": 0.7142857142857143
+    },
+    "passing_yards170plus": {
+      "hits": 6,
+      "n": 7
+    },
+    "passing_yards_over219_5": {
+      "hits": 2,
+      "n": 7
+    },
+    "passing_yards_under214_5": {
+      "hits": 4,
+      "n": 7
+    }
+  },
+  "key_break_even": {
+    "ATD_plus150": 0.4,
+    "passing_TD_over1_5_plus146": 0.4065040650406504,
+    "passing_yards170plus_minus327": 0.765807962529274,
+    "passing_yards_under214_5_minus114": 0.5327102803738317,
+    "passing_yards_over219_5_minus112": 0.5283018867924528
+  },
+  "limits": [
+    "All rates describe seven historical played games, not calibrated next-game probabilities or demonstrated value.",
+    "12 passing TDs excluded from personal ATD.",
+    "History lane declared blind; quote acquisition was a separate lane and quoted observed_at predates history freeze by12seconds. Do not claim global no-market-before-history timing; only lane separation.",
+    "Quote snapshots remain source-class labeled, account unverified, some source update clocks unknown. Primary DraftKings170+yards\u2212327 is distinct from thirdparty ATD+150.",
+    "B/YELLOW2+passingTD is editorial small-sample lean only. PersonalATD at+150 D/RED is a prudent pass based on weak supporting history, not model-proven negativeEV.",
+    "No outcome grading, protected holdout access, trained model fit, wager or human governance approval."
+  ],
+  "artifact_sha256": {
+    "HISTORY_FREEZE.json": "0b37ce3d52b15043a32a4da294afdce2955784d12640009d4bbf23d5ed2cb59b",
+    "QUOTE_CHECKS.json": "9182f6436911e3f0822f30b112af197f0b793f5d4e948f102135503690405854"
+  },
+  "release": "INFORMATION_ONLY / HOLD"
+}

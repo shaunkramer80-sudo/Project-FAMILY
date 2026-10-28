@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "registered_at": "2026-10-28T20:49:04.584995+00:00",
+  "scope": "RETROSPECTIVE_CHRONOLOGICAL_RECONSTRUCTION_ONLY",
+  "targets": {
+    "NBA": "PTS>=20",
+    "NHL": "skater shots>=3"
+  },
+  "candidates": [
+    "beta1_1_prior20",
+    "poisson_prior5_minutes_x_prior20_aggregate_rate",
+    "logistic_C1_max_iter2000_random_state72"
+  ],
+  "cohort": "NBA boxscore-census event membership, finite positive MIN and nonnegative PTS; NHL type02 skater shots and finite positive toi. Exact league/player/event duplicate IDs rejected. Minimum10 same-player/same-team prior appearances; window20; prior date <= target date minus2 UTC calendar days. No target-game workload/starter/injury/roster features.",
+  "split": "Per sport unique eligible SOURCE dates: floor(.6*n) train, next through floor(.8*n) validation, remainder test; feature observations may roll forward on prior dates; model fit train only. Validation chooses minimum Brier fixed candidate order tie-break; final model frozen before test scoring.",
+  "features": [
+    "prior20_stat_mean",
+    "prior20_stat_std",
+    "prior5_stat_mean",
+    "prior20_minutes_mean",
+    "prior5_minutes_mean",
+    "prior20_aggregate_stat_per_minute",
+    "days_since_last_eligible_prior_capped30",
+    "prior_n"
+  ],
+  "missing": "Source rows missing critical stat/time/team excluded with reason; no imputation of missing outcomes, no DNP-as-zero. Modeling features finite by construction, train-median imputer+standardscaler for logistic. Coverage denominator is eligible source appearances, not all scheduled players or wagers.",
+  "metrics": [
+    "Brier",
+    "logloss",
+    "accuracy threshold0.5",
+    "10-bin calibration",
+    "ECE",
+    "predicted-side confidence>=0.9 coverage/accuracy",
+    "all per-case errors retained"
+  ],
+  "release": "HOLD; no authenticated historical availability, current forecast, sportsbook consultation, calibration guarantee, or 90% claim"
+}

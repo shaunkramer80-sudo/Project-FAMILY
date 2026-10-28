@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-28T21:32:31.322959+00:00",
+  "market_games": 61,
+  "vault_rows": 12,
+  "additional_football_rows": 3,
+  "family_player_probabilities": 7,
+  "team_model_source": "EXTERNAL_ESPN_OR_MARKET_NOT_FAMILY",
+  "football_model_recovery": [
+    {
+      "name": "CFB_model.json",
+      "sha256": "a4d87d50a864c91bdfb87836743bc56c3cfd7b1bae156611384b08d3939eaab3",
+      "future_probability_fields_all_null": true
+    },
+    {
+      "name": "NFL_model.json",
+      "sha256": "1aa2efb19f44c142da5191db053f482e1094d3f8b32e2d3c29695e080eab110b",
+      "future_probability_fields_all_null": true
+    }
+  ],
+  "green_promotions": 0,
+  "Diamond": null,
+  "release": "HOLD",
+  "independent_audit_status": "PASS_ARITHMETIC_AND_PROVENANCE_LABELS_WITH_EXECUTION_LIMITS",
+  "grade_policy": {
+    "grade_scope": "Editorial research-readiness/price assessment, not calibrated prediction or release approval",
+    "A_GREEN": "Requires current exact source quote, matched validated FAMILY probability, sufficient currentrole/identity evidence and independent review; none currently qualify",
+    "B_YELLOW": "Higherpriority watch with supportive external/proprietary estimate but validation or role gaps",
+    "C_YELLOW": "Information only/quote or modelcoverage gaps;no promotedvalue",
+    "D_RED": "Passatquotedprice when matched forecast below break-even or eligibility insufficient",
+    "no_forced_green": true,
+    "team_probability_labels": {
+      "ESPN": "ThirdpartyESPNMatchupPredictor,notFAMILY",
+      "MARKET": "No-vig pairedmoneylinereference,notindependentprediction"
+    },
+    "spread_and_total": "Displayed lines only; MLwinprobabilityisnotspreadcoverortotalprobability",
+    "sources": "DraftKingsviaESPNfeedbookupdateclockunknown;Bovadaindexedprimarypropquote andFanDuelviaaggregatornotaccountverified"
+  }
+}

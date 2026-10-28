@@ -1,0 +1,47 @@
+{
+  "scope": "RETROSPECTIVE_CHRONOLOGICAL_RECONSTRUCTION_ONLY",
+  "release": "HOLD",
+  "source_sha256": "1864f6bb487a18dfdd0d98c5aabbad7937d98f28522723342d87886f1126f1af",
+  "source_unchanged": true,
+  "sports": {
+    "NBA": {
+      "target": "PTS>=20",
+      "selected_model": "logistic",
+      "test": {
+        "n": 5253,
+        "brier": 0.09990414022583358,
+        "logloss": 0.3286862786829931,
+        "accuracy": 0.8614125261755188,
+        "ece": 0.021651250531261112,
+        "confidence90_n": 3290,
+        "confidence90_coverage": 0.6263087759375595,
+        "confidence90_accuracy": 0.9531914893617022,
+        "observed_positive_rate": 0.16428707405292214
+      },
+      "coverage": 0.9305580159433127,
+      "always_below_accuracy": 0.8357129259470779,
+      "date_min": "2026-03-11",
+      "date_max": "2026-04-13"
+    },
+    "NHL": {
+      "target": "shots>=3",
+      "selected_model": "logistic",
+      "test": {
+        "n": 8195,
+        "brier": 0.15305026750092945,
+        "logloss": 0.4744247835977437,
+        "accuracy": 0.7865771812080536,
+        "ece": 0.014699552292659781,
+        "confidence90_n": 1131,
+        "confidence90_coverage": 0.1380109823062843,
+        "confidence90_accuracy": 0.9274977895667551,
+        "observed_positive_rate": 0.22489322757779134
+      },
+      "coverage": 0.8535569211540465,
+      "always_below_accuracy": 0.7751067724222087,
+      "date_min": "2026-03-30",
+      "date_max": "2026-10-19"
+    }
+  },
+  "warning": "90% overall objective not demonstrated; selected high-confidence subsets are predominantly/all below threshold, not prop-over success. Historical captures retrospective; no prospective release."
+}

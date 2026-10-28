@@ -1,0 +1,13 @@
+{
+  "required": [
+    "COLLEGE_FOOTBALL",
+    "NFL",
+    "NBA",
+    "NHL"
+  ],
+  "daily_diamond": "Best-supported eligible play across all four sports actually available that day; no sport excluded, no automatic sport allocation",
+  "weekly_diamond": "Best-supported eligible weekly opportunity across the same four-sport pool",
+  "football_reuse": "Recover and integrate existing CFB/NFL histories/models; NBA/NHL pilot is one subset, not the full mission",
+  "approval": "Explicit SHAUN correction2026-10-28; collegefootball must be included",
+  "college_markets": "Current explicit SHAUN correctionOct28: college football player props INCLUDED, RomanGaglianoATD/passing/rushing examples; supersedes older no-college-player-props instruction. Exactsource/rulesverificationstillrequired."
+}

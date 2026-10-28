@@ -1,0 +1,13 @@
+# NBA/NHL player-stat research pipeline
+
+This additive experiment reuses the saved BULK06 SQLite evidence. It compares a Beta-smoothed prior-frequency baseline, a recent-opportunity Poisson challenger and logistic regression on identical chronological cohorts. It does not change preserved family_edge modules or the existing NFL candidate.
+
+Install requirements-player-pipeline.txt, retrieve Library libfile_94f18404960c8191a632080afa2c2686 version5, verify archive SHA256 80b73abad8bd0b57463450e60adf85f44de966de5328815ef1f3870dea75169d, and extract it. The database SHA256 must be 1864f6bb487a18dfdd0d98c5aabbad7937d98f28522723342d87886f1126f1af. Copy research/PLAYER_PIPELINE_PREREGISTRATION.json to the output directory before running python -m family.player_pipeline --database PATH --output DIRECTORY. Full per-case evidence is stored in the private Library checkpoint, not Git.
+
+Targets: NBA points>=20 and NHL skater shots>=3. NBA requires membership in the preserved regular-game boxscore census. Missing targets, goalie schemas and nonpositive minutes are excluded with reasons. Coverage is conditional on observed played appearances. Actual target minutes are an eligibility condition, never a feature; this cannot predict participation or cover all scheduled players.
+
+Each row requires ten same-player/same-team prior observations, with a twenty-observation window and two-UTC-date completion buffer. Training/validation/test dates are split 60/20/20 once per sport. Logistic transformations and coefficients fit only training rows. Validation Brier selects the model before test metrics. Prior observed outcomes roll forward, representing sequential prediction with fixed coefficients. Test dates are newly reserved for this experiment but source data were previously explored; no pristine external holdout claim applies.
+
+All historical sources were acquired retrospectively; date lag does not prove authenticated pregame publication. Current injury/role evidence, opponent strength, sportsbook offers and prospective forecasts are absent. ECE is a descriptive binning statistic, not calibration certification. A 90%-confidence subset must report coverage and prediction direction; predicting many below-threshold outcomes is not a 90% over-prop win rate.
+
+Canonical continuity state: ChatGPT Library FAMILY_COMMAND_STATE.json, libfile_c08479ac664481919b4e510e72c78ce2. Load its latest version first on RUN PROJECT FAMILY, then the latest canonical handoff. The current mission doctrine is docs/FAMILY_72H_COMMAND_DOCTRINE.json. No CI result or AI audit grants human governance approval, deployment, FORTRESS release or VAULT promotion.

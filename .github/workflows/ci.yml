@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install frozen research dependency
-        run: python -m pip install -r requirements-research.txt
+        run: python -m pip install -r requirements-research.txt -r requirements-player-pipeline.txt
       - name: Run foundation and mining guards
         run: python -m unittest discover -s tests -v
       - name: Existing FL03 through FL07 compatibility checks
