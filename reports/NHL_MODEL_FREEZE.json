@@ -1,0 +1,285 @@
+{
+  "frozen_at_utc": "2026-10-28T20:50:31.793724+00:00",
+  "imputer_statistics": [
+    1.4736842105263157,
+    1.1947803145348521,
+    1.4,
+    17.181578947368422,
+    17.17,
+    0.09187820248542317,
+    2.0,
+    20.0
+  ],
+  "logistic_coefficients": [
+    [
+      0.546901457735248,
+      0.03811377787031284,
+      0.052145398465199735,
+      0.03599255919993258,
+      0.1450305114784398,
+      0.14406021797951798,
+      0.02141180647584358,
+      0.001929414541651659
+    ]
+  ],
+  "logistic_intercept": [
+    -1.333987583861588
+  ],
+  "preregistration_sha256": "eee1254000eb29dd1d12945277eacf5a5213c7ef3b88cd8b2d7258adb35d2dc0",
+  "scaler_mean": [
+    1.6297935458411683,
+    1.2426064125640175,
+    1.630187817026916,
+    17.096251722433802,
+    17.147465460250896,
+    0.09537924676116051,
+    2.790385230544258,
+    18.3821231092629
+  ],
+  "scaler_scale": [
+    0.7695719671667726,
+    0.38576392602342785,
+    0.9319862449306168,
+    3.8819774508534786,
+    4.0355285023143646,
+    0.038330391400465555,
+    2.1312923810396587,
+    2.965587998455679
+  ],
+  "selected_model": "logistic",
+  "selection_rule": "minimum validation Brier, fixed MODELS order tie break",
+  "source_sha256": "1864f6bb487a18dfdd0d98c5aabbad7937d98f28522723342d87886f1126f1af",
+  "sport": "NHL",
+  "train_date_max": "2026-01-31",
+  "validation": {
+    "frequency": {
+      "accuracy": 0.7710275479208129,
+      "brier": 0.158773221852371,
+      "calibration_bins": [
+        {
+          "lower": 0.0,
+          "mean_probability": 0.07278617565302359,
+          "n": 2155,
+          "observed_rate": 0.08167053364269142,
+          "upper": 0.1
+        },
+        {
+          "lower": 0.1,
+          "mean_probability": 0.15676828442887153,
+          "n": 2332,
+          "observed_rate": 0.14065180102915953,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "mean_probability": 0.24848741919917355,
+          "n": 1742,
+          "observed_rate": 0.21010332950631458,
+          "upper": 0.3
+        },
+        {
+          "lower": 0.3,
+          "mean_probability": 0.3399136447447,
+          "n": 1178,
+          "observed_rate": 0.31918505942275044,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "mean_probability": 0.43088268978048183,
+          "n": 950,
+          "observed_rate": 0.3778947368421053,
+          "upper": 0.5
+        },
+        {
+          "lower": 0.5,
+          "mean_probability": 0.5359076332121947,
+          "n": 766,
+          "observed_rate": 0.4608355091383812,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "mean_probability": 0.6555648797962502,
+          "n": 303,
+          "observed_rate": 0.6072607260726073,
+          "upper": 0.7
+        },
+        {
+          "lower": 0.7,
+          "mean_probability": 0.740203761755486,
+          "n": 116,
+          "observed_rate": 0.603448275862069,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "mean_probability": 0.8181818181818181,
+          "n": 5,
+          "observed_rate": 0.4,
+          "upper": 0.9
+        }
+      ],
+      "confidence90_accuracy": 0.9181692094313454,
+      "confidence90_coverage": 0.22656331831989107,
+      "confidence90_n": 2163,
+      "ece": 0.030213396341770983,
+      "logloss": 0.4883238058642928,
+      "n": 9547,
+      "observed_positive_rate": 0.23190531056876507
+    },
+    "logistic": {
+      "accuracy": 0.781187807688279,
+      "brier": 0.15608401860735774,
+      "calibration_bins": [
+        {
+          "lower": 0.0,
+          "mean_probability": 0.0806421093574035,
+          "n": 1346,
+          "observed_rate": 0.06983655274888559,
+          "upper": 0.1
+        },
+        {
+          "lower": 0.1,
+          "mean_probability": 0.14645887544477912,
+          "n": 3775,
+          "observed_rate": 0.136158940397351,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "mean_probability": 0.24578106313600484,
+          "n": 1941,
+          "observed_rate": 0.26017516743946417,
+          "upper": 0.3
+        },
+        {
+          "lower": 0.3,
+          "mean_probability": 0.34688918316869527,
+          "n": 1163,
+          "observed_rate": 0.36113499570077384,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "mean_probability": 0.44426776044433436,
+          "n": 603,
+          "observed_rate": 0.4295190713101161,
+          "upper": 0.5
+        },
+        {
+          "lower": 0.5,
+          "mean_probability": 0.5464031172954581,
+          "n": 390,
+          "observed_rate": 0.5461538461538461,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "mean_probability": 0.642808840602834,
+          "n": 244,
+          "observed_rate": 0.6475409836065574,
+          "upper": 0.7
+        },
+        {
+          "lower": 0.7,
+          "mean_probability": 0.7406955381366056,
+          "n": 68,
+          "observed_rate": 0.5588235294117647,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "mean_probability": 0.8322616252977798,
+          "n": 17,
+          "observed_rate": 0.7647058823529411,
+          "upper": 0.9
+        }
+      ],
+      "confidence90_accuracy": 0.9301634472511144,
+      "confidence90_coverage": 0.14098669739185085,
+      "confidence90_n": 1346,
+      "ece": 0.012736402308196343,
+      "logloss": 0.4811702247332129,
+      "n": 9547,
+      "observed_positive_rate": 0.23190531056876507
+    },
+    "opportunity_poisson": {
+      "accuracy": 0.7789881638210956,
+      "brier": 0.1570818753024703,
+      "calibration_bins": [
+        {
+          "lower": 0.0,
+          "mean_probability": 0.05318038870913942,
+          "n": 2818,
+          "observed_rate": 0.0830376153300213,
+          "upper": 0.1
+        },
+        {
+          "lower": 0.1,
+          "mean_probability": 0.14743342756858627,
+          "n": 2293,
+          "observed_rate": 0.17400784997819452,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "mean_probability": 0.24815750090268554,
+          "n": 1502,
+          "observed_rate": 0.2336884154460719,
+          "upper": 0.3
+        },
+        {
+          "lower": 0.3,
+          "mean_probability": 0.3473758381679495,
+          "n": 1125,
+          "observed_rate": 0.3208888888888889,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "mean_probability": 0.44481236410923264,
+          "n": 811,
+          "observed_rate": 0.3921085080147966,
+          "upper": 0.5
+        },
+        {
+          "lower": 0.5,
+          "mean_probability": 0.5494118498932431,
+          "n": 513,
+          "observed_rate": 0.4873294346978557,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "mean_probability": 0.6407675751865916,
+          "n": 331,
+          "observed_rate": 0.6283987915407855,
+          "upper": 0.7
+        },
+        {
+          "lower": 0.7,
+          "mean_probability": 0.7387801936436554,
+          "n": 144,
+          "observed_rate": 0.5972222222222222,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "mean_probability": 0.8347235345224423,
+          "n": 10,
+          "observed_rate": 0.7,
+          "upper": 0.9
+        }
+      ],
+      "confidence90_accuracy": 0.9169623846699787,
+      "confidence90_coverage": 0.29517125798680216,
+      "confidence90_n": 2818,
+      "ece": 0.03111133931100321,
+      "logloss": 0.4863887143363322,
+      "n": 9547,
+      "observed_positive_rate": 0.23190531056876507
+    }
+  },
+  "validation_date_max": "2026-03-29"
+}

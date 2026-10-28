@@ -1,0 +1,27 @@
+{
+  "replay": "same source/model/splits; frozen_at_utc naturally differs",
+  "comparisons": {
+    "PLAYER_CASES.jsonl": {
+      "sha256": "f78ba3811893c0e82750a41394ba9fa9e7915313e307cfdb99221d240c51caac",
+      "replay_sha256": "f78ba3811893c0e82750a41394ba9fa9e7915313e307cfdb99221d240c51caac",
+      "identical": true
+    },
+    "SOURCE_EXCLUSIONS.jsonl": {
+      "sha256": "5ec1f82464a839a561bb293538c7c52f89b5ca436ad396d6d82da9d7f9628209",
+      "replay_sha256": "5ec1f82464a839a561bb293538c7c52f89b5ca436ad396d6d82da9d7f9628209",
+      "identical": true
+    },
+    "HISTORY_ABSTENTIONS.jsonl": {
+      "sha256": "8cda285ccc46102515ae7ff8fff999a28b0d46139333ab3bba0c4fdaf380ec10",
+      "replay_sha256": "8cda285ccc46102515ae7ff8fff999a28b0d46139333ab3bba0c4fdaf380ec10",
+      "identical": true
+    },
+    "PLAYER_PIPELINE_RESULTS.json": {
+      "sha256": "844d97abccc036fc6763db5931df7eeea9b8d0721a9c6e558b58bd6c68142276",
+      "replay_sha256": "844d97abccc036fc6763db5931df7eeea9b8d0721a9c6e558b58bd6c68142276",
+      "identical": true
+    }
+  },
+  "all_identical": true,
+  "preserved_operational_failure": "Initial replay wrapper used incorrect working-directory path; failed before any grading; corrected without model/source change."
+}
