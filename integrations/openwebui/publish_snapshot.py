@@ -59,6 +59,17 @@ def model_items(response):
     return items
 
 
+def contains_expected(actual, expected):
+    """Allow server-added defaults while verifying every intended value."""
+    if isinstance(expected, dict):
+        return isinstance(actual, dict) and all(
+            key in actual and contains_expected(actual[key], value)
+            for key, value in expected.items())
+    if isinstance(expected, list):
+        return isinstance(actual, list) and len(actual) == len(expected) and all(
+            contains_expected(a, e) for a, e in zip(actual, expected))
+    return actual == expected
+
 def publish(apply=False, root=ROOT, backup_dir=None):
     record, hashes = build_record(root)
     receipt = {'status': 'PREVIEW_OK', 'writes': False, 'model': MODEL_ID,
@@ -78,7 +89,7 @@ def publish(apply=False, root=ROOT, backup_dir=None):
     if not any(m.get('id') == BASE_MODEL for m in available):
         raise ValueError('Existing local model unavailable; nothing downloaded or changed')
     current = next((m for m in model_items(api(
-        url, key, '/api/v1/models/export?ids=' + MODEL_ID))
+        url, key, '/api/v1/models/export'))
         if m.get('id') == MODEL_ID), None)
     if current:
         if current.get('base_model_id') != BASE_MODEL:
@@ -100,7 +111,7 @@ def publish(apply=False, root=ROOT, backup_dir=None):
     saved = next((m for m in model_items(api(
         url, key, '/api/v1/models/export?ids=' + MODEL_ID))
         if m.get('id') == MODEL_ID), None)
-    if not saved or any(saved.get(k) != record.get(k)
+    if not saved or any(not contains_expected(saved.get(k), record.get(k))
                         for k in ('base_model_id', 'params', 'meta')):
         raise RuntimeError('Import attempted but readback differs; deployment NOT verified')
     receipt.update(status='PRESET_SAVED_AND_READ_BACK', writes=True)
@@ -116,19 +127,6 @@ def main():
         print(json.dumps(publish(args.apply, backup_dir=args.backup_dir), indent=2))
         return 0
     except (ValueError, RuntimeError, OSError, json.JSONDecodeError) as error:
-        if isinstance(error, RuntimeError) and 'ENDPOINT_OR_ACCOUNT_PERMISSION' in str(error):
-            for check_path in ('/api/v1/auths/', '/api/v1/auths/admin/config'):
-                try:
-                    result = api(TARGET, os.environ.get('OPEN_WEBUI_API_KEY', ''), check_path)
-                    if check_path.endswith('/config'):
-                        summary = {k: result.get(k) for k in (
-                            'ENABLE_API_KEYS', 'ENABLE_API_KEYS_ENDPOINT_RESTRICTIONS',
-                            'API_KEYS_ALLOWED_ENDPOINTS')}
-                    else:
-                        summary = {'role': result.get('role')}
-                    print(json.dumps({'check': check_path, 'result': summary}), file=sys.stderr)
-                except (RuntimeError, ValueError, OSError):
-                    print(json.dumps({'check': check_path, 'result': 'DENIED'}), file=sys.stderr)
         # API errors are already redacted by family_bridge.api. Never print bodies.
         message = str(error) if isinstance(error, (ValueError, RuntimeError)) else 'Snapshot read failed'
         print(json.dumps({'status': 'BLOCKED', 'message': message}), file=sys.stderr)
