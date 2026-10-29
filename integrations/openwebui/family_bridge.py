@@ -59,7 +59,7 @@ def validate_url(value):
 def api(url, key, path, body=None):
     data = None if body is None else json.dumps(body).encode()
     req = Request(url + path, data=data, headers={
-        'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+        'x-api-key': key, 'Content-Type': 'application/json'})
     try:
         with build_opener(NoRedirect()).open(req, timeout=30) as response:
             return json.load(response)
@@ -78,7 +78,15 @@ def api(url, key, path, body=None):
             detail = error.get('detail') if isinstance(error, dict) else None
             category = known.get(detail, 'UNRECOGNIZED_JSON_ERROR') if isinstance(detail, str) else 'UNRECOGNIZED_JSON_ERROR'
         except (ValueError, OSError):
-            category = 'NON_JSON_HTTP_ERROR'
+            text_body = payload.decode('utf-8', errors='replace').lower() if 'payload' in locals() else ''
+            if 'cf-mitigated' in {k.lower() for k in exc.headers.keys()} or 'cf-chl-' in text_body or 'verify you are human' in text_body:
+                category = 'PROXY_HUMAN_VERIFICATION'
+            elif 'cloudflare' in text_body:
+                category = 'CLOUDFLARE_HTTP_ERROR'
+            elif 'access denied' in text_body or 'forbidden' in text_body:
+                category = 'PROXY_ACCESS_DENIED'
+            else:
+                category = 'NON_JSON_HTTP_ERROR'
         safe_path = path.split('?', 1)[0]
         raise RuntimeError('Open WebUI HTTP ' + str(exc.code) + ' at ' + safe_path + ': ' + category) from None
     except (URLError, TimeoutError):
