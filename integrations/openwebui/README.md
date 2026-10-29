@@ -13,7 +13,48 @@ adds the `SHOTIME • FAMILY` preset using the already installed `gpt-oss:20b`.
 This is GitHub → knowledge. It is not a running coding agent, bidirectional Git
 push, live sports feed, or transfer of every historical dataset and image.
 
-## One-time operator setup (agent performs after secure sign-in)
+## Automatic context delivery without a Pod terminal
+
+`publish_snapshot.py` and `.github/workflows/family-phone-context.yml` provide the
+simpler fallback: rebuild the approved context directly from these four source
+files and add/update SHOTIME • FAMILY through the existing app API. No knowledge
+collection, embedding provider, oikb installation or GitHub personal token is
+needed for this route. There is no model inference or model download in the job.
+
+One-time account-owner connection:
+
+1. In the already signed-in **Open WebUI app**, open Settings → Account → API Keys.
+   Expand Secrets/Show if needed and create/copy the app key. If API Keys is absent,
+   the administrator must enable it under Admin → Settings → Authentication.
+   This is the app's own key, not a Google password or OpenAI API key. A new key
+   replaces an existing key for that account; do not rotate a key already used by
+   another integration without coordinating it.
+2. In this private GitHub repo, open Settings → Secrets and variables → Actions →
+   New repository secret. Name it `FAMILY_OPEN_WEBUI_API_KEY` and paste the key
+   directly into GitHub's Secret field. This authorizes the repository's workflow
+   to access the existing app with that account's permissions. Never put the value
+   in chat, a source file, commit, issue or PR.
+3. The assistant makes the next approved context update on this branch and checks
+   the Actions result. The owner need not download/import the context file.
+
+Only context/publisher commits on `codex/family-phone-bridge-20261029` trigger the
+job. It is not a recurring polling loop. A missing key stops before checkout or
+app access and explicitly reports **Not deployed**. Adding a secret alone does not
+trigger a run; the next context commit does. GitHub-hosted runner usage is subject
+to the account's Actions allowance; this job has a five-minute timeout.
+
+The publisher is bound to the observed Pod URL, refuses credential redirects,
+preserves existing FAMILY tools and parameter choices, and uses only additive model
+import. A changed base-model selection stops the update. It reads saved settings
+back before reporting success. Prior FAMILY settings are temporarily backed up
+with mode 0600 on the ephemeral runner; no backup is uploaded as an artifact.
+The job summary contains source hashes and status, never the source text or key.
+After a successful publish, start a new FAMILY chat; existing chats can retain old
+context. This is automatic **GitHub → AI context**, not AI → GitHub editing.
+Persistent storage, browsing/code tools and a platform stop timer still require
+separate verified installation. No running Pod is stopped or restarted by this job.
+
+## Optional knowledge mirror setup (requires server access)
 
 1. Inspect the existing Pod/account, confirm the current hourly rate, and configure
    a 60-minute automatic compute stop. Do not claim it works until the platform

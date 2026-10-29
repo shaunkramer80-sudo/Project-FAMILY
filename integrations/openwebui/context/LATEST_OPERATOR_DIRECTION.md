@@ -25,3 +25,18 @@ automatic stop, durable storage and the dedicated FAMILY collection/preset.
 Then test a real retrieval and a later changed-file sync from the private repo.
 No new GPU, paid API credits or larger model download is authorized by this file.
 The smaller model's intelligence is not asserted equal to hosted ChatGPT.
+## GitHub connection correction — October 29, 2026
+
+SHAUN explicitly wants the assistants to exchange project context and do authorized
+work through GitHub, instead of making him relay files. RunPod's GitHub account
+connection is confirmed as shaunkramer80-sudo; it does not itself expose GitHub
+tools inside Open WebUI. The cloud app login rejected its supplied credentials
+and the Pod web terminal did not stay running.
+
+A GitHub Actions publisher is prepared to update the selected FAMILY preset after
+context commits, using one Open WebUI API key stored as a repository secret. This
+removes the need for a Pod terminal or repeated manual imports for context updates.
+It is not verified live until saved settings are read back successfully. The AI
+still needs real GitHub read/write and code tools before it can edit the project
+autonomously; this publisher does not claim to add those tools. No timer or durable
+storage has been installed by preparing the publisher.

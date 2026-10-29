@@ -24,8 +24,8 @@
     },
     {
       "path": "integrations/openwebui/context/LATEST_OPERATOR_DIRECTION.md",
-      "sha256": "9fad14dac12411c8b7760277a102d3c5199ba85973a18d430ba08dcf5ed1350c",
-      "bytes": 1740,
+      "sha256": "d0b55a3475dff65476107adf0172a5613255cbb0723368b2bae4863126d9a6fc",
+      "bytes": 2713,
       "scope": "Current explicit user directions and observed runtime state from this conversation"
     },
     {
