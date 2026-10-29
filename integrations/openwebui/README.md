@@ -1,10 +1,11 @@
 # FAMILY on the phone — shared GitHub context
 
-**Prepared, not deployed. Context transfer is blocked pending explicit approval.**
-The current code-only change contains no FAMILY handoff, operator profile, private
-planning or source-data export. Automatic approval review rejected that export's
-scope. The prepared context remains outside the GitHub tree. The running Pod has
-not been accessed from this work session. No compute or paid model is provisioned.
+**Prepared, not deployed. Selected private context transfer explicitly approved.**
+SHAUN approved terminal setup, bridge installation, and copying the FAMILY master
+handoff, operator preferences and latest checkpoint (including private planning)
+to this private GitHub repository and his AI Pod on October 29, 2026. This is a
+dated source snapshot, not every original dataset, artwork or active integration.
+No new compute or paid model is provisioned by this package.
 
 The supported connection uses Open WebUI's official `oikb` companion to mirror
 `integrations/openwebui/context` into one dedicated knowledge base. The bridge
@@ -40,9 +41,10 @@ push, live sports feed, or transfer of every historical dataset and image.
    Keep the daemon local; no public sync endpoint is needed. Verify one later
    changed-file sync and show its receipt. It runs only while its host is running.
 
-After explicit approval, the selected context can be versioned under `context/`.
-Until then `deployment_state.json` blocks applying an empty context mirror.
-Future approved updates on this branch can supply the other AI's context.
+The selected context is versioned under `context/`; SOURCE_MANIFEST.json records
+the exact snapshot scope. Future updates on this branch can supply the other AI's
+context. `deployment_state.json` distinguishes context readiness from a verified
+host connection, durable storage and a working compute stop timer.
 The bridge preserves configured tools when updating its own preset and never
 uses `/models/sync` (which deletes unrelated model records). oikb mirrors only
 the dedicated collection, so never point it at a mixed collection of personal files.
