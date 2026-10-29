@@ -1,0 +1,24 @@
+{
+  "status": "CAPABILITIES_CONFIGURED",
+  "web_search_enabled": true,
+  "browser_python_configured": true,
+  "server_terminal_installed": false,
+  "github_write_connected": false,
+  "web_search_test_response_type": "dict",
+  "web_search_test_fields": [
+    "status",
+    "collection_names",
+    "items",
+    "filenames",
+    "loaded_count"
+  ],
+  "web_search_status": true,
+  "web_search_loaded_count": 3,
+  "web_search_items_count": 3,
+  "web_search_test_nonempty": true,
+  "tool_servers_configured_count": 0,
+  "terminal_servers_configured_count": 0,
+  "run_id": 40972933630,
+  "commit": "caf39682fd5cd05b46441d3aaf61283f88f2c4b5",
+  "python_execution_tested": false
+}

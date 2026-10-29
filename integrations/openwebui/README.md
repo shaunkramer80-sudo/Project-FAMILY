@@ -1,3 +1,7 @@
+# Web and browser Python update — October 29, 2026
+
+Web search is enabled with DuckDuckGo and returned three loaded results in the live test. Python execution/interpreter settings use the Pyodide browser sandbox and both features are selected by default for new FAMILY chats. Python execution on the phone itself is not yet verified. No new paid provider, model, terminal or GitHub-write connection was added. See CAPABILITIES_RECEIPT.json. Existing knowledge and user parameters are preserved.
+
 # FAMILY phone AI — installed
 
 [Open SHOTIME • FAMILY](https://l21ah9yj21o9in-8080.proxy.runpod.net/c/697aa75b-a0aa-4e49-b141-b0443b186f3e).
@@ -26,7 +30,7 @@ All 82 files indexed; a direct collection query found the receipt marker; model 
 
 The Pod still has no verified persistent volume or automatic stop timer. Closing the phone app does not stop GPU billing (last observed approximately $2.60/hour). Do not reset or terminate the Pod without a data-preservation plan. The GitHub source copy is retained, but that is not a backup of every later app conversation or setting.
 
-This work did not buy another GPU, download another LLM, add a paid embedding provider, install live web browsing, or install autonomous GitHub/terminal tools. gpt-oss:20b is text-only; start a fresh text-only chat if old image attachments trigger a multimodal error.
+This work did not buy another GPU, download another LLM, add a paid embedding provider, install autonomous GitHub/terminal tools. gpt-oss:20b is text-only; start a fresh text-only chat if old image attachments trigger a multimodal error.
 
 ## Maintenance references
 
