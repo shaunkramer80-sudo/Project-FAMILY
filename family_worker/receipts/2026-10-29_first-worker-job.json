@@ -1,7 +1,26 @@
 {
   "id": "first-worker-job",
   "started_at": "2026-10-29T23:48:57.602710+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40975638314"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40975638314",
+  "model_requests": 1,
+  "tests": {
+    "passed": true,
+    "count": 10,
+    "log": "test_invalid_job_id (test_task_request.TestBuildTask.test_invalid_job_id) ... ok\ntest_invalid_mode (test_task_request.TestBuildTask.test_invalid_mode) ... ok\ntest_task_length_bounds (test_task_request.TestBuildTask.test_task_length_bounds) ... ok\ntest_valid_code_request (test_task_request.TestBuildTask.test_valid_code_request) ... ok\ntest_valid_report_request (test_task_request.TestBuildTask.test_valid_report_request) ... ok\ntest_modes (test_worker_acceptance.WorkerAcceptance.test_modes) ... ok\ntest_task_boundaries (test_worker_acceptance.WorkerAcceptance.test_task_boundaries) ... ok\ntest_unsafe_ids (test_worker_acceptance.WorkerAcceptance.test_unsafe_ids) ... ok\ntest_valid_code (test_worker_acceptance.WorkerAcceptance.test_valid_code) ... ok\ntest_valid_report (test_worker_acceptance.WorkerAcceptance.test_valid_report) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nOK\n",
+    "network": "disabled",
+    "credentials": "not mounted",
+    "timeout_seconds": 60
+  },
+  "source_urls": [],
+  "finished_at": "2026-10-29T23:49:17.314300+00:00",
+  "output_commit": "bbc98643a4df18a4689be8f605ce8267e41d0c16",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/first-worker-job/",
+  "files": [
+    "task_request.py",
+    "test_task_request.py",
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/0779fd3e-1b0d-4af0-a598-6583850dc4fd"
 }
