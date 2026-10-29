@@ -11,6 +11,9 @@ def main():
     # Use the included browser sandbox, with no new server or paid service.
     cfg.update(CODE_EXECUTION_ENGINE='pyodide',CODE_INTERPRETER_ENGINE='pyodide')
     call('/api/v1/configs/code_execution',cfg)
+    checked=call('/api/v1/configs/code_execution')
+    assert checked['ENABLE_CODE_EXECUTION'] and checked['ENABLE_CODE_INTERPRETER']
+    assert checked['CODE_INTERPRETER_ENGINE']=='pyodide'
     record=next(x for x in call('/api/v1/models/export?ids='+MODEL_ID) if x['id']==MODEL_ID)
     meta=record.setdefault('meta',{})
     caps=meta.get('capabilities') or {}
@@ -26,7 +29,10 @@ def main():
         search=call('/api/v1/retrieval/process/web/search',{'queries':['Open WebUI official documentation']})
         results['web_search_test_response_type']=type(search).__name__
         results['web_search_test_fields']=list(search.keys()) if isinstance(search,dict) else []
-        results['web_search_test_nonempty']=bool(search)
+        results['web_search_status']=search.get('status')
+        results['web_search_loaded_count']=search.get('loaded_count')
+        results['web_search_items_count']=len(search.get('items') or [])
+        results['web_search_test_nonempty']=bool(search.get('items') or search.get('loaded_count'))
     except Exception as e:
         results['web_search_test_error_type']=type(e).__name__
     for name in ('tool_servers','terminal_servers'):
