@@ -7,6 +7,7 @@ Credentials are environment-only and are never included in printed commands.
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -79,7 +80,10 @@ def api(url, key, path, body=None):
             category = known.get(detail, 'UNRECOGNIZED_JSON_ERROR') if isinstance(detail, str) else 'UNRECOGNIZED_JSON_ERROR'
         except (ValueError, OSError):
             text_body = payload.decode('utf-8', errors='replace').lower() if 'payload' in locals() else ''
-            if 'cf-mitigated' in {k.lower() for k in exc.headers.keys()} or 'cf-chl-' in text_body or 'verify you are human' in text_body:
+            numeric_error = re.fullmatch(r'error code:\s*(\d{4})\s*', text_body)
+            if numeric_error:
+                category = 'GATEWAY_ERROR_' + numeric_error.group(1)
+            elif 'cf-mitigated' in {k.lower() for k in exc.headers.keys()} or 'cf-chl-' in text_body or 'verify you are human' in text_body:
                 category = 'PROXY_HUMAN_VERIFICATION'
             elif 'cloudflare' in text_body:
                 category = 'CLOUDFLARE_HTTP_ERROR'
