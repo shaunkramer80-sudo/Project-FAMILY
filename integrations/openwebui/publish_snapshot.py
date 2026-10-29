@@ -116,6 +116,19 @@ def main():
         print(json.dumps(publish(args.apply, backup_dir=args.backup_dir), indent=2))
         return 0
     except (ValueError, RuntimeError, OSError, json.JSONDecodeError) as error:
+        if isinstance(error, RuntimeError) and 'ENDPOINT_OR_ACCOUNT_PERMISSION' in str(error):
+            for check_path in ('/api/v1/auths/', '/api/v1/auths/admin/config'):
+                try:
+                    result = api(TARGET, os.environ.get('OPEN_WEBUI_API_KEY', ''), check_path)
+                    if check_path.endswith('/config'):
+                        summary = {k: result.get(k) for k in (
+                            'ENABLE_API_KEYS', 'ENABLE_API_KEYS_ENDPOINT_RESTRICTIONS',
+                            'API_KEYS_ALLOWED_ENDPOINTS')}
+                    else:
+                        summary = {'role': result.get('role')}
+                    print(json.dumps({'check': check_path, 'result': summary}), file=sys.stderr)
+                except (RuntimeError, ValueError, OSError):
+                    print(json.dumps({'check': check_path, 'result': 'DENIED'}), file=sys.stderr)
         # API errors are already redacted by family_bridge.api. Never print bodies.
         message = str(error) if isinstance(error, (ValueError, RuntimeError)) else 'Snapshot read failed'
         print(json.dumps({'status': 'BLOCKED', 'message': message}), file=sys.stderr)
