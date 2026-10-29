@@ -18,15 +18,17 @@ def main():
             'If you cannot retrieve the marker, say UNKNOWN. Do not guess it.'
         )}],
         'stream': False,
-        'max_tokens': 1024,
+        'max_tokens': 2048,
         # API callers do not receive the UI-only native knowledge tools.
         # The documented legacy path injects the attached knowledge as RAG.
-        'params': {'num_predict': 1024, 'reasoning_effort': 'low',
+        'params': {'num_predict': 2048, 'think': 'low',
                    'function_calling': 'legacy'},
         'background_tasks': {'title_generation': False, 'tags_generation': False,
                              'follow_up_generation': False},
     }, timeout=120)
-    content = response.get('choices', [{}])[0].get('message', {}).get('content', '')
+    choice = response.get('choices', [{}])[0]
+    message = choice.get('message', {})
+    content = message.get('content', '')
     content = content if isinstance(content, str) else ''
     normalized = ' '.join(content.lower().split())
     checks = {
@@ -37,7 +39,13 @@ def main():
     print(json.dumps({'status': 'FULL_RECORD_RECALL_VERIFIED' if all(checks.values())
                       else 'FULL_RECORD_RECALL_INCOMPLETE',
                       'checks': checks, 'completion_requests': 1,
-                      'answer_characters': len(content)}), flush=True)
+                      'answer_characters': len(content),
+                      'finish_reason': choice.get('finish_reason'),
+                      'reasoning_characters': len(str(message.get('reasoning_content')
+                                                       or message.get('reasoning') or '')),
+                      'response_fields': sorted(response.keys()),
+                      'message_fields': sorted(message.keys()),
+                      'usage': response.get('usage')}), flush=True)
     return 0 if all(checks.values()) else 1
 
 
