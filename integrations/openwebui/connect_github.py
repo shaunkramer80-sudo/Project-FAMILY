@@ -10,10 +10,11 @@ def main():
     def gh(path,body=None):
         req=urllib.request.Request('https://api.github.com/repos/'+REPO+path,
             data=None if body is None else json.dumps(body).encode(),
+            method=('GET' if body is None else ('PUT' if path.startswith('/contents/') else 'POST')),
             headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','User-Agent':'FAMILY-Connection-Installer','Content-Type':'application/json'})
         try:
             with urllib.request.urlopen(req,timeout=30) as r: return json.load(r)
-        except urllib.error.HTTPError as e: raise RuntimeError('GitHub permission check failed: HTTP '+str(e.code)) from None
+        except urllib.error.HTTPError as e: raise RuntimeError('GitHub request failed at '+path.split('?')[0]+': HTTP '+str(e.code)) from None
     info=gh('')
     if not info.get('private'): raise RuntimeError('Expected private Project-FAMILY repository')
     server={'url':'https://api.githubcopilot.com/mcp/','path':'','type':'mcp','auth_type':'bearer','key':token,
