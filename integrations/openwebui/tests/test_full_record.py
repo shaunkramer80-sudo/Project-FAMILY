@@ -43,7 +43,7 @@ class FullRecordTests(unittest.TestCase):
     def test_private_index_link_and_chat_are_verified_without_inference(self):
         calls = []
         original = {'id': full.MODEL_ID, 'params': {'system': 'existing'},
-                    'meta': {'toolIds': ['existing-tool']}}
+                    'meta': {'toolIds': ['existing-tool'], 'knowledge': None}}
         imported = None
         def api(url, key, path, body=None, **kwargs):
             nonlocal imported

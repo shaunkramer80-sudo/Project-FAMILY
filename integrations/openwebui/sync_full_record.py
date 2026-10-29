@@ -79,16 +79,21 @@ def run():
         time.sleep(5)
     else:
         raise RuntimeError('Sources uploaded but indexing is still incomplete; no ready claim')
+    print(json.dumps({'status': 'ALL_FILES_INDEXED', 'indexed_files': len(expected)}), flush=True)
 
     matches = api(TARGET, key, '/api/v1/retrieval/query/collection', {
         'collection_names': [kb_id], 'query': 'FAMILY corpus receipt marker',
         'k': 5, 'hybrid': False}, timeout=120)
     if 'FAMILY-FULL-RECORD-20261029-ROOTS-7C9D' not in json.dumps(matches):
         raise RuntimeError('Indexed records exist but source retrieval check failed')
+    print(json.dumps({'status': 'SOURCE_LOOKUP_VERIFIED'}), flush=True)
 
     models = api(TARGET, key, '/api/v1/models/export?ids=' + MODEL_ID)
     record = next(m for m in models if m.get('id') == MODEL_ID)
-    sources = record.setdefault('meta', {}).setdefault('knowledge', [])
+    # Open WebUI serializes an unset optional knowledge list as JSON null.
+    sources = record.setdefault('meta', {}).get('knowledge') or []
+    if not isinstance(sources, list):
+        raise RuntimeError('Existing knowledge links have an unexpected format')
     sources = [s for s in sources if s.get('id') != kb_id]
     sources.append({'id': kb_id, 'name': NAME, 'type': 'collection'})
     record['meta']['knowledge'] = sources
@@ -100,6 +105,7 @@ def run():
     saved_record = next(m for m in saved if m.get('id') == MODEL_ID)
     if not contains_expected(saved_record.get('meta', {}), record['meta']):
         raise RuntimeError('Knowledge link was not confirmed in saved preset')
+    print(json.dumps({'status': 'MODEL_KNOWLEDGE_LINK_SAVED'}), flush=True)
 
     # Create a private empty chat with this preset selected, for a direct phone link.
     chats = api(TARGET, key, '/api/v1/chats/?page=1')
@@ -128,5 +134,9 @@ if __name__ == '__main__':
     except Exception as exc:
         # Avoid emitting library HTTP errors that may contain private content.
         message = str(exc) if type(exc) is RuntimeError else type(exc).__name__
-        print(json.dumps({'status': 'FULL_RECORD_NOT_VERIFIED', 'message': message}), flush=True)
+        import traceback
+        frames = [{'file': Path(f.filename).name, 'line': f.lineno, 'function': f.name}
+                  for f in traceback.extract_tb(exc.__traceback__)]
+        print(json.dumps({'status': 'FULL_RECORD_NOT_VERIFIED', 'message': message,
+                          'locations': frames}), flush=True)
         raise SystemExit(1)

@@ -62,3 +62,9 @@ jobs:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         shell: bash
         run: python3 integrations/openwebui/sync_full_record.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Check one real reply against the installed record
+        if: steps.connection.outputs.ready == 'true' && contains(github.event.head_commit.message, '[verify-full-record]')
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        shell: bash
+        run: python3 integrations/openwebui/verify_full_record.py | tee -a "$GITHUB_STEP_SUMMARY"
