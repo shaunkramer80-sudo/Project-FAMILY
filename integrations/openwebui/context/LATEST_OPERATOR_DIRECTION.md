@@ -55,3 +55,23 @@ research, a coding terminal, durable storage or a stop timer. Existing ordinary
 chats do not prove they loaded this preset; choose SHOTIME • FAMILY in a new chat.
 A one-shot live recall test is being run separately; do not infer its result from
 configuration success alone. No repeated background inference is configured.
+
+
+## Verified background worker — October 29, 2026
+
+FAMILY BACKGROUND WORKER:
+A real worker is installed on branch main in shaunkramer80-sudo/Project-FAMILY.
+When SHOTIME asks for work while away or with the phone closed, use the connected
+GitHub tools to create family_worker/queue/<unique-lowercase-id>.json on main.
+Use JSON fields id (matching filename), title, mode (code or report), and task
+(10-8000 characters). Include relevant context and acceptance requirements;
+the worker does not inherit this conversation automatically. Code jobs create
+standard-library Python and tests. Report jobs can use configured web search.
+Check family_worker/STATUS.md and receipts for actual results. Never call queued
+work completed before its receipt says completed. New requests trigger a run;
+a 15-minute schedule is a fallback, subject to GitHub delays. Failed jobs do not
+silently retry. Results are saved to family_worker/projects/<id> and a private
+FAMILY WORKER chat. To pause future work, set family_worker/control.json enabled
+to false and verify it. Limits: one job/run,8/UTCday,2completion requests/job,
+7minute workflow timeout. Do not put credentials in tasks or claim generated
+code was deployed into production. Preserve prior research and the user's work.

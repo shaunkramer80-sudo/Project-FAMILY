@@ -22,6 +22,11 @@
   "github_write_connected": true,
   "github_mcp_connected": true,
   "github_read_write_verified": true,
-  "background_worker_installed": false,
-  "github_connection_run": 40974832755
+  "background_worker_installed": true,
+  "github_connection_run": 40974832755,
+  "background_worker_first_job_verified": true,
+  "background_worker_branch": "main",
+  "background_worker_run": 40975638314,
+  "background_worker_tests_passed": 10,
+  "background_worker_chat": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/0779fd3e-1b0d-4af0-a598-6583850dc4fd"
 }
