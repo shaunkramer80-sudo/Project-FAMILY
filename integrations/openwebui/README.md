@@ -62,6 +62,18 @@ the dedicated collection, so never point it at a mixed collection of personal fi
 - Source tests cover the integration logic using mocks; real host acceptance is
   required before calling the phone connection operational.
 
+## One-file import fallback
+
+If remote setup access is blocked, `SHOTIME_FAMILY_IMPORT.json` is a complete
+Open WebUI custom-model import (JSON array). On the existing signed-in phone,
+open Workspace → Models → Create dropdown → Import JSON, select the file, then
+start a new chat with SHOTIME • FAMILY. This directly supplies the selected
+approved text snapshot without a separate attachment or embedding step. It uses
+the existing gpt-oss:20b, requests a 32768-token context and marks vision false.
+It does not train a new model, upgrade intelligence, connect live browsing,
+automatically pull later GitHub changes or fix durable storage. Large context
+can increase prefill latency; actual host acceptance remains to be tested.
+
 ## References
 
 - https://docs.openwebui.com/ecosystem/knowledge-base-sync/
