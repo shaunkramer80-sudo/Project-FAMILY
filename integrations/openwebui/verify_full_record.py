@@ -19,7 +19,10 @@ def main():
         )}],
         'stream': False,
         'max_tokens': 1024,
-        'params': {'num_predict': 1024, 'reasoning_effort': 'low'},
+        # API callers do not receive the UI-only native knowledge tools.
+        # The documented legacy path injects the attached knowledge as RAG.
+        'params': {'num_predict': 1024, 'reasoning_effort': 'low',
+                   'function_calling': 'legacy'},
         'background_tasks': {'title_generation': False, 'tags_generation': False,
                              'follow_up_generation': False},
     }, timeout=120)
@@ -33,7 +36,7 @@ def main():
     }
     print(json.dumps({'status': 'FULL_RECORD_RECALL_VERIFIED' if all(checks.values())
                       else 'FULL_RECORD_RECALL_INCOMPLETE',
-                      'checks': checks, 'inference_calls': 1,
+                      'checks': checks, 'completion_requests': 1,
                       'answer_characters': len(content)}), flush=True)
     return 0 if all(checks.values()) else 1
 
