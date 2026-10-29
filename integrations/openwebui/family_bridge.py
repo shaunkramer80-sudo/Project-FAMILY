@@ -87,8 +87,14 @@ def api(url, key, path, body=None):
                 category = 'PROXY_ACCESS_DENIED'
             else:
                 category = 'NON_JSON_HTTP_ERROR'
+        response_type = str(exc.headers.get('Content-Type', '')).split(';', 1)[0]
+        if response_type not in ('application/json', 'text/html', 'text/plain', ''):
+            response_type = 'other'
+        header_names = ','.join(sorted(k.lower() for k in exc.headers.keys()))
+        payload_size = len(payload) if 'payload' in locals() else 0
+        diagnostics = '; type=' + response_type + '; bytes=' + str(payload_size) + '; header_names=' + header_names
         safe_path = path.split('?', 1)[0]
-        raise RuntimeError('Open WebUI HTTP ' + str(exc.code) + ' at ' + safe_path + ': ' + category) from None
+        raise RuntimeError('Open WebUI HTTP ' + str(exc.code) + ' at ' + safe_path + ': ' + category + diagnostics) from None
     except (URLError, TimeoutError):
         raise RuntimeError('Open WebUI connection failed; credentials were not logged') from None
 
