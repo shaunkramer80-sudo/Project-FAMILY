@@ -57,13 +57,13 @@ def validate_url(value):
         raise ValueError('Missing Open WebUI host')
     return value.rstrip('/')
 
-def api(url, key, path, body=None):
+def api(url, key, path, body=None, timeout=30):
     data = None if body is None else json.dumps(body).encode()
     req = Request(url + path, data=data, headers={
         'x-api-key': key, 'Content-Type': 'application/json',
         'User-Agent': 'Project-FAMILY-GitHub-Bridge/1.0'})
     try:
-        with build_opener(NoRedirect()).open(req, timeout=30) as response:
+        with build_opener(NoRedirect()).open(req, timeout=timeout) as response:
             return json.load(response)
     except HTTPError as exc:
         # Report only known vendor messages; never echo arbitrary response bodies.

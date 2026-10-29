@@ -1,6 +1,6 @@
 # Integration verification — October 29, 2026
 
-Fifteen focused Python tests passed locally, including six publisher checks. They cover dry-run behavior, scoped
+Nineteen focused Python tests passed locally, including publisher transport and first-run regressions. They cover dry-run behavior, scoped
 knowledge sync, refusing a missing local model without downloading one, not
 changing model settings after a sync failure, additive import with preserved
 tools/settings, private backups, failed readback reporting, and URL/credential
@@ -35,3 +35,14 @@ the repository secret and performs no LLM call, model download or compute purcha
 Local tests use mocked app APIs. A GitHub run and live app readback are required
 before marking github_publisher_verified true. Two-way GitHub tools, durable
 storage and timed platform stop remain unconfigured.
+
+## Publisher fixes and first live success
+
+Live run 40944668221 passed import and readback. Cloudflare error1010 was resolved
+using the vendor-documented truthful client User-Agent. The next 403 came from
+requesting `/models/export?ids=shotime-family` before that model existed, not a
+missing account permission. The publisher now lists existing writable models first
+and requests the scoped ID only after import. Readback permits additional server
+defaults while verifying every intended value. Three API transport tests and one
+first-run regression were added; all 19 local tests pass. No app security settings
+were changed. The upcoming commit explicitly requests one real model reply check.

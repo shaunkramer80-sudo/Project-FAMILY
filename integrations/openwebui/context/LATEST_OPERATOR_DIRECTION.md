@@ -18,7 +18,7 @@ Current runtime facts, observed in his screenshots:
 - No persistent volume mounted; 37 GB container disk. Fix durable storage before
   relying on saved chats, knowledge, credentials or model downloads.
 - gpt-oss is text-only; image history caused a multimodal-request error.
-- Web access, code execution, GitHub sync and a stop timer have NOT been verified.
+- Web access, code execution and a stop timer have NOT been verified. GitHub-to-AI preset publication and readback succeeded in run 40944668221.
 
 Next implementation: authenticate to the existing RunPod, configure verified
 automatic stop, durable storage and the dedicated FAMILY collection/preset.
@@ -40,3 +40,18 @@ It is not verified live until saved settings are read back successfully. The AI
 still needs real GitHub read/write and code tools before it can edit the project
 autonomously; this publisher does not claim to add those tools. No timer or durable
 storage has been installed by preparing the publisher.
+
+## Verified connection update — October 29, 2026
+
+GitHub publisher run 40944668221 successfully created SHOTIME • FAMILY on the
+existing AI server and read the saved settings back. The API key worked; no
+password or permission change was needed. The setup client needed Cloudflare's
+documented descriptive User-Agent, and its initial export check had incorrectly
+requested a not-yet-created model ID, which returns 403. Both were corrected.
+
+Future relevant context commits on the bridge branch publish the four selected
+source files automatically. This does not provide AI-to-GitHub editing, web
+research, a coding terminal, durable storage or a stop timer. Existing ordinary
+chats do not prove they loaded this preset; choose SHOTIME • FAMILY in a new chat.
+A one-shot live recall test is being run separately; do not infer its result from
+configuration success alone. No repeated background inference is configured.

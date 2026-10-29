@@ -44,4 +44,10 @@ jobs:
           OPEN_WEBUI_URL: https://l21ah9yj21o9in-8080.proxy.runpod.net
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         run: |
-          python3 integrations/openwebui/publish_snapshot.py --apply --backup-dir "$RUNNER_TEMP/family-before" >> "$GITHUB_STEP_SUMMARY"
+          python3 integrations/openwebui/publish_snapshot.py --apply --backup-dir "$RUNNER_TEMP/family-before" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Verify one real FAMILY reply when explicitly requested
+        if: steps.connection.outputs.ready == 'true' && contains(github.event.head_commit.message, '[verify-phone]')
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        shell: bash
+        run: python3 integrations/openwebui/verify_reply.py | tee -a "$GITHUB_STEP_SUMMARY"

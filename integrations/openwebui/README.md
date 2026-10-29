@@ -1,6 +1,6 @@
 # FAMILY on the phone — shared GitHub context
 
-**Prepared, not deployed. Selected private context transfer explicitly approved.**
+**GitHub publisher deployed and preset readback verified. Selected private context transfer explicitly approved.**
 SHAUN approved terminal setup, bridge installation, and copying the FAMILY master
 handoff, operator preferences and latest checkpoint (including private planning)
 to this private GitHub repository and his AI Pod on October 29, 2026. This is a
@@ -125,3 +125,16 @@ can increase prefill latency; actual host acceptance remains to be tested.
 ## Tests
 
 `python -m unittest discover -s integrations/openwebui/tests -v`
+
+## Verified live configuration — October 29
+
+Publisher run 40944668221 completed additive import and exact intended-settings
+readback. The original failures were Cloudflare gateway error 1010 for the default
+Python client, then a 403 caused by exporting an ID before it existed. A truthful
+application User-Agent and unfiltered initial export resolve these without changing
+passwords, disabling protection or widening API permissions. The API key in GitHub
+works. The publisher uses the documented x-api-key header.
+
+A commit message containing `[verify-phone]` requests one live recall test after
+publishing. Normal context updates do not call a model. The real-reply result is
+reported separately; configuration success is not a recall test.

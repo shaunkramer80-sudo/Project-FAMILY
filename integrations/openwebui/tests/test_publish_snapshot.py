@@ -67,6 +67,28 @@ class SnapshotPublishTests(unittest.TestCase):
                 sync.publish(True)
             self.assertEqual(1, api.call_count)
 
+    def test_new_preset_is_not_exported_by_id_until_it_exists(self):
+        calls = []
+        def api(url, key, path, body=None):
+            calls.append((path, body))
+            if path == '/api/models':
+                return {'data': [{'id': sync.BASE_MODEL}]}
+            if path == '/api/v1/models/export':
+                return []
+            if body is not None:
+                return True
+            if len(calls) < 4:
+                raise RuntimeError('Open WebUI HTTP 403: requested ID does not exist')
+            record = copy.deepcopy(calls[2][1]['models'][0])
+            record['meta']['server_added_default'] = True
+            return [record]
+        with patch.dict(os.environ, {'OPEN_WEBUI_API_KEY': 'fake'}, clear=True), \
+                patch.object(sync, 'api', side_effect=api):
+            result = sync.publish(True)
+        self.assertEqual('PRESET_SAVED_AND_READ_BACK', result['status'])
+        self.assertEqual('/api/v1/models/export', calls[1][0])
+        self.assertEqual('/api/v1/models/export?ids=' + sync.MODEL_ID, calls[3][0])
+
     def test_changed_user_base_model_is_preserved(self):
         with patch.dict(os.environ, {'OPEN_WEBUI_API_KEY': 'fake'}, clear=True), \
                 patch.object(sync, 'api', side_effect=[

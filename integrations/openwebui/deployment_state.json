@@ -1,10 +1,11 @@
 {
   "context_ready": true,
-  "host_connected": false,
+  "host_connected": true,
   "automatic_stop_verified": false,
   "storage_migration_verified": false,
-  "reason": "SHAUN explicitly approved terminal setup, bridge installation and the selected private context transfer to his GitHub repository and AI Pod on October 29, 2026. Host installation and retrieval still require live verification.",
+  "reason": "GitHub publisher run 40944668221 completed model import and readback on October 29, 2026. Real reply test follows. No automatic stop or durable storage migration is installed.",
   "github_publisher_prepared": true,
-  "github_publisher_verified": false,
-  "connection_requirement": "GitHub Actions repository secret FAMILY_OPEN_WEBUI_API_KEY, copied directly from this existing Open WebUI account; no key in chat or source."
+  "github_publisher_verified": true,
+  "connection_requirement": "GitHub Actions repository secret FAMILY_OPEN_WEBUI_API_KEY, copied directly from this existing Open WebUI account; no key in chat or source.",
+  "real_reply_verified": false
 }

@@ -3,7 +3,7 @@
   "snapshot_date": "2026-10-29",
   "repository": "shaunkramer80-sudo/Project-FAMILY",
   "branch": "codex/family-phone-bridge-20261029",
-  "status": "SELECTED_CONTEXT_APPROVED_HOST_NOT_VERIFIED",
+  "status": "SELECTED_CONTEXT_APPROVED_PRESET_PUBLISHED_READ_BACK",
   "hash_scope": "Hashes below describe extracted UTF-8 repository snapshot bytes, not the original Library file bytes.",
   "sources": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "path": "integrations/openwebui/context/LATEST_OPERATOR_DIRECTION.md",
-      "sha256": "d0b55a3475dff65476107adf0172a5613255cbb0723368b2bae4863126d9a6fc",
-      "bytes": 2713,
+      "sha256": "9972ab5870ce96e7bdc5cc9ec55d94f162d4b04d9cc00ef28ae354b0a006fa27",
+      "bytes": 3701,
       "scope": "Current explicit user directions and observed runtime state from this conversation"
     },
     {
