@@ -1,0 +1,6 @@
+{
+  "id": "first-worker-job",
+  "title": "Make FAMILY task requests easy",
+  "mode": "code",
+  "task": "Build a small, complete Python standard-library module named task_request.py with a build_task(task, job_id, mode='code', title='') function. It returns a dictionary containing exactly id, title, mode, task. Job IDs must match ^[a-z0-9][a-z0-9_-]{0,63}$; modes are code or report; task must be text between 10 and 8000 characters. Invalid inputs raise ValueError. Include a unittest file test_task_request.py covering valid code/report requests, invalid IDs including path traversal, wrong modes, and task-length boundaries. Include README.md explaining that this helper builds requests for SHOTIME's background worker; it does not itself run a job or grant access. Keep the module under 100 lines. The real worker will execute your tests in a separate offline container and save the verified files. Return the requested complete files as JSON, not a plan."
+}

@@ -1,0 +1,40 @@
+name: FAMILY background worker
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - family_worker/queue/**
+      - family_worker/control.json
+      - family_worker/runner.py
+      - .github/workflows/family-background.yml
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: family-background-worker
+  cancel-in-progress: false
+
+jobs:
+  work:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Connect FAMILY chat to the worker
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'Install FAMILY background worker')
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 family_worker/install_chat.py
+      - name: Run one queued job
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+        run: python3 family_worker/runner.py
