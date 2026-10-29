@@ -19,5 +19,9 @@
   "web_search_verified": true,
   "browser_python_enabled": true,
   "browser_python_execution_verified": false,
-  "github_write_connected": false
+  "github_write_connected": true,
+  "github_mcp_connected": true,
+  "github_read_write_verified": true,
+  "background_worker_installed": false,
+  "github_connection_run": 40974832755
 }

@@ -1,3 +1,7 @@
+# GitHub connection verified — October 29, 2026
+
+The saved FAMILY_GITHUB_TOKEN is installed in the existing app's official GitHub MCP connection. 29 tool specifications were verified, the server connection was attached to the SHOTIME FAMILY preset, and the credential created/read back a test file on the isolated branch family-connection-check-1793317295. Existing source and primary branches were preserved. Start a new FAMILY chat to load the tools. This does not install a continuous background worker. Credentials are not included in this repository or receipt. See GITHUB_CONNECTION_RECEIPT.json.
+
 # Web and browser Python update — October 29, 2026
 
 Web search is enabled with DuckDuckGo and returned three loaded results in the live test. Python execution/interpreter settings use the Pyodide browser sandbox and both features are selected by default for new FAMILY chats. Python execution on the phone itself is not yet verified. No new paid provider, model, terminal or GitHub-write connection was added. See CAPABILITIES_RECEIPT.json. Existing knowledge and user parameters are preserved.
