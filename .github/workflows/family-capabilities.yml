@@ -1,0 +1,20 @@
+name: Configure FAMILY capabilities
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [integrations/openwebui/configure_capabilities.py, .github/workflows/family-capabilities.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Configure and inspect existing app
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 integrations/openwebui/configure_capabilities.py
