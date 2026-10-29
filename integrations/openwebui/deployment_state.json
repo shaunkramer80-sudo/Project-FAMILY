@@ -1,0 +1,7 @@
+{
+  "context_ready": false,
+  "host_connected": false,
+  "automatic_stop_verified": false,
+  "storage_migration_verified": false,
+  "reason": "Automatic approval review rejected the private-context export scope. Code-only preparation continues; await explicit approval for the selected context."
+}
