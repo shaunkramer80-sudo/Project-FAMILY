@@ -1,3 +1,4 @@
 {
-  "enabled": true
+  "enabled": true,
+  "verification": "idle-check-after-first-completed-job"
 }
