@@ -1,0 +1,58 @@
+{
+  "status": "FULL_RECORD_INDEXED_AND_LINKED",
+  "knowledge_id": "3be9795f-bb29-43ef-8ac1-8680e0d6ea19",
+  "indexed_files": 82,
+  "retrieval_verified": true,
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/697aa75b-a0aa-4e49-b141-b0443b186f3e",
+  "source_scope": "recovered records and excerpts, not every account transcript",
+  "inference_calls": 0,
+  "recall": {
+    "status": "FULL_RECORD_RECALL_VERIFIED",
+    "checks": {
+      "retrieved_unique_marker": true
+    },
+    "completion_requests": 1,
+    "answer_characters": 38,
+    "finish_reason": "stop",
+    "reasoning_characters": 127,
+    "response_fields": [
+      "choices",
+      "created",
+      "id",
+      "model",
+      "object",
+      "sources",
+      "usage"
+    ],
+    "message_fields": [
+      "content",
+      "reasoning_content",
+      "role"
+    ],
+    "retrieved_source_count": 1,
+    "marker_in_retrieved_sources": true,
+    "usage": {
+      "input_tokens": 18198,
+      "output_tokens": 69,
+      "total_tokens": 18267,
+      "prompt_tokens": 18198,
+      "completion_tokens": 69,
+      "response_token/s": 143.87,
+      "prompt_token/s": 249609.09,
+      "total_duration": 896066707,
+      "load_duration": 1498390,
+      "prompt_eval_count": 18198,
+      "prompt_eval_duration": 72906000,
+      "eval_count": 69,
+      "eval_duration": 479613000,
+      "approximate_total": "0h0m0s"
+    }
+  },
+  "approved_source_records": 32,
+  "approved_transfer_sha256": "3d4540503be784e43c6137f30d81928e603b26e8162fe2c5983bfb3de02cd95a",
+  "functional_commit": "28235771dab4f30aa979f7506e5040f65adffceb",
+  "functional_run": 40960253861,
+  "date": "2026-10-29",
+  "automatic_stop_verified": false,
+  "storage_migration_verified": false
+}

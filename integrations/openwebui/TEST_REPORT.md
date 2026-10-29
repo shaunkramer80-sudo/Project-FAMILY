@@ -1,48 +1,23 @@
-# Integration verification — October 29, 2026
+# FAMILY phone integration verification — October 29, 2026
 
-Nineteen focused Python tests passed locally, including publisher transport and first-run regressions. They cover dry-run behavior, scoped
-knowledge sync, refusing a missing local model without downloading one, not
-changing model settings after a sync failure, additive import with preserved
-tools/settings, private backups, failed readback reporting, and URL/credential
-transport boundaries, and blocking all network/writes until context is approved.
-These use mocks; they are not a live host acceptance test.
+## Current result
 
-No live integration API update, GitHub-to-host sync, embedding-provider configuration,
-RunPod automatic-stop configuration, or durable-storage migration has been tested.
-No LLM request, model download, additional GPU or paid API credit was purchased.
+Functional commit: 28235771dab4f30aa979f7506e5040f65adffceb.
+Successful live run: https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40960253861.
 
-## Live setup result
+- 32 recovered source records represented by 82 files.
+- 82 files uploaded and subsequently confirmed indexed; repeat sync reported 82 unchanged.
+- Private collection source query recovered the unique receipt marker.
+- SHOTIME • FAMILY import/readback confirmed the collection link.
+- The new private Start Here chat retained the correct preset.
+- A real model completion retrieved the marker, with the marker present in its returned search sources.
+- The preceding live run 40960044299 returned the correct document name and motto, but missed the marker on a broader query. Thus comprehensive recall and broad-query reliability are not established.
+- 21 focused local tests passed, including the regression for an unset knowledge list serialized as null. Repository CI on the implementation commits also passed.
 
-RunPod console authentication succeeded. Existing Pod ID was verified as
-`l21ah9yj21o9in` (lowercase L). Its web terminal returned to Stopped on two startup
-attempts. The existing chat app remained accessible, but remote Open WebUI sign-in
-reported an incorrect email or password; no app configuration was changed.
-The selected private context was explicitly approved and committed separately.
-No automatic compute stop or durable storage migration is claimed.
+## Repaired failures and their scope
 
-The one-file SHOTIME_FAMILY_IMPORT.json fallback parsed successfully and was checked
-for its selected source sections, FAMILY motto/systems, existing gpt-oss:20b base,
-32768 context setting and vision=false. The fallback has not been imported live.
+Initial gateway error1010 required a truthful application User-Agent. Initial export403 was caused by exporting a nonexistent custom model ID. The first full import uploaded the files but failed on a null knowledge list; normalizing that optional value repaired attachment. An API completion does not automatically get UI-only native knowledge tools, so the API recall check uses the supported legacy retrieval path. Ollama's think parameter, rather than an ignored reasoning option, bounds the final check. Broad-query recall missed the marker; the focused source query and corresponding completion passed. These failures remain in Actions logs and Git history.
 
-## GitHub-hosted publisher
+## Not verified or installed
 
-Six additional tests cover a credential-free, network-free preview; rejection of a
-missing key or different host before any API call; additive updates with preserved
-tools, user parameters and private backups; no write when the base model is
-unavailable or changed; and failure rather than a success claim on bad readback.
-The existing nine knowledge-mirror tests still pass. The workflow skips without
-the repository secret and performs no LLM call, model download or compute purchase.
-Local tests use mocked app APIs. A GitHub run and live app readback are required
-before marking github_publisher_verified true. Two-way GitHub tools, durable
-storage and timed platform stop remain unconfigured.
-
-## Publisher fixes and first live success
-
-Live run 40944668221 passed import and readback. Cloudflare error1010 was resolved
-using the vendor-documented truthful client User-Agent. The next 403 came from
-requesting `/models/export?ids=shotime-family` before that model existed, not a
-missing account permission. The publisher now lists existing writable models first
-and requests the scoped ID only after import. Readback permits additional server
-defaults while verifying every intended value. Three API transport tests and one
-first-run regression were added; all 19 local tests pass. No app security settings
-were changed. The upcoming commit explicitly requests one real model reply check.
+No automatic compute stop, durable-storage migration, two-way GitHub agent, live web/terminal capability, exhaustive source-fact evaluation or new model training. The existing Pod continues to bill while idle. No paid model/API credit or additional GPU was purchased. Full transfer means this approved recovered corpus; it does not mean every account conversation or original artifact.
