@@ -60,7 +60,8 @@ def validate_url(value):
 def api(url, key, path, body=None):
     data = None if body is None else json.dumps(body).encode()
     req = Request(url + path, data=data, headers={
-        'x-api-key': key, 'Content-Type': 'application/json'})
+        'x-api-key': key, 'Content-Type': 'application/json',
+        'User-Agent': 'Project-FAMILY-GitHub-Bridge/1.0'})
     try:
         with build_opener(NoRedirect()).open(req, timeout=30) as response:
             return json.load(response)
