@@ -64,7 +64,23 @@ def api(url, key, path, body=None):
         with build_opener(NoRedirect()).open(req, timeout=30) as response:
             return json.load(response)
     except HTTPError as exc:
-        raise RuntimeError('Open WebUI returned HTTP ' + str(exc.code)) from None
+        # Report only known vendor messages; never echo arbitrary response bodies.
+        known = {
+            'Use of API key is not enabled in the environment.': 'API_KEYS_DISABLED',
+            'You do not have permission to access this resource. Please contact your administrator for assistance.': 'ENDPOINT_OR_ACCOUNT_PERMISSION',
+            'Your session has expired or the token is invalid. Please sign in again.': 'INVALID_CREDENTIAL',
+            'A human session is required.': 'HUMAN_SESSION_REQUIRED',
+            'Not authenticated': 'NOT_AUTHENTICATED',
+        }
+        try:
+            payload = exc.read(16384)
+            error = json.loads(payload)
+            detail = error.get('detail') if isinstance(error, dict) else None
+            category = known.get(detail, 'UNRECOGNIZED_JSON_ERROR') if isinstance(detail, str) else 'UNRECOGNIZED_JSON_ERROR'
+        except (ValueError, OSError):
+            category = 'NON_JSON_HTTP_ERROR'
+        safe_path = path.split('?', 1)[0]
+        raise RuntimeError('Open WebUI HTTP ' + str(exc.code) + ' at ' + safe_path + ': ' + category) from None
     except (URLError, TimeoutError):
         raise RuntimeError('Open WebUI connection failed; credentials were not logged') from None
 
