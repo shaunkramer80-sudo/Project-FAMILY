@@ -1,0 +1,604 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 3931-4528
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+            "frozen_at": "2026-10-28T23:23:30.812167+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "frame": "3/010",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "PASS"
+          }
+        ],
+        "parlay_ladders": [
+          {
+            "legs": [
+              "V1",
+              "V2"
+            ],
+            "players": [
+              "Timo Meier",
+              "Cale Makar"
+            ],
+            "count": 2,
+            "joint_lower": 0.19812688616968366,
+            "joint_upper": 0.5702457410065012,
+            "grade_range": [
+              "F",
+              "D"
+            ],
+            "method": "Frechet marginal probability bounds; no independence assumed. Applies only if the frozen marginal estimates apply jointly and all listed players participate; not a calibrated interval or a fitted joint forecast.",
+            "ticket_price": null,
+            "recorded_sportsbooks": [
+              "Hard Rock",
+              "Hard Rock"
+            ],
+            "single_book_verified": true,
+            "ticket_status": "SAME_BOOK_RECORDED_LEGS_SGP_PRICE_UNKNOWN"
+          },
+          {
+            "legs": [
+              "V1",
+              "V2",
+              "V3"
+            ],
+            "players": [
+              "Timo Meier",
+              "Cale Makar",
+              "Bobby McMann"
+            ],
+            "count": 3,
+            "joint_lower": 0,
+            "joint_upper": 0.5211503419702778,
+            "grade_range": [
+              "F",
+              "D"
+            ],
+            "method": "Frechet marginal probability bounds; no independence assumed. Applies only if the frozen marginal estimates apply jointly and all listed players participate; not a calibrated interval or a fitted joint forecast.",
+            "ticket_price": null,
+            "recorded_sportsbooks": [
+              "Hard Rock",
+              "Hard Rock",
+              "FanDuel"
+            ],
+            "single_book_verified": false,
+            "ticket_status": "RESEARCH_ONLY_CROSS_BOOK_QUOTES_NOT_COMBINABLE"
+          }
+        ],
+        "independent_audit": {
+          "status": "PASS_WITH_RESEARCH_AND_SNAPSHOT_LIMITATIONS",
+          "audited_at_utc": "2026-10-28T23:33:16.673201+00:00",
+          "checks": {
+            "new_source_manifest_hashes": 320,
+            "new_raw_receipt_hashes": 156,
+            "same_team_S_shots_TOI_ET_date_prior_replays": 100,
+            "new_frozen_independent_coefficient_replays": 5,
+            "original_comparison_forecast_history_boundaries": 13,
+            "new_HR_exact_direction_probability_matches": 10,
+            "priced_player_grade_BE_edge_replays": 6,
+            "Frechet_non_independence_bounds_and_book_checks": 2,
+            "model_fair_price_rounding_replays": 6
+          },
+          "counts": {
+            "new_forecasts": 5,
+            "prior_rows": 100,
+            "original_own_probabilities_unchanged": 7,
+            "total_own_forecasts": 12,
+            "HR_exact_new_direction_matches": 10,
+            "priced_players": 6,
+            "positive_model_gap_watches": 3,
+            "price_passes": 3
+          },
+          "new_probabilities_3plus_shots": {
+            "Nazem Kadri": 0.37183899393651554,
+            "Martin Necas": 0.4014588391977084,
+            "Cale Makar": 0.42975425899349873,
+            "Timo Meier": 0.6278811451631825,
+            "Luke Hughes": 0.41823077276536386
+          },
+          "freeze": {
+            "issued_at_utc": "2026-10-28T23:23:30.812167+00:00",
+            "target_start_utc": "2026-10-29T01:00Z",
+            "before_event": true,
+            "model_unchanged": true
+          },
+          "limitations": [
+            "Root selected players after seeing markets; price-free scoring lane is not global blinding or prospective random selection.",
+            "All probabilities are frozen research-model estimates conditional on playing, not demonstrated calibrated current-game confidence.",
+            "Actual S field means shotsTotal; SOG in these ESPN boxes means shootoutGoals and was not used.",
+            "Two HardRock directions are exact recorded same-book leg quotes, not a verified executable same-game ticket or joint price.",
+            "Frechet bounds apply only if supplied conditional marginals apply jointly and all players participate; they are not empirical uncertainty intervals or point probabilities.",
+            "Three-leg scenario mixesHardRock andFanDuel and is explicitly NOT combinable as a quoted ticket.",
+            "Grades follow percentage bands only; positive price gap does not upgrade grade/calibration/release.",
+            "Stage1 source snapshots/audit preserved. No new target outcome access, retraining, retuning, wager or human approval."
+          ],
+          "artifact_sha256": {
+            "comparison28/MARKET_VS_FAMILY.json": "d0f53f66a5cd7355439673da7f3ebdad90d402fba1449a71f5899e874a68f3ec",
+            "comparison28/MARKET_VS_FAMILY_STAGE1.json": "e6f04eefeec1e3e5c2d841b3b02fd9eb9f819ac61f9088c9e902f2f291198769",
+            "comparison28/INDEPENDENT_COMPARISON_AUDIT.json": "f73972d2c25ae311738cfd59b7c74e2e4facf121e911571f5f9d9583e86c0f56",
+            "comparison28/new_nhl/FORECAST_FREEZE.json": "448fee20b16b8c5629ca97932f568c434e71a32b1dceb36b44176eceeb886adb",
+            "comparison28/new_nhl/MANIFEST.json": "9f6b1b940deeeb10c49aaabca044b6f20e7f488bc60becc8c44ce2eadf736e7d",
+            "build72/NHL_MODEL_FREEZE.json": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "comparison28/final_comparison_audit.py": "1f72b389419453fd9e98048919fc13263adc11e0623ed1439202576945ea8eb4"
+          },
+          "release": "RESEARCH_ONLY / FORTRESS HOLD / NO_WAGER"
+        },
+        "visual_and_delivery_qa": {
+          "status": "PASS_DATA_AND_VISUAL_QA",
+          "at": "2026-10-28T23:36:33.664041+00:00",
+          "own_forecasts": 12,
+          "new_forecasts": 5,
+          "original_unchanged": 7,
+          "actual_same_team_prior_checks": 100,
+          "new_raw_HTTP200": 156,
+          "hardrock_team_quote_pairs": 18,
+          "hardrock_prop_quotes": 17,
+          "own_hardrock_direction_collisions": 10,
+          "priced_model_players": 6,
+          "value_watch_candidates": 3,
+          "negative_gap_passes": 3,
+          "main_player_rows": 13,
+          "pages": 4,
+          "all4pages_visually_reviewed": true,
+          "layout_overflow": false,
+          "independent_audit": "PASS_WITH_RESEARCH_AND_SNAPSHOT_LIMITATIONS",
+          "snapshot_source": "User recordings 18:07-18:10; not a live feed",
+          "new_forecasts_frozen": "2026-10-28T23:23:30.812167+00:00",
+          "target_start": "2026-10-29T01:00Z",
+          "conditional_on_playing": true,
+          "global_market_blindness": false,
+          "price_free_scoring_lane": true,
+          "no_model_retuning": true,
+          "no_new_outcome_grading": true,
+          "no_funds_or_wagers": true,
+          "grade_scope": "Frozen model probability; price edge separate",
+          "preserved_failures": [
+            "cv2 unavailable: used ffmpeg frame extraction",
+            "HardRock public article direct403: actual user video supersedes for quotes",
+            "Header width checks caught two overflows; labels shortened before final delivery",
+            "Stage1only1match was a valid earlier checkpoint; then5newownforecasts added; earlier source packet and audit retained"
+          ],
+          "generated_source_hashes": {
+            "PDF": "a5e034b490e3a62fa886e82e06b5d476e3afdde6ba6e04fb35c937dc8b25afd2",
+            "PNG": "1402ad888e262b99930b0a95efa62c2633b5f7f0d5bb42f6c3e8f90c87238d4b",
+            "comparison_data": "d0f53f66a5cd7355439673da7f3ebdad90d402fba1449a71f5899e874a68f3ec"
+          },
+          "note": "Generated source hashes precede Library retention transforms/signatures; not asserted to be provider-stored binary hashes."
+        },
+        "evidence_payloads": 382,
+        "evidence_crc": "PASS",
+        "future_predictions_scored": false,
+        "own_team_win_probabilities": null,
+        "FORTRESS": "HOLD"
+      },
+      "presentation_amendment": {
+        "date": "2026-10-28",
+        "numeric_forecasts_unchanged": true,
+        "FCS_today_checked_ESPN_groups81_games": 0,
+        "Hard_Rock_prices": "UNVERIFIED; other-book prices retained as references",
+        "parlay_candidates": [
+          {
+            "legs": [
+              "ATL moneyline",
+              "MIN moneyline"
+            ],
+            "grade": "B",
+            "color": "YELLOW",
+            "basis": "Separate games; supportive external estimates; ticket price unverified"
+          },
+          {
+            "legs": [
+              "Roman Gagliano 2+ passing TD",
+              "ATL moneyline"
+            ],
+            "grade": "C",
+            "color": "YELLOW",
+            "basis": "Small Roman historical sample; no calibrated joint probability"
+          },
+          {
+            "legs": [
+              "KENN moneyline",
+              "JXST moneyline"
+            ],
+            "grade": "D",
+            "color": "RED",
+            "basis": "Each below captured price break-even; PASS"
+          }
+        ],
+        "grade_definition": "D = pass at listed price, not a prediction of defeat; no automatic opposite-side selection",
+        "design": "Existing V2; prior tier info retained on PDF page3; space reused for graded parlay candidates",
+        "data_audit_scope": "Original numeric data audit remains applicable; new editorial parlay grades are not independently validated forecasts",
+        "gold_vault_order": "GRADE_DESCENDING_THEN_PERCENT_DESCENDING",
+        "color_policy": {
+          "B+": "GREEN",
+          "B": "LIGHT_GREEN",
+          "B-": "YELLOW",
+          "C+": "YELLOW",
+          "C": "YELLOW",
+          "D": "RED",
+          "ABSTAIN": "GRAY"
+        },
+        "player_props_order": "GRADE_DESCENDING_THEN_RATE_DESCENDING;ABSTENTION_LAST",
+        "grade_basis": "DISPLAYED_PERCENTAGE_ONLY_NOT_VALUE_OR_VALIDATION",
+        "grade_floor_percent": {
+          "A+": 97,
+          "A": 93,
+          "A-": 90,
+          "B+": 85,
+          "B": 80,
+          "B-": 75,
+          "C+": 70,
+          "C": 65,
+          "C-": 60,
+          "D": 50,
+          "F": 0
+        },
+        "parlay_grade": "UNGRADED_JOINT_PROBABILITY_UNKNOWN"
+      }
+    },
+    {
+      "version": 14,
+      "status": "LOW_MILESTONE_CONFIDENCE_BOARD_AND_ROMAN_WATCH_REVIEW_VERIFIED",
+      "current_daily_coa": {
+        "saved_at": "2026-10-29T00:21:34.643752+00:00",
+        "artifacts": [
+          {
+            "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+            "id": "libfile_72874827dc488191b0918fb01366f231",
+            "file_id": "file_0000000061fc81f58858bf24580f833c",
+            "version": 6,
+            "generated_source_bytes": 6618514,
+            "generated_source_sha256": "cd370bd72bb186284b02d867cd46ee69c0b45b7f88bc9dd65c677f16697f4f1a",
+            "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+            "write_verified": true,
+            "local_metadata_applied": true
+          },
+          {
+            "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+            "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+            "file_id": "file_0000000091c081f5b3f2beb62563c0c8",
+            "version": 6,
+            "generated_source_bytes": 3833794,
+            "generated_source_sha256": "6089fea17bb3a43e104a14bee6ef45f3dc30841873ab892f7e6c5d449c1bc005",
+            "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+            "write_verified": true,
+            "local_metadata_applied": true
+          },
+          {
+            "name": "FAMILY_MILESTONE_CHECKPOINT_2026-10-28.zip",
+            "id": "libfile_01a43bd04a3c8191984a3e021b9a90f1",
+            "file_id": "file_00000000c0a8822f8f2c1bac937263f9",
+            "version": 0,
+            "generated_source_bytes": 7955765,
+            "generated_source_sha256": "dac50652c1471a3a0524b93eb6bf1217f4cdedf2a383a75556081a4458c5f9d8",
+            "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+            "write_verified": true,
+            "local_metadata_applied": true
+          }
+        ],
+        "data_sha256": "a349453d2f3b609a8ec3ac454a97ed5a65771a410f9d85ae4288d281e395f0ba",
+        "counts": {
+          "new_milestone_estimates": 60,
+          "NBA": 48,
+          "NHL": 12,
+          "unique_new_players": 10,
+          "new_selected_prior_rows": 585,
+          "old_unchanged_forecasts": 12
+        },
+        "model": {
+          "name": "FAMILY F60 frequency model v1",
+          "formula": "(hits+1)/(played_games+2)",
+          "window": "Latest up to60 box-verified same-team regular-season played games, positive minutes including short appearances, through Oct26ET",
+          "conditional": "Player participates; not a full-health or minutes guarantee",
+          "calibrated": false,
+          "price_inputs": false,
+          "selection": "User-directed low milestones. Price-free scoring lanes; user/root had seen earlier market snapshots.",
+          "not_replacement": "Original12logistic forecasts and original source packets unchanged"
+        },
+        "featured": [
+          {
+            "key": "pts15",
+            "target": "15+ PTS",
+            "threshold": {
+              "points": 15
+            },
+            "hits": 60,
+            "n": 60,
+            "empirical_rate": 1.0,
+            "probability": 0.9838709677419355,
+            "grade": "A+",
+            "wilson95_empirical": [
+              0.93982814785791,
+              0.9999999999999998
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 4,
+            "current_season_n": 4,
+            "id": "NBA:4278073:pts15",
+            "sport": "NBA",
+            "name": "Shai Gilgeous-Alexander",
+            "team": "OKC",
+            "opponent": "DAL",
+            "player_id": "4278073",
+            "event_id": "401909891",
+            "start_utc": "2026-10-29T01:30Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 60,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 33.15,
+            "last5_minutes_mean": 33.4,
+            "miss_count": 0,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:30 PM",
+            "rank": 1
+          },
+          {
+            "key": "pts10",
+            "target": "10+ PTS",
+            "threshold": {
+              "points": 10
+            },
+            "hits": 60,
+            "n": 60,
+            "empirical_rate": 1.0,
+            "probability": 0.9838709677419355,
+            "grade": "A+",
+            "wilson95_empirical": [
+              0.93982814785791,
+              0.9999999999999998
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 3,
+            "current_season_n": 3,
+            "id": "NBA:5104157:pts10",
+            "sport": "NBA",
+            "name": "Victor Wembanyama",
+            "team": "SA",
+            "opponent": "UTAH",
+            "player_id": "5104157",
+            "event_id": "401909890",
+            "start_utc": "2026-10-29T01:00Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 60,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 28.583333333333332,
+            "last5_minutes_mean": 27.4,
+            "miss_count": 0,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:00 PM",
+            "rank": 2
+          },
+          {
+            "key": "pts5",
+            "target": "5+ PTS",
+            "threshold": {
+              "points": 5
+            },
+            "hits": 60,
+            "n": 60,
+            "empirical_rate": 1.0,
+            "probability": 0.9838709677419355,
+            "grade": "A+",
+            "wilson95_empirical": [
+              0.93982814785791,
+              0.9999999999999998
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 3,
+            "current_season_n": 3,
+            "id": "NBA:4066259:pts5",
+            "sport": "NBA",
+            "name": "De'Aaron Fox",
+            "team": "SA",
+            "opponent": "UTAH",
+            "player_id": "4066259",
+            "event_id": "401909890",
+            "start_utc": "2026-10-29T01:00Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 60,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 30.566666666666666,
+            "last5_minutes_mean": 30.6,
+            "miss_count": 0,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:00 PM",
+            "rank": 3
+          },
+          {
+            "key": "pts10",
+            "target": "10+ PTS",
+            "threshold": {
+              "points": 10
+            },
+            "hits": 54,
+            "n": 54,
+            "empirical_rate": 1.0,
+            "probability": 0.9821428571428571,
+            "grade": "A+",
+            "wilson95_empirical": [
+              0.9335864119091037,
+              1.0000000000000002
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 3,
+            "current_season_n": 3,
+            "id": "NBA:4066457:pts10",
+            "sport": "NBA",
+            "name": "Austin Reaves",
+            "team": "LAL",
+            "opponent": "LAC",
+            "player_id": "4066457",
+            "event_id": "401909892",
+            "start_utc": "2026-10-29T02:30Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 54,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 34.611111111111114,
+            "last5_minutes_mean": 34.0,
+            "miss_count": 0,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "9:30 PM",
+            "rank": 4
+          },
+          {
+            "key": "reb2",
+            "target": "2+ REB",
+            "threshold": {
+              "rebounds": 2
+            },
+            "hits": 51,
+            "n": 51,
+            "empirical_rate": 1.0,
+            "probability": 0.9811320754716981,
+            "grade": "A+",
+            "wilson95_empirical": [
+              0.9299533801014687,
+              1.0
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 4,
+            "current_season_n": 4,
+            "id": "NBA:4222252:reb2",
+            "sport": "NBA",
+            "name": "Isaiah Hartenstein",
+            "team": "OKC",
+            "opponent": "DAL",
+            "player_id": "4222252",
+            "event_id": "401909891",
+            "start_utc": "2026-10-29T01:30Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 51,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 24.215686274509803,
+            "last5_minutes_mean": 22.6,
+            "miss_count": 0,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:30 PM",
+            "rank": 5
+          },
+          {
+            "key": "pts20",
+            "target": "20+ PTS",
+            "threshold": {
+              "points": 20
+            },
+            "hits": 59,
+            "n": 60,
+            "empirical_rate": 0.9833333333333333,
+            "probability": 0.967741935483871,
+            "grade": "A",
+            "wilson95_empirical": [
+              0.9114487027240993,
+              0.9970518402052136
+            ],
+            "last10_hits": 9,
+            "last10_n": 10,
+            "current_season_hits": 3,
+            "current_season_n": 4,
+            "id": "NBA:4278073:pts20",
+            "sport": "NBA",
+            "name": "Shai Gilgeous-Alexander",
+            "team": "OKC",
+            "opponent": "DAL",
+            "player_id": "4278073",
+            "event_id": "401909891",
+            "start_utc": "2026-10-29T01:30Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 60,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 33.15,
+            "last5_minutes_mean": 33.4,
+            "miss_count": 1,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:30 PM",
+            "rank": 6
+          },
+          {
+            "key": "ast2",
+            "target": "2+ AST",
+            "threshold": {
+              "assists": 2
+            },
+            "hits": 59,
+            "n": 60,
+            "empirical_rate": 0.9833333333333333,
+            "probability": 0.967741935483871,
+            "grade": "A",
+            "wilson95_empirical": [
+              0.9114487027240993,
+              0.9970518402052136
+            ],
+            "last10_hits": 9,
+            "last10_n": 10,
+            "current_season_hits": 2,
+            "current_season_n": 3,
+            "id": "NBA:4845367:ast2",
+            "sport": "NBA",
+            "name": "Stephon Castle",
+            "team": "SA",
+            "opponent": "UTAH",
+            "player_id": "4845367",
+            "event_id": "401909890",
+            "start_utc": "2026-10-29T01:00Z",
+            "frozen_at_utc": "2026-10-29T00:09:11.247237+00:00",
+            "sample": 60,
+            "model": "F60",
+            "model_version": "FAMILY_MILESTONE_BETA11_LAST60_v1",
+            "prior_minutes_mean": 29.366666666666667,
+            "last5_minutes_mean": 29.8,
+            "miss_count": 1,
+            "current_availability": "Not listed on NBA official 7:30 PM ET injury report; participation unconfirmed",
+            "quote": null,
+            "start_CDT": "8:00 PM",
+            "rank": 7
+          },
+          {
+            "target": "1+ SHOTS ON GOAL",
+            "threshold": 1,
+            "event_id": "401892598",
+            "matchup": "New Jersey Devils at Colorado Avalanche",
+            "start_utc": "2026-10-29T01:00Z",
+            "opponent": "NJ",
+            "prior_n": 60,
+            "hits": 59,
+            "raw_rate": 0.9833333333333333,
+            "probability": 0.967741935483871,
+            "history_wilson95": [
+              0.9114487027240993,
+              0.9970518402052136
+            ],
+            "last10_hits": 10,
+            "last10_n": 10,
+            "current_season_hits": 12,
+            "current_season_n": 12,
+            "availability": "ROSTER_ACTIVE_NO_REPORTED_INJURIES_IN_ROSTER_NOT_FINAL_LINEUP",
+            "conditional_on_playing": true,
+            "calibrated": false,
+            "model": "F60",
+            "id": "NHL:3041969:sog1",
+            "sport": "NHL",
+            "name": "Nathan MacKinnon",
+            "team": "COL",
+            "player_id": "3041969",
+            "frozen_at_utc": "2026-10-29T00:07:31.745294+00:00",
+            "sample": 60,
+            "n": 60,

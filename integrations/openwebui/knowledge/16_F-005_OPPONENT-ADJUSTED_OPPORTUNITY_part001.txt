@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-005_OPPONENT-ADJUSTED_OPPORTUNITY.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: fc806f159a5f3dc1f59f13c1514f7c1d7dd6d91efd71fbdc81b45e2332a13cc8
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-005 — Opponent-adjusted opportunity
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`adj_rate = player_rate * opponent_allowed_rate/league_allowed_rate`
+
+## Preconditions and interpretation
+Uses pregame rates; meaningful denominators and shrinkage necessary.
+
+## NED test protocol
+Ablate opponent adjustment vs player-only; report sport/position strata.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

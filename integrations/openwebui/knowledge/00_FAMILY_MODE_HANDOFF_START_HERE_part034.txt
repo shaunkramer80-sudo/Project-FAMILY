@@ -1,0 +1,125 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 4161-4279
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+PRICE PARTIAL RECOVERY: AgentBets per-sport DraftKings/FanDuel pages report snapshot Oct20 04:00UTC/00:00EDT. Retrieved within04:59:53–05:03:11UTC; individual quote clock/executability UNKNOWN. Originaldirection DK/FD moneyline snapshots: WSH-166/-164;DAL-170/-166;STL-148/-140;BOS-120/-118;NYK-180/-180;SAS-125/-124. All complete opposite-side pairs retained in ledger/report update. Root summaries03:01UTC differ; kept distinct, not proof of true movement. Provider NHLstarts10minutesafterofficialschedule; bothfieldsretained. No odds-implied/AIpercent treated as winconfidence; exchangequotesexcluded.
+
+OFFICIAL CONTEXT: CapitalsOct19teamwritercoachstatements: SourdifOUTTuesday/Duboisexpectedabsentbutnotfinal/Royuncertain. ItsheaderwronglynamesDevils; explicitTuesdayLosAngelesbodyanchorsareadmittedwithconflictdisclosed,notblanketapproval. BluesOct19preview reportsHellebuycksuspension; subsequentreturnunverified/noSkinnerorHoferconfirmation. StarsPerroncoach sayspracticesbeforegames; noappearanceinferred. NBAOct19previewdescribesJalenWilliamshealthy; notall-teamclearance. Current officialNBAinjuryreport NOTRECOVERED; sixNBAteamnews endpoints blank/404, oneofficiallate-nightPDFattemptinaccessible, officialhomepageisofficiatingnotavailability. NHLdailylineuppageactuallyOct19; excludedfromOct20starters. DailyFaceoff allsixrelevantgoaliesUNCONFIRMED:Forsberg/Thompson,Swayman/Oettinger,Skinner/Hofer. Neverpromotepredictedname/laststart/leaderpaneltosourceconfirmedstart.
+
+BOUNDED QUALITY: queriedall6cases,officialteamarticlesandbookreferences. CachedBostonunderdog/closing-price snippetsnotadmittedwithoutreliableclock. A mistakenFanDuelnavigationopenedLaLiga2;immediatelydiscarded/noforeign-sportanalysis/newcase. All6scheduledlaterOct20/PENDING_NOT_STARTED/resultnull; no inventedmisses or newwinclaims. All6HOLD,0fullyverifiedforecasts. Prior17hit7missOct19recordunchanged. AssistantNBA/NHLresearchfocusandSHAUNcollege/humanCLINTNFLstandingpreferenceunchanged;notproofexpertise.
+
+NEXT:onefreshcheckafternewgame-dayofficialNBAreports/NHLstarterannouncementsandbefore15:00ET,fetchnewavailabilityandfreshbookclocksonly,preserve6baselinecohortandappendallactualoutcomesincludingmisses/voids/unknowns. Repeatedovernightrequests beforepublicationdonotresolvegaps. Noautomaticfuturetask/financialaction/retuning/holdoutaccess/outreach. No cross-chat adoption claim. Existing FAMILY_PAPER_AUDIT_2026-10-20.html nowhaslatestupdateaboveunchanged24legcloseout; allpreviousreportcontent retainedaroundinsertedsection.
+
+
+# OCT20 PAPER TICKET LAB01 — FAMILY_OCT20_PAPER_TICKET_LAB_01
+
+Registered 2026-10-20T05:12:04.144674+00:00 prospectively before earliest15:00ETgame. Read profile2/handoff168/ledger9. Preserved exact6frozenbaseline dictionaries and7originaltickets/24legs plus allaudits/dayhistory/updates. Added paper_ticket_labs append-only register:6singles,15two,20three,15four,6five =62records/56multis,allHOLD/PENDING,noresults. Eachleg appearsin30multis(5/10/10/5 bysize) plusits single; anypairshares15multis. 1/2/3/4/5/6distinctmisses eliminate30/45/52/55/56/56multis; survivorsnotpresumedwins. Unknowncorrelation, sharedaggregator/sportavailability dependencies explicit; BostonNBAandNHLdifferentteams. No unique weakestleg defensible:criticalgaps retainedperleg/percombination,notinventedranking. SeparateDKonly/FDonly savedmidnightEDT snapshot products areILLUSTRATIVE_UNVERIFIED_BY_SPORTSBOOK; bookclocks/executability/rules/eligibilityunknown. No bestbookmixing/probabilities/stakes/ROI. ExactFractionproducts124checks,62uniqueunorderedmemberships,exposure/pairoverlap/originalpreservation PASS. Functional HTMLresearchregister andJSON saved,notnewCOAvisualmaster. Initialrowsimmutable; append event/ticket HIT/MISS/VOID/UNKNOWN historieswithsource/timestamps;anyconfirmedmissrecordsMISSwhileotherlegunknownsretained;voidrulesunverified/nopayoutassumption. Do not countoverlappingticketsasindependentforecasttrials. No prospective resultsavailableatbuildtime;noneinvented. No wagers/deposits/automaticfutureexecution/networkrefresh/retuning/holdoutaccess. Next useful build: review failure clusters and compare the singles benchmark with each frozen ticket size using all results as they become available; preserve losses and held cohort.
+
+Publication reconciliation: preserved concurrent handoff169 graphics-only inside-out storyboard additions verbatim; lab originally read168, registration data unchanged.
+
+
+# SOUL TREE OCTOBER 20 - DISCREET CHILD RENDITION
+
+Current request: update SHAUN's personal Soul Tree from available relevant context and provide a version suitable for showing others. Reviewed canonical v167, operator profile v2, recent retrieved conversation excerpts, exact SOUL_TREE_MASTER_LOCK_01 policy and hash-verified original master libfile_c2b252e9a2a48191a1a76452bcd4fefc (SHA256 8e480a4de00e8c013ea1620e3bbe8d85314df008234d196c2efd374675fd0caf). Generated and visually reviewed a dated October 20 child rendition from the exact original. Original design and master unchanged; new rendition is not a new approved master.
+
+PUBLIC PRIVACY RULE for this requested edition: use broad themes and omit intimate acts, dating-app names, private financial figures, medical specifics and identifying third-party details. Keep any candid personal rationale separate. No private disclosure is copied into this canonical handoff. Preserve green/red/unknown/lessons, heart, five roots and Keys scenery. Removed illustrative numerical soul percentages; no objective spiritual score or divine judgment claimed. Service is user-reported, future plans remain plans, and old personal status must not be silently treated as current.
+
+Available-source review only, not an exhaustive phone/account audit. No independent reviewer or named-agent approval claimed. Next useful action: a private, user-selected concrete commitment; no outreach or external action authorized. Continue preserving the existing master and the shareable/private separation.
+
+
+Persistence: concurrent canonical168,169,170 paper/graphics updates reviewed and preserved unchanged.
+
+
+# SOUL TREE OCT20 - STORY RENDITION / CURRENT USER DIRECTION
+
+SHAUN requested the assistant's own richer, accurate story rendition after calling the first child rendition not bad. He explicitly authorized reviewing relevant pictures. This authorizes a narrative child rendition, not a new master approval.
+
+Recovered a later actual visual-lock document: FAMILY_SOUL_TREE_V3_MASTER_LOCK.md, libfile_b7884181373081919b0e9a404d2feb95, dated Oct18; its text supersedes earlier visual templates and points to Soul Map: Growth Through Balance.png, libfile_054aad7007908191a83b4aa95e3e34b4. Both were retrieved/read and the image visually inspected. The prior startup/profile's older Soul Tree reference missed this later file. Preserve both historical originals; resolve this actual later lock and any newer explicit user direction before the next personal-tree rendition. Reference image text is not evidence; in particular, never infer intimate activity from private browser tabs, infer identities, or copy sample percentages/private labels.
+
+Story direction: substantial illustrated scenes inside the organic tree rather than only descriptive signs. Source-grounded themes include documented brotherhood memories (courtyard tennis-ball baseball, basement ping-pong/shuffleboard, disc golf), Army aviation/airspace work, symbolic fatherhood, user-reported Key West help, ongoing FAMILY building, present choices and a clearly future Philippines path. Figurative scenes are interpretations, not authenticated photographs of outings or exact interiors. Children/partners remain nonidentifying. Preserve root values, heart/cross, green/red/unknown/lessons and the learning-water cycle. No spiritual score or invented completion.
+
+Three actual photo candidates visually reviewed: 8740292808242731852.jpeg/libfile_0fbfae9f4a3c81918b1536d29f013a82; 1355212977725713671.jpeg/libfile_446663c3e2208191b158039e1ad61292; IMG_5803.jpeg/libfile_835d33cd6f8481919053fb7734937760. Retrieved context did not establish the people/dog identities. All three excluded as likeness/relationship references; no guess Shaun versus Clint or parent/child relationships. Conversation retrieval partly errored; no exhaustive photo-library or whole-phone review claimed.
+
+Public privacy remains strict: intimate acts, app/browser specifics, private financial/medical figures and identifying partner/child details excluded. Current request and this public source-repair note contain no new intimate particulars. This is a child rendition awaiting user response, not a newly approved or universally synchronized master. Next: user's factual scene corrections; keep approved sources and historical drafts.
+
+
+
+# OCT20 MAX CHALLENGE — TWO DAILY IMAGES / FIVE LANES / HUMAN INTUITION INCLUDED
+
+SHAUN's current explicit correction adds SHAUN and human CLINT as competitors alongsideMax/Light/Instant; their actual calls and cash-out decisions can differ from assistant sheets. Preserve5separate lanes and a combined brothers financial row. Do not infer which individual wagers were intuition-only.
+
+Source load: operator2; initial canonical168; current173materialized/relevant concurrent additions reviewed and all564364bytes preserved below/above; locked ledgerv9; current approvedCOAstyleV1 and exact gold-vault master8e21b7dfb3008191811c0f1713835d94. New images are dated children, NOT newly approved masters. Existing Brothers-only championship redesign, Soul Tree and research work unchanged.
+
+Produced PROJECT_DIAMOND_MAX_COA_2026-10-20.png and PROJECT_DIAMOND_FIVE_LANE_TALLY_2026-10-19.png, with PROJECT_DIAMOND_MAX_CHALLENGE_2026-10-20_EVIDENCE.zip. Resolve exact filenames for durable publication identities; actual save receipt governs success. Generated decorative vault backdrop, actual FAMILYcross pixels; all text/numbers/colors/gauges deterministic. No dogs/playerphotos. Full-pagevisualQA after footer repairs;203COAtextboxes/21markerformulas; tally173textboxes/all24humanconditions/all18distinctAImisscontracts. No new approved design, independent review or universal adoption claimed.
+
+OCT19 audit: Max15H14M/29frozen calls(51.7%); Light2H3M/5ranked(40%), third-lane mapping INFERRED/notsettingsauthenticated; Instant9H6M/15(60%), provisional original-image transcription9directedprops+6uniquewinnerchoices frombuilds, baremarketquotes excluded. SHAUN9H6M/15unique(60%);CLINT7H1M/8(87.5%). Unequalentrysizes/nooverallaccuracywinner. Preserve original exact thresholds includingInstantMcLaurin45.5 versusMax/Light49.5 andInstantPurdy248.5 versusMax251.5. Grade underlying officialstats separately from unknown book settlement. Allrecoveredoutcomerows0push0void0missing; identity/scope uncertainty remains. OriginalMaxNFL3H7M,NHLprops5H5M,winners4H1M,totals3H1M. ALL14Maxmisses retained. NHLtotals original exshootouttarget, all4finalsregulation. No postgame swaps/retuning.
+
+Human cash unchanged fromledger9: SHAUN100stake/160.11returned/+60.11net(1WIN,1CASHOUT,2LOSS);CLINT100/564.06/+464.06(2WIN1LOSS);combined200/724.17/+524.17. Preexisting0.47excluded. OnlyS2paid63.12directlyverified providerreceipt in inheritedaudit; othersreconciledcontracts+finals+balances, notallproviderreceipts. S2Utahwon5-4misses-1.5AFTERcashout; cashoutneverrelabeledLOSS. Original24humanlegexposures17H7M; combinedunique21=14H7M. No cash/ROIassignedAIpaperlanes.
+
+OCT20 prospectiverecord:6pre-existing baseline directionsWSH/DAL/STL/BOS/NYK/SASunchanged; add20external point-vs-exact-line leans(10NBApoints,10NHLSOG)=26unique researchcases. DiamondJasonRobertsonO2.5SOG,publicFD-attributed-176,externalpoint3.3227,notcalibratedFAMILYprobability. Ranked5NYKML,DALML,WSHML,RobertsonO2.5,BOSML are subsets;2/3/4alternatives sharecases andDallasgamerisk, notindependent forecasts. All26mustretain everyfuturemiss/void/unknown. Six baseline dictionaries/old62ticketlab unchanged. LatestcoreDK-viaESPNobservations NYK-180/DAL-170/WSH-155/BOS-120/STL-148/SAS-122 fetched01:13EDT, providerquoteclocksunknown; differingAgentBetsmidnightprices preserved, notaveraged/provenmovement. NBApropbook/priceUNKNOWN. NHLpropquotes publicFanDuel-attributedMatchWiz,notaccountoffers.
+
+Evidence recovery: officialNBAInjury-Report_2026-10-20_01_00AM.pdf HTTP200/85639bytes/SHAfdeafa3d39402b3802cdfd2c9369786221ba57f76f11fd18700bd76ae01e027d; textandpage1visualinspection. NoKnickssection; no blanketclearance. PrinceQ;PHIBona/Simons/WadeQ,Barlow/Fall/HukportiOUT; othercurrentOUTrows retained. DatedDFO Forsberg/Thompson,Swayman/Oettinger,Skinner/Hofer allUNCONFIRMED. OfficialNHLroster/log14probes403; ESPNfallback4rosters200/10selectednamesverifiedActive,notfinalroles;10NBARosterIDjoins200. HistoricalhitratesremainUNKNOWN. MatchWizgeneric2.5probabilities mismatchsomepricedthresholds, nottransferred/imported; NBA14of32warningretained. No newcoremodelcall/calibratedconfidence/independentvalidation/value/jointP/stakes/release. ALLHOLD;0wagers/deposits/automation/outreach/retuning/protectedaccess.
+
+NEXT COPYABLE: RUN FAMILY — RefreshOctober20officialavailability,goalieconfirmationsandexactprices;preserveall26Maxcallsandallfive-laneoriginals.Append everyresult/miss.KeepunresolvedHOLD.Nofinancialactionsorinventedprobabilities. This is a user-triggered next action, not a scheduled/background run.
+
+
+## RECEIPT RECOVERY — 2026-10-20T06:42:13.233867+00:00
+
+# Project Diamond — original-source recovery
+
+Recovered October 20, 2026. No calls, thresholds, results or misses were rewritten.
+
+| Input | Recovery | Remaining gap |
+|---|---|---|
+| Max NHL totals parent | Original NHL_MATCHED_TOTALS, 32-row forecast parent, frozen model, request, prior-game captures and code recovered from ALL_SYSTEMS09. Offline replay exactly matches all 32 rows and all four totals. | Research probabilities remain uncalibrated; original settlement qualification retained. |
+| Instant / Covers | Archived October 19, 16:18:05 UTC publisher HTML: Daniels 220.81 → 220.8; Purdy 237.58 → 237.6. Body hash verified against original receipt. | Archive belongs to Max’s capture chain; Instant’s exact request log is still missing. |
+| Instant / Edgehalla | Original displayed 2.63 / 2.89 / 3.56 preserved. | Original snapshot/request remains unrecovered. Historical-looking URL redirects to a mutable page displaying 2.64 / 2.90 / 3.57. Later values cannot replace original values. |
+
+## Every original remains scored
+
+Max 15 hits / 14 misses; Instant 9 / 6; Light 2 / 3. All 49 original calls remain. Covers: Daniels OVER 206.5 hit; Purdy UNDER 248.5 missed. Max totals at 6.5: ANA–NYR UNDER missed (7); COL–PHI UNDER hit (5); SJS–TOR UNDER hit (4); PIT–UTA OVER hit (9). These are retained historical grades, not newly issued calls.
+
+## What the recovered parent actually shows
+
+Each total used a 12-observation team-history union, plus frozen global/context adjustments. The empirical smoothed baseline chose the same four directions. Context adjustments moved probabilities by at most 0.344 percentage points and changed zero directions. Both therefore score 3/4 on these four games; this does not demonstrate added value from the context rules.
+
+Replay ran with networking disabled, no refitting, no current outcomes and no holdout access. Original issuance: October 19, 16:15:49 UTC. Replay is explicitly an after-start reconstruction, never a backdated issuance. All original archive files were unchanged; member hashes and full replay receipts are included.
+
+## Evidence and search limits
+
+The bundle includes the original ALL_SYSTEMS09 ZIP, its verified manifest, exact Covers excerpts, replay script/output, original Instant image and frozen source entries, and later-source retrieval receipts. Prior-conversation search errored, so the missing Instant chain is unresolved rather than declared nonexistent. Current Covers/Edgehalla pages are not original receipts.
+
+Deliverables: PROJECT_DIAMOND_RECEIPT_RECOVERY.md / .json / .zip. AI register receives source_recovery_history only; all prior keys unchanged. Exact Instant custody and original Edgehalla capture remain open.
+
+
+## SHAUN TICKET + ART BRIEF — 2026-10-20T06:52:03.169994+00:00
+
+Latest request: all160 dollar scenario across parlays, desired2500 today, concise art/ticket instructions; user can build graphic. Separate from financial-free AI-race graphic. New conditional shortlist CAR/MTL/NYK/WSH/DAL full-game ML, same saved reference prices, no claim of validated edge. Comparison:60 CAR+MTL returns120.05;60 NYK+WSH+DAL returns237.53;40 CAR+MTL+NYK+WSH returns199.49. All win557.08 / max loss160 / joint probabilityUNKNOWN. Hard Rock account quotes and final availability/goalies remain unverified. This is a conditional comparison, not released full-wallet advice; recommended await actual evidence. No2500 success claim or invented payout path. New original analyst prop sources recovered today: RotoGrinders Oct20 article RobinsonO6.5points-110DK and HarperO1.5threes+156Novig, excluded from core for unresolved usage/sample uncertainty. Preserve all49prior AIcalls/misses. User wants one-screen matte charcoal/smooth low-glare bronze, exact3ticketcards and overlap links,2500 labeledTARGET,557.08 labeledALL-WIN REFERENCE,0 all-lose. No art generated this turn. File PROJECT_DIAMOND_OCT20_CONDITIONAL_TICKET_BRIEF.json.
+
+Cent-rounding clarification for immediately preceding ticket brief: sum the individually rounded returns120.05+237.53+199.49=557.07. Use557.07 in art. Raw unrounded sum rounds557.08; it was a rounding-order difference, not a changed pick, price or stake.
+
+
+## GAME-WINNER CARD — LATEST SHAUN CORRECTION 2026-10-20T07:05:40.033078+00:00
+
+SHAUN rejects reliance on one triple-double; prefers more games. Remove all player props from this proposed card. Working date remainsTuesdayOct20, next waking period, not a Wednesday forecast. New candidate graphic PROJECT_DIAMOND_MAX_GAME_WINNERS_OCT20.png and JSON/sourceZIP show requested160aggressive scenario ONLY: A50CAR/MTL(fullgameML)referencegross100.04; B40NYK/WSH/DALgross158.36; C25STL/CBJ/NYI/EDMgross197.20; D45tenMLwinnersCAR/MTL/NYK/WSH/DAL/CBJ/NYI/EDM/SAS/BOSgross5597.74 at preserved reference quotes. DwinningrequiresA+B; CmayloseonSTLwhileA+B+Dreturn5856.14. Allfourwin6053.34; ABCwinDloses455.60; allfourlose0return/maxloss160. No game certain; BOS/SASnear-evenprices,tenfailurepoints. $45moonshotsizingis target-fit arithmetic, notvalidatedoptimalallocationorfullwalletrecommendation. Quote-impliedbreakeven~0.804%isNOTforecastprobability.
+
+ScreenshotIMG0651shows160balanceand10%profitboost3+legs(expOct21@02:55AM); cap/minodds/marketeligibilityunseen. No boost counted. FullgameNBAOT/NHLOTshootoutsubjecttobookterms. AllcurrentHardRockquotes/finalgoalies/activesremainunverified,HOLD; no validatededgeorroute5million. Prospective scenario not wagered, approved, or newlygraded. Earlierunpublishedtriple-doubledraftretainedonlyinscratchasrejected, notpublished. All49frozenAIcalls/missesandpriorregistersunchanged. QA: exactDecimalpayouts/budget,2048possiblebinarygameoutcomeschecked,96textboxesbounded,phonepreviewvisuallyinspected.
+
+
+## 03:10 CARD VERIFICATION + NO SWEAT ASSIGNMENT — 2026-10-20T07:16:50.467072+00:00
+
+User directs NoSweattoken to moonshotD. Planassignmentonly, no wager/redemption. PreserveD45/10legs and all other stakes/memberships. Token imageIMG0653 displaysup25backasBONUSBET, expiryOct21@00:00; exactmaxqualifyingstake/minodds/market/leg/stackingtermsunavailable. A45stake may be entirely ineligible if cap applies to stake. If eligibleandDloses,45cashlost +possible25bonus, nevercashrefund orcash-lossreduction. Do not assume10%booststacks.
+
+Fresh~03:10EDTESPNprovider100DraftKingsMLreferencescheckedall11: WSH-166reference→-155currentfeed;EDM-130→-135;other9match. Not directHardRockquotes; quoteclocksunknown, differencesnotprovedtemporalmarketmoves. Newconditionalreferencegross by unchangedstake/legs: [{"id": "A", "unchanged_stake": 50, "original_gross": 100.04, "new_reference_gross": 100.04, "difference": 0.0, "hard_rock_executable_quote": null}, {"id": "B", "unchanged_stake": 40, "original_gross": 158.36, "new_reference_gross": 162.58, "difference": 4.22, "hard_rock_executable_quote": null}, {"id": "C", "unchanged_stake": 25, "original_gross": 197.2, "new_reference_gross": 194.03, "difference": -3.17, "hard_rock_executable_quote": null}, {"id": "D", "unchanged_stake": 45, "original_gross": 5597.74, "new_reference_gross": 5654.54, "difference": 56.8, "hard_rock_executable_quote": null}]
+
+Official03:00AMNBAPDFdownloaded/hashed; completeclock-normalizedtextidenticalto01:00AM. No playerstatuschanges. BOSCarterout;DETPrince/HarklessQ, Jones/Onyensoout;PHIBona/Simons/WadeQ,Barlow/Fall/Hukportiout;OKCOweh/Sorber/Topicout;SASHarris/Quaintanceout;noNYKsectionshownisnotblanketclearance. Finalactives/minutesunconfirmed.
+
+All8NHLpairsreviewed:0/8selectedgoaliesDFOreportedconfirmed,0/8completepairsverified. DFOreportsopponentsDostal/Stolarzconfirmed, primaryXpostsnotaccessible. daily.hockeyhas0/22officiallyconfirmed;differentcriteria. NameconflictsMTLFowler/Dobes,LAKForsberg/Kuemper,VANMerilainen/LankinenremainHOLD. Goalielabels/projectionsarenotwinprobabilities. Registerv0alloriginalkeysdeep-equalafterappendingverification_history/promotion_assignment_history; originalPNGand49AIcalls/missespreserved. ArtifactPROJECT_DIAMOND_GAME_WINNERS_VERIFICATION_0310.json+EVIDENCE.zip. No wagers,boostredemptions,holdoutaccessorapprovalclaims.
+
+
+## LATEST MOONSHOT STEERING — 2026-10-20T07:21:07.187394+00:00
+
+SHAUNaccepts15or17legs,atleast7,asksNoSweatmoonshotand30–40kpotentialwhilemaximizingchance. NewD15RESEARCHDRAFTat25cash, reservedtokenonly(notredeemed), supersedespriorplannedD10/45tokenassignment; old10legreference/stakes/pricesremainuntouched.15gameMLs: BOS-120, NYK-180, MTL-205, NYI-155, WSH-155, CBJ-162, FIU-380, USA-162, STL-148, DAL-170, EDM-135, SAS-122, SEA-115, CAR-290, VGK-115.Freshsame-provider100ESPNquotes: CF BFIU-380/USA-162. Distinct15gamesverifiedTuesdayOct20; noCOL/NJD(nearcoinflip), noDelaware(unresolvedQB), noMLB(todayofficialscheduleempty;Rays20%promoexpired-eventtrapnotused). Referenceall15wingross37587.20on25; pricebreakeven~0.0665%/1in1503NOTforecastprobability. Sevenstrongestmarket-favoritesubsetFIU/CAR/MTL/NYK/DAL/CBJ/USAreturn408.30on25; logicalsubsetcashchanceatleastasgreat, nooptimizedmodelclaim. Botharealternativesforonetoken,notextra25ontop160. No accountHardRockquotesormaxlegeligibility/minodds/stackingtermsverified; allHOLD.Promoifeligiblelosing25cashmayearn25bonus,notcashandnotguaranteedtomorrow.15gamecardandJSONnewcandidateunapproved; 49priorcalls/missespreserved; currentcardregisterappendsverification,promotionanddraft historiesonly.
+

@@ -1,0 +1,605 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 3332-3930
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+        "model": "F60v1",
+        "history_n": 60,
+        "hits": 41,
+        "model_player_name": "Donovan Mitchell",
+        "status": "NOT_LISTED_IN_CAPTURED_ROSTER_INJURIES_NOT_MEDICAL_CLEARANCE",
+        "minutes_recent": 35.2,
+        "minutes_prior": 33.43333333333333,
+        "model_freeze": {
+          "sha256": "5ca1073312c45b3498bdc0a8b1ee2762a7aadb4af675d2f800beb48e1298a3bf",
+          "issued_at": "2026-10-29T05:15:49.804132+00:00"
+        },
+        "last10_hits": 7,
+        "last10_n": 10,
+        "current_season_hits": 2,
+        "current_season_n": 3
+      },
+      {
+        "sport": "FBS",
+        "event_id": "401869963",
+        "matchup": "Troy Trojans at James Madison Dukes",
+        "start_utc": "2026-10-29T23:30Z",
+        "player_name": "Jordan Lovett",
+        "player_id": "5120317",
+        "team": "TROY",
+        "stat": "rush_yds",
+        "line": 50.5,
+        "side": "under",
+        "american_odds": -114,
+        "book": "FanDuel",
+        "source_url": "https://betsharp.com/ncaaf/game/2026-10-29-troy-trojans-at-james-madison-dukes",
+        "captured_at": "2026-10-29T05:17:40.165420+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "fbs_401869963.html",
+        "source_market": "rush_yds",
+        "own_probability": 0.6666666666666667,
+        "own_grade": "C",
+        "own_model": "FAMILY_F2026_BETA11_SHORT_SAMPLE_V1",
+        "own_history_n": 7,
+        "own_history_hits": 5,
+        "own_mean": 53.42857142857143,
+        "own_last3_mean": 87.33333333333333,
+        "own_last3_hits": 1,
+        "market_break_even": 0.5327102803738317,
+        "edge_pp": 13.395638629283502,
+        "role_notes": [],
+        "current_role_clearance": "NOT_FINAL_INACTIVES",
+        "forecast_frozen_at": "2026-10-29T05:20:21.858928+00:00",
+        "forecast_freeze_sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "limitations": "Onlycurrent2026same-teamplayedgames3-8;notcalibratedopponent-adjustedfutureprobability",
+        "prior_event_ids": [
+          "401870763",
+          "401868326",
+          "401856689",
+          "401860894",
+          "401871090",
+          "401869966",
+          "401871094"
+        ],
+        "id": "FB31",
+        "family_probability": 0.6666666666666667,
+        "grade": "C",
+        "price_break_even": 0.5327102803738317,
+        "gap_pp": 13.395638629283502,
+        "model": "F2026",
+        "history_n": 7,
+        "hits": 5,
+        "model_player_name": "Jordan Lovett",
+        "status": "NOT_FINAL_INACTIVES",
+        "minutes_recent": null,
+        "minutes_prior": null,
+        "model_freeze": {
+          "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+          "issued_at": "2026-10-29T05:20:21.858928+00:00"
+        }
+      },
+      {
+        "sport": "FBS",
+        "event_id": "401862812",
+        "matchup": "Florida Atlantic Owls at North Texas Mean Green",
+        "start_utc": "2026-10-29T23:30Z",
+        "player_name": "Easton Messer",
+        "player_id": "4914830",
+        "team": "FAU",
+        "stat": "rec_yds",
+        "line": 106.5,
+        "side": "under",
+        "american_odds": -114,
+        "book": "FanDuel",
+        "source_url": "https://betsharp.com/ncaaf/game/2026-10-29-florida-atlantic-owls-at-north-texas-mean-green",
+        "captured_at": "2026-10-29T05:17:42.264437+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "fbs_401862812.html",
+        "source_market": "rec_yds",
+        "own_probability": 0.6666666666666667,
+        "own_grade": "C",
+        "own_model": "FAMILY_F2026_BETA11_SHORT_SAMPLE_V1",
+        "own_history_n": 7,
+        "own_history_hits": 5,
+        "own_mean": 101.28571428571429,
+        "own_last3_mean": 117.33333333333333,
+        "own_last3_hits": 2,
+        "market_break_even": 0.5327102803738317,
+        "edge_pp": 13.395638629283502,
+        "role_notes": [],
+        "current_role_clearance": "NOT_FINAL_INACTIVES",
+        "forecast_frozen_at": "2026-10-29T05:20:21.858928+00:00",
+        "forecast_freeze_sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "limitations": "Onlycurrent2026same-teamplayedgames3-8;notcalibratedopponent-adjustedfutureprobability",
+        "prior_event_ids": [
+          "401856637",
+          "401862703",
+          "401862771",
+          "401862782",
+          "401862790",
+          "401862802",
+          "401862809"
+        ],
+        "id": "FB33",
+        "family_probability": 0.6666666666666667,
+        "grade": "C",
+        "price_break_even": 0.5327102803738317,
+        "gap_pp": 13.395638629283502,
+        "model": "F2026",
+        "history_n": 7,
+        "hits": 5,
+        "model_player_name": "Easton Messer",
+        "status": "NOT_FINAL_INACTIVES",
+        "minutes_recent": null,
+        "minutes_prior": null,
+        "model_freeze": {
+          "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+          "issued_at": "2026-10-29T05:20:21.858928+00:00"
+        }
+      },
+      {
+        "sport": "FBS",
+        "event_id": "401862812",
+        "matchup": "Florida Atlantic Owls at North Texas Mean Green",
+        "start_utc": "2026-10-29T23:30Z",
+        "player_name": "Leonard Farrow",
+        "player_id": "5390418",
+        "team": "FAU",
+        "stat": "rush_yds",
+        "line": 29.5,
+        "side": "over",
+        "american_odds": 120,
+        "book": "DraftKings",
+        "source_url": "https://betsharp.com/ncaaf/game/2026-10-29-florida-atlantic-owls-at-north-texas-mean-green",
+        "captured_at": "2026-10-29T05:17:42.264437+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "fbs_401862812.html",
+        "source_market": "rush_yds",
+        "own_probability": 0.6666666666666666,
+        "own_grade": "C",
+        "own_model": "FAMILY_F2026_BETA11_SHORT_SAMPLE_V1",
+        "own_history_n": 7,
+        "own_history_hits": 5,
+        "own_mean": 43.714285714285715,
+        "own_last3_mean": 46.666666666666664,
+        "own_last3_hits": 2,
+        "market_break_even": 0.45454545454545453,
+        "edge_pp": 21.21212121212121,
+        "role_notes": [],
+        "current_role_clearance": "NOT_FINAL_INACTIVES",
+        "forecast_frozen_at": "2026-10-29T05:20:21.858928+00:00",
+        "forecast_freeze_sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "limitations": "Onlycurrent2026same-teamplayedgames3-8;notcalibratedopponent-adjustedfutureprobability",
+        "prior_event_ids": [
+          "401856637",
+          "401862703",
+          "401862771",
+          "401862782",
+          "401862790",
+          "401862802",
+          "401862809"
+        ],
+        "id": "FB38",
+        "family_probability": 0.6666666666666666,
+        "grade": "C",
+        "price_break_even": 0.45454545454545453,
+        "gap_pp": 21.21212121212121,
+        "model": "F2026",
+        "history_n": 7,
+        "hits": 5,
+        "model_player_name": "Leonard Farrow",
+        "status": "NOT_FINAL_INACTIVES",
+        "minutes_recent": null,
+        "minutes_prior": null,
+        "model_freeze": {
+          "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+          "issued_at": "2026-10-29T05:20:21.858928+00:00"
+        }
+      }
+    ],
+    "samebook_builders": [
+      {
+        "book": "DraftKings",
+        "legs": [
+          "FB3",
+          "Q359"
+        ],
+        "joint_lower": 0.675,
+        "joint_upper": 0.8,
+        "lower_bound_grade": "C",
+        "upper_bound_grade": "B",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "DraftKings",
+        "legs": [
+          "FB3",
+          "Q359",
+          "FB6"
+        ],
+        "joint_lower": 0.45277777777777795,
+        "joint_upper": 0.7777777777777778,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "DraftKings",
+        "legs": [
+          "FB3",
+          "Q359",
+          "FB6",
+          "Q353"
+        ],
+        "joint_lower": 0.21277777777777773,
+        "joint_upper": 0.76,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "FanDuel",
+        "legs": [
+          "FB8",
+          "Q585"
+        ],
+        "joint_lower": 0.5363984674329503,
+        "joint_upper": 0.7586206896551724,
+        "lower_bound_grade": "D",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "FanDuel",
+        "legs": [
+          "FB8",
+          "Q585",
+          "FB15"
+        ],
+        "joint_lower": 0.2863984674329503,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "FanDuel",
+        "legs": [
+          "FB8",
+          "Q585",
+          "FB15",
+          "FB18"
+        ],
+        "joint_lower": 0.03639846743295028,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetRivers",
+        "legs": [
+          "FB5",
+          "FB12"
+        ],
+        "joint_lower": 0.5277777777777777,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "D",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetRivers",
+        "legs": [
+          "FB5",
+          "FB12",
+          "FB21"
+        ],
+        "joint_lower": 0.2777777777777777,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetRivers",
+        "legs": [
+          "FB5",
+          "FB12",
+          "FB21",
+          "FB27"
+        ],
+        "joint_lower": 0,
+        "joint_upper": 0.7142857142857143,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "C+",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetMGM",
+        "legs": [
+          "FB4",
+          "FB7"
+        ],
+        "joint_lower": 0.577777777777778,
+        "joint_upper": 0.7777777777777778,
+        "lower_bound_grade": "D",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetMGM",
+        "legs": [
+          "FB4",
+          "FB7",
+          "FB14"
+        ],
+        "joint_lower": 0.32777777777777795,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      },
+      {
+        "book": "BetMGM",
+        "legs": [
+          "FB4",
+          "FB7",
+          "FB14",
+          "FB20"
+        ],
+        "joint_lower": 0.07777777777777795,
+        "joint_upper": 0.75,
+        "lower_bound_grade": "F",
+        "upper_bound_grade": "B-",
+        "kind": "MODEL_MARGINAL_BOUNDS_NOT_JOINT_POINT_FORECAST",
+        "ticket_price": null,
+        "assumptions": "Allparticipateandmarginalestimatesapplytogether;nocalibratedintervalorindependenceclaim;singlebooklegquotesnotverifiedticketavailability."
+      }
+    ],
+    "independent_audit_status": "PASS_WITH_RESEARCH_AND_SNAPSHOT_LIMITATIONS",
+    "visual_QA": "PASS_INDEPENDENT_SOURCE_DATA_AND_ROOT_VISUAL_QA",
+    "HardRock_current_verified": false,
+    "new_today_outcomes_accessed": false,
+    "global_market_blinding": false,
+    "price_free_model_inputs": true,
+    "FORTRESS": "HOLD",
+    "supersedes": "AllpriorOct28dailyartifactsremainhistory;thisisOct29earlyboardonly"
+  },
+  "checkpoint_history": [
+    {
+      "version": 13,
+      "status": "HARD_ROCK_RECORDING_COMPARISON_AND_FIVE_NEW_OWN_FORECASTS_VERIFIED",
+      "next_action": "After targetgamesfinal, append independentofficial/provideroutcomes for all12original-targetfrozenforecasts plusAaronabstention;preserveeverymiss/DNP/void anddo notretune. Currentteammodelintegrationremainsanexplicitseparategap.",
+      "blockers": [
+        {
+          "item": "CurrentFAMILYteam-winforecastsnotgenerated",
+          "consequence": "Team rows retain externalESPNoractualmarket only; own FAMILY columns remainNULL. Own props now12frozenforecasts, five directly matched toHardRock."
+        },
+        {
+          "item": "RomanATD/passingprop7-gameobservedrates,notvalidatedforecast",
+          "consequence": "Archivedpregamehistoryonly;gameisinplay,noinventedliveP."
+        },
+        {
+          "item": "Quoteclocksandaccountavailabilityunknown;pricesconflictacrosspublicsources",
+          "consequence": "ActualHardRockrecordings6:07-6:10CDTareverifiedsnapshots,notlivefeed;FD+104separatelycaptured;currentofferedprice/SGPpriceunverified."
+        },
+        {
+          "item": "Currentrolesandmodeltransportlimitations",
+          "consequence": "Bam60.2%flaggedagainst11.75PPGin4currentgames;nonegreen"
+        },
+        {
+          "item": "Prospectiveoriginaleventsnotfinal",
+          "consequence": "Original7forecastaccuracyremainsPENDING;nooutcomeschanged"
+        },
+        {
+          "item": "Independenthumanreleasegatesabsent",
+          "consequence": "FORTRESSHOLD/VAULTNOPROMOTION"
+        },
+        {
+          "item": "Allforecastprobabilitiesconditionalonplaying;roles/lineupsUNKNOWN",
+          "consequence": "No participation or injury clearance inferred from offered markets; model has no opponent-strengthfeature and uses two-daybufferedpriorhistory."
+        },
+        {
+          "item": "No calibrated/fittedjointmodel or authenticated SGPprice",
+          "consequence": "FirstpairshowsconditionalFrechetboundsF-D;no manufacturedAparlayorROI. ThreelegexampleusesFDquoteandcannotbesubmittedaspricedatHardRock."
+        }
+      ],
+      "current_daily_coa": {
+        "saved_at": "2026-10-28T23:39:07.000634+00:00",
+        "artifacts": [
+          {
+            "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+            "id": "libfile_72874827dc488191b0918fb01366f231",
+            "version": 5,
+            "generated_source_bytes": 6555770,
+            "generated_source_sha256": "a5e034b490e3a62fa886e82e06b5d476e3afdde6ba6e04fb35c937dc8b25afd2",
+            "hash_scope": "Generated local source bytes, before any Library retention signature/transform"
+          },
+          {
+            "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+            "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+            "version": 5,
+            "generated_source_bytes": 3791893,
+            "generated_source_sha256": "1402ad888e262b99930b0a95efa62c2633b5f7f0d5bb42f6c3e8f90c87238d4b",
+            "hash_scope": "Generated local source bytes, before any Library retention signature/transform"
+          },
+          {
+            "name": "FAMILY_HARDROCK_COMPARISON_2026-10-28.zip",
+            "id": "libfile_b38d56efa4bc8191b8874851bfcae5e8",
+            "version": 0,
+            "generated_source_bytes": 6749684,
+            "generated_source_sha256": "ad9e80dd48d482beeab4c2624d138e6c955b409cd8c81eeb569b04b905bd1f1f",
+            "hash_scope": "Generated local source bytes, before any Library retention signature/transform"
+          }
+        ],
+        "supersedes": "Earlier daily_coa_delivery/info pointers remain historical; this current_daily_coa is latest verified display/data checkpoint",
+        "hardrock_quote_source": "Supplied recordings18:07-18:10deviceclock;CDTconsistentwithlistedgametimes;notstreamingor guaranteedcurrentlyavailable",
+        "source_video_library_ids": [
+          "libfile_c5327cc721708191a82e9185b58e28aa",
+          "libfile_39494d528cf881918bd7711c64e03735",
+          "libfile_b498284ff6948191b286c59de16a2aef"
+        ],
+        "comparison_data_sha256": "d0f53f66a5cd7355439673da7f3ebdad90d402fba1449a71f5899e874a68f3ec",
+        "new_forecasts": {
+          "path": "new_nhl/FORECAST_FREEZE.json",
+          "sha256": "448fee20b16b8c5629ca97932f568c434e71a32b1dceb36b44176eceeb886adb",
+          "issued_at": "2026-10-28T23:23:30.812167+00:00",
+          "count": 5,
+          "target_start": "2026-10-29T01:00Z",
+          "same_team_priors_each": 20,
+          "market_selection_scope": "Root selected exact market-covered players after viewing recordings; scoring agent had no prices inputs; unchanged pre-existing model. Not a globally blinded market test."
+        },
+        "counts": {
+          "original_frozen": 7,
+          "new_frozen": 5,
+          "total_own": 12,
+          "hardrock_exact_direction_matches": 10,
+          "hardrock_priced_players": 5,
+          "fallback_priced_players": 1,
+          "positive_gap_watch_candidates": 3,
+          "price_passes": 3,
+          "live_quote_guarantee": false
+        },
+        "priced_model_picks": [
+          {
+            "player": "Timo Meier",
+            "team": "NJ",
+            "target": "Over2.5 shots",
+            "family_probability": 0.6278811451631825,
+            "family_grade": "C-",
+            "market_price": -150,
+            "market_book": "Hard Rock",
+            "market_break_even": 0.6,
+            "edge_pp": 2.788114516318252,
+            "model_fair_price": -169,
+            "status": "VALUE_WATCH",
+            "prior_n": 20,
+            "frozen_at": "2026-10-28T23:23:30.812167+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "frame": "3/010",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "V1"
+          },
+          {
+            "player": "Cale Makar",
+            "team": "COL",
+            "target": "Under2.5 shots",
+            "family_probability": 0.5702457410065012,
+            "family_grade": "D",
+            "market_price": -130,
+            "market_book": "Hard Rock",
+            "market_break_even": 0.5652173913043478,
+            "edge_pp": 0.5028349702153379,
+            "model_fair_price": -133,
+            "status": "VALUE_WATCH",
+            "prior_n": 20,
+            "frozen_at": "2026-10-28T23:23:30.812167+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "frame": "3/010",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "V2"
+          },
+          {
+            "player": "Bobby McMann",
+            "team": "SEA",
+            "target": "Under 2.5 shots",
+            "family_probability": 0.5211503419702778,
+            "family_grade": "D",
+            "market_price": 104,
+            "market_book": "FanDuel",
+            "market_break_even": 0.49019607843137253,
+            "edge_pp": 3.095426353890524,
+            "model_fair_price": -109,
+            "status": "VALUE_WATCH",
+            "prior_n": 20,
+            "frozen_at": "2026-10-28T21:02:23.861148+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "V3"
+          },
+          {
+            "player": "Nazem Kadri",
+            "team": "COL",
+            "target": "Under2.5 shots",
+            "family_probability": 0.6281610060634845,
+            "family_grade": "C-",
+            "market_price": -175,
+            "market_book": "Hard Rock",
+            "market_break_even": 0.6363636363636364,
+            "edge_pp": -0.8202630300151892,
+            "model_fair_price": -169,
+            "status": "PRICE_PASS",
+            "prior_n": 20,
+            "frozen_at": "2026-10-28T23:23:30.812167+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "frame": "3/010",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "PASS"
+          },
+          {
+            "player": "Martin Necas",
+            "team": "COL",
+            "target": "Under2.5 shots",
+            "family_probability": 0.5985411608022916,
+            "family_grade": "D",
+            "market_price": -160,
+            "market_book": "Hard Rock",
+            "market_break_even": 0.6153846153846154,
+            "edge_pp": -1.6843454582323836,
+            "model_fair_price": -149,
+            "status": "PRICE_PASS",
+            "prior_n": 20,
+            "frozen_at": "2026-10-28T23:23:30.812167+00:00",
+            "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+            "frame": "3/010",
+            "provider_state": "pre",
+            "role": "UNKNOWN",
+            "pick_id": "PASS"
+          },
+          {
+            "player": "Luke Hughes",
+            "team": "NJ",
+            "target": "Under2.5 shots",
+            "family_probability": 0.5817692272346361,
+            "family_grade": "D",
+            "market_price": -150,
+            "market_book": "Hard Rock",
+            "market_break_even": 0.6,
+            "edge_pp": -1.823077276536389,
+            "model_fair_price": -139,
+            "status": "PRICE_PASS",
+            "prior_n": 20,

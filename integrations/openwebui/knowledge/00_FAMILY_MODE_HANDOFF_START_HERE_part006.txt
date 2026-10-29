@@ -1,0 +1,338 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 731-1062
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+VERIFICATION: All 137 candidate sets have official observed starter plus absence corroboration. This does NOT establish 137 causal one-to-one replacements. 243 new-starter observations plus 179 incumbent-absence observations form 422 comparisons, linked to 2,532 exact prior same-team game rows; all 422 prior metrics reproduce and all dates precede target. Prior window is six TEAM games, not necessarily six player appearances. Current absence remains NULL, never a played zero. Official current minutes have seconds; prior ESPN minutes are rounded. 179 absence labels comprise 144 injury/illness, 14 suspension, 13 rest, 2 personal, 6 other literal reported reasons; these include repeats and are not independent cases.
+
+PRIMARY FINDINGS: Celtics explicitly identify Luka Garza starting for Neemias Queta on March30. Indiana says Siakam/Nembhard returned Feb22; Zubac's March12 debut was first-half only (16minutes), and Carlisle described gradual Toppin minutes. Do not call returning starters simple backups. Official suspension releases distinguish George, Gobert, Doncic, Brooks, Ajay Mitchell and Pistons/Hornets absences. February12 league finding about February3 Indiana participation is later evidence, not a pregame feature; two unnamed players stay unnamed. All10 recovered Pacers preview versions were modified after tipoff: preserve publication AND modification and prohibit authenticated-pregame claims. Hawks Jan26 Koloko foul-out relief context does not confirm later-game starting role.
+
+PRESERVED PARTIALS: First Suns-Spurs neutral-site parse missed unlabeled team headings; unresolved row is retained, successful revision appended. Nine full-name rows, 1,193 nonunique/unmatched inactive surname entries and 28 duplicate-surname entries remain in parsing queue (read actual GAMEBOOK_PARSE_ISSUES.json for authoritative counts). Initial wrong-year Brooks article rejected explicitly; correct2026 release recovered. Four new HTTP404 receipts remain; corrected source URLs recover two, two Celtics pages unavailable. Missing bs4 dependency and initial SQL placeholder error resolved and logged. Initial self-including manifest fixed; final8,512memberhashes and8,513ZIPmembers pass. Full original factual gamebooks/reports included; narrativeHTML omitted with URLs/clocks/hashes/curatednotes preserved.
+
+QA: all25 Batch03 tables preserve parent rows; integrity, foreignkeys,3951sourcefingerprints,strict-prior,422metricreplays,137candidatecoverage,originalfailedrequests,printedreportdates and append-onlytriggers pass. No forecasts fit; prior NO CLEAR IMPROVEMENT role-stability conclusion unchanged. No NFL/protectedholdoutaccess, independentreview, deployment, wager, outreach or backgroundschedule claimed. Current Knicks final clearance remains unresolved; historical report recovery does not imply current clearance.
+
+FILES: REPORT.md/BATCH04_SUMMARY.json; batch04/ROTATION_VERIFICATIONS.json, ROTATION_WORKLOAD_COMPARISONS.json, ROTATION_HISTORY_LINKS.json, TEAM_ROLE_REVIEWS.json, TEAM_PROJECTED_LINEUPS.json, QA_BATCH04.json, FAILURES_BATCH04.json, GAMEBOOK_PARSE_ISSUES.json. New append-only tables official_gamebook_rows, rotation_verifications, rotation_workload_comparisons, rotation_history_links, team_source_metadata, team_role_reviews, team_projected_lineups. Prior source files retained. Read latest canonical authority on next start; this archive is not core FAMILY deployment.
+
+NEXT COPYABLE COMMAND: RUN FAMILY — Batch 05. Expand departed-player workload histories and resolve unmatched inactive identities; verify remaining causal replacement mappings with dated coach evidence. Preserve timestamps, failed attempts, unknowns and protected holdouts.
+
+---
+
+# OCT20 INJURY REPOSITORY — BULK BATCH03 COMPLETE
+
+User commanded Batch03: mine dated replacement/rotation evidence, join saved workloads, expand historical injury coverage, preserve partials/timestamps/failures/holdouts. Completed and saved same repository identity libfile_94f18404960c8191a632080afa2c2686 v2 as FAMILY_INJURY_REPLACEMENT_REPOSITORY_01_BULK03.zip (49,621,501bytes; SHA256 8fa58fad58666bcfb73bc35bbec1f47ff54a202c502b6290f7ed9aa252778c89). Cumulative standalone data/code repository; no core FAMILY deployment or predictive model modification.
+
+NEW ACQUISITION:319 planned historical NBA PDFs across165 schedule game-dates/two clocks;197 successes,122HTTP403 failures retained. Three alternate-time pilots also succeeded; six dated NBA/NHL article captures succeeded. Thus206 new successful captures,122 new failed captures; cumulative3,787attempts/3,664successes/123failures. No access-control workaround. Historical availability grows1,844->22,500 observations (+20,656) across212 documents/105 observed report dates fromDec22,2025 throughApr12,2026. 22,421 report/game links,20,831 printed-clock-before-event links,1,590 late/unknown excluded;9,338 latest unique pregame event/player/team statuses. Multiple snapshots are not independent cases. Printed clocks remain retrospectively acquired, not authenticated historical custody. Existing72,952NBA/NHLplayer-game records and32,148boxscore rows unchanged.
+
+DATED ROLE MINING:1,230 saved NBA recaps screened,908 one-per-article bounded text leads (779availability,108rotation,21explicit relationship patterns). These are UNREVIEWED leads, not908 verified discoveries. Manually read/structured22 specific role-change accounts, including2 additional contextual cases;25 replacement-player workload joins. Prior-six SAME-TEAM appearances precede event strictly. Injury, personal absence, tactical decision, delayed arrival, first-half/second-half changes and multi-player swaps remain distinct. Group changes are not forced into one-to-one pairs. AP recaps are postgame labels only, prohibited as pregame model input. 137 additional observational rotation sets require printedpregameOUT+explicitDNP+priorstarts+newstarter, but remain candidates, not proven causal replacement effects.
+
+Examples retained:Tristan daSilva forPaoloBanchero;Porzingis forGreen;Kuzma forKevinPorterJr TACTICAL;WillRichard forButler PERSONAL;Kornet forWembanyama SECOND HALF;Dosunmu forEdwards;Grant forHoliday;MitchellRobinson forTowns;DanissJenkins ongoingCunningham role;MikeConley forEdwards because late to court NON-INJURY. Gafford halftime-role versus third-quarter-injury chronology remains disputed, not cleaned into causal evidence. No win rates or betting edge inferred from hand-selected cases.
+
+CURRENT ROLE CONTEXT:five team-issued NYI observations cover recall, practice position, expected debuts and absences. Schenn practicedC2/Palmieri top-line/MacLean-Cizikas-Chaffee together; finalOct20lineup not confirmed by practice. CalRitchie alias resolved toCalumRitchie/NHL8484221 using explicit team-article player URL plusroster; no fuzzy inventedjoin. Histories linked for namedplayers; AHL stats not mixed withNHL. No newNBAfinalgame-day clearance asserted.
+
+QA: all19 parent tables' rows preserved;strict-prior workloaddates/sourceanchors/integrity/forecastempty/aliaschecks pass. All3,664 originalcapturehashes match. Packaged7,693manifestfiles/3,649includedstatisticalinputs verify plus ZIPCRC. Full narrativearticles not redistributed; bounded excerpts/metadata/factual labels retained; transformedcontents mapped explicitly. Parent-preservation audit included; full priorDB not duplicated, prior savededition required for that optional replay. Currentdata andfirstbaseline retained. Zero NFL requests/protectedholdoutaccess, no independentreview, no wagers, no outreach, no scheduled/backgroundrefresh, no calibratededge claim.
+
+FILES:REPORT.md latest Batch03,REPORT_BATCH02.md preserved,BATCH03_SUMMARY.json,batch03/REVIEWED_REPLACEMENT_WORKLOADS.json,RECAP_LEADS.json,OBSERVED_ROTATION_SCREENS.json,QA_BATCH03.json,REVIEWED_SOURCE_METADATA.json; newSQLite tables dated_text_evidence/reviewed_role_changes/linked_role_workloads/prospective_role_evidence/rotation_screens/verified_identity_aliases. Source code and rebuild instructions included. Latest canonical208 read and all208 content preserved below. Next useful batch: validate137 candidate sets with dated injury/coach evidence and recover failed early-season periods via accessible sources, without reopening protectedholdouts or treating retrospective labels as foreknown.
+
+---
+
+# OCT20 INJURY REPOSITORY — BULK BATCH02 COMPLETE
+
+SHAUN explicitly ordered high-throughput bulk acquisition, keeping partials/unknowns and avoiding perfection bottlenecks. Completed additive standalone repository expansion; no core FAMILY checkpoint modification or new predictive model. Existing Library identity libfile_94f18404960c8191a632080afa2c2686 updated to v1, filename FAMILY_INJURY_REPLACEMENT_REPOSITORY_01_BULK02.zip, 31,498,005 bytes, SHA256 aaff8a36a26900d2a5f17ee0a223868beb9adcc6d8630cc1eb9442a8c3ff83fa. First edition remains in version history.
+
+ACTUAL CAPTURE: 3,459 requests/3,458 successful captures/1 preserved prepublication HTTP403. All30 NBA and32 NHL roster files:1,313 roster observations. NBA517 prior-season player-log files; NHL1,592 player-season files (796 current-roster players x2025-26/2026-27). NBA1,231 boxscore responses:1,230 regular-season games normalized, NBA Cup final separately captured/excluded using official rule. NBA23,598 plusNHL49,354=72,952 player-game observations. NBA32,148 boxscore player rows including explicitDNP. Full current NBA/NHL injury feed221 observations. Twelve April1-12,2026 official NBA reports yield1,844 partial-extracted availability rows;1,657 report/game links precede event by printed clock,187 late/unknown excluded. These retrospectively captured printed clocks are NOT authenticated historical custody.
+
+ANALYSIS:2,090 player/season/team workload profiles;313 within-player/within-team starter-versus-bench descriptive comparisons;64 goalie team/season workload groups. These are descriptive, not fitted probabilities, causal injury effects or positive betting edge. Current-roster logs omit departed/non-roster players; boxscore census broader. 517 same-position candidate replacement links are explicitly UNVERIFIED, not depth order. Nine reviewed role/context records mix historical team evidence, reported projections, and analyst hypotheses; do not call them nine confirmed replacements. Four factual CFB player-game samples include Bell/Belin/Locklear. No NFL data fetched or protected holdouts opened; prior failed role-stability finding unchanged.
+
+NEW CONTEXT: official06:15 and06:30 NBA PDFs downloaded/read,16 rows each appended to original06:00 snapshot (48 total official snapshot observations). Knicks official team block STILL MISSING at06:30. PhillyVoice Oct19 relays Mike Brown full-roster practice statement, partial context not final clearance. Bona reported leading backup-center candidate behindEmbiid butfootavailability unresolved; SAS three-guard plan reported, forward beneficiary minutes unconfirmed. Delaware confirms Bell firststart306yd22/36/2TD/1INT. MSU confirms Belin relievedLocklear thenstartednextgame; 115yd/14att vsLocklear89/24 is partial-game descriptive, Locklear76rushyd retained. Opponent MSUpreview conflicts with ownteam recentstarterevidence. Fall hip vsofficialquadriceps conflict retained. No wager advice or financial action.
+
+QA: final isolated SQLite integrity/foreignkeys/sourcehashes/duplicate guard/cutoff/regularseason/holdout-request checks pass. All3,458 original capture hashes matched before packaging. Portable package6,952 manifestfiles and3,449 included statistical/source inputs verified;9 full narrative article bodies intentionally not redistributed, factual notes/URLs/times/originalhashes retained. Injury prose removed and boxscores stripped todata/header in portable package; PACKAGE_CONTENT_MAP discloses transformed hashes, not same-as-original bytes. Prior workingDB malformed-rootpage and nullsort failures retained inFAILURES; activeDB rebuiltfrom firstbaseline. 43 no-ID boxscore rows now quarantined separately instead of haltingotherrows;0 unexpected parsererrors afterfix. One retrospective OUT-then-appeared case (Wendell Moore Jr., Apr8 game) preserved inANOMALY_QUEUE; laterupdate/capture/parsing explanationunresolved. No source error hidden as clearance.
+
+PERSISTENCE: latest concurrent canonical207 top read and all207 content retained below (including other-chat scorecards); operator2 and originalrole-stabilityreceipt previouslyread this session. Saved checkpoint supplies future loading instructions, not proof of other-chat adoption. Network acquisition workers completed; no scheduled/backgroundrefresh installed. NEXT: dated final role/lineup confirmation and broader historical pregame replacement evidence, using existing bulkworkload repository. Continue keeping partials, unknowns and loss evidence. Exact timestamps/receipts/code/rebuild guide in archive. No independent reviewer/approval/deployment claimed.
+
+---
+
+# OCT20 SCORECARD REVISION — MAX FONT / ONE-SCREEN LANDSCAPE
+
+SHAUN says first picture is close but increase font and remove wasted space; second must fit one phone screen and may be landscape. Reworked same image/PDF identities: moonshot portrait1080x2340, primary names40px vs28px(+42.9%), exact lines31px vs21px, compact header/footer. Seven-ticket second page is now2160x1000 LANDSCAPE(2.16:1), AIthreeacrosstop/Shaunfouracrossbottom, not a scrolling list. Original47legs,8tickets,stakes/returns/as-of06:18 unchanged. AI names stillunassigned. No newscoreupdateor wager. Verified both finalrenders including864x400phone-scalepreview; PDFnameandreturnchecksallpass. Updated files same names/Libraryidentities, priorversionsretained. User explicitone-screen/maxfontinstructioncontrolsfuture relatedscorecards. Keep full originals/sourceledger; don't turn snapshotintoalivefeed.
+
+---
+
+Persistence note: prepared-upload helper failed before any mutation at hosted tools/list HTTP403. No ambiguous or in-flight write remained; direct authorized creates succeeded with local identity attributes.
+
+# OCT20 06:18 ACCEPTED PORTFOLIO — TWO FLAT SCORECARDS
+
+SHAUN supplied ScreenRecording_10-20-2026 06-17-56_1.mp4, Library libfile_66c6f7ea01c08191b263357dda9524c0. Actually inspected all36 sampled frames and full-resolution key frames. EIGHT current open tickets,47legs,$160 stakes,$0.58 wallet. User says all done and requests exactly two clean scorecards:17legmoonshot by itself;remaining7grouped intoAIchallenge andShaunadditions. User now explicitly asks flatter, restrained graphics. Created two exact-data portrait PNGs and a two-page PDF; used approved-source logo, not invented generated text. Visual QA and complete-name/market/payout extraction checks passed. This output is a new requested flat treatment, not user approval replacing unrelated masters.
+
+New accepted6leg ID3543594775770956054:25stake,910.79gross,+3543displayed. PaulGeorgeU2.5threes+BostonML areSGP+269;Maxey20+points(-150);MissouriStateML(+135);Devils+1.5(-250);DylanHarperOVER19.5POINTS+ASSISTS(-125). IMPORTANT:Harper is NOT23.5PRA asdraft;Devils isadded; preserve actualuserchoice. New accepted5leg ID7037865990385959191:25stake,452.16gross,+1709displayed. CadeO8.5AST+WhiteO4.5AST areSGP+248;WembanyamaDDYES+FoxO5.5AST areSGP+183;AhoO0.5AST(-120). EarlierCardA5leg20/84.97 nowfullyexpanded:Brunson20+points;PastrnakO2.5shots;Kaprizov3+shots;Shai25+points;TORMLvsCHI WedOct21 19:30EDT CONFIRMEDfromreceipt. Earlierboosted4leg20/110.72 MLKnicks/Columbus nowconfirmed;Wild+1.5,RedWings+1.5;10%boost8.25alreadyincluded.
+
+AIthree tickets15each nowfullyexpanded. AI1PritchardO4.5AST/FIUML/USA-2.5 gross62.59. AI2FIUML/NJDML/USA-2.5 gross64. AI3NJD+1.5/MTLML/KyleConnorO2.5shots/CARML gross65.42. NamesMax/Light/Instant remainUNASSIGNED, use01-03inoriginalticketorder notinventattribution.47legsallpreservedinledgerbelow. The17leg remains25/27756.17 andManCitySatOct24 07:30EDTconfirmed;TallonGriekspoorliveinrecording,notsettledwin. Noassistanthasplaced,cancelledorcashedoutanything.
+
+Nonmoonshot7stakes135/allwingross1750.65/net1615.65/cashplusgross1751.23. SixnonmoonshotticketscanfinishOct20:stakes115/allwingross1665.68. TORticket20/84.97spansWednesday. All8allwingross29506.82includesSaturday;notexpectedreturnortodaypayoff. Earlierlost25footballthreelegvisibleatbottomhasnodateexpanded;preservedasevidencebutnotdeductedagainorfoldedintocurrentopenportfolio. Samegamecorrelationandsharedexposure retained:Devilson4tickets,FIU/USAon3. No winprobabilities fabricated.
+
+Deliverables filenames: PROJECT_DIAMOND_MOONSHOT_20261020.png; PROJECT_DIAMOND_CHALLENGES_20261020.png; PROJECT_DIAMOND_TWO_SCORECARDS_20261020.pdf; PROJECT_DIAMOND_LOCKED_TICKETS_20261020_0618.json. As-of06:18EDT,notlivefeed. Fullolderhandoff205preservedafterledger. Next update should read this ledger and actualnewresults,retainmissesandresolveAInamesonlyfromuser/evidence.
+
+```json
+{
+  "as_of": "2026-10-20T06:18:00-04:00",
+  "source": {
+    "file": "ScreenRecording_10-20-2026 06-17-56_1.mp4",
+    "library_file_id": "libfile_66c6f7ea01c08191b263357dda9524c0",
+    "sha256": "c7cc72c335393cced60728a9291a52dd6ffab2653e8fe95014a7b882494c5603",
+    "duration_seconds": 35.866667,
+    "review": "All 36 one-second frames visually reviewed; full-resolution key frames reviewed."
+  },
+  "wallet": "0.58",
+  "moonshot": {
+    "key": "M",
+    "title": "17-LEG MOONSHOT",
+    "group": "Moonshot",
+    "id": "2324392971853758768",
+    "stake": "25.00",
+    "potential_return": "27756.17",
+    "potential_profit": "27731.17",
+    "displayed_odds": 110925,
+    "legs": [
+      {
+        "name": "Tallon Griekspoor",
+        "team": "ATP Brussels",
+        "market": "MATCH WIN",
+        "event": "vs Max Schoenhaus",
+        "time_et": "LIVE",
+        "accepted_price": -425,
+        "status": "Live"
+      },
+      {
+        "name": "Borussia Dortmund",
+        "team": "Soccer",
+        "market": "90-MIN WIN",
+        "event": "at Sabah FK",
+        "time_et": "12:45 PM",
+        "accepted_price": -350,
+        "status": "Open"
+      },
+      {
+        "name": "Fenerbahce",
+        "team": "Soccer",
+        "market": "90-MIN WIN",
+        "event": "vs Slavia Prague",
+        "time_et": "12:45 PM",
+        "accepted_price": -185,
+        "status": "Open"
+      },
+      {
+        "name": "Payton Pritchard",
+        "team": "Boston Celtics",
+        "market": "OVER 4.5 ASSISTS",
+        "event": "at Detroit Pistons",
+        "time_et": "3:00 PM",
+        "accepted_price": -110,
+        "status": "Open"
+      },
+      {
+        "name": "FC Porto",
+        "team": "Soccer",
+        "market": "90-MIN WIN",
+        "event": "vs PSV Eindhoven",
+        "time_et": "3:00 PM",
+        "accepted_price": -190,
+        "status": "Open"
+      },
+      {
+        "name": "Florida International",
+        "team": "College football",
+        "market": "MONEYLINE",
+        "event": "vs Middle Tennessee",
+        "time_et": "7:00 PM",
+        "accepted_price": -425,
+        "status": "Open"
+      },
+      {
+        "name": "New York Islanders",
+        "team": "NHL",
+        "market": "MONEYLINE",
+        "event": "vs Anaheim Ducks",
+        "time_et": "7:00 PM",
+        "accepted_price": -145,
+        "status": "Open"
+      },
+      {
+        "name": "Washington Capitals",
+        "team": "NHL",
+        "market": "MONEYLINE",
+        "event": "vs Los Angeles Kings",
+        "time_et": "7:00 PM",
+        "accepted_price": -150,
+        "status": "Open"
+      },
+      {
+        "name": "New Jersey Devils",
+        "team": "NHL",
+        "market": "+1.5 GOALS",
+        "event": "vs Colorado Avalanche",
+        "time_et": "7:00 PM",
+        "accepted_price": -300,
+        "status": "Open"
+      },
+      {
+        "name": "Noah Dobson",
+        "team": "Montreal Canadiens",
+        "market": "UNDER 2.5 SHOTS",
+        "event": "vs San Jose Sharks",
+        "time_et": "7:00 PM",
+        "accepted_price": -175,
+        "status": "Open"
+      },
+      {
+        "name": "South Alabama",
+        "team": "College football",
+        "market": "-2.5 POINTS",
+        "event": "at Marshall",
+        "time_et": "7:30 PM",
+        "accepted_price": -130,
+        "status": "Open"
+      },
+      {
+        "name": "Dallas Stars",
+        "team": "NHL",
+        "market": "MONEYLINE",
+        "event": "vs Boston Bruins",
+        "time_et": "8:00 PM",
+        "accepted_price": -160,
+        "status": "Open"
+      },
+      {
+        "name": "Kyle Connor",
+        "team": "Winnipeg Jets",
+        "market": "OVER 2.5 SHOTS",
+        "event": "at St. Louis Blues",
+        "time_et": "8:00 PM",
+        "accepted_price": -170,
+        "status": "Open"
+      },
+      {
+        "name": "Victor Wembanyama",
+        "team": "San Antonio Spurs",
+        "market": "UNDER 3.5 ASSISTS",
+        "event": "vs Oklahoma City Thunder",
+        "time_et": "9:30 PM",
+        "accepted_price": -170,
+        "status": "Open"
+      },
+      {
+        "name": "Carolina Hurricanes",
+        "team": "NHL",
+        "market": "MONEYLINE",
+        "event": "at Vancouver Canucks",
+        "time_et": "10:00 PM",
+        "accepted_price": -325,
+        "status": "Open"
+      },
+      {
+        "name": "Tampa Bay Lightning",
+        "team": "NHL",
+        "market": "+1.5 GOALS",
+        "event": "at Vegas Golden Knights",
+        "time_et": "10:30 PM",
+        "accepted_price": -300,
+        "status": "Open"
+      },
+      {
+        "name": "Manchester City",
+        "team": "Soccer",
+        "market": "90-MIN WIN",
+        "event": "at Aston Villa",
+        "time_et": "SAT 24 / 7:30 AM",
+        "accepted_price": -145,
+        "status": "Open"
+      }
+    ],
+    "note": "Up to $25 back as a Bonus Bet after an eligible loss; not a cash refund.",
+    "status": "Open"
+  },
+  "other_tickets": [
+    {
+      "key": "AI1",
+      "title": "AI CHALLENGE 01",
+      "group": "AI comparison",
+      "id": "2977640492726092055",
+      "stake": "15.00",
+      "potential_return": "62.59",
+      "potential_profit": "47.59",
+      "displayed_odds": 317,
+      "legs": [
+        {
+          "name": "Payton Pritchard",
+          "team": "Boston Celtics",
+          "market": "OVER 4.5 ASSISTS",
+          "event": "at Detroit",
+          "time_et": "3:00 PM",
+          "accepted_price": -110,
+          "status": "Open"
+        },
+        {
+          "name": "Florida International",
+          "team": "College football",
+          "market": "MONEYLINE",
+          "event": "vs Middle Tennessee",
+          "time_et": "7:00 PM",
+          "accepted_price": -425,
+          "status": "Open"
+        },
+        {
+          "name": "South Alabama",
+          "team": "College football",
+          "market": "-2.5 POINTS",
+          "event": "at Marshall",
+          "time_et": "7:30 PM",
+          "accepted_price": -130,
+          "status": "Open"
+        }
+      ],
+      "note": "",
+      "status": "Open"
+    },
+    {
+      "key": "AI2",
+      "title": "AI CHALLENGE 02",
+      "group": "AI comparison",
+      "id": "4412800856525766935",
+      "stake": "15.00",
+      "potential_return": "64.00",
+      "potential_profit": "49.00",
+      "displayed_odds": 327,
+      "legs": [
+        {
+          "name": "Florida International",
+          "team": "College football",
+          "market": "MONEYLINE",
+          "event": "vs Middle Tennessee",
+          "time_et": "7:00 PM",
+          "accepted_price": -425,
+          "status": "Open"
+        },
+        {
+          "name": "New Jersey Devils",
+          "team": "NHL",
+          "market": "MONEYLINE",
+          "event": "vs Colorado",
+          "time_et": "7:00 PM",
+          "accepted_price": -105,
+          "status": "Open"
+        },
+        {
+          "name": "South Alabama",
+          "team": "College football",
+          "market": "-2.5 POINTS",
+          "event": "at Marshall",
+          "time_et": "7:30 PM",
+          "accepted_price": -130,
+          "status": "Open"
+        }
+      ],
+      "note": "",
+      "status": "Open"
+    },
+    {
+      "key": "AI3",
+      "title": "AI CHALLENGE 03",

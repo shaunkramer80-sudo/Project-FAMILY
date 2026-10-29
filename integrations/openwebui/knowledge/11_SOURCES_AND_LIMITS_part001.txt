@@ -1,0 +1,29 @@
+SOURCE: portable/PROJECT_FAMILY/SOURCES_AND_LIMITS.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-23
+ORIGINAL_SHA256: 947646e51c373a4d5f9351efbb1ccc169b3e68391b6fab30601bd5c868c87b01
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# Sources and scope
+
+This export summarizes user instructions visible in the conversation, retrieved personal context, and the following recovered records. File identities are source locators inside the originating account, not access tokens.
+
+- FAMILY_COMMAND_STATE.json — file_00000000fc40822faf86265e61e3ea18; internal v16, updated 2026-10-29T05:43:39.243945+00:00. Original file included.
+- FAMILY_MODE_HANDOFF_START_HERE.md — file_00000000670881f5b05fdecd7f18fc0d. Original 803,231-byte historical snapshot included. The top section is Oct29; many following sections are superseded history.
+- FAMILY_SHAUN_OPERATOR_PROFILE.json — file_000000000a9482309d36ad0f7ba3ecfa. Included; current Chicago timezone and later task instructions supersede older fields.
+- FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03.md — file_00000000542481f595302071da5b6a8e. Included; JO/HEARTH signing conflict explicitly preserved.
+- Formula Vault START_HERE.md and 00_FORMULA_VAULT_START_HERE.md, F002–F012 original entries. Included. Registry dates/statuses belong to their original checkpoints.
+- MIDKNIGHT_DYNASTY_v7.7_RELEASE_NOTES.md; MIDKNIGHT_120_CARD_RULES_AND_MIGRATION.md; MIDKNIGHT_BASEBALL_SLICE14_RELEASE_NOTES.md. Included. Conflicting 116 implementation vs 120 future design and Joker-rule history are not silently resolved.
+- Direct GitHub connector read of docs/FAMILY_72H_COMMAND_DOCTRINE.json on codex/family-72h-20261028; returned blob SHA 839887508f79c543b4ccfc0e2ec0352006331da1. This read confirms access to that source file, not a fresh full repository/deployment audit. Core doctrine is also embedded in included command state.
+
+Other retrieved evidence used for synthesis includes Formula Vault original search/read results, FAMILY_COMMAND_CENTER_AMENDMENT_2026-10-17.md, historical SITREP snippets, MIDKNIGHT design-reconciliation and rule-traceability snippets, KUSOG source descriptions, and personal-context recovery. These additional originals are not all included. No fresh performance experiment, holiday-law audit, astronomical derivation or end-to-end application test is claimed.
+
+## Export checks
+- Master month list occurs exactly once in order; 13 distinct names.
+- New Crown reference map: 366 unique civil dates, 364 numbered month-days, one Crown Day, one Alignment Day; every month has days 1–28.
+- Checked B14/May2, SH26/Oct29, D11/Nov11, D26/Nov26, BR27/Dec25, NA6/Jan1, AP28/Mar20 and Alignment/Mar21 mappings.
+- ZIP CRC and SHA-256 manifest checked when packaging.
+- Source-record test counts are not tests rerun for this export.
+
+## Remaining work / missing bytes
+A complete migration of all executable code/models/data/art requires transferring the actual private repository and source archives listed in the handoff. The prompt describes algorithms and exact known equations; it does not recreate missing coefficients, protected data or independent authorizations. No archive completeness claim is made beyond the enumerated package files.

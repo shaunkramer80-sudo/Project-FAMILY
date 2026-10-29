@@ -1,0 +1,128 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 609-730
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+CURRENT ROLE SPLIT: SHAUN creation/research retains THE HEARTH, REILEY/GENESIS, ORACLE(VERNON+JONNY in separate blind branches), NED with AYA/SEAN/PRESTON, and PONYO/GOYA support. CLINT operations directs EDGE(DAN+JOSH), RED TEAM WAR ROOM(JO+JERRY), LENS(PAULA), NANDO and SENTINEL, with CHILI/HOP support. SHAY remains shared strategy/resources/convergence; KELLAN and MYKENNA report to SHAY. BILL, NOAH, BRANDON and FORTRESS controls remain independent. Guardian direct SHAUN/CLINT reporting is preserved. SCOUT placement and ethics signer are still unresolved; this order does not silently decide them.
+
+ACTUAL SETUP: complete startup charter CLINT_COMMAND_START_HERE.txt saved libfile_3a825bf71184819182430fef796ba061, version 0, file file_0000000016e081f59e2559327e12061a. The charter instructs the receiving conversation to load current sources, record a genuine activation receipt, build an operational work board and execute the highest-value bounded task. It permits real delegated work when tools support it, without faking named-person/agent activity.
+
+ACTIVATION BOUNDARY: this conversation is operating under SHAUN's creation/research assignment. Another ChatGPT conversation was NOT opened, renamed, contacted or activated: no supported tool here can address it. Other-side status READY_TO_LOAD_NOT_ACTIVATED; actual receiving-session/tool/first-task receipt NOT_RECEIVED. A single complete copyable activation instruction is supplied to SHAUN to paste into the chosen other conversation. Loading later is not universal synchronization.
+
+Existing authority, approved graphics, private-export restrictions, parked main merge, protected holdouts, exact ticket contracts and no automatic financial/outreach actions remain. Routine operational judgment is delegated within those boundaries; it is not external-action or release approval.
+
+Complete canonical215 follows unchanged.
+
+---
+
+
+# OCT20 11:55 EDT - WHOLE-SYSTEM FORTRESS SITREP
+
+SHAUN requested a current SITREP of all systems after the 48-hour continuity review. Produced a dated child of the exact approved FORTRESS SITREP master, not a replacement master or a new approval. Original futuristic_fortress_sitrep_dashboard.png SHA256 c7ef50154c98e5d11e8c9f195628e70c55a418efdddbd4e4fa745fa7407d1c6c preserved. Built-in imagegen prepared a blank illustrated stage; exact final text/statuses were typeset in ReportLab.
+
+SAVED: PROJECT_FAMILY_SITREP_2026-10-20_1155_EDT.png, libfile_8266380badb48191b995cb4176af308e; three-page PDF same stem, libfile_7520a0916a2481919ad5e9b2bb404814; _EVIDENCE.zip, libfile_68c6c27bd9088191a14c30533fc8709a. Page 1 is the command picture; pages 2-3 cover 32 declared system/workstream groups. Five tested-local, 17 partial, four gap/hold, one offline and five unverified are this author's classifications of those groups, not a program-completion percentage or independent certification.
+
+DIRECTLY CHECKED: current private PR #1 still open/unmerged at 79be7e5fd2270a056deef41ce61268cd23a61530, current PR workflow 39442869262 successful; README, Ticket Command guide and organization_registry.json read. Other counts derive from named saved checkpoint evidence; no research or inherited software suite rerun. Main conclusions: local data/custody/code/ledger capability exists; live results and authenticated FAMILY phone runtime absent; forward predictive advantage unproved; required independent reviews/signatures not received.
+
+AUTHORITY CORRECTIONS: five-member HEARTH order AP chair/JIRA/MOM/Aunt Shirlee/Aunt Missy with 3-of-5 vote conflicts with three-member current code registry. This SITREP records that drift without modifying code. SCOUT placement and ethics signer stay unresolved. Guardians remain direct SHAUN/CLINT; no live guardian-agent execution claimed. Current Soul Tree V3 lock takes precedence over the older startup-profile reference. SHAY's visible weather-first, daily-accomplishment, seven-day route instruction remains important despite older hourly draft. No artwork label creates a vote or approval.
+
+QA: all three pages visually inspected; first-page final-row spacing repaired; all 32 names present in PDF; status counts reconcile; original master hash and source ZIP CRC pass. Initial filesystem PDF export was empty; repaired by explicit memory export, then rendered/checked. Library prepared helper returned tools/list HTTP403 before preparation/mutation; direct owned-file creates succeeded and metadata applied. This is not a new model/performance test, forecast, wager, source-feed connection, deployment, cross-chat adoption or human review.
+
+NEXT RECOMMENDED BUILD: bind dated injury/role evidence and source-backed results to the existing Ticket Command ledger, preserving exact contracts, unknowns, failures and protected holdouts. Independent review and authority reconciliation remain separate release requirements. This is a recommended next task, not execution under the SITREP request.
+
+Complete canonical214 follows unchanged.
+
+---
+
+
+# OCT20 TICKET COMMAND 01 — BUILT AND PUSHED
+
+SHAUN explicitly directed continuing the program after approving the paired Army betting-sheet redesign. Current code build is a new generic ticket-tracking addition to the existing private GitHub feature branch, not a retry of older blocked research-source exports. GitHub login shaunkramer80-sudo and Project-FAMILY admin/push permissions verified directly. Read complete canonical213 in four ranges and operator profile2. Recovered all207 remote files at baseline0d5b764 with exact bytes; read actual README/core/CLI/webapp. Older local-only research modules and protected/private payloads were not exported.
+
+NEW REMOTE CODE: commit79be7e5fd2270a056deef41ce61268cd23a61530 on codex/fl01-fl07-mining-20261019. Existing PR https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/1 updated: Connect FAMILY research runtime and add source-attributed Ticket Command. Nine changed files, all exact remote readbacks PASS: MANIFEST.json, README.md, docs/TICKET_COMMAND.md, family/__main__.py, family/ticket_board.py, family/tickets.py, family/webapp.py, reports/TICKET_COMMAND_CHECKS.json, tests/test_tickets.py. Main remains94e7b97215501b6dcc9f8d7f6b118235f3740e46; no merge, public deployment or visibility change.
+
+FUNCTIONS: ticket-import, ticket-status and ticket-observe CLI; /tickets HTML and /api/tickets read-only JSON; Main/Moonshot filters; exact contracts, conditional gross, cash reported by source, source timestamps and correction history. SQLite transactions serialize writers; append-only table triggers and SHA chain detect local modifications, not authenticity. Duplicate sources are idempotent; new source bytes retained without duplicating tickets. Leg wins cannot book cash; final ticket observations require a reported cash amount; older/final changes require correction reference and reason. Source text escaped, hostile Host headers rejected, corrupt ticket chain returns503, no write HTTP route. No sportsbook or live result connection.
+
+GITHUB CI: both new-commit workflows completed SUCCESS, run39442869262 and run39442859006, exact head79be7e5fd2270a056deef41ce61268cd23a61530.
+
+VALIDATION:59focused checks:58pass/1existing private-model skip, plus133/133 preserved compatibility tests.13new synthetic checks. Real saved portfolio imported locally from original ledger:8tickets47legs160stake and29506.82original conditional all-win gross; actual HTTP/JSON readback, repeated import and JavaScript syntax PASS. All157 family_edge core modules unchanged. Browser visual interaction NOTRUN; older908full-suite success is historical and newer1960suite NOTRUN. First baseline restore omitted6research files causing3missing-file errors; recovered all207exactremote files, then original baseline46checks passed with1private-model skip. No weakened tests or new historical grading.
+
+LOCAL: /workspace/scratch/32fa2fea8248/family_build contains source. Private user tickets only runtime/tickets/tickets.sqlite3 and runtime/ticket-command.html; ignored byGit, not exported. Snapshot remains original2026-10-20T06:18-04:00; no later scores/results inferred. UI reloads saved data, not sports feeds. Current requested read-only local app is not reachable from an iPhone on another machine; do not offer localhost as a public URL.
+
+VISUAL APPROVAL: SHAUN said Perfect good job to the separate generated Army command boards: seven-ticket image /workspace/scratch/32fa2fea8248/generated_images/exec-a35c8f86-bc76-44c6-b70b-af8bebc38e60.png and moonshot /workspace/scratch/32fa2fea8248/generated_images/exec-0b2a85ae-06e6-485b-8153-50626c845e90.png. Approved style: armored tan/olive/graphite panels, three gold chevrons, digital snapshot clocks, green money displays, bright amber status lamps, clear ticket separation. Earlier flat green spreadsheet images are rejected. Approval is visual, not validation of generated icons or predictions. Original exact ledger remains authority.
+
+NEXT BUILD: dated injury/availability intake joined to verified player identities and workload histories, preserving partials/source clocks/holdouts. Then connect source-backed result observations to this ledger; authenticated phone hosting requires a separately reviewed deployment. Existing new code is now remote; old denied private-source export remains denied and was not retried. No automatic wagering, named-human execution, independent sign-offs or cross-chat adoption claimed.
+
+Full canonical213 follows unchanged.
+
+---
+
+# CLINT NBA TWO- AND THREE-LEG SHEET — OCT20 2026
+
+Latest SHAUN instruction: give human brother CLINT a clear path using two- and three-leg parlays, mainly basketball, with maximum $100 cash today and a user-reported $25 no-sweat token. No token possession/eligibility verified; do not transfer SHAUN's promo evidence to CLINT. Created NBA-only proposed plan: A $25 Celtics+Knicks, B $25 Knicks+Spurs, C $25 Celtics+Spurs, D $25 Celtics+Knicks+Spurs, with token conditionally assigned to D. All full-game moneylines including OT. No wagers placed, no cash-out or account interaction. If token unavailable/ineligible, leave D unplaced and total at most $75. Unresolved news can reduce amount further. No recycling returns to exceed $100 today.
+
+Prices acquired Oct20 09:48:28 ET from ESPN provider100/DraftKings: BOS -122, NYK -180, SAS -112. These are public reference snapshots, NOT Hard Rock executable quotes. A/B/C/D gross reference returns $70.77/$73.61/$86.11/$133.95. All three team wins total $364.44 gross, +$264.44 net. Exactly two teams win: only one double pays $70.77-$86.11, still a net loss. Zero/one team wins: zero cash returned / -$100. Each team is on $75 of tickets; not four independent opportunities. No calibrated win probability, validated edge or optimal allocation claimed. SAS versus OKC (-112/-108) is the weakest near-even market lean.
+
+Official NBA09:30 ET PDF actually fetched/read: DET Prince now OUT, Harkless AVAILABLE; BOS Carter OUT; PHI Bona/Simons/Wade Q, Barlow/Fall/Hukporti OUT; OKC Oweh/Sorber/Topic OUT; SAS Harris/Quaintance OUT. No Knicks section: do not infer blanket clearance. Upcoming check:2:15PM ET before Boston3PM. A/C/D must be placed pre3PM if cleared; B may wait until pre7PM. This is a requested candidate path, not a release of all four tickets. Team/player/news/odds changes can require pass; no forced substitutes. NBA only per latest steering, no hockey or foreign sports in delivered plan.
+
+Delivered clean ivory/navy/teal phone portrait derived from latestOct20 visual-direction reference libfile_1e5c5c1f1e148191ae8c17fd0a0d213e, not declared approved. PDF two pages (ticket route + checks) libfile_adeb5827f3288191a4e636951fa1d227/file_00000000f2a481f5acf281e436a29e25 v0; front PNG libfile_e6da13ed35f88191968222e4942c4a47/file_00000000b5f081f59a72e718e51024f4 v0; source/JSON/QA bundle libfile_3170540486748191af3ec7e064830b85/file_0000000058d081f58c41c4ec507a897f v0. Names CLINT_NBA_PLAN_2026-10-20.pdf/.png/_SOURCE.zip. Both pages visually inspected; eight binary outcomes/budget/returns/three PDF source links verified. Prepared helper failed at tools/list HTTP403 before any upload began; direct creates then succeeded. Prior ledger/49prediction calls/mining holdouts untouched.
+
+NEXT copyable request: RUN FAMILY — Refresh Clint's NBA two- and three-leg sheet before tipoff. Recheck injuries, actual prices and his $25 token; keep cash spending at or below $100. Preserve the current draft and all prior evidence.
+
+Complete canonical version212 preserved below.
+
+---
+
+# OCT20 INJURY REPOSITORY — BULK BATCH06 COMPLETE
+
+Saved FAMILY_INJURY_REPLACEMENT_REPOSITORY_01_BULK06.zip as version 5 of libfile_94f18404960c8191a632080afa2c2686 (file_000000006db481f5b010ca73e908f890). Size 78,921,715 bytes; SHA256 80b73abad8bd0b57463450e60adf85f44de966de5328815ef1f3870dea75169d. Prior Batch05 version 4 is retained. The prepared-upload helper failed with HTTP403 at tools/list before preparation, transfer, or mutation; direct authorized replacement succeeded and local metadata was applied.
+
+Acquisition: 135 new attempts, 132 successes, three HTTP403 failures retained. All 65 exact date/home/away games were recovered from official NBA pages, adding 2,304 full-name roster facts in a separate table. Cumulative 4,518 captures / 4,387 successes / 131 failures. Existing 78,281 player-game observations remain unchanged (26,767 NBA; 51,514 NHL). Fetch, publication, modification and report-print clocks remain distinct; game time never substitutes for an unknown publication timestamp.
+
+Identities: all 101 carried issue-level gaps resolved across 102 team-scoped entries: 74 unique official full-roster matches, 27 matches supported by distinctive dated report reasons, and one explicitly classified two-person roster elimination. Curtis Jones's blank-reason entry is resolved by elimination only after Spencer Jones is independently matched. Specific Hansen Yang naming-order handling is limited to verified NBA ID 1642905. Twelve scoped entries (Ndiaye, Djurisic, Exum) have NBA identities but no ESPN crosswalk; these provider IDs remain NULL. Original 1,230 issues, earlier unresolved rows, and first pass (92 resolved / 9 unresolved) remain preserved. Use final exports, not raw revision-row counts, for current status. Dated Hawks transaction and Pelicans preview context were also captured; game-specific rosters establish the actual game identity.
+
+Roles: nine dated records and 11 workload comparisons. Six direct coach records cover Amari Williams's matchup role, Ron Harper Jr.'s readiness to start, Carlisle's smaller lineup and Furphy's position, Horford's post offense, Leons's expanded rotation, and Payton's screen-and-roll role. Kerr's Porzingis starting intention is relayed by the team and conditional. A team narrative identifies Spencer starting during Melton's knee absence; another records Melton's minutes restriction. These are NOT nine new causal replacement pairings. Evidence classes remain separate. Comparison histories use up to six prior same-team player appearances, unlike Batch04's six team games. Absences remain NULL; ESPN minutes are rounded. No superiority or predictive edge established.
+
+Conflict: the April7 Warriors recap calls Melton/Podziemski the starting backcourt, while prior AP/box/gamebook evidence identifies Spencer after Richard's late scratch. Preserve both under UNRESOLVED_NARRATIVE_VS_BOX_STARTING_BACKCOURT; prohibit an unqualified causal training label. NBA game-page versus ESPN score/start checks otherwise found no discrepancies in these 65 games. The existing 137 candidate sets and 15 prior targeted mapping reviews remain intact; not all 137 have coach-confirmed causal mappings. Current Knicks medical clearance remains unresolved.
+
+QA: all 39 Batch05 parent tables retain every row. SQLite, foreign keys, 4,387 original capture hashes, exact game/team identities, dated reason links, strict-prior workload references, original 16 availability rows, and immutability checks pass. Portable checks pass 4,191 included capture hashes; 196 HTML bodies are omitted while extracted facts, URLs, fingerprints, clocks and receipts remain. All 9,291 manifest files and 9,292 ZIP members pass hash/CRC checks. Five new append-only tables: official_full_rosters, batch06_identity_resolutions, batch06_issue_followups, coach_role_evidence, coach_workload_links. Author checks only, no independent review. NFL2025+ and other protected holdouts were not accessed. No forecasts, wagers, deployment, outreach or background scheduling. Prior NO_CLEAR_IMPROVEMENT finding unchanged.
+
+Files: REPORT.md, REPORT_BATCH05.md, BATCH06_SUMMARY.json and batch06/ containing GAME_ID_MAP, FULL_ROSTER_OBSERVATIONS, IDENTITY_RESOLUTIONS, ISSUE_FOLLOWUPS, COACH_ROLE_EVIDENCE, COACH_WORKLOAD_LINKS, SOURCE_METADATA, NARRATIVE_CONFLICTS, FAILURES_BATCH06, QA_BATCH06, QA_PORTABLE JSON exports. Read the SQL schema for authoritative fields. Historical source PDFs, factual JSON and prior batches are retained.
+
+NEXT: RUN FAMILY — Batch 07. Close the 12 provider-ID crosswalks, reconcile the April7 Warriors starting-backcourt conflict, and expand dated direct-coach causal replacement mappings. Preserve partials, timestamps, unknowns and protected holdouts. Do not repeat the 101 resolved issues or imply current clearance.
+
+Complete canonical version211 preserved below. Operator profile2 was loaded. This handoff guides sessions that load it, not automatic account-wide adoption.
+
+---
+
+Persistence receipt: prepared-upload helper returned HTTP403 at tools/list before preparation or mutation. No ambiguous upload existed. Direct authorized owned-file replacement succeeded for Batch05 repository version4.
+
+# OCT20 INJURY REPOSITORY — BULK BATCH05 COMPLETE
+
+SHAUN ordered Batch05: expand departed-player workloads, resolve inactive identities, verify remaining replacement mappings, preserve timestamps/failures/unknowns/holdouts. Completed additive repository edition FAMILY_INJURY_REPLACEMENT_REPOSITORY_01_BULK05.zip, same identity libfile_94f18404960c8191a632080afa2c2686, saved version4. 77,020,365bytes; SHA256 e12b0b867ec2c8adce172ae84be75477615730f97ef121b06972ca2beb2f8362. Parent Batch04v3 remains saved separately. Repository replacement succeeded as version4 (file_00000000929081f5b19f8f93008c0b6f); local metadata applied.
+
+ACQUISITION: 305newattempts/304HTTPsuccesses/1HTTP503failure. 154missingNBAplayer-log files from complete capturedboxscorecensus:147nonempty,7empty;3,169newNBAplayer-game rows. 32prior-seasonNHLrosters identify76additionalplayerlogs:58nonempty,18empty;2,160newNHLplayer-game rows. Total5,329newrows; cumulative78,281=26,767NBA+51,514NHL. All230logfilescaptured. Current-roster sampling gap reduced, not proof of total departed-player coverage. 30NBAhistoricalrosterprobes returnedHTTP200withcorrectseasonlabelbutEMPTYathletes; allclassifiedunusable, no rosterinvented. Directory503retained. 12HTMLsourcecapturesprovideidentity/teamcontext. Cumulative4,383captures/4,255successes/128failures. Workloadprofiles2,305. Emptylogs neverplayedzeros/healthyclearance.
+
+IDENTITIES: 1,129of1,230originalparsingissues have all matching team-scoped occurrences resolved using printedpregameofficialreport/gamebook evidence or explicitfullnames;101remainpartial/unknown. Original1230issuesunmodified, newfollowupstableappend-only. 28duplicate-surnameentries remainunassigned. Season-team-onlymatches stay candidates withNULLplayer_id; no fuzzy forcedmerge. SeparateBrownalias verified by primaryNBAplayerobject containingbothDariusBrownII andDariusBrown plusknownESPNID4397450; YangHansen/HansenYang specificnaming-orderalias supported byNBAprospectprofileandknownESPNID5217746. 42additionalreport/gameidentitylinks appendbesideoriginalNULLrows. Future-capturedbiographies areidentityevidence, not authenticatedpregamefeatures.
+
+MAPPINGS:15targetedreviews/42strict-priorworkloadrecords. DirectcoachstatementrelayedbyAP supportsReedSheppardforJabariSmithJr; ScheiermanforBrown/Hauser classifiedbyactualsourcetier. NewHornetsteamaccountconfirmsWilliams+KalkbrennergroupduringBridges/Diabatesuspensions. HeatteamaccountsupportsGardnerstartwithWiggins/Powellunavailable; otherMiamiarticlehasFontecchiostartingtooandcommitteeoffense. No inventedone-to-onepairs. Importantnegativechecks: Adebayo’sdirectreplacementwasWare;Larssonreturnedfromownankleabsence. Spencer’slatestarttriggerwasRichard’sbackscratch,notscreenedSantosabsence. Sources,postgameclocks,andconfoundersretained. Landale/SnyderbackupcentercontextisMar10andnotforeknowninFebruary. Original137setstatusfilehas15reviews/122notindividuallyreviewedinthisbatch; thosefactsstillcorroboratedbyBatch04,causalmappingunresolved.
+
+QA: all32Batch04parenttablespreserveeverypriorrow;integrity/foreignkeys/all4,255originalsourcefingerprints/strict-prior/matchingdatedidentitysources/emptyresponseboundaries/noNFLrequests/noforecastspass. PortableQAalso passes4,191includedsourcefingerprints;64HTMLbodiesomittedbutreceipts,dates,hashes,curatedfactskept. Final9,133manifestfiles/9,134ZIPmemberspasshashesandCRC. Authorpreservationauditincluded;optionalreplayrequiresparentBatch04archive. No independentreview,coredeployment,globalchatadoption,wager,outreachorbackgroundscheduleclaimed. PriorNO_CLEAR_IMPROVEMENTrole-stabilityfindingunchanged. NFL2025+andotherprotectedholdoutsunopened.
+
+FILES: REPORT.md/BATCH05_SUMMARY.json;batch05/WORKLOAD_ACQUISITION_COVERAGE.json,INACTIVE_IDENTITY_RESOLUTIONS.json,ORIGINAL_ISSUE_FOLLOWUPS.json,AVAILABILITY_IDENTITY_ADDITIONS.json,MAPPING_REVIEWS.json,MAPPING_WORKLOAD_EVIDENCE.json,ALL_137_MAPPING_STATUS.json,SOURCE_METADATA.json,QA_BATCH05.json,QA_PORTABLE.json,FAILURES_BATCH05.json. Sevennewappend-onlytablesplusverifiedaliases; rawstats/sourcePDFsandpriorbatchfilesretained. ReadactualSQLschemaforauthoritativefields. CurrentKnicksfinalclearanceunresolved,notchangedbyhistoricalwork.
+
+NEXT: RUN FAMILY — Batch 06. Resolve the 101 remaining identity issues using dated transactions and full rosters; expand direct coach-confirmed replacement mappings. Preserve all prior evidence, timestamps, failures and protected holdouts.
+
+Completecanonical210textpreservedbelow; operatorprofile2read. This savedhandoffguidessessionsthatloadit, notautomaticaccount-wideadoption.
+
+---
+
+Persistence receipt: prepared-upload helper failed at hosted tools/list HTTP403 before any preparation, transfer or mutation. No ambiguous in-flight write exists. Direct owned-file replacement saved repository version3 successfully (file_00000000894c81f5a29b457d3a4a8440); metadata applied.
+
+# OCT20 INJURY REPOSITORY — BULK BATCH04 COMPLETE
+
+SHAUN ordered verification of the 137 frozen candidate rotation sets, accessible recovery of historical gaps, and preservation of timestamps/failures/unknowns/holdouts. Completed standalone additive repository, same Library identity libfile_94f18404960c8191a632080afa2c2686, saved version 3: FAMILY_INJURY_REPLACEMENT_REPOSITORY_01_BULK04.zip. Size 74,663,514 bytes; SHA256 eaa5b205d46c10b860875eff68d46915452eca88abcb69e38b9202a1bc846a16. Prior Batch03 v2 preserved in version history. Archive replacement succeeded as version3; this handoff preserves the complete prior209 text below.
+
+ACQUISITION: 291 new capture attempts, 287 successes, 4 HTTP404 failures retained. 128 official NBA gamebooks cover all 137 candidate sets; 37 primary source records and 29 curated team/league context reviews supplement them. Recovered all 122 prior failed historical report requests by using the documented old hour-only filename pattern. Printed timestamps, often :30 despite the hour-only name, were read from actual headers. No access-control workaround. Historical rows 22,500 -> 33,083 (+10,583); 334 official report documents / 166 printed report dates, earliest 2025-10-21T16:30:00Z, latest 2026-04-12T22:00:00Z. Cumulative 4,078 attempts / 3,951 successes / 127 failed captures. Existing 72,952 player-game observations and 32,148 ESPN boxscore rows unchanged.
+

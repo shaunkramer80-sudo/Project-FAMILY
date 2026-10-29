@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-010_EXPECTED_LOG_BANKROLL_GROWTH.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 8ed9dc5c7a796208f69eb56ab3e69083ccbed26a9210415a2db2b69244025111
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-010 — Expected log bankroll growth
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`g(f)=p*ln(1+f*(G-1))+(1-p)*ln(1-f)`
+
+## Preconditions and interpretation
+0<=f<1, p and G must be justified; not a license to bet, especially under uncertainty.
+
+## NED test protocol
+Simulate bankroll paths and worst drawdowns; compare fixed tiny allocations and no-bet.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

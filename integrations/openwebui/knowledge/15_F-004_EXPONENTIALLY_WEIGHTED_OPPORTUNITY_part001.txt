@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-004_EXPONENTIALLY_WEIGHTED_OPPORTUNITY.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 3c4b9dcdc2615f0f6c09acae08541889a5cae48a9907967568e60d7028a1bd4d
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-004 — Exponentially weighted opportunity
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`EWMA_t = λ*x_t + (1-λ)*EWMA_(t-1)`
+
+## Preconditions and interpretation
+Time order mandatory; x may be shots, touches, minutes, carries; λ fitted on training only.
+
+## NED test protocol
+Compare naive last game, simple last-5 and EWMA for forecasting opportunity.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

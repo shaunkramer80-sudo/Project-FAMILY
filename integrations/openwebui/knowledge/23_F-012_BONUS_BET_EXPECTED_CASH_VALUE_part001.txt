@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-012_BONUS_BET_EXPECTED_CASH_VALUE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 893181f777aa98b27327981e97888c8135c76f30eee1ded744e35be8a2826933
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-012 — Bonus bet expected cash value
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`EV_bonus = p*(G-1)*B (stake-not-returned)`
+
+## Preconditions and interpretation
+Only if operator pays net winnings on bonus stake B; promotion terms determine applicability.
+
+## NED test protocol
+Compare bonus allocation options under terms; no repeated-credit assumption.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

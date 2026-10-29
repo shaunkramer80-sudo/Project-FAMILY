@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-011_SAME-DAY_SETTLEMENT_EXPOSURE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 3e8016f7d913422cb5c03d1e3e1106eb73608d8bfc17267637654f54870821c2
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-011 — Same-day settlement exposure
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`days_exposed=max(settlement_dates)-min(start_dates); unresolved_exposure=Σ_i I(not settled)`
+
+## Preconditions and interpretation
+Calendar metric, not an independent predictor of winning.
+
+## NED test protocol
+Compare same-day vs multi-day operational errors and late scratches controlling odds.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-002_NO-VIG_BASELINE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 1b971a2540e7249986edd51863771f92e4c7c52f330129adbc2cf1110fc1d860
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-002 — No-vig baseline
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`q_i = (1/d_i) / Σ_j(1/d_j)`
+
+## Preconditions and interpretation
+Requires mutually exclusive exhaustive outcomes priced at one book/time; use as baseline, not true probability.
+
+## NED test protocol
+Check forward calibration per implied probability bin; compare alternative de-vig methods.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

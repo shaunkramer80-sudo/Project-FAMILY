@@ -1,0 +1,364 @@
+SOURCE: CURRENT_ORGANIZATION_REGISTRY.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-358
+ORIGINAL_SHA256: f3afdd0c4a540dd4093b979df489e20af2066b98a66938324cbbb195dc082919
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+{
+  "schema": "FAMILY_ORGANIZATION_01",
+  "authority": [
+    "Current commander directive",
+    "libfile_9dc87b7a656c819196150830631e56b3",
+    "libfile_a7df8abef0508191b9264f02f2220c77",
+    "Commander immediate assignment KELLAN and MYKENNA to SHAY; 2026-10-18T03:12:35-04:00"
+  ],
+  "command_sectors": [
+    "SHAUN",
+    "CLINT",
+    "SHAY"
+  ],
+  "shared_center": "TREE_OF_KNOWLEDGE",
+  "nodes": [
+    {
+      "id": "TREE_OF_KNOWLEDGE",
+      "label": "TREE OF KNOWLEDGE",
+      "sector": "SHARED",
+      "parent": null,
+      "members": [],
+      "role": "Shared compartmentalized knowledge; REILEY stewardship"
+    },
+    {
+      "id": "CASE_ROOT",
+      "label": "Immutable case root",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [],
+      "implementation": "family_edge/inside_out.py",
+      "api": "register"
+    },
+    {
+      "id": "BLIND_BRANCHES",
+      "label": "Separate branch views",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [],
+      "implementation": "family_edge/inside_out.py",
+      "api": "view"
+    },
+    {
+      "id": "CONVERGENCE",
+      "label": "Convergence",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [],
+      "implementation": "family_edge/inside_out.py",
+      "api": "converge"
+    },
+    {
+      "id": "KNOWLEDGE_RETURN",
+      "label": "Append-only learning",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [],
+      "implementation": "family_edge/inside_out.py",
+      "api": "return_to_knowledge"
+    },
+    {
+      "id": "SHAUN",
+      "label": "SHAUN",
+      "sector": "SHAUN",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": []
+    },
+    {
+      "id": "CLINT",
+      "label": "CLINT",
+      "sector": "CLINT",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": []
+    },
+    {
+      "id": "SHAY",
+      "label": "SHAY",
+      "sector": "SHAY",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": []
+    },
+    {
+      "id": "HEARTH",
+      "label": "THE HEARTH",
+      "sector": "SHAUN",
+      "parent": "SHAUN",
+      "members": [
+        "AP",
+        "JIRA",
+        "MOM"
+      ]
+    },
+    {
+      "id": "REILEY",
+      "label": "REILEY / GENESIS",
+      "sector": "SHAUN",
+      "parent": "SHAUN",
+      "members": [
+        "REILEY",
+        "GENESIS"
+      ]
+    },
+    {
+      "id": "ORACLE",
+      "label": "ORACLE",
+      "sector": "SHAUN",
+      "parent": "SHAUN",
+      "members": [
+        "VERNON",
+        "JONNY"
+      ],
+      "compartments": {
+        "VERNON": "ORACLE_VERNON_BLIND",
+        "JONNY": "ORACLE_JONNY_BLIND",
+        "isolation": "INTENDED_NOT_VERIFIED_RUNTIME"
+      }
+    },
+    {
+      "id": "NED",
+      "label": "PREDICTIVE SCIENCE",
+      "sector": "SHAUN",
+      "parent": "SHAUN",
+      "members": [
+        "NED",
+        "AYA",
+        "SEAN",
+        "PRESTON"
+      ]
+    },
+    {
+      "id": "SHAUN_BIRDS",
+      "label": "DISCOVERY SUPPORT",
+      "sector": "SHAUN",
+      "parent": "SHAUN",
+      "members": [
+        "PONYO",
+        "GOYA"
+      ]
+    },
+    {
+      "id": "EDGE",
+      "label": "EDGE",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "DAN",
+        "JOSH"
+      ],
+      "implementation": "family_edge/edge_discovery.py",
+      "api": "EdgeDiscovery.run"
+    },
+    {
+      "id": "RED_TEAM",
+      "label": "RED TEAM",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "JO",
+        "JERRY"
+      ]
+    },
+    {
+      "id": "LENS",
+      "label": "LENS",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "PAULA"
+      ],
+      "implementation": "family_edge/snapshot.py",
+      "api": "Lens.build"
+    },
+    {
+      "id": "NANDO",
+      "label": "OPERATIONS",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "NANDO"
+      ]
+    },
+    {
+      "id": "GUARDIANS",
+      "label": "GUARDIANS",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "RUBY",
+        "ROCKY",
+        "STAN",
+        "LULU"
+      ],
+      "direct_reporting": [
+        "SHAUN",
+        "CLINT"
+      ]
+    },
+    {
+      "id": "CLINT_BIRDS",
+      "label": "DISCOVERY SUPPORT",
+      "sector": "CLINT",
+      "parent": "CLINT",
+      "members": [
+        "CHILI",
+        "HOP"
+      ]
+    },
+    {
+      "id": "STRATEGY",
+      "label": "Strategy / resources / shared outcomes",
+      "sector": "SHAY",
+      "parent": "SHAY",
+      "members": [
+        "SHAY"
+      ]
+    },
+    {
+      "id": "BILL",
+      "label": "Independent validation",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [
+        "BILL"
+      ]
+    },
+    {
+      "id": "NOAH",
+      "label": "Independent audit",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [
+        "NOAH"
+      ]
+    },
+    {
+      "id": "BRANDON",
+      "label": "Vault custody",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [
+        "BRANDON"
+      ]
+    },
+    {
+      "id": "INFRASTRUCTURE",
+      "label": "Shared infrastructure",
+      "sector": "SHARED",
+      "parent": "TREE_OF_KNOWLEDGE",
+      "members": [
+        "FORGE",
+        "PRISM",
+        "SENTINEL",
+        "VAULT",
+        "COMMAND RECORDS",
+        "SHAY SYSTEM"
+      ]
+    },
+    {
+      "id": "SCOUT",
+      "label": "SCOUT \u2014 placement unresolved",
+      "sector": "UNRESOLVED",
+      "parent": null,
+      "members": [
+        "SCOUT"
+      ]
+    },
+    {
+      "id": "KELLAN",
+      "label": "Kellan",
+      "sector": "SHAY",
+      "parent": "SHAY",
+      "members": [
+        "KELLAN"
+      ],
+      "role": "Assigned to work for SHAY; detailed duties not specified by commander",
+      "authority": "Direct commander instruction 2026-10-18T03:12:35-04:00",
+      "execution": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "MYKENNA",
+      "label": "Mykenna",
+      "sector": "SHAY",
+      "parent": "SHAY",
+      "members": [
+        "MYKENNA"
+      ],
+      "role": "Assigned to work for SHAY; detailed duties not specified by commander",
+      "authority": "Direct commander instruction 2026-10-18T03:12:35-04:00",
+      "execution": "NOT_ESTABLISHED"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "SCOUT",
+      "records": [
+        "Chart: explore/verify under CLINT",
+        "Written: human-benefit under NED/PRESTON"
+      ],
+      "resolution": "UNRESOLVED",
+      "safeguard": "Only publicly requesting or consenting individuals; no outreach without authorization"
+    },
+    {
+      "id": "ETHICS",
+      "records": [
+        "Earlier baseline removes JO signing authority",
+        "Later handoff retains JO ethics authority; signer absent"
+      ],
+      "resolution": "UNRESOLVED",
+      "safeguard": "Independent ethics control remains required; no fabricated signature"
+    }
+  ],
+  "release_controls": [
+    "ETHICS",
+    "SECURITY",
+    "VALIDATION",
+    "FORTRESS"
+  ],
+  "voting": "Two of three records a decision only; never overrides independent release controls",
+  "routing_scope": "INTENDED_ORGANIZATION_NOT_LIVE_CONNECTIVITY",
+  "cycle_doctrine": {
+    "cycle": [
+      "EVIDENCE",
+      "DISCOVERY",
+      "INDEPENDENT_CHALLENGE",
+      "ETHICS_AND_SECURITY_REVIEW",
+      "CONVERGENCE",
+      "LEARNING_RETURN"
+    ],
+    "repeat": "Repeated cycles within finite time and round budgets",
+    "quality": "Best supported result so far, not guaranteed optimum",
+    "controls": "No loop or command vote bypasses independent controls",
+    "runtime": "review_loop is a cooperative local scheduler; named reviews require actual evidence"
+  },
+  "software_routes": {
+    "SHAUN": {
+      "operation": "seal_branch",
+      "branch": "CREATION"
+    },
+    "CLINT": {
+      "operation": "seal_branch",
+      "branch": "CHALLENGE"
+    },
+    "SHAY": {
+      "operation": "converge"
+    }
+  },
+  "system_adapters": {
+    "LENS": {
+      "module": "family_edge/snapshot.py",
+      "entrypoint": "Lens.build",
+      "sector": "CLINT"
+    },
+    "EDGE": {
+      "module": "family_edge/edge_discovery.py",
+      "entrypoint": "EdgeDiscovery.run",
+      "sector": "CLINT"
+    }
+  }
+}

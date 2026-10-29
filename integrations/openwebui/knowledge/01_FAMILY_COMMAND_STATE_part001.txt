@@ -1,0 +1,344 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-338
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+{
+  "schema_version": "1.0",
+  "version": 16,
+  "updated_at": "2026-10-29T05:43:39.243945+00:00",
+  "commander": "SHAUN",
+  "status": "OCT29_FULL_SLATE_EARLY_COA_AND_OCT28_HINDSIGHT_VERIFIED",
+  "current_mission": "Four-sport predictive intelligence: COLLEGE FOOTBALL, NFL, NBA, NHL; best-supported Diamond across eligible daily/weekly slate",
+  "mission_start": "2026-10-28T20:49:56.777052+00:00",
+  "target_due": "2026-10-31T20:49:56.777052+00:00",
+  "canonical_location": "ChatGPT Library /FAMILY_COMMAND_STATE.json (libfile_c08479ac664481919b4e510e72c78ce2)",
+  "sources": [
+    {
+      "id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": 228,
+      "name": "FAMILY_MODE_HANDOFF_START_HERE.md"
+    },
+    {
+      "id": "libfile_0e065499a8148191b4feb02dadb6539e",
+      "version": 2
+    },
+    {
+      "id": "libfile_94f18404960c8191a632080afa2c2686",
+      "version": 5,
+      "sha256": "80b73abad8bd0b57463450e60adf85f44de966de5328815ef1f3870dea75169d"
+    },
+    {
+      "id": "libfile_bfa47ccfa41481918a554ad60612040b",
+      "version": 0
+    },
+    {
+      "id": "libfile_6ecb83c33dcc8191b83da1a0064689a7",
+      "sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc"
+    },
+    {
+      "id": "libfile_d027af57bb6c8191b0785a467bded0e9",
+      "name": "CLINT_VALUE_BUILD_05_REPORT.txt"
+    },
+    {
+      "repository": "shaunkramer80-sudo/Project-FAMILY",
+      "base_commit": "68c59a8df8e297536795d23f48c0d75dfb9db838",
+      "branch": "codex/family-72h-20261028"
+    },
+    {
+      "id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": 229,
+      "role": "startup handoff reloaded on continuation"
+    },
+    {
+      "id": "libfile_72874827dc488191b0918fb01366f231",
+      "version": 0,
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+      "sha256": "8048983170127236d2e806cc80cbd365df63a86ca1e3d6cd5572a02d88c7a51c"
+    },
+    {
+      "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+      "version": 0,
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+      "sha256": "12dc63e6e504ed88d39c2c2553922d55a2323ac8e1f519f89eb1232cce6dce3f"
+    },
+    {
+      "id": "libfile_0194db22ee648191bc566047e3d1edc6",
+      "version": 0,
+      "name": "FAMILY_DAILY_COA_EVIDENCE_2026-10-28.zip",
+      "sha256": "2614a03b58740ef3294ae4a35e22533cd4d3d29b5050ed18cd0e3fedf6c66165"
+    },
+    {
+      "id": "libfile_72874827dc488191b0918fb01366f231",
+      "version": 5,
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+      "generated_source_sha256": "a5e034b490e3a62fa886e82e06b5d476e3afdde6ba6e04fb35c937dc8b25afd2"
+    },
+    {
+      "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+      "version": 5,
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+      "generated_source_sha256": "1402ad888e262b99930b0a95efa62c2633b5f7f0d5bb42f6c3e8f90c87238d4b"
+    },
+    {
+      "id": "libfile_b38d56efa4bc8191b8874851bfcae5e8",
+      "version": 0,
+      "name": "FAMILY_HARDROCK_COMPARISON_2026-10-28.zip",
+      "generated_source_sha256": "ad9e80dd48d482beeab4c2624d138e6c955b409cd8c81eeb569b04b905bd1f1f"
+    },
+    {
+      "id": "libfile_c5327cc721708191a82e9185b58e28aa",
+      "role": "SuppliedHardRockvideoquoteevidence"
+    },
+    {
+      "id": "libfile_39494d528cf881918bd7711c64e03735",
+      "role": "SuppliedHardRockvideoquoteevidence"
+    },
+    {
+      "id": "libfile_b498284ff6948191b286c59de16a2aef",
+      "role": "SuppliedHardRockvideoquoteevidence"
+    },
+    {
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+      "id": "libfile_72874827dc488191b0918fb01366f231",
+      "file_id": "file_0000000061fc81f58858bf24580f833c",
+      "version": 6,
+      "generated_source_bytes": 6618514,
+      "generated_source_sha256": "cd370bd72bb186284b02d867cd46ee69c0b45b7f88bc9dd65c677f16697f4f1a",
+      "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+      "write_verified": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+      "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+      "file_id": "file_0000000091c081f5b3f2beb62563c0c8",
+      "version": 6,
+      "generated_source_bytes": 3833794,
+      "generated_source_sha256": "6089fea17bb3a43e104a14bee6ef45f3dc30841873ab892f7e6c5d449c1bc005",
+      "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+      "write_verified": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "FAMILY_MILESTONE_CHECKPOINT_2026-10-28.zip",
+      "id": "libfile_01a43bd04a3c8191984a3e021b9a90f1",
+      "file_id": "file_00000000c0a8822f8f2c1bac937263f9",
+      "version": 0,
+      "generated_source_bytes": 7955765,
+      "generated_source_sha256": "dac50652c1471a3a0524b93eb6bf1217f4cdedf2a383a75556081a4458c5f9d8",
+      "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+      "write_verified": true,
+      "local_metadata_applied": true
+    },
+    {
+      "id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": 234,
+      "role": "Lateststartupauthorityreadandparentbytespreserved"
+    },
+    {
+      "id": "libfile_d6e9a8ba4e488191aa039bfda505eb96",
+      "name": "IMG_0130.jpeg",
+      "role": "EarlierRomanDiamondvisualreference;conflictsretained"
+    },
+    {
+      "id": "libfile_6fa90ad62f908191a6912f5c65685f83",
+      "name": "COA_2026-10-13_SOURCE_LEDGER.json",
+      "role": "EarlierRomanledgerwithresearchhold/conflicts"
+    },
+    {
+      "library_file_id": "libfile_8c8e3aba4f908191931d5843936fe44f",
+      "sha256": "9ae76cbb823fdd00a47be4761d27dd41b03a92f429f81905fb07fea515cdf880",
+      "role": "ActualHardRockSGAaltmenusandOKCDALpoints/assistquotesat19:45CDT"
+    },
+    {
+      "name": "PROJECT_DIAMOND_COA_AND_HINDSIGHT_2026-10-29.pdf",
+      "library_file_id": "libfile_1f8058cdc790819194b87ad7b2ab3ea4",
+      "file_id": "file_00000000de90820db4e6ddad941cdb51",
+      "version": 0,
+      "generated_source_bytes": 13255172,
+      "generated_source_sha256": "6541b5d77754fdc40f525891e6321791dd816afd635c3f1a4ef8f03cb4d0f7e6",
+      "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+      "write_succeeded": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-29.png",
+      "library_file_id": "libfile_ed9b5a4523308191bbfa3962cc234152",
+      "file_id": "file_000000003a4881f9891bdb4b42026c05",
+      "version": 0,
+      "generated_source_bytes": 3930637,
+      "generated_source_sha256": "4e6a0b249edc5cde680df4b8414ddada9eb908e8639ae6fa3c1ae476011a80d7",
+      "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+      "write_succeeded": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "HINDSIGHT_COA_2026-10-28.png",
+      "library_file_id": "libfile_0aa9f8c1e3e4819197a1ccd12b2f67c3",
+      "file_id": "file_000000008b3081f9a9a777196303bc1d",
+      "version": 0,
+      "generated_source_bytes": 3796602,
+      "generated_source_sha256": "6c1dc7900c753f5d9886ad279cfc877f94be5ed9001aa79df2deb2af85741de6",
+      "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+      "write_succeeded": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "FAMILY_BOARD_CHECKPOINT_2026-10-29.zip",
+      "library_file_id": "libfile_2b5059a5d4488191a9d0d01dad5d4e59",
+      "file_id": "file_000000000be4820da57aaad96a806150",
+      "version": 0,
+      "generated_source_bytes": 9405281,
+      "generated_source_sha256": "bc48e3485753621d390c4494a85914b914ac4e4d5146be02d9e0fc682c2213f9",
+      "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+      "write_succeeded": true,
+      "local_metadata_applied": true
+    },
+    {
+      "name": "NHL_SOURCE_EVIDENCE_2026-10-29.zip",
+      "library_file_id": "libfile_fb16735788388191b4b1776b0ff9221f",
+      "file_id": "file_00000000db54820d9474949c853565c0",
+      "version": 0,
+      "generated_source_bytes": 63454417,
+      "generated_source_sha256": "71825bf76cbce0f1bf064e3d4840d71bb4ce53c4821ac3874074c3816603c969",
+      "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+      "write_succeeded": true,
+      "local_metadata_applied": true
+    },
+    {
+      "id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": 236,
+      "role": "Latestloadedhandoff;allparentbytespreserved"
+    },
+    {
+      "repository": "shaunkramer80-sudo/Project-FAMILY",
+      "PR": 5,
+      "head_sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a",
+      "checked_at": "2026-10-29T05:41:28.355Z"
+    }
+  ],
+  "decisions": [
+    "Reuse 157 preserved core modules and latest NBA/NHL archive; no restart",
+    "Current explicit V2 design instruction governs mission; preserve V1 history",
+    "90% is set-level objective, not per-pick promise",
+    "Historical capture-clock gaps prohibit authenticated historical-as-of claims",
+    "Only regular-season census NBA rows and NHL skaters; exclude missing rather than zero-fill",
+    "NFL and other protected holdouts remain sealed",
+    "No wagering, release or deployment from tests alone",
+    "Explicit SHAUN correctionOct28: collegefootball is required alongsideNFL/NBA/NHL. Daily andweeklyDiamond compare allfour;NBA/NHLpilotdoesnotdefinefullmission. Preserve noforcedDiamond and no collegeplayerprops.",
+    "Latest explicit SHAUNrequest includes collegeplayerprops (RomanGaglianoATD/passing/rushing);supersedesolderno-CFB-player-propsrule withoutchanginghistoricalreferences",
+    "Informationfirst;usableworkingboardwithsubjectivegradesandintuitionlabelled, sourcedpercentagesandunknowns;donotstallforperfection;donotfabricateprobabilities",
+    "SHAUN requested filled daily COA plus approved graphic: reuse exact V2 master. This is a dynamic data edition, not a newly approved visual master or forecast release.",
+    "SHAUN correction: explicit Gold Vault selection/team/market or PASS; explain grades as price/readiness judgments. Include FBS and FCS. Prefer verified Hard Rock markets for parlay builders. Grade each parlay editorially; maximize iPhone readability while preserving existing numbers.",
+    "SHAUN: Gold Vault highest-to-lowest grade, B+ GREEN at top, B/C YELLOW, D RED at bottom; numeric information unchanged. Editorial colors are not independent release approval.",
+    "SHAUN standing correction: proactively propagate one presentation correction across all sections and look for at least three related inconsistencies. Sort player props, Gold Vault, weekly vault and parlay cards by grade. B+ green, B light green, B- and C yellow, D red; abstentions explicitly separate. Preserve numeric information.",
+    "SHAUN: one deterministic percentage-to-grade standard, legend visible: A+>=97,A>=93,A->=90,B+>=85,B>=80,B->=75,C+>=70,C>=65,C->=60,D>=50,F<50. Grade the displayed rate only, retain source labels H7/F/E/M and separate price/value. No defensible joint percentage means parlays UNGRADED; supersedes prior editorial B/C/D parlay grades.",
+    "SHAUN latest: side-by-side own frozen estimate versus actual market exact contract/price and break-even, with source/time and gap. Prefer actual Hard Rock; fallback names explicit. Earlier snapshots are not live streams.",
+    "Use user videos18:07-18:10CDT as primaryHardRock quote evidence. Do not equate pregame and live prices, goals and shots, unpriced research and available bets, or externalESPN and independentFAMILY forecasts.",
+    "Bounded extension: frozenNHL3+shots model reused on5matching2.5shots markets, no retuning/price inputs. Root selection followed viewed contracts, so not a globally blind market test.",
+    "First2leg candidate is top2positive-gap, priced, currentownmodellegs V1MeierO2.5/V2MakarU2.5. CorrelatedSGP has no verifiedticketprice or fittedjointP; showconditionalmarginalbounds, not blind multiplication.",
+    "Do not mix FanDuel quoted leg into HardRock ticket without verifying that exactcontract/price atHardRock. No forced A ticket; letterlikelihoodgrade and pricinggap are separate.",
+    "LATEST_SHAUN_OCT28: seek high-likelihood low alternative milestones (e.g5+points/2+rebounds,SGA20+); broaden target coverage rather than presenting only harder2.5-shot/20-point lines or empty unsupported team-model rows.",
+    "LATEST_SHAUN_GRADE_OVERRIDE: A+ starts98% (supersedes97); A93,A-90,B+85,B80,B-75,C+70,C65,C-60,D50,Fbelow50 unchanged. Strictdescending likelihood across each ranking; aC- never appears belowaD due toprice-status grouping. Pricevalue remainsaseparatefield.",
+    "NewFAMILYF60v1 uses preregistered Beta(1,1)smoothed played-game historicalfrequency, lastup-to60same-teamverifiedregular-season priors throughOct26ET;allpositive-minute failures retained. Newmodelestimates areconditionalonplaying, unvalidatedforcurrent-gamecalibration, and do notreplace/reviseoriginal12logisticforecasts.",
+    "Romanwatchedthesis must remainprominent: ShaunearlierDiamondreference recovered;tonight1-yardrushTD7:59Q1verified. Preserveoriginalpregamepass,missedcarryforward and absentgoal-lineopportunityreview. Do not createaretroactiveDiamondorcertifytwo prospectivewinsfromolderpostgamesavedconflictingartwork.",
+    "Parlayconfidence candidates beginwithtop2distinctrankedplayersSGA15+PTS/Wemb10+PTS, thenFox5+PTS,thenReaves10+PTS. Showmodelmarginalbounds andgradeofLOWERbound only,notjointpointforecast;allplayandmarginalsapplytogether;prices/HardRockavailabilityunverified. Same-player5+PTS&2+REB countsaredirectjointfrequencies,notmultiplication.",
+    "No new automatic schedules,wagers,deployment,Gitmerge,humanapproval or universal synchronization. Reloadthisrecord onfutureRUNPROJECTFAMILY.",
+    "LATEST_SHAUN: picks must match actual offered thresholds. SGA15+ unavailableinvisiblemenu;25+listed. Calculate exact25+ separately, never reuse15+probability. Unknown likelymarkets maybewatchesonly, notverifiedpicks/parlaylegs. Supersedespriorunquotedconfidence-firstactionablecandidatepolicy.",
+    "LATEST_SHAUN: todaymeansOct29CDTaftermidnight. BuildfullavailableslateNBA/NHL/NFL/FBS/FCS;usernamedSGA/Flagg areexamples,neveranchorselection. Screengames/opportunitiesbeforechoosingnames.",
+    "AdditionalSHAUNrequest: separateOct28hindsightDiamond/PlatinumCOAandexplicitoverlap. Hindsightisoutcome-informededitorialselection,notissuedforecastcreditoruniquelyoptimalEVclaim;originalpercentages/grades/missesstayunchanged.",
+    "Todaycensus18games:3NBA,11NHL,1NFL,2FBS,1FCS. NBA102rosterplayersscreened,55sufficienthistories. NHL167skaters(top6recentTOIuniontop4forwards/team)screened,142sufficienthistories;notallNHLrosters. Football66rolecandidatesacross8teams/current2026priors.",
+    "UseunchangedF60Beta11frequencyandseparatelyregisteredshort-current-seasonF2026grids;nooddsfeatureormatchup/role/minutesboostinvented. NBA/NHLcutoffOct27ET/min20;footballmin3atfreeze/min5forprimaryjoin. Allconditionalonplaying,uncalibratedcurrent-gameestimates.",
+    "Currentbook-specificfallbacksourcesall18games;17withprops,FCSonlyteamquotes. 5505quotedinventoryincludes344Kalshirowswhichareexcludedfromconventionalsportsbookpicks. NoOct28result/recordingreusedasOct29currentprice;noHardRockaccountfeedclaim.",
+    "No price-status grouping overrides likelihood sort. Main12distinctpositive-gapplayers and20distinctexactquotedplayercontracts;source/historysizeandbookBE/gapseparate. A+98policyunchanged. Large.65..1.35recent/priorNBAminutesorNHLTOIratioandinjuryflagsheldforreviewwithoutchangingP;guardunvalidatedforperformancegain.",
+    "FirstsamebookDKtwolegcandidateBryceYoungU10.5RYD+ZachLaVineU3.5AST;modelmarginalbounds67.5-80.0%,notjointpointforecast.Ticketpriceunverified. Additionalsamebookbuilderskeepboundsandassumptions;no crossbookmixing.",
+    "Probabilitylanesprice-freebutparallelmarketcaptureprecededglobalfreezeclocks;donotclaimglobalpremarketblinding. Allhistoricalarchiveholdoutfilesuntouched;freshcurrentpublicfootballpriorsusedonlyforward.",
+    "PreserveOct28threepositive-gapNHLwatchesALLMISS. LastNBAfourdisplayedrows3/4isnotfullsystem75%. Nested/oppositeforecastinstancesarenotindependentbetaccuracyor90%objectiveproof."
+  ],
+  "owners": {
+    "integration": "root AI agent",
+    "pipeline": "pipeline AI subagent",
+    "source_audit": "independent_audit AI subagent",
+    "named_humans": "Not executed or approved; analytical responsibilities only",
+    "current_NBA": "current_nba AI subagent",
+    "current_NHL": "current_nhl AI subagent",
+    "independent_prospective_audit": "independent_audit separate AI agent; no namedhuman gate approval",
+    "current_NHL_extension": "current_nhl separate AI agent; price-free scoring inputs, no namedhuman execution",
+    "comparison_audit": "independent_audit separate AI agent; visual odds and model/source/math replay, no human release approval",
+    "milestone_NBA": "nba_milestones separateAIagent",
+    "milestone_NHL": "nhl_milestones separateAIagent",
+    "Roman_review": "roman_review separateAIagent",
+    "milestone_independent_audit": "milestone_audit separateAIagent; not human approval",
+    "render_and_integration": "rootAIagent",
+    "today_market_capture": "slate29_markets separateAIagent",
+    "today_NBA": "nba29_model separateAIagent",
+    "today_NHL": "nhl29_model separateAIagent",
+    "today_football": "football29_evidence separateAIagent",
+    "today_independent_audit": "audit29 separateAIagent; nothumanapproval",
+    "hindsight": "hindsight28 separateAIagent; root+independentAIauditorverified",
+    "root": "Integration/render/persistence;nohumanapprovalclaimed"
+  },
+  "completed_tasks": [
+    "Loaded handoff v228 and profile v2",
+    "Recovered archive; CRC and 9291 payload hashes pass",
+    "SQLite integrity and foreign keys pass;78281 rows",
+    "Inspected7branches/4openPRs",
+    "Recovered235 Git blobs byte-exactly",
+    "Created isolated continuation branch",
+    "Loaded prior VALUE BUILD05 report and V2 lock/master; visually inspected master",
+    "Ran three predeclared candidates on shared chronological cohorts",
+    "Frozen logistic validation winner per sport before test scoring",
+    "176 focused tests:175pass/1existing private-model skip;133compatibility pass",
+    "8new leakage/numeric/cohort tests pass",
+    "Independent software auditor recomputed60638predictions,1146283prior links,18metric panels",
+    "Exact rerun cases/results/exclusions/abstentions byte-identical",
+    "Preserved every per-case miss/exclusion/abstention and failed wrappers",
+    "Saved verified 12.49MB evidence checkpoint",
+    "Committed15files and opened draftPR5; no main merge",
+    "V2 master exact hash and visual inspection complete; no new COA created",
+    "Reloaded canonicalstatev3 and handoffv229;7branches/PR5 exact head rechecked",
+    "Captured boundedNBA/NHL currentprovider records before events, preservedURLs/clocks/hashes/failures",
+    "Preregistered first4NBAplayers acrossMIA/ATL and first4SEANHLskaters before calculation",
+    "Sevenprospective conditionalforecasts frozen beforegames;oneAaronWiggins insufficienthistoryabstention preserved",
+    "NBA historicalsame-team links verified against actual eventboxscore IDs",
+    "Independent auditor caught NHLUTCdate mismatch; corrected toETschedule dates beforeforecast;68same-team shot/TOI matches;originalpacket preserved",
+    "Independent143priorrows/29sourcereceipts/7probabilities replay pass",
+    "V2 exactmaster populated;8rows/7probabilitysliders/empiricaltiers/evidencegrades/HOLD;visually inspected;noDiamond",
+    "Added four frozenmodel/chronology/duplicate/historyboundary tests;180focused179pass1existing skip",
+    "Both latestcommit GitHubCI runs passed",
+    "Saved984859byte prospectiveevidence archive with86payloadhash/CRCverification",
+    "Saved PROJECT_DIAMOND_COA_2026-10-28.png with nativefileidentity",
+    "User requested visible today+weeklyCOA;weeklyV2watchboard saved, explicitlyWednesday-onlypilot, noinventedweeklyconfidence",
+    "Corrected daily/weeklyCOAs to explicitCOLLEGEFOOTBALL/NFL/NBA/NHL scope; savedboth",
+    "Captured25upcomingCFBmatchesforOct31and12NFLmatchesforNov1asboundedproviderschedules;nofootballprobabilityorcompleteweekcensusclaim",
+    "Filled12four-sportGoldVaultmarketreferencesfrom61futuremarkets;externalESPNandmarket%sourcesseparate",
+    "Addedtonight2CFBmatchupsandThursdayPanthersPackersinfo",
+    "ReconciledmatchingNBA/NHLpropquotesagainst7frozenmodelprobs;Bamrecentrolecounterevidence1/4hits20preserved",
+    "RecoveredexactCFB/NFLmodelsourceidentitieswithoutopeningholdouts;futureprobabilitiesremainNULL",
+    "RomanGagliano7gamehistory9newcaptures/28boxscorechecks:2personalTDgames,5two-pluspassingTDgames;passingTDexcludedATD",
+    "RomanpublicATD/passingquotes17observations;prices/conflicts/sourceclasses/rulesretained",
+    "184focusedtests183pass1existingdependencyskip;independentsource/arithmetic/labelauditscomplete",
+    "Savedreadablefull61gamereportand96payloadinformationevidencebundle;codecommittedprivatebranch",
+    "Created filled daily V2 graphic: 12 featured team references, 13 prop rows, nine unique players, seven unchanged model probabilities, history tiers and explicit rate/source labels",
+    "Refreshed 19 ESPN captures for 18 tonight games and one next NFL game; all HTTP200; recorded WSH ML -245 and total5.5 superseding earlier -230/6.5",
+    "Separate AI audit passed all18 daily market rows/13 player rows; final data hash matches; all four PDF pages visually inspected; guards pass",
+    "Saved graphic, four-page searchable PDF and 49-payload evidence ZIP; original design and prior artifacts preserved",
+    "Read3suppliedHardRockvideos; actual18MLpairs/17props independentlyvisuallyverified; noaccountbalance/control screenshots saved in generated evidence",
+    "Captured freshpricefallback andstatus:McMannU2.5+104FD replacesolder+114index;4NBAgames/Roman nowinplay archived ratherthan repriced ascurrentforecasts",
+    "Ran5new unchanged-model3+shotforecasts inprice-freescoringlane; frozen23:23:30UTC before01:00UTCNJCOL",
+    "Verified156rawHTTP200 receipts/100same-teampriorrows/320manifesthashes and5exact independentmodelreplays;old7probsunchanged",
+    "Matched10HardRockO/Udirections to5newownP;6pricedplayersincludingseparateFanDuelfallback;3positivegapwatches/3pricepasses",
+    "Builtfirst2legcandidateV1MeierOver2.5+V2MakarUnder2.5 with19.8-57.0%conditionalFrechetbounds;nextcrossbookextensionexplicitlynotcombinable",
+    "SavedPDFv5/PNGv5/fresh382payloadcomparisonarchive;all4pagesvisuallychecked;nooutcomegrading,retuning,wagers,merge,deploymentorhumanapproval",
+    "Reloadedcanonicalstate13/handoff234/profile2 andexactV2master; latestuserchangesgovern",
+    "Built60newprice-freeF60milestoneforecasts(48NBA/12NHL),frozen7:07-7:09CDTbeforetargets",
+    "Independentlyreplayed585actual-box/logplayer-gamepriors,60formulas,10completehistorywindows,446sourcepayloadhashesand215new/rawHTTPcapturehashes;original12unchanged",
+    "VerifiedofficialNBA7:30PMETinjuryreportLukaOUT;excludedhim;new6NBAplayersnotlistedinreport",
+    "RecoveredearlierRomanDiamondartworkandledger;verifiedtonightpersonal1-yardrushTD7:59Q1;preservedoriginalpass/oldconflicts",
+    "Createdsame-V2confidence-firstdailyCOA,strict12pickranking,13propcomparisons,6directjointcombos,3explicitparlayboundcards,A+98legend",
+    "SavedPDFv6/PNGv6 and477payloadmilestonecheckpoint;6PDFpagesandPNGvisuallyreviewed;CRC/all477archivehashespass",
+    "ExactactualHardRockmenu22directionsindependentlyreplayed;6prices/BE/gapsverified;withdrawnunverified15pointpickandparlay;alloldnumbersretained",
+    "Loadedcanonicalstate15/handoff236/profile2;readexistingcheckpointREADMEandexactapprovedV2master;no restart",
+    "FullOct29CDTcensus18gamesincludingFCS;5505capturedquotedirectionsfromactualdate-specificpages,5161traditionalsportsbookrows",

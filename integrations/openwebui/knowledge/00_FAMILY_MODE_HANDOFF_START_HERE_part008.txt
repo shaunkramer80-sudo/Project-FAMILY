@@ -1,0 +1,129 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1524-1646
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+    "No assistant wager or cash-out.",
+    "Do not count potential payouts as cash or assume Raptors date."
+  ],
+  "raptors_date_check": {
+    "source": "https://www.nba.com/raptors/schedule",
+    "source_type": "NBA official schedule search result",
+    "observed_listing": "Raptors vs Bulls on Oct21",
+    "application": "Actual fifth-leg event date/opponent not expanded; if this is the Toronto Oct21 game, winning payout cannot occur Oct20."
+  }
+}
+```
+
+---
+
+# FAMILY OCT20 05:26 — SOCCER REJECTED; TWO CONDITIONAL FOUR-PROP DRAFTS
+
+User explicitly rejects unfamiliar aggressive soccer. Requests fresh player props in compact text with $15/$20 ticket increments, gleaning from other AI sheets and retaining FAMILY evidence discipline. Do not treat the previous soccer draft as placed; wallet remains observed70.58. This request does not confirm any additional wager. All previous original calls and misses stay below.
+
+Current new selection drafts, NOT HardRock-quoted/cleared: A $20—Jalen Brunson20+points vsPHI, Shai Gilgeous-Alexander25+points atSAS, David Pastrnak3+SOG atDAL, Kirill Kaprizov3+SOG atEDM. B $15 secondary research draft—Derrick White2+made3s atDET, Jack Eichel2+SOG vsTBL, Lucas Raymond2+SOG atSEA, Bo Horvat2+SOG vsANA. If both placed, total35risk/35.58cashleft. Eight distinct events BETWEEN these two cards; no duplicated player or contract. Existing portfolio still overlaps these games; no claim of complete independence. Two old collapsed props remain unidentified. No reliable2000minimum or new payout assertion.
+
+Evidence directly fetched through executor from primary ESPN gamelog API: Brunson20+60/78 prior regular,15/19 postseason; Shai25+56/68 prior regular,9/15post. Shai7+assists only32/68regular vs12/15post (Instant original O6.5 assists). NBA rows deduplicated by eventId and dates verified. White2+3PM57/77regular and5/7post. NHL api-web game logs throughOct19: Pastrnak3+8/9 and4+7/9; Kaprizov3+8/9 but4+4/9; Eichel2+9/10;Raymond2+7/8. Horvat primary saved aggregate26shots/8games=3.25mean; individual logs unavailable403, hitfractionUNKNOWN. B lower evidence because Horvat distribution not recovered. Historical hitcounts are not forecast probabilities.
+
+Other sheets actually read: SOL_LIGHT_FINAL_15_2026-10-20.json libfile_98208eee5be48191b9e0ae333db4d203 and Instant PROJECT_DIAMOND_OCT20_GPT6_FINAL_MIXED15_LOCK.json libfile_d271b6b5e3148191a251ca66271a1b8f. Learning retained: favor Shai points over7+assists based on same-window historical comparison; Robertson3+was5/8 rather than presumedstrongmean; MacKinnon3+/4+5/9, Kucherov3+3/8 despitetwohugegames. Do not count repeated publishers as independent validation. No subagents ran.
+
+PRIMARY EVIDENCE ARCHIVE saved libfile_943ebadd706c8191a4309003688aa62b v1, local output/FAMILY_prop_evidence_2026-10-20.zip; contains selection JSON, selected primary logs, aggregate, hashes, requested-URL receipts, explicit failedrequests and unpublished earlier B candidates preserved. These are new paper selection drafts, not modifications to older AI competition entries. Source URLs are in rawreceipts / originating ledger; NBA endpointsite.web.api.espn.com/.../athletes/{id}/gamelog?season=2026&seasonType=2 and NHL api-web.nhle.com/v1/player/{id}/game-log/20262027/2. Browser attempts for these same APIs failed but executor downloads succeeded; don't label browser successful.
+
+Critical gates remain: exact HardRock alternative thresholds/prices and final active/minutes/lineup confirmation unverified. 3+SOG is O2.5; 2+SOG is O1.5. Never silently buyO3.5instead of3+. No invented odds/payout/calibratedconfidence. 05:15NBAreportrequest timedout; do not replace lastactuallyread04:30withit. Horvatdistributionunknown. Full$70deployment not supported by forcing additionalweak selections. No sports account actions by assistant.
+
+---
+
+# OCT20 05:21 — $20 CARD ACCEPTED; $70.58 REMAINS; NEW GLOBAL FOUR-LEG DRAFT
+
+User reports next ticket locked and asks for fresh 3–4 legs (voice transcription “34”), all world sports now permitted, no overlap, aiming $2000. Latest all-world instruction overrides earlier US-only preference for this request. No new image requested. User has not assigned the three AI competitors yet.
+
+Actually viewed local upload/IMG_0674(1).png, Library libfile_df953f0adf1c819190a213abdf3f3674. Device clock05:18. Accepted four-leg ticket ID639650031258960151, $20 stake, displayed+412, boosted gross$110.72, 10% profit boost applied +$8.25. Collapsed selections “Knicks, Blue Jackets, Wild +1.5, Red Wings +1.5”. Exact individual prices and first two market types not expanded; prior draft identifies them as ML but preserve source limitation. Cashout OFFER20 observed, not executed. Wallet70.58. Original proposed card preserved below. Now this is accepted, not merely a draft. Base payout inferred from displayed dollars102.47; price display rounded. 10% token now used; do not assume another available. Accepted stakes across17leg+3AI+this=$90; wallet70.58. Four shorter tickets' potential gross302.73, not settled cash. No assistant wagers/cash-outs.
+
+NEW FOUR-LEG ANALYST DRAFT, high variance, NOT cleared or book-confirmed: Liverpool TEAM goals OVER2.5 vs Villarreal (+129 BetUS reference); Roma -2.5 goals vs Slovan Bratislava (-125 BetUS reference); Napoli–Bodo/Glimt MATCH goals OVER3.5 (+140 BetUS reference); PSG–Barcelona MATCH goals OVER4.5 (+120 Caliente reference). Four new games relative to identified accepted events, all today15:00EDT, 90min+stoppage. Final starting XIs and live HardRock exact prices unresolved. No calibrated probabilities or positive-EV claim. Do not silently change team goals to match goals, or Roma handicap to ML. User-facing sizing recommendation $15 maximum / $55.58 remains cash if placed, not actual new wager. Exact reference product21.76416 decimal (+2076.416); illustrative15gross326.4624 rounds326.46. Even full70.58 at these reference prices gross1536.1144128, below2000. Raising lines to force a target is not established predictive value. Required whole70.58 odds to return2000: +2733.66392746; to5000:+6984.15981865. No guaranteed minimum.
+
+Primary sources read: UEFA season fixtures confirms foureventsOct20 (https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-and-results-by-team/). Slovan's first two UCL results1-6PSG and0-3Stuttgart; Liverpool2-1Atleti,6-3LASK; Napoli0-1Arsenal,1-3Villarreal; PSG6-1Slovan,4-2ManCity. Two-match samples only, not probabilities. LFC official team news says Frimpong/Szoboszlai unavailable (https://www.liverpoolfc.com/news/liverpool-v-villarreal-team-news-champions-league); not a healthy-lineup claim. Roma presser read (https://www.asroma.com/en/news/76100/gasperinis-pre-slovan-presser). No final lineup clearances.
+
+Exact reference pages: https://www.betus.com.pa/sportsbook/uefa/champions-league/liverpool-vs-villarreal/ ; https://www.betus.com.pa/sportsbook/uefa/champions-league/as-roma-vs-slovan-bratisla/ ; https://www.betus.com.pa/sportsbook/uefa/champions-league/napoli-vs-bodo-glimt/ ; https://sports.caliente.mx/es_MX/UEFA-Champions-L./2026-10-20/PSG-vs-Barcelona . Mixed-book reference math only, no HardRock payout guarantee, no additional boost assumed. All original calls, rejected budget and ledger history preserved below.
+
+---
+
+# OCT20 05:16 — COMPACT FIRST-CARD DRAFT, NOT CLEARED
+
+User requests all-systems-go FAMILY, text only, one iPhone snapshot. This does not establish factual verification or authorize assistant wagers. First $20 four-leg CANDIDATE: NY Knicks ML vs Philadelphia (-186 public FanDuel reference), Columbus ML vs Toronto (-162), NHL Detroit +1.5 goals at Seattle (-250), Minnesota +1.5 goals at Edmonton (-215). These are four distinct games and no mutually exclusive result is identified in the known accepted tickets; hidden AI props remain unresolved. Knicks odds from FanDuel opening-day page; hockey odds from FanDuel Oct20 matchup pages. Sources below. Exact HardRock quote/availability and final lineups/goalies NOT verified. Do not call this cleared, high confidence, calibrated or +EV. All-win gross from simple independent-game price multiplication is approximately $102 for $20, not $2000. Keep $70.58 cash while this is only a draft; if eventually using two additional separately justified $20 slots, total extra risk ceiling remains $60, reserve $30.58. Do not force two additional cards or duplicate FIU/South Alabama. No automated reinvestment or daily refund assumed. Previous originals preserved below.
+
+---
+
+# OCT20 05:14 — REMAINING $90.58 STRATEGY; MINIMIZE EXISTING EXPOSURE
+
+LATEST USER REQUEST supersedes the prior instruction limiting this chat to receipt acknowledgment: begin developing a strategy for remaining approximately $90; four-leg parlays preferred; wants $2000-$5000 by tomorrow; explicitly asks to avoid conflicting with existing positions. AI attribution remains unknown and user will provide it later. No singles, no new pictures, no assistant wagers. Interpret the slate under discussion as Tuesday Oct20, with Wednesday Oct21 as the requested funds deadline; a later explicit date correction governs.
+
+Verified starting wallet remains $90.58 from IMG_0673. Proposed additional-risk ceiling $60, split into up to three $20 four-leg research slots, with $30.58 cash reserve. This is a planning allocation, not an accepted bet, and unfilled/unverified slots remain cash. Do not fabricate 12 cleared selections or guarantee those slots can all be used without overlap. Four worthwhile exact-priced legs are required before any slot is usable. No automatic reinvestment or presumed bonus credits. All already accepted entries and misses preserved.
+
+Payout math, excluding existing tickets and promotions: all $90.58 on one winning ticket needs decimal22.0799293442 (+2107.992934) to return $2000, or decimal55.1998233606 (+5419.982336) to return $5000. These are required returns, not forecasts or safe targets. As an explicitly hypothetical illustration, four independent -110 legs multiply to13.2833139813 decimal; three separate $20 cards all winning plus $30.58 reserve yields $827.58. Adding all three existing AI ticket gross returns $192.01 would yield $1019.59. Neither is an expected return or a guaranteed minimum. Same-game prices may differ from multiplication.
+
+Overlap: FIU and South Alabama -2.5 already repeated on two AI tickets plus the 17-leg. Avoid stacking more there. Existing17 also covers PritchardO4.5AST, NYI,WSH,NJD+1.5,DobsonU2.5SOG,DAL,ConnorO2.5SOG,WembyU3.5AST,CAR,TBL+1.5 and four foreign-event legs. Two collapsed AI props remain unidentified, so zero hidden overlap cannot yet be certified. Different slips are not proof of independence. All original versions retained.
+
+Research read this turn: FanDuel primary published market references Oct20, not executable HardRock prices. NYKML-186 / spread-4.5-115 (https://www.fanduel.com/research/nba-opening-day-schedule-odds-and-matchups-for-2026-27); CBJML-162 vsTOR (https://www.fanduel.com/research/blue-jackets-vs-maple-leafs-prediction-nhl-odds-10-20-2026), external numberFire64.4% unvalidated; EDMML-134 with external numberFire50.3% (https://www.fanduel.com/research/oilers-vs-wild-prediction-nhl-odds-10-20-2026); SEAML-115 with external numberFire51.4% (https://www.fanduel.com/research/kraken-vs-red-wings-prediction-nhl-odds-10-20-2026). Do not promote either external probability to our calibrated forecast. The latter two do not justify favorite pricing on that external model alone. These are candidate screens, not a finalized four-leg card. Latest 05:00 NBA report web open failed; no new final availability confirmation claimed.
+
+Timing correction to earlier shorthand: existing17 cannot pay a WIN before its SaturdayOct24 ManchesterCity leg resolves. A losing ticket may be graded earlier depending on book procedures; no guaranteed Wednesday NoSweat refund is established. Eligible refunds are bonus bets, not cash, and generic HardRock terms do not establish this account's exact timing. Do not plan spending against a presumed daily/refunded $25. Fresh final HardRock lines, player roles and goalies remain necessary for a concrete new card.
+
+---
+
+# OCT20 05:07 — THREE AI CONTEST TICKETS ACCEPTED; ATTRIBUTION UNCONFIRMED
+
+User: “I did you 3 against each other.” Screenshot IMG_0673.png (Library libfile_84edd636cfe88191b25266ecc4a2f2ad) shows three accepted $15 tickets, no settled outcomes. Top: 3 legs, +317, gross $62.59 / net $47.59; “Over 4.5, Florida International, South Alabama -2.5”; ID 2977640492726092055. Middle: 3 legs, +327, gross $64.00 / net $49.00; “Florida International, Devils, South Alabama -2.5”; ID 4412800856525766935. Bottom: 4 legs, +336, gross $65.42 / net $50.42; “Devils +1.5, Canadiens, Over 2.5, Hurricanes”; ID 7347913611769151766. Total stake $45; all-win gross $192.01, net $147.01. Displayed wallet $90.58. Top and middle cash-out offers $15, not executed. No assistant wagers or cash-outs.
+
+Do not guess which is Max/Light/Instant, collapsed player/stat labels, or unexpanded moneyline markets. Top resembles latest Max chat build (FIU ML + South Alabama ML + Pritchard O4.5 assists), but South Alabama is explicitly -2.5 in the receipt; preserve that user modification separately and leave attribution unconfirmed. First two tickets share FIU and South Alabama -2.5, so outcomes overlap. Keep all original picks/misses. Audit: libfile_66770a37417081918bde652caa703cf7 v0, local output/PROJECT_DIAMOND_AI_CONTEST_THREE_TICKETS_2026-10-20.json.
+
+Prior user correction: first two NHL shots markets are currently 3.5, not 2.5. Earlier COA combinations built around Boldy/Connor O2.5 are on hold unless exact 2.5 alternate contracts are verified. Current brief response should acknowledge these receipts, show pending status and $45 exposure, not generate new picks or images. Existing $25 seventeen-leg moonshot remains separate and includes Saturday Manchester City. Joint command sheet priorities and no-singles constraint below remain authoritative.
+
+---
+
+# JOINT COMMAND COA — SHAUN + CLINT / OCT20 LATEST CORRECTION
+
+User correction: “this isn’t just for me. It’s a command sheet. It’s a COA sheet that Clint and I are using.” Shared priorities, evidence, change triggers, check times and a joint decision log must lead. Individual account balances and existing wager exposure belong in a smaller status strip. Do not assume either commander’s allocation, combine funds, or turn Shaun’s $2500 aspiration into the whole sheet’s mission. Each controls own risk; play/pass/wait are distinct decisions. Preserve no-singles and no-LeBron preferences. Shared-source comparison is not independent confirmation. No wagers placed by assistant.
+
+Delivered visual candidate: /workspace/scratch/6b99ec33e23d/generated_images/exec-00f74e3b-827a-4884-8442-2debd4cd909d.png (imagegen automatic persistence). Not user-approved master. Shared queue, proposed check times, separate views and command log now lead; cash status at bottom. QA note: generated goalie panel retains contradictory generic “all below final goalies unconfirmed” subline; ANA Dostal is explicitly confirmed and generic line must not override that status. Newer v191 NHL injury alerts remain authoritative, not fully represented in compact image. Current visual direction: preserve clean ivory/navy/teal portrait master from this session, elevate shared decision queue and source clocks, retain actual prop contracts and hold status. Existing17-leg includes SaturdayOct24 ManchesterCity and cannot fully settle today. Preserve v191 newer NHL injury/role findings and all original receipts/misses below; a visual draft does not supersede these findings. Latest explicit joint-command instruction governs future COA hierarchy.
+
+---
+
+# CLEAN COA FOR SHAUN + CLINT / PARLAYS ONLY / OCT20
+
+Latest explicit user direction at04:44ET: NO SINGLES; stop the remaining135allocationdiscussion and create today's COAsheet for bothShaunandClint. Styleclean,flat,readable,somegraphics,notflashy; injuriesmustbe labeled and decision-useful information prioritized. Previous110-in-bets/25reserve plan is REJECTED as a proposed allocation. Preserve its historical audit and priorpredictions; do not silently deleteorbackgrade.
+
+New delivered candidate: two-page nativePDF PROJECT_DIAMOND_COA_2026-10-20.pdf (libfile_bcc50382116481918059a88ff9a2f233 v0), frontPNG libfile_1e5c5c1f1e148191ae8c17fd0a0d213e, injury/goaliePNG libfile_de53211c70288191ac67e9d8920f4cdd, complete source/QA/code ZIP libfile_c37ba4cbacd08191a684df8967359a68. Warmwhite,charcoal,mutedteal,amber,flatdiamondcrossmark,largefield labels; no city/neon/mascots/playerphotos. User has not yetapprovedthe producedcandidate; do notcallitapprovedmaster. PDFhasreal internalpagenavigationand6source links, all8annotationsverified. Both finalpages visuallyreviewed, allboundstextchecks pass, PDF2pages,6buildingblocks,11NHLgames,3NBAgames,3CFBgames. No wagerexecuted or new stakeallocation. $10examplesillustrativeonly.
+
+Page1: BoldyO2.5SOG-275,ConnorO2.5SOG-170,DobsonU2.5SOG-175,PritchardO4.5AST-110,USA-2.5-130,DALML-160. Three paperparlays A=Boldy+Connor(+116.58;$10gross21.66);B=A+USA(+283.18;38.32);C=Pritchard+Dobson+DAL(+387.50;48.75), onhold. A/BsharebothNHLlegs, NOTindependent. Alloptionsconditional, noclearedlock orcalibratedprobability asserted. NHLcurrentseasonhitcounts8/9,7/8,6/8;Pritchardpriorregularseason46/79 andpriorplayoffs6/7separate. USA35-31isanalystlean,notvalidatedmodel;never stretch4.5fromthatmargin. Recordedaccountprices04:14/04:36,notfreshlivebookquotes.
+
+Page2: actualNBA04:30AMreport(the04:45requestfailed403,notclaimedread), explicitNYKsectionmissing, all3matchupinjuryblocks; all11NHLgoaliepairssourcedDailyFaceoffwithC/L/Ulabels. OnlyDostal,Stolarz,Tarasovreportedconfirmed. Unconfirmedgoaliesnotpromotedtoconfirmed. NHLinjuryfeedfreshESPNtimestamp2026-10-20T08:45:21Z acquired1.4MB, full31teamfeedinarchive; curateddecisionalertsprinted.
+
+IMPORTANT NEW INJURY/ROLEFINDINGS: MathesonDTDlowerbody -> ifout,Dobsonminutes/PPcouldchangeandweakenunder(inference,notcertainty). MorrisseyIRwrist/ NamestnikovOUT ->checkWPGPPunits. MINFaber/Spurgeon/Gustavsson/bothFolignosIR,MaattaOUT ->verifyBoldyrole. DALDuchene/BackIR;BOSZachaDTD. CARJarvis/Staal/HallIR,JankowskiOUT ->-325aloneisnothealthy/safeevidence. These materiallyimproveearlierquote-onlychecks. Keeprecording'sManchesterCityatAstonVillaSaturdayOct24errorandMLBno-game/promodead-endvisibleinfrontbrief.
+
+Sourcebundlework/coa_0444 includesofficialNHLlogs,ESPNscoreboards/injuryfeed/rosters,DFOJSON,officialNBA04:30PDF,codeandQA. Sourcefreshnesslabelskeptdistinct. NextusefulupdateisfinalNBAroles/activeplayersandNHLstartinggoaliesplusnewexactaccountquotes; thenretaincall/price/news/resultandallmissesfortheweek. Noautonomousdailyrefresh,deliverytoClint,other-chatadoptionornewholdoutaccessclaimed. Allv190contentpreservedbelow.
+
+---
+
+
+# SHAUN ACTUAL 17-LEG RECEIPT + REMAINING $135 / OCT20 04:37 ET
+
+New requested outcome: deploy remaining $135 with $2500-$3000 today as a stretch target; include 20% MLB boost. User requested text, no new pictures. Research/plan only, no assistant wagers/cash-outs/redemptions/account actions.
+
+Actually viewed local ScreenRecording_10-20-2026 04-36-10_1.mp4 (libfile_0469c5b72fa08191814f688238bf8082), 10.466667 seconds, 21 sampled frames at2fps. Now ACCEPTED 17-leg in MyBets, $25 wager, +110925 displayed, conditional gross $27756.17, up-to$25NoSweat attached, wallet135 shown, $25cash-out OFFER atrecording (not accepted by assistant or user in recording). Arithmetic reconstructed all17 equals27756.17. Exact full ledger and sources saved PROJECT_DIAMOND_OCT20_WALLET_AUDIT_AND_135_PLAN.json, libfile_66d7ee933bf08191af574cb1a14649ff v0. Original13draft/oldAIcalls remain immutable.
+
+CRITICAL DATE ERROR: actual Manchester City -145 leg is AT ASTON VILLA SATURDAY OCT24 07:30EDT, NOT vsAEK Tuesday. Therefore entire ticket cannot finish/payout Oct20; no promise next-day NoSweat refund if last outcome unsettled. Cash-out may invalidate promotion; account-specific token reissue not established. Never silently replace accepted ledger. Otherlegs: Griekspoor-425 vsSchoenhaus today05:30, Dortmund-350,Fenerbahce-185,PritchardO4.5AST-110,Porto-190,FIU-425,NYI-145,WSH-150,NJD+1.5-300,DobsonU2.5SOG-175,USA-2.5-130,DAL-160,ConnorO2.5SOG-170,WembyU3.5AST-170,CAR-325,TBL+1.5-300.
+
+MLB IMPORTANT CORRECTION: official MLBStatsAPI Oct20 schedule fetched zero games. Rays beatGuardians7-3 Oct19 tofinishALCS; WorldSeriesFridayOct23. User earlier20%boost specificallyRays-v-Guardiansmarkets, expiresOct20account20:00. No usabletodayfixture established; allocateZERO, do not forceWorldSeriesfuture or another sport. Formula cashstake+1.20*ordinaryprofit; $25 at+150 becomes70gross (not75). Individualmaxstake/minodds restrictions remainaccount-specific.
+
+RECOMMENDED CONDITIONAL $135 PLAN (not userapproved/executed):30each BoldyO2.5SOG(-275refuser04:14),ConnorO2.5SOG(-170actual04:36),USA-2.5(-130actual04:36);20one3legPritchardO4.5AST(-110),DobsonU2.5SOG(-175),DALML(-160);25keptcash. Additionalrisk110. Atlistedpricesallwinendingcash264.13 including25reserve; with earlier10%3+legtoken ifavailable/cap>=20, ending271.88. Allsingleswin/parlayloses=166.63. Alllose=25remaining. These excludeexisting25ticketandanybonuscredit. This plan DOESNOT meet2500-3000 target; do not represent conditionalceilingsasexpectations. Forcomparisononly,75 on7legConnor/USA/Pritchard/Dobson/DAL/Wemby/WSH wouldpay2719.56 ifallwin; NOTrecommendedallocation, notcalibratedchance, heavilyoverlapsaccepted17. Full135wouldneed+1751.85 to+2122.22 for2500-3000gross. No chasing/toppingup assumed.
+
+Freshrecheck: NBA04:30officialreport nochangefrom03:30 aftertimestampnormalization. Connorofficial3+7/8, Boldy3+8/9, rosteractive/no listedinjury, stillnotfinalgamelineup. DALgoaliesOettinger/Swaymanunconfirmed. Plannedbetsrequirefinalavailability/roleandgoaliechecks; ifunresolved/unavailable/worsequote, retaincash, no silent3.5shot substitution. Sources/HTTP/SHA receiptswork/deployment_0437/checks. No newstrongprobability/EVclaims, no newposter. Priorv189contentpreservedbelow.
+
+---
+
+# SOL LIGHT — FINAL REVISED 15 WITH EXPANDED PROPS / OCT20
+
+SHAUN final instruction after03:34ET: expand player props, check/double-check, lock this chat's own selection entry. Exact new frozen register SOL_LIGHT_FINAL_15_2026-10-20.json / libfile_98208eee5be48191b9e0ae333db4d203 v0, local /workspace/scratch/6b99ec33e23d/audit/SOL_LIGHT_FINAL_15_2026-10-20.json. This is selection-membership freeze for prospective comparison, NOT wager clearance or verified executable slip. Seven props + eight moneylines,15 distinct contracts checked. No wagers placed. Never rewrite older all-ML-heavy15,10,11 or shorter-ticket predictions/results. Append every miss/void/pending to this revision separately.
+
+PROPS: Robinson O6.5points; Cade Cunningham34+points+assists (not O34.5); Jaylen Brown O20.5points; Dylan Harper O23.5PRA (new revision replaces3s); Jason Robertson O2.5SOG; Matt Boldy O2.5SOG; Kyle Connor O2.5SOG. Boldy/Connor2.5 are requested alternate thresholds: account availability and quote UNKNOWN, do not silently accept3.5. ML: CAR,MTL,NYK,WSH,DAL,CBJ,NYI,EDM. All Oct20 candidate matchups in register. Team prices public snapshots, not liveaccount. Team leans remain favorites, no independent demonstrated edge.
+

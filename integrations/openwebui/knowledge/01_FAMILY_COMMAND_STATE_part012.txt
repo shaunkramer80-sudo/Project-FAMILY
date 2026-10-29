@@ -1,0 +1,216 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 6587-6796
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+          "401811018",
+          "401909094"
+        ],
+        "actual": 21.0,
+        "outcome": 0
+      },
+      {
+        "player": "Shai Gilgeous-Alexander",
+        "team": "OKC",
+        "opponent": "DAL",
+        "market": "SGA 3+ rebounds",
+        "stat": "rebounds",
+        "threshold": 3,
+        "direction": "OVER",
+        "hits": 45,
+        "n": 60,
+        "family_probability": 0.7419354838709677,
+        "grade": "C+",
+        "last10_hits": 7,
+        "last10_n": 10,
+        "season_hits": 3,
+        "season_n": 4,
+        "book": "Hard Rock",
+        "recorded_american_odds": null,
+        "break_even": null,
+        "edge_pp": null,
+        "frame": "f03",
+        "availability": "EXACT_MENU_LISTED_PRICE_HIDDEN",
+        "offered_at_recording": true,
+        "quote_time": "2026-10-28 19:45 CDT recording",
+        "forecast_issued_at_utc": "2026-10-29T00:50:18.500251+00:00",
+        "conditional": "Played-game frequency estimate; unvalidated current-game calibration",
+        "miss_event_ids": [
+          "401810102",
+          "401809797",
+          "401809835",
+          "401810297",
+          "401810325",
+          "401810339",
+          "401810354",
+          "401810361",
+          "401810436",
+          "401809248",
+          "401810909",
+          "401810925",
+          "401811010",
+          "401811018",
+          "401909094"
+        ],
+        "actual": 6.0,
+        "outcome": 1
+      },
+      {
+        "player": "Isaiah Hartenstein",
+        "team": "OKC",
+        "opponent": "DAL",
+        "market": "Hartenstein UNDER3.5 assists",
+        "stat": "assists",
+        "threshold": 4,
+        "direction": "UNDER",
+        "hits": 34,
+        "n": 51,
+        "family_probability": 0.660377358490566,
+        "grade": "C",
+        "last10_hits": 10,
+        "last10_n": 10,
+        "season_hits": 4,
+        "season_n": 4,
+        "book": "Hard Rock",
+        "recorded_american_odds": -105,
+        "break_even": 0.5121951219512195,
+        "edge_pp": 14.818223653934648,
+        "frame": "f07",
+        "availability": "EXACT_LINE_AND_PRICE_VISIBLE",
+        "offered_at_recording": true,
+        "quote_time": "2026-10-28 19:45 CDT recording",
+        "forecast_issued_at_utc": "2026-10-29T00:50:18.500251+00:00",
+        "conditional": "Played-game frequency estimate; unvalidated current-game calibration",
+        "miss_event_ids": [
+          "401809243",
+          "401809995",
+          "401810003",
+          "401810084",
+          "401810102",
+          "401809797",
+          "401810578",
+          "401810603",
+          "401810624",
+          "401810640",
+          "401810663",
+          "401810672",
+          "401810717",
+          "401810731",
+          "401810847",
+          "401810877",
+          "401810895"
+        ],
+        "actual": 3.0,
+        "outcome": 1
+      },
+      {
+        "player": "Shai Gilgeous-Alexander",
+        "team": "OKC",
+        "opponent": "DAL",
+        "market": "SGA UNDER31.5 points",
+        "stat": "points",
+        "threshold": 32,
+        "direction": "UNDER",
+        "hits": 34,
+        "n": 60,
+        "family_probability": 0.5645161290322581,
+        "grade": "D",
+        "last10_hits": 7,
+        "last10_n": 10,
+        "season_hits": 2,
+        "season_n": 4,
+        "book": "Hard Rock",
+        "recorded_american_odds": -110,
+        "break_even": 0.5238095238095238,
+        "edge_pp": 4.070660522273428,
+        "frame": "f06",
+        "availability": "EXACT_LINE_AND_PRICE_VISIBLE",
+        "offered_at_recording": true,
+        "quote_time": "2026-10-28 19:45 CDT recording",
+        "forecast_issued_at_utc": "2026-10-29T00:50:18.500251+00:00",
+        "conditional": "Played-game frequency estimate; unvalidated current-game calibration",
+        "miss_event_ids": [
+          "401810084",
+          "401810116",
+          "401810135",
+          "401809806",
+          "401809817",
+          "401810178",
+          "401810204",
+          "401810224",
+          "401810240",
+          "401810272",
+          "401810310",
+          "401810380",
+          "401810423",
+          "401810452",
+          "401810480",
+          "401810496",
+          "401810566",
+          "401810717",
+          "401810788",
+          "401810814",
+          "401810847",
+          "401810877",
+          "401810909",
+          "401810952",
+          "401909090",
+          "401909865"
+        ],
+        "actual": 21.0,
+        "outcome": 1
+      }
+    ],
+    "earlier_NHL_positive_gap_watches": "0of3hits;MeierO2.5/MakarU2.5/McMannU2.5allMISS",
+    "original_logistic_scorable": 11,
+    "one_missing_case_ungraded": true,
+    "original_grades_preserved": true,
+    "winner_selected_not_optimality_claim": true,
+    "full_scored_panels_in_checkpoint": "libfile_2b5059a5d4488191a9d0d01dad5d4e59",
+    "independent_audit": {
+      "status": "PASS_WITH_HINDSIGHT_SCOPE_LIMITATIONS",
+      "at_utc": "2026-10-29T05:30:54.447931+00:00",
+      "checks": {
+        "all_F60_outcome_replays": 60,
+        "original_forecasts_plus_abstention": 13,
+        "exact_menu_outcome_replays": 22,
+        "old_priced_rows_replayed": 6
+      },
+      "failures": [],
+      "HINDSIGHT_DATA_sha256": "301535d00610acdf15eb4e72c0c70d00289308399203ea8f81d66d56c89389ca",
+      "limitations": [
+        "Editorialwinnerselectionusesoutcomes;notapregameforecastoruniqueoptimalbetboard.",
+        "All3originalpositive-gappricedNHLwatchesMISS;pricepasshitscannotbereassignedasourwinners.",
+        "Repeated/nested/oppositethresholdsarecorrelated;instanceaccuracy/BrierarenotindependentbetaccuracyorROI.",
+        "MissingAsaNewellfinalboxrecordremainsungraded;Aaronabstentionretained."
+      ]
+    }
+  },
+  "validated_operating_lessons": [
+    {
+      "lesson": "Userexamplesaresearchcriteria,notplayerselectionanchors",
+      "evidence": "Oct29fullslateopportunityscreenversuspriorSGAfixation;coveragecensuspreserved"
+    },
+    {
+      "lesson": "Exactofferedcontractmustmatchprobabilitythresholdandbook",
+      "evidence": "SGA15+unofferedcorrection;Oct29currentjoin1235semantic/mathreplays"
+    },
+    {
+      "lesson": "Awinningoutcomedoesnotcreateapregameforecast",
+      "evidence": "Creel/Flaggwereunmodeled;Romanwaspassed;hindsightlabelsandoriginalgradesretained"
+    },
+    {
+      "lesson": "Positivefrequency-modelpricegapdoesnotdemonstrateaccuracy/edge",
+      "evidence": "All3Oct28positivegapNHLwatchesmissed;completeper-instancepanelsretained"
+    },
+    {
+      "lesson": "Ice-time-onlyscreenomitsforwardopportunities",
+      "evidence": "NHLstage1defense-heavyselectionpreserved;price-freeuniontop4forwardsfixedcoverage"
+    },
+    {
+      "lesson": "Recentrole/minuteschangesneedreview",
+      "evidence": "Currentratio/injuryholdswithoutPchange;policyperformanceeffectUNVALIDATED"
+    }
+  ]
+}

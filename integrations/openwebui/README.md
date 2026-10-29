@@ -138,3 +138,22 @@ works. The publisher uses the documented x-api-key header.
 A commit message containing `[verify-phone]` requests one live recall test after
 publishing. Normal context updates do not call a model. The real-reply result is
 reported separately; configuration success is not a recall test.
+
+## Full recovered record
+
+The knowledge folder contains 82 retrieval files built from 32 recovered source
+records, with byte-identical or contained duplicates cataloged rather than lost.
+It includes the full canonical handoff, command state, operator profile, current
+repository organization, original Formula Vault and MIDKNIGHT/CROWN records, and
+retrieved conversation excerpts. It is not every ChatGPT conversation, every
+artwork binary, or all research datasets. Source catalog and per-file provenance
+record exact scope. Zero credential patterns were found in this selected corpus.
+
+sync_full_record.py uses pinned official oikb with the existing internal embedding
+engine. It creates a dedicated private knowledge base, uploads changes, waits for
+all expected files to be linked, tests actual source retrieval, attaches the KB
+to SHOTIME • FAMILY, and creates a private Start Here chat with that preset.
+Uploaded file counts alone are not treated as successful indexing. No paid
+embedding provider, new LLM, new GPU, or recurring model inference is introduced.
+The full-record path remains unverified until its run reports
+FULL_RECORD_INDEXED_AND_LINKED. The Pod still needs durable storage and a stop timer.

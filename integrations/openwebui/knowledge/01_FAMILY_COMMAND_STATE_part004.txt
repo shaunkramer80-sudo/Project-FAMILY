@@ -1,0 +1,609 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1491-2093
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+      "bytes": 1119823,
+      "sha256": "24a85e2571d5735734ba0846174fd239f68f8bb0605564921e651281414e6ea8",
+      "payloads": 96,
+      "crc": "PASS",
+      "tests_log_complete": true
+    },
+    "markets_captured": 61,
+    "gold_vault_rows": 12,
+    "tonight_CFB_and_next_NFL_rows": 3,
+    "team_probabilities": "ExternalESPN MatchupPredictor or pairedno-vigmarketreference;NO FAMILYteamPclaimed",
+    "player_probabilities": "Original7FAMILYNBA/NHLestimatesunchanged;Romanobservedrates7gamesnotcalibratedforecasts",
+    "Diamond": null,
+    "green_promotions": 0,
+    "grades": "Editorialwatch/passjudgment;notmeasuredaccuracyorhumanrelease",
+    "Roman": {
+      "player": "Roman Gagliano",
+      "team": "Middle Tennessee",
+      "opponent": "Kennesaw State",
+      "game_start": "2026-10-28T23:00Z",
+      "created_at": "2026-10-28T21:39:10.637260+00:00",
+      "scope": "Workingintuitiongrades withobserved2026frequencies;notcalibratedfutureprobabilities",
+      "grade_basis": "Editorial lean from price/history;notpromotedFAMILYconfidence",
+      "rows": [
+        {
+          "market": "Anytime TD",
+          "american_odds": 150,
+          "quote_source": "DraftKings via public aggregator",
+          "hits": 2,
+          "games": 7,
+          "observed_rate": 0.2857142857142857,
+          "smoothed_reference": 0.3333333333333333,
+          "price_break_even": 0.4,
+          "grade": "D",
+          "color": "RED"
+        },
+        {
+          "market": "Over1.5 passingTD",
+          "american_odds": 146,
+          "quote_source": "FanDuel via public aggregator",
+          "hits": 5,
+          "games": 7,
+          "observed_rate": 0.7142857142857143,
+          "smoothed_reference": 0.6666666666666666,
+          "price_break_even": 0.4065040650406504,
+          "grade": "B",
+          "color": "YELLOW"
+        },
+        {
+          "market": "170+ passingyards",
+          "american_odds": -327,
+          "quote_source": "Primary DraftKingsNetwork table",
+          "hits": 6,
+          "games": 7,
+          "observed_rate": 0.8571428571428571,
+          "smoothed_reference": 0.7777777777777778,
+          "price_break_even": 0.765807962529274,
+          "grade": "B-",
+          "color": "YELLOW"
+        },
+        {
+          "market": "Under214.5 passingyards",
+          "american_odds": -114,
+          "quote_source": "FanDuel via public aggregator",
+          "hits": 4,
+          "games": 7,
+          "observed_rate": 0.5714285714285714,
+          "smoothed_reference": 0.5555555555555556,
+          "price_break_even": 0.5327102803738317,
+          "grade": "C+",
+          "color": "YELLOW"
+        },
+        {
+          "market": "Over219.5 passingyards",
+          "american_odds": -112,
+          "quote_source": "DraftKings via public aggregator",
+          "hits": 2,
+          "games": 7,
+          "observed_rate": 0.2857142857142857,
+          "smoothed_reference": 0.3333333333333333,
+          "price_break_even": 0.5283018867924528,
+          "grade": "D",
+          "color": "RED"
+        }
+      ],
+      "FAMILY_forecast_probability": null,
+      "release": "PAPER_RESEARCH_ONLY"
+    }
+  },
+  "football_recovered_sources": [
+    {
+      "library_file_id": "libfile_3a579818ff2c8191a32a0818a25e69a4",
+      "sha256": "1f01552f8e28fe0cc61a9e177c96768a0fd844ce7e8d53a82ea346c34b626121"
+    },
+    {
+      "library_file_id": "libfile_0db87c1001f4819199cba0502d0c2ebc",
+      "sha256": "11883a5272fc55c825cf1247edfc38942ff8402a0599225425956f1453ece5e0"
+    }
+  ],
+  "daily_coa_delivery": {
+    "saved_at": "2026-10-28T22:00:38.896471+00:00",
+    "date": "2026-10-28",
+    "artifacts": [
+      {
+        "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+        "library_file_id": "libfile_72874827dc488191b0918fb01366f231",
+        "version": 0,
+        "path": "/workspace/scratch/01dd35c88a39/output/pdf/PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+        "bytes": 6492939,
+        "sha256": "8048983170127236d2e806cc80cbd365df63a86ca1e3d6cd5572a02d88c7a51c"
+      },
+      {
+        "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+        "library_file_id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+        "version": 0,
+        "path": "/workspace/scratch/01dd35c88a39/coa28/PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+        "bytes": 3711713,
+        "sha256": "12dc63e6e504ed88d39c2c2553922d55a2323ac8e1f519f89eb1232cce6dce3f"
+      },
+      {
+        "name": "FAMILY_DAILY_COA_EVIDENCE_2026-10-28.zip",
+        "library_file_id": "libfile_0194db22ee648191bc566047e3d1edc6",
+        "version": 0,
+        "path": "/workspace/scratch/01dd35c88a39/coa28/FAMILY_DAILY_COA_EVIDENCE_2026-10-28.zip",
+        "bytes": 319059,
+        "sha256": "2614a03b58740ef3294ae4a35e22533cd4d3d29b5050ed18cd0e3fedf6c66165"
+      }
+    ],
+    "design_master_sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+    "design_approval_scope": "Existing V2 master only; no new edition approval assumed",
+    "data_sha256": "7a179c79a2f1e29ebbbac906e1b3378c11825d287bfe296da8824ce9aee3298e",
+    "feeds_capture_utc": "2026-10-28T21:50:45.627980+00:00 through 2026-10-28T21:50:56.780336+00:00",
+    "daily_scope": {
+      "CFB": 2,
+      "NBA": 12,
+      "NHL": 4,
+      "NFL": 0
+    },
+    "next_NFL": "CAR@GB 2026-10-29 19:15 CDT",
+    "graphic_featured_refs": 12,
+    "player_rows": 13,
+    "unique_players": 9,
+    "rates": "H7 observed7games, F frozen conditional model, E external ESPN, M no-vig market",
+    "working_lean": "Roman Gagliano 2+ passing TD at reported+146; editorialB/YELLOW; observed5/7 not calibrated futureP",
+    "green": 0,
+    "Diamond": null,
+    "FORTRESS": "HOLD",
+    "verification": {
+      "status": "PASS_FINAL_DATA_AND_VISUAL_QA",
+      "at": "2026-10-28T21:59:18.775921+00:00",
+      "pages": 4,
+      "png_size": [
+        2244,
+        2804
+      ],
+      "daily_games": 18,
+      "graphic_games": 12,
+      "player_rows": 13,
+      "unique_players": 9,
+      "unchanged_frozen_forecasts": 7,
+      "raw_HTTP_200": 19,
+      "all_four_pdf_pages_visually_inspected": true,
+      "graphic_width_guards": "PASS",
+      "PDF_bounds_guards": "PASS",
+      "independent_data_audit": "PASS_WITH_SCOPE_LIMITATIONS",
+      "checks": {
+        "PDF_sha256": "8048983170127236d2e806cc80cbd365df63a86ca1e3d6cd5572a02d88c7a51c",
+        "PNG_sha256": "12dc63e6e504ed88d39c2c2553922d55a2323ac8e1f519f89eb1232cce6dce3f",
+        "data_sha256": "7a179c79a2f1e29ebbbac906e1b3378c11825d287bfe296da8824ce9aee3298e"
+      },
+      "preserved_failures": [
+        "Relative metadata path rejected then corrected to absolute",
+        "SPORT header exceeded by 2.5 px; font corrected",
+        "Working-watch header exceeded 26 px; shortened label",
+        "Intermediate page-4 PNG incomplete; final page-4 separately rendered and fully decoded; PDF intact",
+        "Initial auditor assumption about absent NHL predictor corrected; receipt retained",
+        "Initial audit hash predates compilation timestamp change; final audit rerun and bound to final hash"
+      ],
+      "source_updates": {
+        "WSH_moneyline": {
+          "old": -230,
+          "new": -245
+        },
+        "WSH_total": {
+          "old": 6.5,
+          "new": 5.5
+        }
+      },
+      "Diamond": null,
+      "green": 0,
+      "human_approval": false,
+      "source_quote_status": "PUBLIC_SNAPSHOT_ACCOUNT_AVAILABILITY_UNKNOWN"
+    },
+    "independent_audit": {
+      "status": "PASS_DATA_AUDIT_WITH_SCOPE_LIMITATIONS",
+      "audited_at_utc": "2026-10-28T21:58:20.750573+00:00",
+      "independence": "Separate software auditor; no human governance/design approval",
+      "checks": {
+        "fresh_raw_receipt_hashes": 19,
+        "daily_market_full_source_and_arithmetic_rows": 18,
+        "Roman_historical_only_board_rows": 5,
+        "player_break_even_rows": 8,
+        "unchanged_frozen_probabilities_or_exact_complements": 7,
+        "unknown_quotes_preserved": 5,
+        "preserved_abstentions": 1,
+        "original_board_threshold_rows_unchanged": 7,
+        "design_master_exact_sha256": 1
+      },
+      "counts": {
+        "daily_markets": 18,
+        "displayed_markets": 12,
+        "sports": {
+          "NBA": 12,
+          "NHL": 4,
+          "CFB": 2
+        },
+        "player_rows": 13,
+        "frozen_probabilities": 7,
+        "historical_Roman_rows": 5,
+        "abstentions": 1,
+        "green_promotions": 0,
+        "Diamond": null,
+        "unique_players": 9
+      },
+      "issues": [],
+      "limitations": [
+        "Team percentages are external ESPN or market-no-vig references; no own FAMILY teamwin model claimed.",
+        "Roman seven-game frequencies are historical descriptions, not calibrated forecasts; frozen FAMILY rows condition on playing.",
+        "Prop indexed/thirdparty offers retain unknown account/update-clock caveats; missingquotes remain NULL.",
+        "Grades are editorial readiness/price judgments, not measured accuracy or governance approval.",
+        "Data/master hash verified here; layout and phone readability remain separate visualQA checks.",
+        "No targetoutcomes or protectedholdouts accessed. Earlier metadata failure remains recorded."
+      ],
+      "preserved_audit_failure": {
+        "error": "Initial auditor assumed summary_capture exists on all18rows; NHL4rows intentionally use MARKET_NO_VIG with no externalpredictor. Corrected audit branches on explicitsource label; no source/forecast edits."
+      },
+      "artifact_sha256": {
+        "DAILY_COA_DATA.json": "7a179c79a2f1e29ebbbac906e1b3378c11825d287bfe296da8824ce9aee3298e",
+        "master": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+        "COA_BOARD.json": "2114190b45e6f55aa6c2649cf893d6976cef637fb85edc32e150d26c539d5b68",
+        "WORKING_PROP_BOARD.json": "fd6f720cc0fb6d967fa4f907545a9c6ecf9cb35185731d9aee1386197e68534b",
+        "audit_script": "c527f6e3ee81908a97497fac5aba5f088dbccf7c555f43a9c5e367c02f3d0beb"
+      },
+      "release": "INFORMATION_ONLY / FORTRESS HOLD",
+      "previous_receipt": {
+        "path": "coa28/INDEPENDENT_DAILY_COA_AUDIT_PRE_FINAL.json",
+        "sha256": "138233453f7936371f334e621eb0957324f4098424a3c599cbb8625e1cfbec9e",
+        "previous_data_sha256": "ee140856573a237b79b3cbc6b0929e36ab117e51f7fe8314b134c81dfee67ee1",
+        "reason": "Data created_at advanced during visual-label correction; final bounded data audit rerun passed. No forecast probability changes."
+      }
+    },
+    "source_parent_state_version": 7,
+    "source_parent_handoff_version": 232,
+    "original_historical_accuracy_tests_rerun": false
+  },
+  "presentation_amendment": {
+    "date": "2026-10-28",
+    "numeric_forecasts_unchanged": true,
+    "FCS_today_checked_ESPN_groups81_games": 0,
+    "Hard_Rock_prices": "UNVERIFIED; other-book prices retained as references",
+    "parlay_candidates": [
+      {
+        "legs": [
+          "ATL moneyline",
+          "MIN moneyline"
+        ],
+        "grade": "B",
+        "color": "YELLOW",
+        "basis": "Separate games; supportive external estimates; ticket price unverified"
+      },
+      {
+        "legs": [
+          "Roman Gagliano 2+ passing TD",
+          "ATL moneyline"
+        ],
+        "grade": "C",
+        "color": "YELLOW",
+        "basis": "Small Roman historical sample; no calibrated joint probability"
+      },
+      {
+        "legs": [
+          "KENN moneyline",
+          "JXST moneyline"
+        ],
+        "grade": "D",
+        "color": "RED",
+        "basis": "Each below captured price break-even; PASS"
+      }
+    ],
+    "grade_definition": "D = pass at listed price, not a prediction of defeat; no automatic opposite-side selection",
+    "design": "Existing V2; prior tier info retained on PDF page3; space reused for graded parlay candidates",
+    "data_audit_scope": "Original numeric data audit remains applicable; new editorial parlay grades are not independently validated forecasts",
+    "gold_vault_order": "STRICT_PERCENT_DESCENDING_GRADE_CONSISTENT",
+    "color_policy": {
+      "B+": "GREEN",
+      "B": "LIGHT_GREEN",
+      "B-": "YELLOW",
+      "C+": "YELLOW",
+      "C": "YELLOW",
+      "D": "RED",
+      "ABSTAIN": "GRAY"
+    },
+    "player_props_order": "STRICT_PERCENT_DESCENDING_GRADE_CONSISTENT",
+    "grade_basis": "DISPLAYED_PERCENTAGE_ONLY_NOT_VALUE_OR_VALIDATION",
+    "grade_floor_percent": {
+      "A+": 98,
+      "A": 93,
+      "A-": 90,
+      "B+": 85,
+      "B": 80,
+      "B-": 75,
+      "C+": 70,
+      "C": 65,
+      "C-": 60,
+      "D": 50,
+      "F": 0
+    },
+    "parlay_grade": "GRADE_OF_EXPLICIT_MODEL_LOWER_BOUND; NOT_JOINT_POINT_FORECAST",
+    "latest_user_override": "A+98minimum;C-beforeD;low-milestonecoverage;watchedthesesvisible"
+  },
+  "current_daily_coa": {
+    "date_CDT": "2026-10-29",
+    "saved_at": "2026-10-29T05:43:39.243945+00:00",
+    "artifacts": [
+      {
+        "name": "PROJECT_DIAMOND_COA_AND_HINDSIGHT_2026-10-29.pdf",
+        "library_file_id": "libfile_1f8058cdc790819194b87ad7b2ab3ea4",
+        "file_id": "file_00000000de90820db4e6ddad941cdb51",
+        "version": 0,
+        "generated_source_bytes": 13255172,
+        "generated_source_sha256": "6541b5d77754fdc40f525891e6321791dd816afd635c3f1a4ef8f03cb4d0f7e6",
+        "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+        "write_succeeded": true,
+        "local_metadata_applied": true
+      },
+      {
+        "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-29.png",
+        "library_file_id": "libfile_ed9b5a4523308191bbfa3962cc234152",
+        "file_id": "file_000000003a4881f9891bdb4b42026c05",
+        "version": 0,
+        "generated_source_bytes": 3930637,
+        "generated_source_sha256": "4e6a0b249edc5cde680df4b8414ddada9eb908e8639ae6fa3c1ae476011a80d7",
+        "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+        "write_succeeded": true,
+        "local_metadata_applied": true
+      },
+      {
+        "name": "HINDSIGHT_COA_2026-10-28.png",
+        "library_file_id": "libfile_0aa9f8c1e3e4819197a1ccd12b2f67c3",
+        "file_id": "file_000000008b3081f9a9a777196303bc1d",
+        "version": 0,
+        "generated_source_bytes": 3796602,
+        "generated_source_sha256": "6c1dc7900c753f5d9886ad279cfc877f94be5ed9001aa79df2deb2af85741de6",
+        "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+        "write_succeeded": true,
+        "local_metadata_applied": true
+      },
+      {
+        "name": "FAMILY_BOARD_CHECKPOINT_2026-10-29.zip",
+        "library_file_id": "libfile_2b5059a5d4488191a9d0d01dad5d4e59",
+        "file_id": "file_000000000be4820da57aaad96a806150",
+        "version": 0,
+        "generated_source_bytes": 9405281,
+        "generated_source_sha256": "bc48e3485753621d390c4494a85914b914ac4e4d5146be02d9e0fc682c2213f9",
+        "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+        "write_succeeded": true,
+        "local_metadata_applied": true
+      },
+      {
+        "name": "NHL_SOURCE_EVIDENCE_2026-10-29.zip",
+        "library_file_id": "libfile_fb16735788388191b4b1776b0ff9221f",
+        "file_id": "file_00000000db54820d9474949c853565c0",
+        "version": 0,
+        "generated_source_bytes": 63454417,
+        "generated_source_sha256": "71825bf76cbce0f1bf064e3d4840d71bb4ce53c4821ac3874074c3816603c969",
+        "hash_scope": "GeneratedlocalbytesbeforeLibraryretentionsignature/transform,notassertedstoredsignedPDFhash",
+        "write_succeeded": true,
+        "local_metadata_applied": true
+      }
+    ],
+    "data_sha256": "ea9a6e43333d29a37b3be820c96f11a489bb1fd7423f670c5dc55fd8d4cfcefc",
+    "freeze_refs": {
+      "NBA": {
+        "sha256": "5ca1073312c45b3498bdc0a8b1ee2762a7aadb4af675d2f800beb48e1298a3bf",
+        "issued_at": "2026-10-29T05:15:49.804132+00:00"
+      },
+      "NHL": {
+        "sha256": "f82d1cd59a13c86765aca6f24842152347a43f919c4e4d9c621e8a07745173ea",
+        "issued_at": "2026-10-29T05:21:57.454257+00:00"
+      },
+      "FOOTBALL": {
+        "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "issued_at": "2026-10-29T05:20:21.858928+00:00"
+      }
+    },
+    "counts": {
+      "market_rows": 4697,
+      "matched_rows": 1235,
+      "unique_contracts": 725,
+      "positive_gap_contracts": 336,
+      "featured": 12,
+      "unique_model_players": 184
+    },
+    "games": {
+      "NBA": 3,
+      "NHL": 11,
+      "NFL": 1,
+      "FBS": 2,
+      "FCS": 1
+    },
+    "scope": {
+      "NBA_all_roster_players": 102,
+      "NHL_screened_skater_subset": 167,
+      "football_role_candidates": 66,
+      "matched_unique_players": 184
+    },
+    "featured": [
+      {
+        "sport": "NFL",
+        "event_id": "401873023",
+        "matchup": "Carolina Panthers at Green Bay Packers",
+        "start_utc": "2026-10-30T00:15Z",
+        "player_name": "Bryce Young",
+        "player_id": "4685720",
+        "team": "CAR",
+        "stat": "rush_yds",
+        "line": 10.5,
+        "side": "under",
+        "american_odds": -112,
+        "book": "DraftKings",
+        "source_url": "https://betsharp.com/nfl/game/2026-10-29-carolina-panthers-at-green-bay-packers",
+        "captured_at": "2026-10-29T05:17:22.904422+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "nfl_401873023.html",
+        "source_market": "rush_yds",
+        "own_probability": 0.875,
+        "own_grade": "B+",
+        "own_model": "FAMILY_F2026_BETA11_SHORT_SAMPLE_V1",
+        "own_history_n": 6,
+        "own_history_hits": 6,
+        "own_mean": 5.666666666666667,
+        "own_last3_mean": 6.0,
+        "own_last3_hits": 3,
+        "market_break_even": 0.5283018867924528,
+        "edge_pp": 34.66981132075472,
+        "role_notes": [],
+        "current_role_clearance": "NOT_FINAL_INACTIVES",
+        "forecast_frozen_at": "2026-10-29T05:20:21.858928+00:00",
+        "forecast_freeze_sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "limitations": "Onlycurrent2026same-teamplayedgames3-8;notcalibratedopponent-adjustedfutureprobability",
+        "prior_event_ids": [
+          "401872661",
+          "401872933",
+          "401872949",
+          "401872978",
+          "401872998",
+          "401873018"
+        ],
+        "id": "FB3",
+        "family_probability": 0.875,
+        "grade": "B+",
+        "price_break_even": 0.5283018867924528,
+        "gap_pp": 34.66981132075472,
+        "model": "F2026",
+        "history_n": 6,
+        "hits": 6,
+        "model_player_name": "Bryce Young",
+        "status": "NOT_FINAL_INACTIVES",
+        "minutes_recent": null,
+        "minutes_prior": null,
+        "model_freeze": {
+          "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+          "issued_at": "2026-10-29T05:20:21.858928+00:00"
+        }
+      },
+      {
+        "sport": "NBA",
+        "event_id": "401909894",
+        "matchup": "Sacramento Kings at New Orleans Pelicans",
+        "start_utc": "2026-10-30T00:00Z",
+        "player_name": "Zach LaVine",
+        "player_id": "3064440",
+        "team": "SAC",
+        "stat": "assists",
+        "line": 3.5,
+        "side": "under",
+        "american_odds": -119,
+        "book": "DraftKings",
+        "source_url": "https://betsharp.com/nba/game/2026-10-29-sacramento-kings-at-new-orleans-pelicans",
+        "captured_at": "2026-10-29T05:15:05.787700+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "nba_401909894.html",
+        "source_market": "assists",
+        "quote_side_original": "under",
+        "quote_team_original": "SAC",
+        "id": "Q359",
+        "family_probability": 0.8,
+        "grade": "B",
+        "price_break_even": 0.54337899543379,
+        "gap_pp": 25.662100456621005,
+        "model": "F60v1",
+        "history_n": 43,
+        "hits": 35,
+        "model_player_name": "Zach LaVine",
+        "status": "NOT_LISTED_IN_CAPTURED_ROSTER_INJURIES_NOT_MEDICAL_CLEARANCE",
+        "minutes_recent": 32.4,
+        "minutes_prior": 31.86046511627907,
+        "model_freeze": {
+          "sha256": "5ca1073312c45b3498bdc0a8b1ee2762a7aadb4af675d2f800beb48e1298a3bf",
+          "issued_at": "2026-10-29T05:15:49.804132+00:00"
+        },
+        "last10_hits": 7,
+        "last10_n": 10,
+        "current_season_hits": 2,
+        "current_season_n": 4
+      },
+      {
+        "sport": "FBS",
+        "event_id": "401869963",
+        "matchup": "Troy Trojans at James Madison Dukes",
+        "start_utc": "2026-10-29T23:30Z",
+        "player_name": "Cole Keller",
+        "player_id": "5301871",
+        "team": "JMU",
+        "stat": "rec_yds",
+        "line": 24.5,
+        "side": "over",
+        "american_odds": -155,
+        "book": "BetMGM",
+        "source_url": "https://betsharp.com/ncaaf/game/2026-10-29-troy-trojans-at-james-madison-dukes",
+        "captured_at": "2026-10-29T05:17:40.165420+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "fbs_401869963.html",
+        "source_market": "rec_yds",
+        "own_probability": 0.8,
+        "own_grade": "B",
+        "own_model": "FAMILY_F2026_BETA11_SHORT_SAMPLE_V1",
+        "own_history_n": 8,
+        "own_history_hits": 7,
+        "own_mean": 43.75,
+        "own_last3_mean": 62.333333333333336,
+        "own_last3_hits": 3,
+        "market_break_even": 0.6078431372549019,
+        "edge_pp": 19.215686274509814,
+        "role_notes": [],
+        "current_role_clearance": "NOT_FINAL_INACTIVES",
+        "forecast_frozen_at": "2026-10-29T05:20:21.858928+00:00",
+        "forecast_freeze_sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+        "limitations": "Onlycurrent2026same-teamplayedgames3-8;notcalibratedopponent-adjustedfutureprobability",
+        "prior_event_ids": [
+          "401869960",
+          "401867929",
+          "401860887",
+          "401869961",
+          "401869962",
+          "401869949",
+          "401869957",
+          "401869845"
+        ],
+        "id": "FB4",
+        "family_probability": 0.8,
+        "grade": "B",
+        "price_break_even": 0.6078431372549019,
+        "gap_pp": 19.215686274509814,
+        "model": "F2026",
+        "history_n": 8,
+        "hits": 7,
+        "model_player_name": "Cole Keller",
+        "status": "NOT_FINAL_INACTIVES",
+        "minutes_recent": null,
+        "minutes_prior": null,
+        "model_freeze": {
+          "sha256": "31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe",
+          "issued_at": "2026-10-29T05:20:21.858928+00:00"
+        }
+      },
+      {
+        "sport": "NFL",
+        "event_id": "401873023",
+        "matchup": "Carolina Panthers at Green Bay Packers",
+        "start_utc": "2026-10-30T00:15Z",
+        "player_name": "Jordan Love",
+        "player_id": "4036378",
+        "team": "GB",
+        "stat": "pass_tds",
+        "line": 1.5,
+        "side": "over",
+        "american_odds": -141,
+        "book": "BetRivers",
+        "source_url": "https://betsharp.com/nfl/game/2026-10-29-carolina-panthers-at-green-bay-packers",
+        "captured_at": "2026-10-29T05:17:22.904422+00:00",
+        "quote_updated_at": null,
+        "availability_status": "PUBLIC_BOOK_SPECIFIC_AGGREGATOR_SNAPSHOT_NOT_ACCOUNT_VERIFIED",
+        "source_class": "BETSHARP_AGGREGATED_BOOK_QUOTE",
+        "source_file": "nfl_401873023.html",
+        "source_market": "pass_tds",
+        "own_probability": 0.7777777777777778,
+        "own_grade": "B-",

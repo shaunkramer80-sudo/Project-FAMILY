@@ -1,0 +1,705 @@
+{
+  "created_date": "2026-10-29",
+  "scope": "All text records in the recovered portable package plus latest full canonical handoff, command state, operator profile, repository organization and conversation excerpts. Not an account-wide transcript export.",
+  "sources": [
+    {
+      "source": "FAMILY_MODE_HANDOFF_START_HERE.md",
+      "source_sha256": "f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403",
+      "source_bytes": 806556,
+      "parts": [
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part001.txt",
+          "first_line": 1,
+          "last_line": 171,
+          "sha256": "b0265ccbf543b7335cc6d25f43e1f7760bafd166565cd1162825ab722d5f5273"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part002.txt",
+          "first_line": 172,
+          "last_line": 332,
+          "sha256": "cf3f5fc325044f4facc06e92310dfde524127896f16916b59114bf0d95843acb"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part003.txt",
+          "first_line": 333,
+          "last_line": 480,
+          "sha256": "7657e900b7277f9c748c4df5680d5e5bda783705838ce0e07f7f2900f8683dd3"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part004.txt",
+          "first_line": 481,
+          "last_line": 608,
+          "sha256": "6c5bca2fdfd3dc063eb64853e8a1146a29b7da0422e6f22af58130495c9b6f74"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part005.txt",
+          "first_line": 609,
+          "last_line": 730,
+          "sha256": "987423fe619080948eecd493f2d597cd83be6f8d328208590aaf5abf5326b191"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part006.txt",
+          "first_line": 731,
+          "last_line": 1062,
+          "sha256": "a696fcfe2687e3baca03c9324d6b2f1e2f58ed1a4e0a834ff97a103b8db0ed42"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part007.txt",
+          "first_line": 1063,
+          "last_line": 1523,
+          "sha256": "625506910f2a3b770dbbd46563708170c55060c23eee3d171fc3d880dd4fb45d"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part008.txt",
+          "first_line": 1524,
+          "last_line": 1646,
+          "sha256": "0ebb28b60340c2d14d144aba0d43432a0511b77eef230eabb1ac62c7d4b94adc"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part009.txt",
+          "first_line": 1647,
+          "last_line": 1758,
+          "sha256": "07bffe72ada84ab0700fc05a300403d415e8ccf46cdaedc88e298131be7274e8"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part010.txt",
+          "first_line": 1759,
+          "last_line": 1868,
+          "sha256": "bc8833407d6fadb1705537b2cf4fedaea8a35f7c7b3ad90b139d20f676c83bd8"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part011.txt",
+          "first_line": 1869,
+          "last_line": 1973,
+          "sha256": "05a4b55d0dfe8628785575f50f4994777f1ccf1b1d114e6e0a7eb15785adcc9a"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part012.txt",
+          "first_line": 1974,
+          "last_line": 2083,
+          "sha256": "2a33952bc8176e56ad29e32fd170f7e811a5c8b1da57c5b1033bd6cf9c1e9b4f"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part013.txt",
+          "first_line": 2084,
+          "last_line": 2185,
+          "sha256": "33cba015057efb2a37a9ad115902d3d757e2c756b51cedf36b78f30c0ad5b185"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part014.txt",
+          "first_line": 2186,
+          "last_line": 2296,
+          "sha256": "936c47f77e4e3f41ab01f0b476cf86f9223fb7d8ef7962c0d204d8bcdbf4fd41"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part015.txt",
+          "first_line": 2297,
+          "last_line": 2435,
+          "sha256": "91203820bd56f8b2ff2e01968908f38ba450c214c008341d002779b55a1ccf63"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part016.txt",
+          "first_line": 2436,
+          "last_line": 2534,
+          "sha256": "1b9bdc140dcaf9d599f46a8c2fd9257626f729a732cc5b4dd5c75cc04be68cd4"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part017.txt",
+          "first_line": 2535,
+          "last_line": 2651,
+          "sha256": "8f9cc8fd6871d51b42c01b133f5a122dc02033845c2588d2aec6b57438e45da5"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part018.txt",
+          "first_line": 2652,
+          "last_line": 2753,
+          "sha256": "448c4090151fa5fd8c7a17b9fda1b4b6a84e417be84e0a3c6e0757f6f7338f54"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part019.txt",
+          "first_line": 2754,
+          "last_line": 2855,
+          "sha256": "76a28b1a015a1231ff3ba461f786c8c216f1728f47a0c827b0043e39b5c9fbbb"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part020.txt",
+          "first_line": 2856,
+          "last_line": 2965,
+          "sha256": "f2a5457afccb5376f1fc749016ad11fa4c274424e4135e467a12773eea38243d"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part021.txt",
+          "first_line": 2966,
+          "last_line": 3065,
+          "sha256": "d62e64d6e283628ae5255ca94fe01b4af38a7f39c08e1a164b4d78a80c527bd5"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part022.txt",
+          "first_line": 3066,
+          "last_line": 3174,
+          "sha256": "26fa7f74c63caf7d56edc8703c9d811f54461b08809be770e61bbdd72b678c1d"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part023.txt",
+          "first_line": 3175,
+          "last_line": 3270,
+          "sha256": "5269cdd5924c879a3a4c2c888228fdffc42de57dde072fd5626310a75202ff50"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part024.txt",
+          "first_line": 3271,
+          "last_line": 3370,
+          "sha256": "461cfe2b7c76dd354fa5afb5a20786c8f867efcbc64eb881fdd994dcf7a44caf"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part025.txt",
+          "first_line": 3371,
+          "last_line": 3464,
+          "sha256": "3cb1683ae9161c3549f8d8588b9830762f3c3d894b6d61efef50238992094cc2"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part026.txt",
+          "first_line": 3465,
+          "last_line": 3554,
+          "sha256": "cd6b9565c602710bfe6e27a04deb724fff493e6925b51d4fd46e39cdad54ed86"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part027.txt",
+          "first_line": 3555,
+          "last_line": 3650,
+          "sha256": "11383d590041aca474673595e74d45f3e0a1cce77f8ce951308148cf9f85fecd"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part028.txt",
+          "first_line": 3651,
+          "last_line": 3755,
+          "sha256": "d46677eae335940057a70ae619edc34c3a8fce3c6c05214e586da7646228c2da"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part029.txt",
+          "first_line": 3756,
+          "last_line": 3842,
+          "sha256": "d625c2619cf780eb33223de0d95e8783e6d07c8a064508a1a0e89d764e593182"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part030.txt",
+          "first_line": 3843,
+          "last_line": 3908,
+          "sha256": "2a7df72b26b503ff2188b95b1715ac44112da1e7a880bac8b0de81d6a915da43"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part031.txt",
+          "first_line": 3909,
+          "last_line": 3993,
+          "sha256": "d48f4dae442b4b182334328b7b509572d7658694caf2f090200f6a8c64d77438"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part032.txt",
+          "first_line": 3994,
+          "last_line": 4079,
+          "sha256": "2bb089ac2e50c3cc8076a2f8bb75cc3f7b321ba98afd527d95044c6c1fd74222"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part033.txt",
+          "first_line": 4080,
+          "last_line": 4160,
+          "sha256": "f9ba7511ae23bdf2cc3574d5cf9b1ccc07cf3775830ad265a5a58ccde10636e4"
+        },
+        {
+          "path": "00_FAMILY_MODE_HANDOFF_START_HERE_part034.txt",
+          "first_line": 4161,
+          "last_line": 4279,
+          "sha256": "28070fec51b4ebc76d2afddeb350ce85892ed4f177c4de230233fca70814bc75"
+        }
+      ]
+    },
+    {
+      "source": "FAMILY_COMMAND_STATE.json",
+      "source_sha256": "e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4",
+      "source_bytes": 270485,
+      "parts": [
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part001.txt",
+          "first_line": 1,
+          "last_line": 338,
+          "sha256": "56780f36289849d74387c4a451c776b16fd00493969f3cf89e4114f8b770bff5"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part002.txt",
+          "first_line": 339,
+          "last_line": 861,
+          "sha256": "69bbbb45eda678b3ac58fbab0baff98fb940b1615af034b339a62fbfff9e39a5"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part003.txt",
+          "first_line": 862,
+          "last_line": 1490,
+          "sha256": "b53ab847e2e744d918e13b9f0b7acd341fbaf08bdb01125d9af3d67758295cf0"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part004.txt",
+          "first_line": 1491,
+          "last_line": 2093,
+          "sha256": "5f04f9e14d21b204a4802223f1da58332a487f97db8a642a344234bd8d5034b2"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part005.txt",
+          "first_line": 2094,
+          "last_line": 2709,
+          "sha256": "35f78fe9d5384720b40c4948c2fb26eebcae53a9d7d6c834e544bbcfc138aab7"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part006.txt",
+          "first_line": 2710,
+          "last_line": 3331,
+          "sha256": "ebac6a7e3a816bee34fad8a5a5a401bdd8f7dc35488f3fae2bc83644f97c2f24"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part007.txt",
+          "first_line": 3332,
+          "last_line": 3930,
+          "sha256": "38975ecafbb511777ae4213c568b30ea2e841ae64c96007e77ecf1887959e6c6"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part008.txt",
+          "first_line": 3931,
+          "last_line": 4528,
+          "sha256": "3a79f5f32574e985dc5b630446ead5ee3f9803e5d5a863d3e5fa6fb5100c7807"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part009.txt",
+          "first_line": 4529,
+          "last_line": 5180,
+          "sha256": "abde93a88b2f0f5fb0d2fd2846bc15cccb6424dbaa3e57b7016b6a59a8df0c7a"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part010.txt",
+          "first_line": 5181,
+          "last_line": 5910,
+          "sha256": "000483d29a7eb71df6725cf909f73d4847c8b50089f18fa76afe2959c599fb92"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part011.txt",
+          "first_line": 5911,
+          "last_line": 6586,
+          "sha256": "64b7cb6e7c63b9de0419c35e9e36d4ae2c7b36a785de8f28d005d7d642b8bd5a"
+        },
+        {
+          "path": "01_FAMILY_COMMAND_STATE_part012.txt",
+          "first_line": 6587,
+          "last_line": 6796,
+          "sha256": "b9f779cd20ccc3ffb8feb3eca80dc9792aea4f8070d335e3af6bf45b363b9514"
+        }
+      ]
+    },
+    {
+      "source": "FAMILY_SHAUN_OPERATOR_PROFILE.json",
+      "source_sha256": "717357259bac1309892d3472ce718350cf2f7a732c54abe3b17b2f5d4051e8c0",
+      "source_bytes": 13922,
+      "parts": [
+        {
+          "path": "02_FAMILY_SHAUN_OPERATOR_PROFILE_part001.txt",
+          "first_line": 1,
+          "last_line": 191,
+          "sha256": "a2009ce932c53e07fbdd12831dee44697df3103602311579f7aafb0440ac83a9"
+        }
+      ]
+    },
+    {
+      "source": "CURRENT_ORGANIZATION_REGISTRY.json",
+      "source_sha256": "f3afdd0c4a540dd4093b979df489e20af2066b98a66938324cbbb195dc082919",
+      "source_bytes": 8206,
+      "parts": [
+        {
+          "path": "03_CURRENT_ORGANIZATION_REGISTRY_part001.txt",
+          "first_line": 1,
+          "last_line": 358,
+          "sha256": "cd55e5cdc21de7ed70e068675abae5d0d54d6069b9da4727fc1da694f1289dd3"
+        }
+      ]
+    },
+    {
+      "source": "CONVERSATION_RECOVERY_2026-10-29.txt",
+      "source_sha256": "b6be96b89a621fbfa8448ea95c0b4a5fc2c9a288574574f71d50acc7f93cc43e",
+      "source_bytes": 10144,
+      "parts": [
+        {
+          "path": "04_CONVERSATION_RECOVERY_2026-10-29_part001.txt",
+          "first_line": 1,
+          "last_line": 55,
+          "sha256": "703baa523e50dc7514101c5a85808677b4adf1b5ab20c1dc3c504fd2a66f1ec5"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/CROWN_1993_DATE_MAP.json",
+      "source_sha256": "cd29a42bba0b05b53e3a462e54ec7a558e73acba5d6ae9f719672e99323c35f5",
+      "source_bytes": 95313,
+      "parts": [
+        {
+          "path": "05_CROWN_1993_DATE_MAP_part001.txt",
+          "first_line": 1,
+          "last_line": 922,
+          "sha256": "751cdca706c8caf1c901963a73df9fd233528d90438847a005f01b404da7fde1"
+        },
+        {
+          "path": "05_CROWN_1993_DATE_MAP_part002.txt",
+          "first_line": 923,
+          "last_line": 1848,
+          "sha256": "a6819c791ac655fa5f312d9aea2f641e7738d69b731ac9f08c5d1e365352cb18"
+        },
+        {
+          "path": "05_CROWN_1993_DATE_MAP_part003.txt",
+          "first_line": 1849,
+          "last_line": 2771,
+          "sha256": "0d05fc111549be730e482c52ef65f7d2bca5d68c067a1b53a09636a1aa9d2af5"
+        },
+        {
+          "path": "05_CROWN_1993_DATE_MAP_part004.txt",
+          "first_line": 2772,
+          "last_line": 3668,
+          "sha256": "64db7bfa8d22d580156c13c61c86aee87633501f0cf2b3e013ea56e77179e916"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/MANIFEST.json",
+      "source_sha256": "8bf2d85827c6823603a4286eb89e20faf77841cd9a3a3756d6cf8ff9cd5f1a8b",
+      "source_bytes": 4684,
+      "parts": [
+        {
+          "path": "06_MANIFEST_part001.txt",
+          "first_line": 1,
+          "last_line": 136,
+          "sha256": "d3a869a31fa073cb4a320cf205585d4d5092e7533d6857748e043975587499e4"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/PROJECT_FAMILY_COPY_ALL.html",
+      "source_sha256": "b9bc19ee5e2c46c87bffdad1978d7ece866beb57e6a5fec073e59691d1a38575",
+      "source_bytes": 54486,
+      "parts": [
+        {
+          "path": "07_PROJECT_FAMILY_COPY_ALL_part001.txt",
+          "first_line": 1,
+          "last_line": 159,
+          "sha256": "4f98d457b408fb0f38e18c480c244b04bf15d70b33fb352c5731a55f1515248b"
+        },
+        {
+          "path": "07_PROJECT_FAMILY_COPY_ALL_part002.txt",
+          "first_line": 160,
+          "last_line": 317,
+          "sha256": "5abe4d999b467afc365bd6018c8923452a9c464f4a73d4f0dcafaaf4cc1acc92"
+        },
+        {
+          "path": "07_PROJECT_FAMILY_COPY_ALL_part003.txt",
+          "first_line": 318,
+          "last_line": 359,
+          "sha256": "891f08b0a80115385c2201a78a3c8da4b592b5ab16c4e70c7ed17a78e55bca10"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/PROJECT_FAMILY_MASTER_HANDOFF.md",
+      "source_sha256": "efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88",
+      "source_bytes": 52257,
+      "parts": [
+        {
+          "path": "08_PROJECT_FAMILY_MASTER_HANDOFF_part001.txt",
+          "first_line": 1,
+          "last_line": 166,
+          "sha256": "d5a29d82d369de402a43925b2018161df0448360f4fac03744b2b0804e59a93c"
+        },
+        {
+          "path": "08_PROJECT_FAMILY_MASTER_HANDOFF_part002.txt",
+          "first_line": 167,
+          "last_line": 323,
+          "sha256": "4f3de27a56a781f573202d572657a6101daa4bca76f07944261e0bc312d39c56"
+        },
+        {
+          "path": "08_PROJECT_FAMILY_MASTER_HANDOFF_part003.txt",
+          "first_line": 324,
+          "last_line": 355,
+          "sha256": "770c977f98a4a0aaf15956aeb5d51069492ff0f7ce611ed66110dbcb8d4f7246"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/PROJECT_FAMILY_MASTER_HANDOFF.txt",
+      "source_sha256": "efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88",
+      "source_bytes": 52257,
+      "parts": [],
+      "duplicate_of": "portable/PROJECT_FAMILY/PROJECT_FAMILY_MASTER_HANDOFF.md"
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/README.txt",
+      "source_sha256": "5df78867def88778f222aa994bbd3bf779ea814c3e70a33b59a544fa5bad34d9",
+      "source_bytes": 2170,
+      "parts": [
+        {
+          "path": "10_README_part001.txt",
+          "first_line": 1,
+          "last_line": 22,
+          "sha256": "391beb2aafb3adf182ae435827aa7f8f47d6736af2b34ae83a1c6c4a2e544811"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/SOURCES_AND_LIMITS.md",
+      "source_sha256": "947646e51c373a4d5f9351efbb1ccc169b3e68391b6fab30601bd5c868c87b01",
+      "source_bytes": 2979,
+      "parts": [
+        {
+          "path": "11_SOURCES_AND_LIMITS_part001.txt",
+          "first_line": 1,
+          "last_line": 23,
+          "sha256": "82205732851118239e7814cbb8d76563501d4a30cd86b5337ae65f38201a97f7"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/00_FORMULA_VAULT_START_HERE.md",
+      "source_sha256": "9100bffde68a8f03be74087c038f02d0113711f62687529e7a1250e6adba2f87",
+      "source_bytes": 545,
+      "parts": [
+        {
+          "path": "12_00_FORMULA_VAULT_START_HERE_part001.txt",
+          "first_line": 1,
+          "last_line": 11,
+          "sha256": "49b236edd1138cf755887b6c23ad5f7d6deda87be117a789e62dbf60471eff09"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-002_NO-VIG_BASELINE.md",
+      "source_sha256": "1b971a2540e7249986edd51863771f92e4c7c52f330129adbc2cf1110fc1d860",
+      "source_bytes": 741,
+      "parts": [
+        {
+          "path": "13_F-002_NO-VIG_BASELINE_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "2ecc3626044975bb0937a7983af853b4c149ac4d8b72dd20ffc94bd4d2d783ba"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-003_BETA-BINOMIAL_HIT_RATE.md",
+      "source_sha256": "186c8f02baf75b4fecacbcd3eefa88fc4ef6d8ce104c6d5e5447f58dd10d18bc",
+      "source_bytes": 735,
+      "parts": [
+        {
+          "path": "14_F-003_BETA-BINOMIAL_HIT_RATE_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "974d40edc119b31fd49f251e41c6de44c8264f8b5ca5637cc21ae236d1d3b72b"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-004_EXPONENTIALLY_WEIGHTED_OPPORTUNITY.md",
+      "source_sha256": "3c4b9dcdc2615f0f6c09acae08541889a5cae48a9907967568e60d7028a1bd4d",
+      "source_bytes": 735,
+      "parts": [
+        {
+          "path": "15_F-004_EXPONENTIALLY_WEIGHTED_OPPORTUNITY_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "8869b5564861448d0eb0ecdf804db693f4ce3fc28060501ae61315a99425e946"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-005_OPPONENT-ADJUSTED_OPPORTUNITY.md",
+      "source_sha256": "fc806f159a5f3dc1f59f13c1514f7c1d7dd6d91efd71fbdc81b45e2332a13cc8",
+      "source_bytes": 733,
+      "parts": [
+        {
+          "path": "16_F-005_OPPONENT-ADJUSTED_OPPORTUNITY_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "a089e1f1b92205f0065cdf6b68c7bc7548515ebaceba0829a8f08e00678e20fe"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-006_PRICE_EDGE.md",
+      "source_sha256": "7228113186231b291d561c9a1be8153fde015c70fd141972cc2928a35931b446",
+      "source_bytes": 695,
+      "parts": [
+        {
+          "path": "17_F-006_PRICE_EDGE_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "63bf9ca2c294e1252addca856c5509fc75aa177c6502330834aa923e40518ab3"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-007_JOINT_PARLAY_PROBABILITY.md",
+      "source_sha256": "fd65d95f3c84632c0236e66614c8b8ef44720fc2e267e388e4e05a80e05f8c3a",
+      "source_bytes": 749,
+      "parts": [
+        {
+          "path": "18_F-007_JOINT_PARLAY_PROBABILITY_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "0ffd092a054817d92220d8ae8da7a76305e44ae7e46d5712aaf4a34761b9538a"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-008_PARLAY_PAYOFF_AND_TARGET_FEASIBILITY.md",
+      "source_sha256": "8e98a00376aa2c69e65daca5da3082579e15d29be4d67b6260c8b80f45c764e6",
+      "source_bytes": 764,
+      "parts": [
+        {
+          "path": "19_F-008_PARLAY_PAYOFF_AND_TARGET_FEASIBILITY_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "79398f2c613506b1b0d232d75a93bc0792d103932361f0e1d20359b954a05c76"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-009_ROLLING_CALIBRATION_ERROR.md",
+      "source_sha256": "f97a034db5b7364904465abf6544582fb6a0d758f9391aa9885162df07305134",
+      "source_bytes": 686,
+      "parts": [
+        {
+          "path": "20_F-009_ROLLING_CALIBRATION_ERROR_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "0f23f9f082ff47415ac586f68b511d35ae452bdc6de71db4e5329e3c10bb87e6"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-010_EXPECTED_LOG_BANKROLL_GROWTH.md",
+      "source_sha256": "8ed9dc5c7a796208f69eb56ab3e69083ccbed26a9210415a2db2b69244025111",
+      "source_bytes": 733,
+      "parts": [
+        {
+          "path": "21_F-010_EXPECTED_LOG_BANKROLL_GROWTH_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "e94fa9329f74a2d65ce7ed46c694639b51a38809263c6560cb88a738da4c4b40"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-011_SAME-DAY_SETTLEMENT_EXPOSURE.md",
+      "source_sha256": "3e8016f7d913422cb5c03d1e3e1106eb73608d8bfc17267637654f54870821c2",
+      "source_bytes": 760,
+      "parts": [
+        {
+          "path": "22_F-011_SAME-DAY_SETTLEMENT_EXPOSURE_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "cf6188d9fcd9d02907d4c3aa18cecbd37d08009412fb84a236d951d8502404f9"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/F-012_BONUS_BET_EXPECTED_CASH_VALUE.md",
+      "source_sha256": "893181f777aa98b27327981e97888c8135c76f30eee1ded744e35be8a2826933",
+      "source_bytes": 737,
+      "parts": [
+        {
+          "path": "23_F-012_BONUS_BET_EXPECTED_CASH_VALUE_part001.txt",
+          "first_line": 1,
+          "last_line": 15,
+          "sha256": "b99c53ce240a5665f8f98d9aff4a798f991743ca56cfbb862b3ca038967acbf4"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/formula_vault/START_HERE.md",
+      "source_sha256": "ece210398db286a8b6ebdfbbe17e4dc911dc0f81300310cbcd590b2be4292487",
+      "source_bytes": 2107,
+      "parts": [
+        {
+          "path": "24_START_HERE_part001.txt",
+          "first_line": 1,
+          "last_line": 30,
+          "sha256": "d62f852f4db5efb056c9fad7b92b9559b48dfbf5131b25af690ec4f2afe8af41"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/FAMILY_COMMAND_STATE.json",
+      "source_sha256": "e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4",
+      "source_bytes": 270485,
+      "parts": [],
+      "duplicate_of": "FAMILY_COMMAND_STATE.json"
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/FAMILY_MODE_HANDOFF_START_HERE.md",
+      "source_sha256": "56dedd01c1bf97b9a05dc7f59926c7bb4a39600a230e8b50557ba734ad9c1bd4",
+      "source_bytes": 803231,
+      "parts": [],
+      "contained_in": "FAMILY_MODE_HANDOFF_START_HERE.md"
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03.md",
+      "source_sha256": "23cc736591d9ab9041c5b4c353fb7e0aafc3d050b6c150f27e9dff106a697197",
+      "source_bytes": 7548,
+      "parts": [
+        {
+          "path": "27_FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03_part001.txt",
+          "first_line": 1,
+          "last_line": 59,
+          "sha256": "4a63c8c3ff6195f7159a2f231d63a120b868c05b36c37af24e7508587a8480c5"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/FAMILY_SHAUN_OPERATOR_PROFILE.json",
+      "source_sha256": "717357259bac1309892d3472ce718350cf2f7a732c54abe3b17b2f5d4051e8c0",
+      "source_bytes": 13922,
+      "parts": [],
+      "duplicate_of": "FAMILY_SHAUN_OPERATOR_PROFILE.json"
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/MIDKNIGHT_120_CARD_RULES_AND_MIGRATION.md",
+      "source_sha256": "3d78797f0ccc3a2bd6d562d10e961b9820b10f6aaf7e4cc0ba344e8c4ea13a32",
+      "source_bytes": 4094,
+      "parts": [
+        {
+          "path": "29_MIDKNIGHT_120_CARD_RULES_AND_MIGRATION_part001.txt",
+          "first_line": 1,
+          "last_line": 36,
+          "sha256": "2c6732df3dc41395c083ccd6f310fca7245c770c686e365b2d44352192efdbdb"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/MIDKNIGHT_BASEBALL_SLICE14_RELEASE_NOTES.md",
+      "source_sha256": "f4da68d9f35301ebe4acffdfd6735ef7468a3fd282badfa8a2072456973188de",
+      "source_bytes": 1893,
+      "parts": [
+        {
+          "path": "30_MIDKNIGHT_BASEBALL_SLICE14_RELEASE_NOTES_part001.txt",
+          "first_line": 1,
+          "last_line": 24,
+          "sha256": "6ef9a4b0e851b14563cc14bf3a45c50cc7d076b04e39b9d9ec096248ef16b264"
+        }
+      ]
+    },
+    {
+      "source": "portable/PROJECT_FAMILY/source/MIDKNIGHT_DYNASTY_v7.7_RELEASE_NOTES.md",
+      "source_sha256": "29ad7a5581b6a5394a705f2751ea96f269b4d86ee92df9cf4960e642bdb07b41",
+      "source_bytes": 5150,
+      "parts": [
+        {
+          "path": "31_MIDKNIGHT_DYNASTY_v7_7_RELEASE_NOTES_part001.txt",
+          "first_line": 1,
+          "last_line": 27,
+          "sha256": "529aaeffebb3ddac25ae0ed70532b6fbe850b36b7a2c5506d599f06f9b839bf1"
+        }
+      ]
+    }
+  ],
+  "credential_policy": "No live credentials are included. Originals remain in their existing Library records; source projections carry provenance and explicit precedence."
+}

@@ -1,0 +1,36 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-30
+ORIGINAL_SHA256: ece210398db286a8b6ebdfbbe17e4dc911dc0f81300310cbcd590b2be4292487
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# PROJECT FAMILY — FORMULA VAULT / START HERE
+
+Canonical research registry. F-001: cash-staked parlay EV; F-002 through F-012: new patterns, probability, odds, risk and bonus bet formulas. **All new formulas are research-only and have not passed historical validation.**
+
+NED workstreams: A — $25-to-$10,000 target (400× gross) test configurations 5–17 legs without forcing a bet. B — 2-, 3-, 4-leg lower-variance research track; measure EV, calibrated hit frequency, drawdown, losses and bankroll survival. Do not represent either as guaranteed income.
+
+## Formula index
+- **F-002** — No-vig baseline
+- **F-003** — Beta-binomial hit rate
+- **F-004** — Exponentially weighted opportunity
+- **F-005** — Opponent-adjusted opportunity
+- **F-006** — Price edge
+- **F-007** — Joint parlay probability
+- **F-008** — Parlay payoff and target feasibility
+- **F-009** — Rolling calibration error
+- **F-010** — Expected log bankroll growth
+- **F-011** — Same-day settlement exposure
+- **F-012** — Bonus bet expected cash value
+
+## Immediate test status
+- 4 deterministic arithmetic checks passed in `NED_TEST_01_MATH_SANITY.json`.
+- Historical sports prediction tests: **NOT RUN**. A GENESIS coverage matrix is an inventory, not model-ready game-level data.
+- Protected holdouts: **NOT ACCESSED**.
+- No validated edge, winning ticket, or permission to release bets.
+
+## Historical testing SOP
+Read available allowed pregame game-level data. Build features with a strict as-of time; walk-forward train/validate; compare against no-vig and constant-base-rate baselines; report Brier/log loss, realized ROI including vig, joint hit accuracy, confidence intervals, sample sizes by sport/market, max drawdown and total spend. Reject any result dependent on future leakage or incomplete prices. Preserve every failure.
+
+## Accountability
+NED: research protocol and execution when datasets accessible; AYA: feature invention; SEAN: context; PRESTON/SCOUT: error impacts; BILL: validator; EDGE and RED TEAM independently review. This is an assignment, not an assertion of autonomous execution.

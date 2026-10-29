@@ -1,0 +1,177 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-171
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# OCT29 — PHONE AI / GITHUB CONNECTION PREPARED, APP KEY STILL REQUIRED
+
+Latest SHAUN instruction: use the shared private GitHub repository so assistants
+exchange FAMILY context and perform authorized work without repeated manual file
+relays. He connected RunPod to GitHub as shaunkramer80-sudo. This links the hosting
+account; it does not install GitHub tools inside the chat model. His selected
+master handoff, preferences, current checkpoint and private planning transfer to
+this private repository and AI Pod was explicitly approved earlier in this session.
+
+Actual code: shaunkramer80-sudo/Project-FAMILY, branch
+codex/family-phone-bridge-20261029, commit
+516c2c629a2d77d13ca36be4b524f532ca5990a1; draft PR6:
+https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/6
+Base remains codex/family-72h-20261028; no merge. Research core unchanged.
+
+Added GitHub Actions publisher, publish_snapshot.py and six focused tests. It
+rebuilds the four selected context files and updates only SHOTIME • FAMILY on the
+existing Open WebUI using additive API import and saved-settings readback. Preserves
+existing tools and user parameters; refuses a changed model or destination. No LLM
+call, model download, new GPU or paid API purchase. Fifteen local mocked-API tests
+pass; existing full source/mining CI also passed on this commit (push40937527978,
+PR40937532900). Publisher run40937528567 completed its missing-key check and SKIPPED
+checkout/app publication: this is NOT a live deployment success.
+
+Immediate blocker/next action: the owner must copy the existing Open WebUI app API
+key directly into GitHub repository Actions secret FAMILY_OPEN_WEBUI_API_KEY. No
+password/key in chat or source. AI app Settings → Account → API Keys; enable the
+feature under Admin → Settings → Authentication if absent. Creating a new app key
+replaces any prior account key. Repo Settings → Secrets and variables → Actions →
+New repository secret. Adding a secret alone does not trigger the job; after SHAUN
+confirms it is saved, commit a relevant context update and inspect the app readback
+receipt. Then verify a fresh phone chat recalls specific supplied context.
+
+Runtime remains Pod l21ah9yj21o9in (lowercase L), Project_FAMILY, RTX PRO6000WK,
+Open WebUI0.12.5, existing gpt-oss:20b text-only model. A real chat reply was already
+observed, but image history caused the text-only multimodal error. Remote Open
+WebUI login rejected supplied credentials; RunPod itself is authenticated. The Pod
+web terminal returned to Stopped twice. No app setting, password, image or Pod
+lifecycle was changed. No persistent volume is mounted; disk37GB. Stop/reset/edit
+can lose container data; preserve it before migration. Approximate displayed total
+$2.60/hour continues while running; no automatic stop/billing cap is armed.
+
+Scope: prepared delivery is GitHub → AI context, not AI → GitHub writing, a running
+coding agent, live browsing, autonomous self-training, or intelligence equal to
+ChatGPT. Those require actual connected tools and acceptance checks. A single-file
+import also exists as fallback, not verified imported. No universal chat sync claimed.
+Latest actual COA remains the early Oct29 board documented below; no new evening
+research/COA was performed during phone setup. All parentv237 bytes follow unchanged.
+
+---
+
+# OCT29 - FULL-SLATE EARLY COA + OCT28 HINDSIGHT COMPLETE
+
+RELOAD FIRST: FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latestactualversion, internal16. Currentdaily_coaisOct29CDT;Oct28isaseparatehindsightreview. Allparentv236bytesfollowunchanged. Noautomaticcrosschatsync/backgroundjobclaimed.
+
+LATEST SHAUN: TodayOct29becausepastmidnight. FullavailableslateNBA/NHL/NFL/FBS/FCS;SGA/Flaggareexamples,notselectionanchors. AdditionallyshowhindsightDiamond/Platinumandactualoverlap. PreservedexactapprovedV2masterartwork;A+floor98,other93/90/85/80/75/70/65/60/50unchanged;strictdescendinglikelihood;B+green,Blightgreen,B-/Cyellow,D/Fred. Actualquotedthresholdfirst;pricegap/calibration/releaseareseparate.
+
+TODAYACTUAL:18games(3NBA/11NHL/1NFL/2FBS/1FCS);all18namedtraditionalsportsbookteamquotes,17withprops,FCSnonecaptured.5505quotedinventoryincludes344Kalshiexchangerowsexcludedfrompicks. No currentHardRockaccountfeedornewtodaybookmenusattached;Oct28scoreimages/videosusedONLYforhindsight. Fallbackactualbooknames/lines/prices/captureclocksvisible,notclaimedHardRock/live/accountverified.
+
+OWNMODELS:102NBArosterplayersscreened,55withmin20same-teampriors;167NHLskaters(top6recentTOIuniontop4forwards/all22teams),142eligible;66footballrolecandidates/all8teams. F60Beta11lastup-to60same-teamregular-seasonpositive-minutepriors throughOct27ET;footballfreshcurrent2026onlyF2026shortsamples,minimum3atfreeze/min5mainjoin. NBAfreeze05:15:49Z,SHA5ca1073312c45b3498bdc0a8b1ee2762a7aadb4af675d2f800beb48e1298a3bf;NHL05:21:57Z,SHAf82d1cd59a13c86765aca6f24842152347a43f919c4e4d9c621e8a07745173ea;football05:20:21Z,SHA31e840f34be3605db35a5a1a2766cf4b93a2ea2073cac08efc68f945a03e4cfe. Price-freeinputsbutparallelmarketcapturespredateglobalfreezes;NOTgloballypremarketblind. Nocalibratedcurrent-gameP/opponentadjustment/manualboostclaimed. Protectedhistoricalarchiveholdoutfilesuntouched.
+
+JOIN/AUDIT:1235exactmatchedquotes/725uniquecontracts/184players;12distinctpositive-gapfeaturedplayers/20mainprops. IndependentAIreplayed11651actualpriorplayer-gamerows/56608gridentriesincludingabstentions/4697propsources/12samebookbuildersandallmath/sorts. DataboundSHAea9a6e43333d29a37b3be820c96f11a489bb1fd7423f670c5dc55fd8d4cfcefc. PreservedNBAavailabilitylabel,NHLdefense-heavyselection,ATDyespolarityandwrapper/renderfailureswithcorrections;no source/probabilityretuning. SourceHagel/Chinakhov/Doughtyinjuryholds;PettawayOUT,Crowderuncertain,GoldenQ,Jacobsn1abstain. Large.65..1.35recent/priorNBAminutes/NHLTOIratioheldwithoutchangingP;guardperformanceUNVALIDATED. OfficialNBA12:15AMETreportCLEATL/NOPnotyetsubmitted:finalparticipationpending.
+
+WORKINGLEAD:BryceYoungUNDER10.5RYD,DK-112,87.5%B+,6/6shortpriors;BE52.8%,modelgap+34.7ppNOTprovenedge. PlatinumLaVineU3.5ASTDK-11980%B35/43;ColeKellerO24.5RECYDMGM-15580%B7/8;LoveO1.5PTDBR-14177.8%B-6/7. FirstsamebookDKtwoBryce+LaVinebounds67.5-80%C-Brange;notpointjointP/ticketprice. JahiemWhiteATD88.9%B+butFD-1100needs91.7%=PRICEPASS. No forcedDiamondrelease/Agrade/90%claim.
+
+HINDSIGHTOCT28:Outcome-informededitorialDiamondCadenCreelATD-130HR(1rushTD/211rushyd),pregamePRICEONLYnotmodeled. PlatinumRomanATD+150DKref(pregamePASSED),FlaggO6.5AST+120HR(8actual,NOTMODELED),HartensteinU3.5AST-105HR(3actual,ONTHEFINALBOARD). OnlyIHoverlappedfinalmodeledboard. LastNBAfour3/4;ALL3earlierpositive-gapNHLwatchesMeier/Makar/McMannMISSED. Original12logistic/Aaronabstention,60F60and22menuinstancesreplayed/scoredorungradedfromsixfinalboxes;oneoriginalplayerabsentboxungraded. Classificationpanelsincludeopposite/nestedtargets,notindependentbetaccuracyor90%objectiveproof. Originalpercentages/gradeskept. NeverclaimCreel/Flaggasissuedwins.
+
+SAVEDDELIVERABLES:PDF libfile_1f8058cdc790819194b87ad7b2ab3ea4 v0;todayPNG libfile_ed9b5a4523308191bbfa3962cc234152 v0;hindsightPNG libfile_0aa9f8c1e3e4819197a1ccd12b2f67c3 v0. AllsixPDFpagesandbothPNGsvisuallyreviewed,boundsguardsPASS. ExistingV2masterSHA194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc;nodifferentmasterapprovalassumed.
+
+EVIDENCE:compactFAMILY_BOARD_CHECKPOINT_2026-10-29.zip libfile_2b5059a5d4488191a9d0d01dad5d4e59 9405281bytes,SHAbc48e3485753621d390c4494a85914b914ac4e4d5146be02d9e0fc682c2213f9,805payloadhashes/CRCpass. FULLNHLrawsourceZIP libfile_fb16735788388191b4b1776b0ff9221f 63454417bytes,SHA71825bf76cbce0f1bf064e3d4840d71bb4ce53c4821ac3874074c3816603c969,3715payloadhashes/CRCpass. MainpacketlinksNBAreusedsourcearchiveBULK06v5libfile_94f18404960c8191a632080afa2c2686;archivedboxprojectionhashesarenotrawHTTPclaims. RawNHLretaineddurablyseparately;noaccounthistory/paymentUIframescopied.
+
+GITREADONLY:8branches,PR5draft/open/unmerged,e3eee4b3d9efef330472d57fcc50dd9a4209f63aunchanged;latestCI40773864926/40773855779successreverified. RecoveredlocalsourceisnotGitcheckout;CLIreadfailurepreservedandconnectorused. No Gitmutation/merge/deploy;remotedeploymentnotindependentlyestablishedbythesereads.
+
+NEXT:RefreshOct29finalroles/lineupsandverifyexactHardRockcounterpart/currentpricebeforeeveninguse;preservefreezes/versionupdates. Afterfinalsappendcompleteoutcomes/misses/DNP/voidwithouttuning. Modelcalibration/ownteam-winengine/productionintegrationstillgaps. FORTRESSHOLD/VAULTNOPROMOTION;nohumanapproval,funds,wagersorautomaticbackgroundexecution.
+
+Completeparentv236bytesfollowunchanged.
+
+---
+
+# OCT28 - EXACT AVAILABLE HARD ROCK MARKETS GOVERN THE BOARD
+
+Reload FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latest; internal15. SHAUN correction: realistic listed thresholds first. Do not headline SGA15+/Wemb10+/Hartenstein2+REB as actionable when actual bookavailability has not been established. Preserve history, but supersede V6 main graphic for picks; no new approved design or retroactive outcome claims.
+
+New supplied HardRock recording19:45CDT, libfile_8c8e3aba4f908191931d5843936fe44f: SGA25+,30+,35+,40+,45+,50+POINTS and3+through12+REB explicitlylisted; collapsedpricesUNKNOWN. LowestPOINTS milestone visible25+, notcertified platform-globalminimum. SGA31.5pointsOVER-120/UNDER-110;6.5assistsOVER+105/UNDER-130;Hartenstein3.5assistsOVER-125/UNDER-105. Theseareactualsnapshotquotes, notcontinuousfeed.
+
+Bounded22exactdirectionestimatescalculatedusingunchangedF60formulaandpreviouslyauditedsame-teampriors, beforeOKCDAL8:30PMCDT. SGA25+48/60=>79.032%B-,30+35/60=>58.065%D,3+REB45/60=>74.194%C+. HartensteinUNDER3.5AST34/51=>66.038%C,price-105BE51.220%,gap+14.818pp. SGAUNDER31.5PTS34/60=>56.452%D,-110BE52.381%,gap+4.071pp. SGAUNDER6.5AST33/60=>54.839%D,-130BE56.522%,negativegap. No98.4%reusedfor25+. AllgradesA+98standard andstrictdescendingrank. No manualboost, modelretune,targetoutcomeread,orcalibrationclaim.
+
+Allprior12logistic/60milestoneestimateskeptunchanged. New22instancesareaseparateexact-marketextension on2players, correlated, notindependentgamecensus.16collapsedrows haveunknownprice;6priced directions. PreviousSGA15+/Wemb10+parlayremovedfromactionablebuilder;newSGPprice/jointforecastnotissued. RomanwatchedthesisandverifiedTDremainintact. Currentcanonicalstateembedsfull22rowboardandreporthash. Noaccount/paymentimages/balancesduplicated.
+
+NEXT: retrieveexactcollapsedSGA25+price;retain79.0%B-estimate. Offeredcontractsfirst, thenprobability,grade,price,value;unknownlikelycontractsseparate. NoforcedA. Noautomaticcrosschatsync/wagers/deployment/humanapproval.
+
+Completeparentv235followsunchanged.
+
+---
+
+# OCT28 - LOW MILESTONE CONFIDENCE BOARD / ROMAN WATCH THESIS
+
+RELOAD FIRST: FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2, internal14, is current. Read latest actual version; no automatic cross-chat sync/background execution claimed.
+
+LATEST SHAUN CORRECTION: Branding/artwork stays. Information must show high-likelihood low thresholds (5+points/2+rebounds, SGA20+) instead of only hard main lines/empty model rows. A+ now98%minimum, superseding97. Other floors A93,A-90,B+85,B80,B-75,C+70,C65,C-60,D50,Fbelow50. B+green,Blightgreen,B-/Cyellow,D/Fred. Rank STRICTLY high-to-lowpercentage; price-status groups cannot putC-belowD. Propagate across all sections/futureweeklyviews. Price/value and release remain separate from likelihood grade.
+
+ACTUAL NEW EXECUTION: Preregistered price-free F60 frequencyv1, (hits+1)/(n+2), latest up-to60 actual same-team regular-season played priors throughOct26ET; every short positive-minute appearance retained. 48NBA+12NHL estimates over10players/585selectedplayer-games frozen7:07-7:09PMCDT, before targetstarts. Newcandidate, NOT calibrated current-gameconfidence or replacement for original12 logistic forecasts. Originalmodels/numbers/failures unchanged. IndependentAIaudit replays585priors/60formulas/10completewindows/446payloadhashes/215newrawHTTP receipts; nohumanapproval. NHL S means totalshots; do not use SOGshootoutfield. NBAlegacyboxes are verified archiveprojections, not rawHTTPbytes; scopefailurepreserved.
+
+REAL EXAMPLES: SGA15+PTS60/60=>98.387%A+,20+PTS59/60=>96.774%A; latestmissOct22was17PTS35MIN,currentseason3/4,last10=9/10. Wemb10+PTS,4+REB,direct5+PTS&2+REB all60/60=>98.387%A+. Reaves10+PTS54/54=>98.214%A+. Hartenstein2+REB51/51=>98.113%A+. MacKinnon1+SOG59/60=>96.774%A;JackHughes/Meier1+SOG58/60=>95.161%A. Exactall60outputs/misses/sourcewindows in state/evidence. OfficialNBA7:30PMETreport confirmsLukaOUT;excluded. Othersnotlisteddoesnotguaranteeparticipation. No injury/opponent/minutesboost invented.
+
+ROMAN: User correctly recalled earlierfeaturedDiamondthesis. Recovered actual IMG_0130.jpeg libfile_d6e9a8ba4e488191aa039bfda505eb96 andOct13ledger libfile_6fa90ad62f908191a6912f5c65685f83. Oldprobabilities/price/issue-timeconflictsretained; do notcertifyearlierpredictionasvalidated. Tonightverified1-yardRUSHINGTD7:59Q1vsKENN,play40187105887. TonightourpregameATDpass remains;passingTDleanwasadifferentcontract. Actualprocessfailures:missingcarryforwardandgame-specificgoal-lineopportunityreview. KeepSHAUNwatchedthesis/FAMILYview/roleevidence/counterevidence/resultvisible;no retroDiamond.
+
+CURRENT SAVED COA: PDF libfile_72874827dc488191b0918fb01366f231 v6, PNG libfile_bbf1649958b48191a0acdfefec4cff04 v6; exactapprovedV2masterartworkpreserved. SixPDFpages andPNGvisuallyreviewed;bounds/source/mathchecksPASS. Evidence FAMILY_MILESTONE_CHECKPOINT_2026-10-28.zip libfile_01a43bd04a3c8191984a3e021b9a90f1 v0, 7955765bytes, SHAdac50652c1471a3a0524b93eb6bf1217f4cdedf2a383a75556081a4458c5f9d8,477payloadhashes/CRCpass. No sourceaccount/paymentvideo/framebytesincluded. Priorversions remain available; original12andnew60mustalllaterbegradedwithouttuning.
+
+PARLAY CANDIDATES: First2distinctrankedplayersSGA15+PTS+Wemb10+PTS; modelmarginalbounds96.8-98.4%,A=gradeofLOWERbound. AddFox5+PTS=>95.2-98.4%;addReaves10+PTS=>93.4-98.2%. Assumesallplayandmarginalsapplytogether;notafittedjointpointforecast/calibratedinterval;noindependenceassumption. Wemb5+PTS&2+REBcounteddirectly60/60,notmultiplied. NewlowthresholdHardRockavailability/priceUNVERIFIED;do not borrow2.5-shotquotesfor1-shotmarkets. Originalsixpricecomparisonsstillpresentandsortedbylikelihood.
+
+NEXT: VerifyexactHardRockalternatelines/currentpricesforSGA15+PTS/Wemb10+PTSwhilekeepingfrozenscores. Afterfinalsappendalloriginal12/new60outcomeswithmisses/DNP/voids;thresholdsarecorrelated,not72independentgames. Ownteam-winmodelintegrationremainsseparate. FORTRESSHOLD/VAULTNOPROMOTION;nofunds,wagers,merge,deploymentorhumanapproval.
+
+Complete parentv234bytes follow unchanged.
+
+---
+
+# OCT28 - ACTUAL HARD ROCK COLLISION / FIVE NEW OWN FORECASTS
+
+Reload latest FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 first. Its current_daily_coa is now the latest verified checkpoint; older records/artifacts are preserved as history. No automaticcross-chatsync or backgroundgrading installed.
+
+LATEST SHAUN: show OUR independentlycalculatedprobability/contract versus actualHardRockline/price/pricebreak-even andgap. Populateinformationfirst, cleaniPhoneportrait, maximizeusefulspace. Firstparlayuseshighesttwoeligiblepricedownmodelpicks; continueonlywithverifiedsamebookcontracts. PreferHardRock; explicitfallbackifnecessary. Applycorrectionthroughallsections, proactivelycheckatleastthreeotherinconsistencies. Gradesbydisplayedlikelihoodscale: A+97+,A93+,A-90+,B+85+,B80+,B-75+,C+70+,C65+,C-60+,D50+,Fbelow50. B+green,Blightgreen,B-/Cyellow,D/Fred. Gradeisnotpricevalue;gapisseparate. FBSandFCSincluded;collegeplayerpropsallowedperlatestcommanderinstruction.
+
+REAL SOURCES:3suppliedHardRockvideos at18:07-18:10deviceclock show18teamMLpairs/17exactprops; separateAIauditvisuallyverified9frames. Do not expose/copyaccountbalancesorcontrols. Recordingsare snapshots,notlivefeeds; bookpricescanmove. First4NBAgamesandKENN/MTSUareinplay;oldpregameforecasts/historyarchived,notrevisedusingliveoutcomes. McMannU2.5FDdirectpage+104supersedesolder+114index. HardRockMcMann0.5GOALS+170doesnotmatchhisSHOTSmodel. ExternalESPNteam%arenotFAMILY;noownteamwinPissued.
+
+BOUNDED EXECUTION:existingunchangedNHL3+shotslogisticmodel9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3rerunfor5exact2.5-shotmarkets. Price-freescoringlane;rootselectedmarket-coverednamesafterseeingquotes,soNOTgloballyblindmarkettest. Frozen23:23:30.812167UTC/6:23PMCDTbeforeNJ@COL01:00UTC/8PMCDT. OwnP3+shots:Meier.6278811451631825,Makar.4297542589934988,LukeHughes.4182307727653639,Kadri.37183899393651554,Necas.4014588391977084. All20actualsame-teampriors,156HTTP200captures,100priorsreplayed,24exclusionspreserved. KadricurrentCOLverified. ESPNboxS=shots;SOGcanmeanshootoutgoals:unitschecked. No modelretuning ornewoutcomegrading. Availability/rolesUNKNOWN;conditionalonplaying;2-daybufferedhistory;noopponent-strengthfeature.
+
+CURRENT COLLISION:V1MeierOVER2.5HR-150own62.8%vsBE60.0%,gap+2.8pp,C-.V2MakarUNDER2.5HR-130own57.0%vs56.5%,gap+0.5pp,D;thinmargin(-135wouldreverse).V3McMannUNDER2.5FD+104own52.1%vs49.0%,gap+3.1pp,D;notverifiedHardRock. Kadri/Necas/Lukeunder2.5allnegativegapsatrecordedHRprices=PRICEPASS. NoforcedA. First2legV1+V2samebook,conditionalFrechetmarginalbounds19.8-57.0%(F-D);notcalibratedinterval/fittedjointP,notindependenceassumption. SGPpriceUNKNOWN. AddingFDquotedV3isNOTacombinableHardRockticket. Preserveoriginal7forecastsandfiveRomanhistoriesunchanged;total12ownforecastsplusAaronabstention.
+
+SAVED: currentPDF libfile_72874827dc488191b0918fb01366f231 v5; PNG libfile_bbf1649958b48191a0acdfefec4cff04 v5; actualV2masterpreserved. Evidence FAMILY_HARDROCK_COMPARISON_2026-10-28.zip libfile_b38d56efa4bc8191b8874851bfcae5e8 v0,6749684bytes,SHAad9e80dd48d482beeab4c2624d138e6c955b409cd8c81eeb569b04b905bd1f1f,382payloadhashes/CRCpass. No screenshots/video bytesduplicatedinevidence;originalvideoLibraryIDsandhashesinstate. IndependentAIauditorverified320sourcehashes/156receipts/100priorlinks/5exactmodelreplays/10newHRdirections/6pricedcomparisons/2boundandbookchecks;fourPDFpagesvisuallyreviewed. No humanapproval,funds,wagers,merge,deploymentorautomaticcontinuousfeed.
+
+NEXT: aftergamesfinal,independentlyappendall12original-targetoutcomesandabstention,retainmisses/DNP/voidswithouttuning. Ownteamforecastintegrationremainsmissing;90%objectiveNOTdemonstrated. FORTRESSHOLD/VAULTNOPROMOTION.
+
+Completeparentv233bytesfollowunchanged.
+
+---
+
+# OCT28 - FILLED DAILY COA / EXACT APPROVED V2 DESIGN EDITION
+
+SHAUN asked for the populated board as a daily COA sheet plus approved graphic. Created a dynamic data edition of the exact V2 master (SHA194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc), preserving prior master/artifacts. Design approval is not approval of this edition or wagering release. No redesign, new human approval, forced Diamond or green promotion.
+
+DELIVERABLES: PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf libfile_72874827dc488191b0918fb01366f231 v0 (4portraitpages: approved-style graphic, all18daily team contracts,13player rows/9uniqueplayers with tiers and evidence, preservedweeklyvault/sources). Graphic PNG libfile_bbf1649958b48191a0acdfefec4cff04 v0. Evidence ZIP libfile_0194db22ee648191bc566047e3d1edc6 v0:49payloadhashes/CRCpass; exactbytes/hashes in canonical FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latestversion.
+
+Fresh feeds captured21:50UTC/4:50PMCDT:19HTTP200 captures,18tonightgames (CFB2/NBA12/NHL4); noNFLtonight, nextCAR@GBThuOct29at7:15PMCDT. WSH ML changed-230to-245 andtotal6.5to5.5. All7frozenFAMILYplayer probabilities unchanged. Roman5historyrows remain descriptive7gamefrequencies, not calibratedfutureP. E=externalESPNteamwin; M=no-vigmarket; F=conditionalFAMILYmodel; H7=observedhistory. Exactpublicquotes/accountavailability/updateclocksunknown; missingquotes remainexplicit. Sourceconflictsandoriginalfailuresretained. WorkingRomanlean remains2+passingTD+146/B-YELLOW. No finalDiamond, noGREEN, FORTRESSHOLD.
+
+Separate AI software auditor verified18marketrows/13playerrows/7unchangedforecasts; finaldataSHA7a179c79a2f1e29ebbbac906e1b3378c11825d287bfe296da8824ce9aee3298e. All4PDFpages visuallyinspected andbounds/overflowguards pass. No new predictiveaccuracytest oroutcomegrading. This edition supersedes older pending-data daily graphics for display, while preserving all original numeric freezes/history. No Git merge/deploy, funds, wagers, backgroundexecution or automaticcross-chatsync.
+
+NEXT: verify Roman exactprice/finalrole beforegame; preserveforecasts and laterappendcompleteprospectiveoutcomes. Currentcanonicalstate governs latestcheckpoint.
+
+Complete parent v232 bytes follow unchanged.
+
+---
+
+# OCT28 — INFORMATION FIRST / PLAYER PROPS INCLUDING COLLEGE / GOOD ENOUGH WORKING BOARD
+
+LATEST EXPLICIT SHAUN DIRECTIONS: filltheGoldVaultandplayerboardwithnames,teams,lines,sourcedpercentages,editorialgradesandgreen/yellow/red. Informationmattersmorethangraphics. Donotletperfectstandinthewayofgoodenough;intuition/judgmentarewelcome whenlabelled. Collegeplayerprops AREINCLUDED perRomanGaglianoATD/passing/rushingrequest;thissupersedesolderno-college-player-propsrule. No inventedprobabilityorreleaseapproval.
+
+Canonical FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latestversionhasfullreceipts. Readableboard FAMILY_INFORMATION_BOARD_2026-10-28.txt libfile_cf308dc2a29c819194180950bc7303f8 v0. Evidence FAMILY_INFORMATION_EVIDENCE_2026-10-28.zip libfile_c61d27a38b148191b64b27a649109c28 v1;hashes/countsinstatereceipt.61futuremarketrows,12fixedtop3-per-sportGoldVaultreferences,2tonightCFBgamesandThursdayNFL. Team%sareEXTERNALESPNMatchupPredictororno-vigmarketreferences,notFAMILYteamconfidence. All7previousFAMILYplayerprobabilitiesunchanged;properquote/thresholdmatchingandcounterevidenceretained. No forcedgreenorDiamond. CurrentCFBlinepublicsourceconflictsremainpossible;timestamps/sourceclassespreserved.
+
+ROMAN GAGLIANO(MTSUQB):7playedgames,2personalTDgames(28.57%observed;Beta1,1reference33.33%,notcalibratedfutureP);12passingTDexcludedfromATD. 2+passingTD5/7(71.43%observed),170+passingyards6/7,under214.5yards4/7,over219.5yards2/7. PublicaggregatorATD+150DKneeds40%;passingTDOver1.5+146FDneeds40.65%;under214.5yards-114needs53.27%;primaryDK170+latest-327needs76.58%. GradeB/YELLOWpassingTDworkinglean;D/REDATD+150pricepass. Sourcequotesconflictandaccountavailabilityunknown.9rawhistorycaptures/28boxscorechecksplus17quotechecks;independentRomanreplaypass. Blindhistorylane didnotreadbooks,butglobalquotefileclockprecedesfinalhistoryfreeze12seconds;doNOTclaimglobalpre-marketforecastsealing. Murrayopenerweather-shortenedretained.
+
+REUSE: exactCFB/NFLmodelarchives recovered with originalLibraryidentities/hashes;CFBhomewin/totalcandidatesandNFLplayerstatcandidateshavefuturePNULL. Nocurrentfootballmodelpredictionfabricated. PrivateGitincrement e3eee4b3d9efef330472d57fcc50dd9a4209f63a oncodex/family-72h-20261028;184focusedtests183pass/1existingskip. PriorCFB/NFLrawmodelsnotduplicatednewGit/evidence. Originalholdoutsnotopened. Nextrefreshshortlistedlines/rolesandkeepworkingboard;gradealloriginalfutureoutcomesafterfinal. No funds,wagers,merge,deployment orhumanapproval.
+
+Completeparentv231bytesfollowunchanged.
+
+---
+
+# OCT28 — COMMANDER FOUR-SPORT SCOPE CORRECTION
+
+SHAUN explicitly corrected the narrowedNBA/NHLscope: COLLEGE FOOTBALL, NFL, NBA and NHL must all participate. Diamond of the Day is the best-supported eligible play across the four sports available that day; Diamond of the Week uses the same four-sport pool. No sport excluded, no mandatory sport slots, noforcedDiamond. Collegefootball is a stated commander preference; do not ask him to repeat it. Existing no-college-player-props restriction remains; CFBteammarket research belongs in the mission.
+

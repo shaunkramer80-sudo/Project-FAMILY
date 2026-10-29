@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-007_JOINT_PARLAY_PROBABILITY.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: fd65d95f3c84632c0236e66614c8b8ef44720fc2e267e388e4e05a80e05f8c3a
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-007 — Joint parlay probability
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`P(all)=Π_i P(W_i | W_1,...,W_(i-1))`
+
+## Preconditions and interpretation
+Independence product Πp_i is baseline ONLY; conditional probabilities require validated joint model.
+
+## NED test protocol
+Test empirical joint-hit calibration, event/sport/common-factor clusters and bootstrap CI.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

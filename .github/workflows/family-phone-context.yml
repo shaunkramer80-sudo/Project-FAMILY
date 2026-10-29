@@ -5,6 +5,8 @@ on:
     branches: [codex/family-phone-bridge-20261029]
     paths:
       - integrations/openwebui/context/**
+      - integrations/openwebui/knowledge/**
+      - integrations/openwebui/sync_full_record.py
       - integrations/openwebui/SHOTIME_FAMILY_IMPORT.json
       - integrations/openwebui/publish_snapshot.py
       - integrations/openwebui/family_bridge.py
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - name: Check one-time app connection
         id: connection
@@ -51,3 +53,12 @@ jobs:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         shell: bash
         run: python3 integrations/openwebui/verify_reply.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Install official pinned knowledge sync client
+        if: steps.connection.outputs.ready == 'true'
+        run: python3 -m pip install --disable-pip-version-check --quiet 'https://github.com/open-webui/oikb/archive/e60d106167f728c9d520bd41e48bbbad5d6a6257.zip'
+      - name: Index recovered FAMILY record and link it to the phone
+        if: steps.connection.outputs.ready == 'true'
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        shell: bash
+        run: python3 integrations/openwebui/sync_full_record.py | tee -a "$GITHUB_STEP_SUMMARY"

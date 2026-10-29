@@ -1,0 +1,154 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 333-480
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+JERRY independently checked eight math groups and eleven implementation groups before grading, including Hessian finite differences, an independent optimizer, absent classes, all-coefficient ridge, masks and stable large-logit loss. Root and reviewer synthetic tests exposed ambiguous mask wording and invalid identity/source-knownness handling; original code, reproducers, failed controls and repairs remain under history. LENS retained an initial overstrict train-mask assertion and its correction; NANDO retained an initial parent-manifest schema assumption. The scored runs needed no runtime repair and no outcome-driven model change.
+JERRY’s final result audit independently verified both lanes’ 42 matrices (84 matrices checked), all full and tie-free panels, counts and score arithmetic without importing either fit implementation or refitting. Maximum retained gradient residuals were 2.11e-7 (EDGE) and 1.51e-8 (RED), under the permitted step/objective stopping rule. JOSH independently verified all 252 threshold comparisons and 63 band comparisons, 40,208 coherent vectors and all 500 unknowns. The >=5 sharp Brier lower bound also stays positive in the no-tie view: +0.00011095. NANDO passed 1,014 artifact checks, including full JSON/gzip/CSV readback; auditor expectation failures and corrections remain preserved. No named human or protected independent control is represented as having approved release.
+
+BOUNDARIES AND BLOCKERS
+NFL 2025+, 2020, S22/2020, Minnesota–Purdue and held UCLA–Oregon remain unopened. SHAUN creation/research, SHAY coordination, and BILL/NOAH/BRANDON/FORTRESS controls remain separate. Root ran CHILI/HOP software gap and boundary diagnostics; the other six guardians remained inactive. No new source acquisition, repository mutation, GitHub write, deployment, wager, outreach or cross-chat delivery.
+These seasons have been reused for development. Historical publication/capture clocks and exact accepted-market price bindings remain unresolved. Model probability coherence and lower scoring error do not establish calibration, profitable tickets or independent parlay legs.
+
+NEXT MOVE
+Keep the five-band role/workload model as the leading development challenger, with the combined baseline preserved. Next run blocked role-permutation negative controls and training-window sensitivity on allowed seasons, using a fixed protocol and independent lanes. In parallel, preserve the missing-outcome source gap for a separate bulk evidence reconciliation; never fill it with guessed zeroes. Do not open protected holdouts to obtain a win.
+Recommended next command: RUN FAMILY — VALUE BUILD 06. Stress-test the frozen five-band candidate with blocked role-permutation controls and training-window sensitivity. Preserve every season, threshold, failure, unknown and holdout. Keep EDGE and RED TEAM separate.
+
+EVIDENCE REFERENCES
+Parent archive: libfile_691323e67c088191a0554d13f8ce3dae; SHA256 f1266f579776d660827597e03d07f0881c9954497a462b6b75a4c3cd00d6f908.
+Frozen count input SHA256 e858299d41a4e5e575f7af40190697e6182880ee3b0559d751cd6e1d8f2621f3.
+Protocol SHA256 5dc228d2a44ca8538776260ab512c974b5507bf50c6516d7030ce4cc2836fc60. GRADING_GO.json records all pregrade identities. REVIEW_RELEASE.json records both initial output freezes.
+
+FINAL QA: NANDO 1,014 artifact checks and 101 report checks passed. Report SHA256 e64ad4ea057f80c5587181b6cd84dc805de1d7f48822044367b0f7b14522f2f7. Evidence:236payloads plusmanifest,14,925,630bytes,SHA256 b910555387513db333f95a5c8aa6574303f2f131d8f333db1774172f9e9de4bd. CRC andallpayloadhashes verified.
+
+SAVED IDENTITIES: CLINT_VALUE_BUILD_05_REPORT.txt libfile_d027af57bb6c8191b0785a467bded0e9 v0; CLINT_VALUE_BUILD_05_EVIDENCE.zip libfile_eb60aa794c3c8191a5999a7623693284 v0.
+
+Complete canonical v224 follows byte-for-byte unchanged.
+
+---
+
+# OCT20 CLINT VALUE BUILD 04 — COHERENT COUNT MODEL TEST COMPLETE
+
+CLINT VALUE BUILD 04 — COHERENT CARRY-COUNT MODELS
+Completed: 2026-10-20T18:35:54.541521+00:00
+
+SHAUN — the new count models keep their probabilities in order, and role information still contributes. But the primary count model did not beat our combined benchmark across the whole workload distribution. Keep that benchmark. The useful discovery is where the count model misses: it assigns too much probability to the middle and too little to very low and high workloads.
+
+RESULT / COMMAND DECISION
+Built and tested Poisson and negative-binomial count models with continuous prior workload, each with and without the fixed role feature. Every model predicts one distribution per game, with coherent probabilities for carries >=5/10/15/20. The negative-binomial role model is the predeclared primary challenger.
+Primary five-band log loss: 1.46346135 versus combined baseline 1.45221685; lower is better. Gain is -0.01124449, about 0.77% worse. Six of 21 season comparisons improve, 15 worsen. It does not replace the baseline. Small threshold gains are retained as useful development evidence, not promoted into overall model superiority.
+
+FROZEN COHORT
+Recovered the exact saved VALUE BUILD03 evidence after workspace maintenance removed the scratch files. Parent archive SHA256 cfedfe62eadb32ce846bb1348ac5837347b01865a59fc91482c3a3e0359f92a0; all184 manifest files verified.
+Same 23 allowed NFL seasons: 1999–2019 and 2021–2022. Same21 adjacent-calendar train/test pairs, no2020bridge. All47,072 threshold rows map to11,768 unique count records. Nine thousand five hundred fifty-two known test games are scored once each for count/band metrics;500 valid-feature unknown test counts receive predictions but remain unknown;678 invalid-feature test records and1,038 train-only records remain. Allfourthresholds andallseasons are retained.
+CountinputSHA256 e858299d41a4e5e575f7af40190697e6182880ee3b0559d751cd6e1d8f2621f3. Exact current count labels agree with allfouroriginal binarythresholds; both frozen reference forecast sets match exactly. No new historical source acquisition or protected-season access.
+
+MODEL METHOD
+Two train-only Poisson log-link fits per training season use intercept, log(1+prior carries) centered at log16, and optionally the prior60%RBshare role. Fixed ridge penalty applies to slopes. The corresponding negative-binomial models keep those means and estimate dispersion from training residual moments; this is not a joint maximum-likelihood NB fit. Forty-two GLMs are fitted on unique games, not four copies per threshold.
+All42fits converge under the frozen gradient-or-step rule. All60,312 valid-game/model distributions (six models ×10,052 games) satisfy orderedtails and nonnegative five-band masses. The existing combined and workload references were already coherent, so structural consistency alone is not an advantage over them.
+Five-band score uses ranges0–4,5–9,10–14,15–19 and20+, oncepergame. Fullcount log likelihood is assessed only for the new fullcount models; no within-band distribution is invented for the references. Shared fixed-fit teamcluster intervals accompany every comparison. These remain reused development seasons, not untouched confirmation.
+
+PRIMARY CHALLENGER VS COMBINED BASELINE
+Positive loss gain means the challenger has lower error. All21seasonpanels reported for everytarget.
+Carry target | Weighted Brier gain | Better/worse seasons | Weighted binary log-loss gain
+>=5 | -0.00029506 | 8/13 | -0.01426481
+>=10 | +0.00174594 | 16/5 | +0.00438658
+>=15 | +0.00129927 | 13/8 | +0.00222000
+>=20 | +0.00127103 | 15/6 | +0.00091271
+
+Every primary weighted missing-test-outcome Brier interval spans zero. Primary ordinal unknown-band bounds are [-0.064693,+0.014749]. These bounds vary possible labels while holding fitted models fixed; they do not cover missing training outcomes, source-clock uncertainty or model-selection uncertainty. No unknown count was imputed to zero.
+
+WHAT THE BULK PATTERN SHOWS
+Role information helps within both count families: NB role vs NB workload improves the band score by +0.00845658 in17/21seasons. Allowing overdispersion matters: NB role vs Poisson role improves by +0.27185885 in21/21seasons. The simple Poisson shape is a poor fit here. Neither fact proves the NB model beats the stronger combined reference.
+Observed range | Actual frequency | Combined baseline mean probability | NB role mean probability
+0–4 | 6.03% | 5.86% | 2.39%
+5–9 | 13.18% | 12.73% | 16.88%
+10–14 | 25.32% | 24.90% | 28.70%
+15–19 | 25.30% | 25.22% | 25.09%
+20+ | 30.16% | 31.29% | 26.93%
+Independent decomposition finds the two outer bands cost -0.048804 and -0.043776 of score gain, outweighing middle-band gains of +0.081336. At the20+binary threshold, improvement on negatives nearly cancels deterioration on actual positive hits; a small positive aggregate does not mean better predictions for every subgroup. These are descriptive patterns, not causes of role changes or evidence of injury.
+
+INDEPENDENT CONTROLS / FAILURES
+EDGE and RED TEAM froze separate implementations before grading and results before cross-reading. Reconciliation:217,643 exact checks, zero identity/eligibility/fit conflicts. All42 fitted parameter/dispersion sets match exactly; model-tail differences are below3.45e-15. All84threshold and21band panels, seven paired comparisons, intervals, tie-free views and missingness bounds reconcile.
+JERRY independently recomputed distribution tails and fullcount likelihoods: maximum CDF error3.61e-15 and count-NLL error3.38e-14. JOSH independently checked588binary and147ordinalcomparisons, all500unknowns and all60,312coherence records. NANDO219artifactchecks passed with fullJSON/gzip/rowreadback; no output truncation.
+Before grading, synthetic tests caught an alpha-only likelihood approximation problem, omitted frozen eligibility-mask enforcement, unreported roundoff corrections, and nullable source-identity handling. Original revisions and failing controls are retained. After grading started, a one-token RED diagnostic typo stopped the first run. The original code/log andfourpartialpanels are retained; corrected rerun uses the same inputs/model, and thosefourpanels match final outputs byte-for-byte. No outcome-based tuning or removed loss.
+
+PRESERVED BOUNDARIES
+Protected2020,NFL2025+,S22/2020,Minnesota–Purdue and heldUCLA–Oregon remain unopened. SHAUN research, SHAY coordination and independent BILL/NOAH/BRANDON/FORTRESS controls remain separate. OnlyCHILI/HOPperformedsoftwaregap/boundarychecks; otherguardiansinactive, no human/animal approval claimed.
+No GitHub write, deployment, wager, new schedule or cross-chat delivery. The earlier local repository was removed by maintenance; this run recovered experiment evidence, not a production checkout. Historical core verification remains a prior receipt, not a fresh inspection. Source clocks and actual-price bindings remain unresolved.
+
+NEXT MOVE
+Test a coherent five-band workload model that learns the low, middle and high ranges directly, with continuous prior workload and role. Compare it against the preserved combined baseline on the same fixed cases. This targets the observed distribution-shape miss without assuming a Poisson/NB shape or forcing a result. Keep every band and losing year, and maintain the missing-label challenge.
+The low/high pattern is an exploratory lead from reused data, not independent confirmation or a live betting probability. Exact accepted lines, prices, verified outcomes, calibrated event probabilities and a justified joint model are still needed before claiming ticket/parlay value.
+
+FINAL REPORT QA: NANDO 222 checks passed, zero failures. Initial QA-script schema mismatch and correction preserved in receipt; no report/model/source change.
+
+SAVED DELIVERABLES: CLINT_VALUE_BUILD_04_REPORT.txt; CLINT_VALUE_BUILD_04_EVIDENCE.zip.
+
+Complete canonical v223 follows byte-for-byte unchanged.
+
+---
+
+SAVED IDENTITIES: report libfile_4400e4d4e55081919e28500bbc122408 v0; evidence libfile_691323e67c088191a0554d13f8ce3dae v0, 26,759,153 bytes, 244 hash-verified members, SHA256 f1266f579776d660827597e03d07f0881c9954497a462b6b75a4c3cd00d6f908.
+
+# OCT20 CLINT VALUE BUILD 03 — WORKLOAD BASELINE / TRAIN-ONLY CALIBRATION TESTED
+
+Current instruction completed: compare fixed exact-carries models against prior workload and train-only calibration, preserve every season/failure/unknown/holdout, keep EDGE and RED TEAM separate. CHILI/HOP support only. SHAUN research and SHAY coordination unchanged.
+
+FROZEN METHOD: reused VALUEBUILD02's 23 allowed NFL seasons (1999–2019,2021–22), 21 adjacent-calendar pairs and four synthetic carries targets >=5/10/15/20. All47072 input rows preserved; exact source join adds prior_carries to44100, leaves2972 unknown. New inputSHA c78c198c5a37954ee75f65bbe0e4206e78f3dfed163d4e65306b7ea61e492eed. Protocol8ba85dfdc4ad5955e960b2697040be08ccefefd352171e136875d0f8ab967e21 plus two numerical/coverage addenda frozen before grading17:23:18.833989Z. EDGE runner31b4866d7807af40f415ff1b88bfdd780be6a4c153be2e9ac5c1676c8591dae8; REDenginea8ccc4f9fe74b11a5fdaf9c9889f5c12c3ea2ff1fdc9bc0e8355f27d4a040279. Both code/result freezes precede cross-reading.
+
+Eight variants: global empirical; raw60%role groups; raw prior-carrybins0–4/5–9/10–14/15–19/20+; role shrinkage; workload shrinkage; combined cell shrinkage; temporal Platt role; temporal Platt workload. Fixed shrinkstrength20, explicit unseen-cell priors. Calibration uses strictly earlier TRAINweek predictions at weeks>=5, then applies calibrator to full-TRAIN base predictions for TEST. Sum-logloss ridge penalty0.5*(a²+(b-1)²), clipped logit. All168calibrators converged under frozengradient-or-step rules; numerical residuals retained. This is reused development data, NOT untouched confirmation.
+
+COVERAGE:84panels×8models,672paired comparisons.38208 scored threshold rows=9552unique team-game transitions;2000valid-feature unknown TESTrows retained;2712invalid-feature TESTrows;4152train-only-seasonrows.47072total.30820OOFtraining rows preserved. All84raw ROLE/GLOBAL fits, counts and exact TEST-ID sets reproduce VALUEBUILD02 within1e-12. No change to actor, thresholds or unknown outcomes.
+
+KEY RESULT: COMBINED_SHRUNK vs WORKLOAD_SHRUNK Brier.1583901442->.1567224969 (+.0016676473,1.053%relativeerrorreduction);loglossgain+.003822605;accuracy76.5913%->76.7509%.59/84positiveBrier andloglosspanels,25losses retained.23conditionalBrierintervalswhollypositive. Bytarget>=5:8positive/13negative;>=10:17/4;>=15:18/3;>=20:16/5. Combined fixed-bin ECE/reliabilityworsen despitebetterproper-score averages. Do notcallthis demonstrated calibration orpriceedge.
+
+FAILED VARIANTS RETAINED: temporal rolecalibrationBrier31positive/53negative;workloadcalibration24/60. Both worsenweightedBrier,accuracy,fixed-binreliability/ECE versusrawparents. Rawworkload has29wrongexact0/1predictions;shrinkage repairslogloss tailpenalties. WorkloadPlattloglossimprovement+.0148988 islessthanclip-only+.0157293.7negativecalibration slopes;workloadPlattviolatesnestedthresholdordering21/9552cases,max4.42percentagepoints. This permitted unconstrained protocol failedcoherence; no posthocconstraint/refit erasedfailure.
+
+MISSINGNESS: all2000valid-featureTESTunknowns remainunknown. JOSH independentlyaudited672comparisonbounds and343360rowrecords.405observedpositivegains,239staypositiveunderfixed-modelsharpTESTmissing-labelbounds.99comparisonshavepositiveuniform0and1scenariosbutnonpositiveallowedrowwisebound;uniformscenariosnotsharpbounds. Combined-over-workloadweightedlowerboundpositiveonlyat>=15(+.0002065862vsWORKLOAD_SHRUNK);5/10/20boundsinclude0. BoundsdoNOTcovermissingTRAINlabels,sourcecoverage/modelselectionuncertainty. Unseenhistoryworkload32rows/combinedcells76;allfallbacksmatchdeclaredpriors.
+
+INDEPENDENT EVIDENCE: REDmatches615501exactidentity/mask/fitcount/history/fallbackchecks;all30820rawOOFpredictionsexact. Calibratedpmaxdifference4.16e-9,coefficient2.28e-8,objective5.68e-14,metric1.29e-9;allowedindependentNewtonstoppingexplainsdifferences,retainedratherthanflattened. JERRYindependentlyrecomputedbothlanes84panels,all672comparisons,reviewed168calibratorswithoutrefit. Syntheticchecks9EDGE/13RED/9JERRYmath+8implementationcomparison/8JOSHbounds. NANDOcompleteJSON/gzip/rowreadback. TwoREDlogmanifestswerewrittenbeforefinalsuccessline;originals/initialfailedassertions/prefixproofretained. No truncation/modelrerun.
+
+CONTROLS: all23sources,previousartifacts,157coremodulesandlocalrepo25ac5a416455aa524e49666cd06ac583dfaf620a unchanged. No2020/2023+newsourcebody;NFL2025+,S22/2020,Minnesota-Purdue,heldUCLA-Oregon remainsealed. Sourcepublication/capturegapsunchanged. CLINTactuallyranCHILIgapdiagnostics/HOPdeclarationchecks on47072rowstatuses;other6inactive. No actualanimal/humanapprovalclaims. No GitHubwrite attempted thisrun; previous6-fileguardianpatchawaitsseparateapprovalafterautomaticrejection. No merge/deploy/wager/outreach/scheduling/cross-chatdelivery.
+
+SAVED: CLINT_VALUE_BUILD_03_REPORT.txt and CLINT_VALUE_BUILD_03_EVIDENCE.zip. Frozeninputs/OOF/completepredictions/allmodels/all672comparisons/missingbounds/failedvariants/numericaldifferences/sourcehashes/receipts retained.
+
+CLINT NEXT PRIORITY: challenge a coherent continuous carry-count model against current combined/shrunk-workload baseline, retaining allfourtargets and enforcing orderedthresholdprobabilities bymodeldesign. Prioritize15carrycandidate forfurtherdevelopmentbecauseit survived thisspecificmissingTESTlabelchallenge, not asindependentconfirmation orbetrecommendation. No pricedvaluewithoutgenuineacceptedlines/prices/exactoutcomes/calibratedprobabilitiesandjustifiedjointmodel. KeepSHAUNcreation,SHAYcoordinationandindependentBILL/NOAH/BRANDON/FORTRESScontrols.
+
+SAVED IDENTITIES: CLINT_VALUE_BUILD_03_REPORT.txt libfile_dc49187c67b08191ae1250a71205b83f v0; CLINT_VALUE_BUILD_03_EVIDENCE.zip libfile_28ca195bdcf48191b244cb5e1ea696f7 v0,11,561,416bytes,184hash-verifiedfiles,SHA cfedfe62eadb32ce846bb1348ac5837347b01865a59fc91482c3a3e0359f92a0. NANDOreportQA440checksPASS.
+
+Complete canonical222 follows byte-for-byte unchanged.
+
+---
+
+# OCT20 CLINT VALUE BUILD 02 — OLDER-SEASON REPLICATION / EXACT-OUTCOME CHALLENGE
+
+Completed RUN FAMILY VALUE BUILD02 under SHAUN intent. Explicit commander correction: CLINT uses CHILI/HOP support only. Do not commandeer ROCKY,STAN,LULU,RUBY,PONYO,GOYA; retain roster and protected direct reporting, inactive in these value commands. User directs intent-driven autonomous execution, no repeated micromanagement requests.
+
+SOURCE/FREEZE: latest confirmed FAMILY_FOOTBALL_MINING_BULK_02.zip libfile_6fa9c3c382b8819191b6279e73c82af7 v0 SHA6c74de7a413f8bdc7b6ecf20d76d452f447f3f6fe695c85359191614941214e4. Report libfile_c84ade2bc4c08191b4145f3936c34b93 read. Selected only23annual NFLplayer gzip bodies1999–2019,2021–22 plus receipts;384905REGrows. All23publisher/blob/file hashes matched. Manifest SHA2a274445f975382bdc7a0987b45dba3d5f3a1501cfd253a10f9d292008901f1f frozen17:10:21.924234Z. No mixedDB,2020,2023+source body opened. POSTcounts metadata only. Current-source capture times all23UNKNOWN; currentpublisherupdate not historicalpregame clock.
+
+METHOD: unchanged signal_value SHA2992322b15a9cd214882c90d38df3ad306189e97f3ff3133373d0251b37c7a45; fixed priorRBcarryshare>=60% groups, previousseasononly empirical training/globalbaseline, same-case laterseason scoring.21adjacentcalendarpairs1999->2000...2018->2019 plus2021->2022; no2020bridge. EDGE andREDseparateprotocols/results frozenbeforecrossreading. PriorOPSknowledge shared, no pristineblindclaim. LENS,JOSH,JERRY,NANDOandrootactualsoftwarework recorded; no namedhuman/independentcontrolapproval.
+
+RESULT: EDGE10047testrows; Brier.1703652996->.1599052685,6.1398%lesserror;logloss.5239227053->.4963315623. All21pairspositivebothlosses;15conditionalBrierintervalsabove0. Accuracy78.1925%->78.0631%,20pairsunchanged/1worse(2006->2007,-2.708pp). REDindependentinitialcohort10053testrows also21/21positive;no-tie21/21;present-onlyBrier18/21. Ninepolicy differences=6test+3trainrows. Exactcommoncohort11018source/10047test independentlyrefit/rescored matchesall21EDGEpointmetricswithin1e-12. Keepbothoriginalcohortdefinitions/results. Intervalsconditionalonfixedtrainingfit;seasons/teamsdependent.
+
+FAILURES: EDGECSVserializationtruncated9378/11768rows despitecorrecthashreceipt; originalretained. All11768recoveredfromhashedfrozenpanelrecords,completeCSV/JSONLreadbackpassed,no source/selectionrerun.359blankIDs+1missingteamrowretained;2022has271observedgames,nomissing/suspendedresultinvented. Independentreview105fullpanels checkedrowmetrics/trainrates/decomposition. Groupseparationimprovesbutempiricalcalibrationerrorworsens19/21;notclaimofimprovedcalibration.
+
+EXACT-STAT/PRICE CHALLENGE: fixednextgamecarries>=5/10/15/20 forpreviousleader,84panels/47072auditrows. PositiveBrierpanels14/21,19/21,20/21,21/21respectively;negative7,2,1,0retained. Allfour2021->22intervalscross0. Syntheticthresholdsnotacceptedhistoricalmarkets;absentplayerrowsUNKNOWN,notzero.566selectedplayercurrentrowsmissing;HIGH4.21%vsLOW8.46%missingness,soobservedexact-statresultsareconditionalandmaybeselected;biasdirectionunknown. Roleprobabilitynottransferredtoprop. Actual8tickets47uniquecontracts:41capturedlegAmericanprices/6missing (priorparlayinputs omitted them),12provideridentitybindings/7alsopriced;0verifiedresultlinks/0calibratedexactlegprobabilities. All41break-evenconversionsand8displayquote/grossdiscrepancieschecked,including$8.32difference. Do not callallrounding. Historicalquotesnotcurrent;realEVunknown.
+
+CODE: CHILIgaptriage/HOPdeclaredboundarychecks;other6inactive. Localcommit25ac5a416455aa524e49666cd06ac583dfaf620a,tree98f84c55d54a8ee2377cf9445b525164868f5efd,6filesversion0.7.1.170focused169pass/1existingskip+133compatpass=302pass/1skip. All157core andsignal/parlayhashesunchanged. InitialcompatPYTHONPATHfailure retained;correctCIinvocationpassed. GitHubcreate_tree AUTO-REVIEW REJECTED: exactpayload/remotedestinationauthorizationunrecognized. No retry/workaround. PR#2remoteheadstill68c59a8df8e297536795d23f48c0d75dfb9db838;localfixawaitsexplicitpushapproval. No merge/deploy/wager. Protectedholdouts,SHAUNresearch,SHAYcoordination,BILL/NOAH/BRANDON/FORTRESSindependenceremain.
+
+SAVED: CLINT_VALUE_BUILD_02_REPORT.txt and CLINT_VALUE_BUILD_02_EVIDENCE.zip; originals,frozenplans,fullresults,negativecontrols,exportfailure/recovery,priceauditandreview retained. Sourcearchivealready separatelysaved;rawsourcebodiesandGit-backedimplementationnotduplicatedinevidence. Localreviewablepatchvalue_build02/GUARDIAN_SCOPE_REPAIR.patch is not exported to another service.
+
+NEXT CLINT PRIORITY: same-frozen-cohort comparison against stronger prior-carry-count baseline plus train-only shrinkage/calibration for fixed exactstat targets. Keepallthresholds/losers;do nottuneonheldtestyears. Needauthenticpregameacceptedlines/prices/resultsandjointmodelbeforepricededge/parlayclaims. Smallpositivecandidateskeepdeveloping;HOLDnotinstructiontostopresearch. Nootherchatdeliveryclaimed.
+
+SAVED IDENTITIES: CLINT_VALUE_BUILD_02_REPORT.txt libfile_6bbd91afcb608191889c5be45559fcd9 v0; CLINT_VALUE_BUILD_02_EVIDENCE.zip libfile_031e3c9bdd6c8191aadc9cf4e06e4c57 v0,230hash-verifiedfiles,18,734,483bytes. Final84statpanelCSVreadbackPASS4352prior+47072olderrows;all84hashesmatch.
+
+Complete canonical221 follows byte-for-byte unchanged.
+
+---
+
+# OCT20 CLINT VALUE BUILD 01 — SMALL-GAIN ENGINE IMPLEMENTED
+
+Completed: 2026-10-20T17:00:30.960241+00:00. SHAUN challenged dismissive wording about small improvements and explicitly ordered code, innovation, full CLINT-team use and inclusion of the FAMILY guardians. Current operating direction: measure small marginal gains, preserve uncertainty and work toward exact market value; neither discard a candidate merely because it is uncertain nor promote it merely because its estimate is positive. Continue bulk seasonal work.
+

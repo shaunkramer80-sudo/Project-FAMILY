@@ -1,0 +1,33 @@
+SOURCE: portable/PROJECT_FAMILY/source/MIDKNIGHT_DYNASTY_v7.7_RELEASE_NOTES.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-27
+ORIGINAL_SHA256: 29ad7a5581b6a5394a705f2751ea96f269b4d86ee92df9cf4960e642bdb07b41
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# MIDKNIGHT DYNASTY — v7.7 ORIGINAL BASEBALL RULES (Verified local checkpoint)
+
+**Parent:** `MIDKNIGHT_DYNASTY_v7.6_BASEBALL_PLAYABLE.zip`. This version replaces v7.6's provisional *strength comparison* baseball with the user's original matching-rank game. No changes to the shared master deck, other sport engines, server security policies, match journal, House worlds, online game foundation, or career/economy storage.
+
+## Implemented
+- **116 physical cards:** Two standard 52-card packs, four Jokers, and eight original named specialties (TIMEOUT, PENALTY, WILD, MOMENTUM). Hands of **nine cards per team**; consumed cards are replenished from one stock; no duplicates during reshuffles.
+- **Pitcher plays first, one card:** CPU reveals its defensive pitch on the player's batting half. Player can match the pitched rank with **one** card (single), **two** (double), **three** (triple), or **four** (natural home run). **Zero matches = one immediate out**, not a cumulative strike or a walk. Multiple matching cards are selected through separate real card taps.
+- **Specialties and Jokers:** Pitcher's specialty without specialty counter strikes batter out. Specialty vs specialty is a foul ball and re-pitch to the same batter without out. Batter's Joker vs ordinary pitch is home run; Joker pitcher vs Joker batter is a home run with a bench-clearing-brawl event; Joker pitcher without Joker response strikes out.
+- **Nine-inning rules:** Both halves are playable. During bottom half the *player* physically selects a pitching card, CPU bats using its private nine-card hand and the same rank-specialty-Joker rules. Three outs end a half; track bases, runs, hits, outs, inning score, 1-2-3 shutdowns, walk-off and extra-inning tie breaker.
+- **Concealed simultaneous-card baseball moves:** Stolen base suit challenge (with A/K runner escape), pickoff rank challenge (one attempt per plate appearance), sacrifice bunt and sacrifice fly suit challenge. Legal moves consume one ordinary card from each team and preserve physical card inventory.
+- **UI:** Pitch display, readable SWING/BUNT/SAC FLY/STEAL/PICKOFF options, nine distinct clickable royal card faces, clear TAKE THE OUT button, legal timeout autoplay, landscape adaptation at 932×430 / 852×393 / 667×375 / 568×320. Multiplayer, careers, all six sports preserved; the existing atomic match journal still saves completed baseball results exactly once.
+- **Training/prepare actions:** One-use recruiting/coaching/facility redraws and scouting feedback are supported in baseball without leaking/deleting physical cards. Existing village progression remains unchanged.
+
+## Actual verification performed
+- **22/22** Node tests passed: 21 new baseball rule/conservation/persistence tests, 1 HTTP-allowlist/security check. Includes 1,000 seeded complete games with strict 116-card conservation after every at-bat.
+- **8/8** legacy executable compatibility suites passed, including 1,200 six-sport legacy matches.
+- Chromium real DOM+JS+CSS rendered acceptance: nine loaded royal images, original rank match vs out, full nine-inning game with save, reload, simulated failed save + exactly-once retry, accelerated 10-second clock, four responsive sizes, no page errors. Separate rendered Chromium scripted interactions confirm four distinct rank-matching taps producing a home run, specialty-on-specialty producing foul, Joker-on-Joker producing a home run + brawl.
+- Seven high-risk upstream files (`deck.js`, `match-journal.js`, `legacy.html`, `world-core.js`, `world.js`, `server/engine.js`, `house.js`) retain identical SHA-256 digest compared with v7.6.
+
+## Balance audit / release limitations (NOT certified)
+- A separate 3,000-game seeded sample averaged **10.17 runs per player team and 10.01 per CPU team** (~5 HR per game across both clubs), considerably higher scoring than modern MLB. This follows the mandated literal matching rules and frequent Joker usage; no silent rule modifications were applied. Balance is **not** MLB-calibrated.
+- Expected neutral steal success is ~79.5% using ordinary cards without replacement, with context/strategy affecting actual success rates. The real-game matchup hasn't been statistically calibrated against team-specific runner/catcher skill.
+- There is no pitch-count, ball-count, walk, substitution, catcher/runner ratings, league rosters or sophisticated baseball animations. Brawl is a logged gameplay event, not yet a true cutscene. Some baseball-specific UI actions still need deeper human usability tests.
+- Browser acceptance was executed in **headless Chromium with inline local HTML/CSS/JS and real image bytes**, not hosted HTTPS. No physical iPhone Safari or multiplayer networking acceptance. Shared browser save storage remains subject to v7.5's documented cross-tab limitations.
+- Prior `tests/baseball_v76.test.js` remains as a *historical version-specific test* and is superseded by `tests/baseball_v77.test.js` for baseball rules. Do not run legacy v7.6 design assertions as certification of v7.7.
+
+**State:** Verified playable single-player baseball alpha, source preserved as separate Library checkpoint. No deployment.
