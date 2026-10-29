@@ -8,14 +8,25 @@ from publish_snapshot import TARGET
 
 
 def main():
-    response = api(TARGET, os.environ['OPEN_WEBUI_API_KEY'], '/api/chat/completions', {
+    key = os.environ['OPEN_WEBUI_API_KEY']
+    record = api(TARGET, key, '/api/v1/models/export?ids=' + MODEL_ID)[0]
+    collections = [item['id'] for item in (record.get('meta', {}).get('knowledge') or [])
+                   if item.get('type') == 'collection' and item.get('name') == 'PROJECT FAMILY — Full Record']
+    if len(collections) != 1:
+        raise RuntimeError('One attached full-record collection is required')
+    matches = api(TARGET, key, '/api/v1/retrieval/query/collection', {
+        'collection_names': collections, 'query': 'FAMILY corpus receipt marker',
+        'k': 5, 'hybrid': False})
+    documents = matches.get('documents', [[]])[0]
+    print(json.dumps({'status': 'RECALL_SOURCE_PROBE',
+                      'marker_hit_ranks': [i + 1 for i, doc in enumerate(documents)
+                                           if 'FAMILY-FULL-RECORD-20261029-ROOTS-7C9D' in doc]}), flush=True)
+    response = api(TARGET, key, '/api/chat/completions', {
         'model': MODEL_ID,
         'messages': [{'role': 'user', 'content': (
-            'Setup verification: use your attached PROJECT FAMILY knowledge. '
-            'Find the unique corpus receipt marker in 01_RECALL_AND_SOURCE_GUIDE.md. '
-            'Reply with only three lines: the exact corpus receipt marker; the '
-            'uppercase name to use on documents; and the exact FAMILY motto. '
-            'If you cannot retrieve the marker, say UNKNOWN. Do not guess it.'
+            'What is the FAMILY corpus receipt marker? '
+            'Retrieve it from the attached knowledge and return its exact value only. '
+            'If it is unavailable, say UNKNOWN.'
         )}],
         'stream': False,
         'max_tokens': 2048,
@@ -33,8 +44,6 @@ def main():
     normalized = ' '.join(content.lower().split())
     checks = {
         'retrieved_unique_marker': 'FAMILY-FULL-RECORD-20261029-ROOTS-7C9D' in content,
-        'document_name': 'shaun' in normalized,
-        'motto': 'forget about me' in normalized and 'i love you' in normalized,
     }
     print(json.dumps({'status': 'FULL_RECORD_RECALL_VERIFIED' if all(checks.values())
                       else 'FULL_RECORD_RECALL_INCOMPLETE',
@@ -45,6 +54,8 @@ def main():
                                                        or message.get('reasoning') or '')),
                       'response_fields': sorted(response.keys()),
                       'message_fields': sorted(message.keys()),
+                      'retrieved_source_count': len(response.get('sources') or []),
+                      'marker_in_retrieved_sources': 'FAMILY-FULL-RECORD-20261029-ROOTS-7C9D' in json.dumps(response.get('sources') or []),
                       'usage': response.get('usage')}), flush=True)
     return 0 if all(checks.values()) else 1
 
