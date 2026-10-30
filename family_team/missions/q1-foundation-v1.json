@@ -42,7 +42,7 @@
     },
     {
       "id": "03-independent-review",
-      "job_id": "q1-foundation-v1-bill",
+      "job_id": "q1-foundation-v1-bill-r2",
       "agent": "BILL",
       "title": "Review validator independently",
       "role_instruction": "Review the supplied implementation independently of its builder. Do not infer acceptance just because tests passed; identify gaps and counterexamples.",
@@ -57,12 +57,15 @@
           "README.md"
         ]
       },
-      "task": "Return one README.md below 900 words. Review the supplied q1_contract.py and tests against the exact evidence contract. Identify at least three adversarial input cases and whether code handles them; cite function behavior, not invented execution. Verdict must be PASS_FOR_FURTHER_REVIEW, REVISE, or HOLD. State what still prevents real forecasts: no acquired Q1 routes/snaps, no calibration/backtest, no official live active-roster check in this module. You cannot approve production, place bets, rewrite source or claim independent model identity. Preserve substantive disagreement. Explicitly assess the reference repair and its limited ability to verify source-game provenance. If checks only validate structure, say so; never approve live forecasting.",
+      "task": "Return one README.md of at most 250 words. The FIRST line must be exactly one of VERDICT: PASS_FOR_FURTHER_REVIEW, VERDICT: REVISE, or VERDICT: HOLD. Then give three short code findings and three remaining evidence limitations. The LAST line must be END_REVIEW. No tables, no code excerpts. Review the supplied repaired q1_contract.py, its tests and the primary notes; do not claim to execute tests. Check malformed input, bool-as-integer, missing counts, and timestamp/URL validation. Explicitly state that source-game provenance, real Q1 data, current active status and calibration are still not verified by this structural module. No production approval. Keep it concise enough to finish; the previous saved report was incomplete.",
       "context_paths": [
         "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md"
+      ],
+      "previous_attempts": [
+        "q1-foundation-v1-bill"
       ]
     }
   ],
-  "revision": 2,
-  "revision_reason": "Reviewed repair after first generated validator failed fixed acceptance. Original receipt and draft retained."
+  "revision": 3,
+  "revision_reason": "BILL's first saved report ended mid-sentence. Preserve it and request a short complete review, within the existing daily budget."
 }

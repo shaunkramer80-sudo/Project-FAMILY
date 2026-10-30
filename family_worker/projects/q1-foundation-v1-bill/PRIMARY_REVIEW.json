@@ -1,0 +1,7 @@
+{
+  "stage": "BILL first review",
+  "status": "REJECTED_INCOMPLETE",
+  "reason": "README ends mid-sentence with no overall verdict. Per-case prose does not replace a complete review.",
+  "original": "family_worker/projects/q1-foundation-v1-bill/README.md",
+  "action": "Short reviewed retry as q1-foundation-v1-bill-r2; no production release."
+}
