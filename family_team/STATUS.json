@@ -1,6 +1,44 @@
 {
   "missions": [
     {
+      "mission": "family-intent-sprint-v1",
+      "state": "QUEUED_OR_READY",
+      "tasks": [
+        {
+          "id": "01-reiley",
+          "agent": "REILEY",
+          "job_id": "family-intent-sprint-v1-reiley",
+          "status": "queued",
+          "output_url": null,
+          "chat_url": null
+        },
+        {
+          "id": "02-ned",
+          "agent": "NED",
+          "job_id": "family-intent-sprint-v1-ned",
+          "status": "waiting_for_dependency",
+          "output_url": null,
+          "chat_url": null
+        },
+        {
+          "id": "03-clint",
+          "agent": "CLINT",
+          "job_id": "family-intent-sprint-v1-clint",
+          "status": "waiting_for_dependency",
+          "output_url": null,
+          "chat_url": null
+        },
+        {
+          "id": "04-shay",
+          "agent": "SHAY",
+          "job_id": "family-intent-sprint-v1-shay",
+          "status": "waiting_for_dependency",
+          "output_url": null,
+          "chat_url": null
+        }
+      ]
+    },
+    {
       "mission": "q1-foundation-v1",
       "state": "REVIEW_READY_NOT_RELEASED",
       "tasks": [
@@ -31,9 +69,11 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 0,
+  "daily_jobs_remaining": 4,
   "limits": {
-    "maximum_jobs_per_day": 8,
+    "maximum_jobs_per_day": 12,
+    "ordinary_jobs_per_day": 8,
+    "date_scoped_sprint_jobs": 4,
     "maximum_model_requests_per_job": 2,
     "concurrent_gpu_jobs": 1
   },
