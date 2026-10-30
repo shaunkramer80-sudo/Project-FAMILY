@@ -84,7 +84,7 @@ def main():
     names=[x.get('name') for x in tool.get('specs',[])]
     assert all(x in names for x in ['read_project','save_report','analyze_csv','current_games','game_details','queue_research','record_lesson'])
     record=copy.deepcopy(old)
-    record['params']['system']=(ROOT/'OPERATIONS_PROMPT.md').read_text()
+    record['params']['system']=(ROOT.parent/'OPERATIONS_PROMPT.md').read_text()
     record['meta']['toolIds']=[TOOL]
     api(TARGET,KEY,'/api/v1/models/import',{'models':[record]})
     after=api(TARGET,KEY,'/api/v1/models/export?ids='+MODEL_ID)[0]

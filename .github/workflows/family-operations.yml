@@ -16,7 +16,7 @@ jobs:
           persist-credentials: false
       - name: Check deterministic operations
         run: python3 -m unittest discover -s integrations/openwebui/operations -p 'test_*.py' -v
-      - name: Install and test existing local-model operations
+      - name: Install and verify the operations prompt from its shared source
         env:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
           FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
