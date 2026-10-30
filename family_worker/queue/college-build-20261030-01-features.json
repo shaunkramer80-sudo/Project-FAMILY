@@ -1,0 +1,10 @@
+{
+  "id": "college-build-20261030-01-features",
+  "title": "NED — college history and leakage-safe features",
+  "role_id": "ned",
+  "mode": "code",
+  "max_requests": 1,
+  "max_output_tokens": 6000,
+  "use_web": false,
+  "task": "College research build. Use only supplied facts. Standard-library Python only; no network, secrets, account changes, wagers or deployment. Do not fabricate model training, test results, player routes, injury status or confidence. Missing is unknown; absent boxscore is not zero. Save compact code/tests/README outputs using the worker's required JSON file format. Build college_features.py and test_college_features.py. Input is list of player-category-game records: {game_id,game_date,team_id,player_id,player,category,statistics}. statistics are strings; examples receiving {'REC':'7','YDS':'115','TD':'0'}, rushing {'CAR':'7','YDS':'29'}, passing {'C/ATT':'21/33','YDS':'209'}. Use stable composite key (game_id,team_id,player_id,category). Deduplicate identical records; raise ValueError on conflicting duplicates. Parse finite numbers, including negative rushing yards; reject NaN/inf. Unknown stat remains None. Implement build_features(records, as_of) returning per-player/category sorted history strictly before aware as_of; reject naive timestamps. Include observed count, last-3 mean and median YDS, last observed REC/CAR/ATT, prior-three opportunity mean, and missing flags. Never claim routes, targets or snap share from catches. Preserve raw strings. Future rows must not affect features. Missing games are not zero-filled. Test exact duplicates/conflicts, rows at cutoff/future, shuffled input, missing YDS, negative rushing yards, different team same game and slash passing attempts. README must define observed-only coverage and explain the limits. Keep output under 4 files."
+}
