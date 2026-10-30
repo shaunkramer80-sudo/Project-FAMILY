@@ -1,0 +1,30 @@
+import copy
+import unittest
+from q1_contract import validate
+
+
+def valid():
+    return dict(player_id='SYNTHETIC_PLAYER',game_id='SYNTHETIC_GAME',source_url='https://example.com/synthetic',captured_at='2026-10-29T18:00:00+00:00',kickoff_at='2026-10-29T19:00:00+00:00',quarter=1,snaps=12,routes=8,targets=3,active_status='active')
+
+
+class ExternalContractTests(unittest.TestCase):
+    def test_valid_and_zero_targets(self):
+        r=valid();self.assertTrue(validate(r)['eligible']);r['targets']=0;self.assertTrue(validate(r)['eligible'])
+    def test_missing_routes_is_not_zero(self):
+        r=valid();r['routes']=None;out=validate(r);self.assertFalse(out['eligible']);self.assertIn('routes',out['missing'])
+    def test_late_and_naive_time_rejected(self):
+        for value in ['2026-10-29T20:00:00Z','2026-10-29T18:00:00']:
+            r=valid();r['captured_at']=value;self.assertFalse(validate(r)['eligible'])
+    def test_count_and_quarter_rules(self):
+        for field,value in [('routes',13),('targets',9),('snaps',-1),('targets',True),('quarter',True),('quarter',2),('routes',1.5)]:
+            r=valid();r[field]=value;self.assertFalse(validate(r)['eligible'],(field,value))
+    def test_status_unknown_and_out(self):
+        r=valid();r['active_status']='unknown';out=validate(r);self.assertFalse(out['eligible']);self.assertIn('active_status',out['missing'])
+        r['active_status']='out';self.assertFalse(validate(r)['eligible'])
+    def test_no_mutation_and_malformed(self):
+        r=valid();old=copy.deepcopy(r);validate(r);self.assertEqual(r,old)
+        for value in [None,[],42,'bad']:
+            self.assertFalse(validate(value)['eligible'])
+    def test_source_and_identity(self):
+        for field,value in [('source_url','http://example.com'),('source_url','https://'),('player_id',12),('game_id','')]:
+            r=valid();r[field]=value;self.assertFalse(validate(r)['eligible'])

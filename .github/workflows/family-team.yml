@@ -1,0 +1,30 @@
+name: FAMILY finite team dispatcher
+on:
+  push:
+    branches: [main]
+    paths:
+      - family_team/missions/**
+      - family_team/dispatcher.py
+      - family_worker/receipts/**
+      - .github/workflows/family-team.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: family-background-worker
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check mission dependency and failure gates
+        run: python3 -m unittest discover -s family_team -p 'test_dispatcher.py' -v
+      - name: Dispatch at most one ready stage
+        env:
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+        run: python3 -m family_team.dispatcher

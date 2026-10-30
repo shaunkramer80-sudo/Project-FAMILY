@@ -1,0 +1,63 @@
+{
+  "schema": "FAMILY_EXECUTION_ROLES_V1",
+  "base_model": "gpt-oss:20b",
+  "runtime": "existing bounded worker; separate request contexts",
+  "security_boundary": "Same model/provider. Separate contexts are not independent intelligence or OS isolation.",
+  "current_mission": "q1-foundation-v1",
+  "roles": [
+    {
+      "id": "shay",
+      "name": "SHAY",
+      "work": "coordinate dependencies, budget and final status",
+      "current_execution": "deterministic dispatcher; AI synthesis later"
+    },
+    {
+      "id": "reiley",
+      "name": "REILEY / GENESIS",
+      "work": "source inventory and exact Q1 data contract",
+      "current_execution": "stage 1"
+    },
+    {
+      "id": "forge",
+      "name": "FORGE / NANDO",
+      "work": "implement and test evidence validator",
+      "current_execution": "stage 2, requires stage 1"
+    },
+    {
+      "id": "bill",
+      "name": "BILL",
+      "work": "separate-context implementation review",
+      "current_execution": "stage 3, requires stage 2"
+    },
+    {
+      "id": "ned",
+      "name": "NED",
+      "work": "baseline and calibrated prediction experiments",
+      "current_execution": "planned after data foundation"
+    },
+    {
+      "id": "oracle_vernon",
+      "name": "ORACLE / VERNON",
+      "work": "forecast proposal in its own context",
+      "current_execution": "planned"
+    },
+    {
+      "id": "oracle_jonny",
+      "name": "ORACLE / JONNY",
+      "work": "second forecast proposal without seeing VERNON draft",
+      "current_execution": "planned"
+    },
+    {
+      "id": "red_team",
+      "name": "RED TEAM / JO + JERRY",
+      "work": "challenge leakage, failures and apparent edge",
+      "current_execution": "planned"
+    },
+    {
+      "id": "noah",
+      "name": "NOAH",
+      "work": "audit inputs, versions, outcomes and retained failures",
+      "current_execution": "planned"
+    }
+  ]
+}
