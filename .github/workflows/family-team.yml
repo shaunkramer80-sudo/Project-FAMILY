@@ -24,7 +24,8 @@ jobs:
           persist-credentials: false
       - name: Check mission dependency and failure gates
         run: python3 -m unittest discover -s family_team -p 'test_dispatcher.py' -v
-      - name: Dispatch at most one ready stage
+      - name: Dispatch at most one ready stage and publish status
         env:
           FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         run: python3 -m family_team.dispatcher

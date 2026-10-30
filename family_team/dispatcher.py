@@ -6,7 +6,7 @@ statistical independence, or a security boundary between agent identities.
 import json
 import os
 from datetime import datetime, timezone
-from family_worker.runner import GitHub, MAX_DAILY_JOBS
+from family_worker.runner import GitHub, MAX_DAILY_JOBS, http, APP
 
 
 def validate_mission(mission):
@@ -59,6 +59,33 @@ def make_job(mission,task,receipts):
             'task':'FAMILY AI ROLE: '+task['agent']+'. '+task['role_instruction']+'\n\nMISSION: '+mission['objective']+'\n\nASSIGNMENT: '+task['task']+'\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data.'}
 
 
+def publish_status(gh,states):
+    key=os.environ.get('OPEN_WEBUI_API_KEY')
+    if not key:return None
+    lines=['# FAMILY — mission control','','First mission: build the first-quarter data contract and tested validator.','','| AI role | Status | Output |','|---|---|---|']
+    for mission in states:
+        for t in mission['tasks']:
+            url=t.get('chat_url') or t.get('output_url')
+            output='[Open result]('+url+')' if url else 'Pending'
+            lines.append('| '+t['agent']+' | '+t['status']+' | '+output+' |')
+    lines+=['','One GPU, three finite stages. Maximum two model calls per stage. Failed stages block their dependents.','',
+            'SHAY coordinates the handoffs. NED, ORACLE, RED TEAM and NOAH are planned for later missions; they have not all run.','',
+            'Completed software and reports still require review. This is not a calibrated prediction engine or a production release.','',
+            'Refresh this page for the latest recorded status. Use the normal FAMILY chat for new instructions.']
+    content='\n'.join(lines)
+    try: saved=json.loads(gh.read('family_team/chat.json'))
+    except Exception: saved=None
+    if saved:
+        http(APP+'/api/v1/chats/'+saved['chat_id']+'/messages/mission-status',{'x-api-key':key},{'content':content})
+    else:
+        stamp=int(datetime.now(timezone.utc).timestamp())
+        m={'id':'mission-status','parentId':None,'childrenIds':[],'role':'assistant','model':'shotime-family','content':content,'done':True,'timestamp':stamp}
+        r=http(APP+'/api/v1/chats/new',{'x-api-key':key},{'chat':{'title':'FAMILY — MISSION CONTROL','models':['shotime-family'],'params':{},'history':{'messages':{'mission-status':m},'currentId':'mission-status'},'messages':[m],'timestamp':stamp*1000},'folder_id':None})
+        saved={'chat_id':r['id'],'url':APP+'/c/'+r['id']}
+        gh.put('family_team/chat.json',json.dumps(saved,indent=2),'Save FAMILY mission control link')
+    return saved['url']
+
+
 def run():
     gh=GitHub(os.environ['FAMILY_GITHUB_TOKEN'])
     control=json.loads(gh.read('family_worker/control.json'))
@@ -89,7 +116,8 @@ def run():
     try:previous=gh.read('family_team/STATUS.json')
     except Exception:previous=''
     if previous!=body:gh.put('family_team/STATUS.json',body,'Update finite FAMILY mission status')
-    print(json.dumps({'status':'DISPATCH_CHECKED','queued':queued,'missions':states}),flush=True)
+    chat=publish_status(gh,states)
+    print(json.dumps({'status':'DISPATCH_CHECKED','queued':queued,'missions':states,'chat_url':chat}),flush=True)
 
 
 if __name__=='__main__':run()
