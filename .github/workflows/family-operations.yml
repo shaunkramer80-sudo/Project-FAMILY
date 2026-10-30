@@ -1,0 +1,24 @@
+name: Install and verify FAMILY operations
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [.github/workflows/family-operations.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check deterministic operations
+        run: python3 -m unittest discover -s integrations/openwebui/operations -p 'test_*.py' -v
+      - name: Install and test existing local-model operations
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+          PYTHONPATH: integrations/openwebui
+        run: python3 integrations/openwebui/operations/install_operations.py

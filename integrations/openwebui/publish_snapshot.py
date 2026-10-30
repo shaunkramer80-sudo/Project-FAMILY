@@ -34,6 +34,11 @@ def build_record(root=ROOT):
     record = copy.deepcopy(items[0])
     if record.get('base_model_id') != BASE_MODEL:
         raise ValueError('This publisher uses the existing local model only')
+    operations_prompt = root / 'OPERATIONS_PROMPT.md'
+    if operations_prompt.exists():
+        data = operations_prompt.read_bytes()
+        record['params']['system'] = data.decode('utf-8')
+        return record, {'OPERATIONS_PROMPT.md': hashlib.sha256(data).hexdigest()}
     system = record.get('params', {}).get('system', '')
     if MARKER not in system:
         raise ValueError('Snapshot instruction boundary is missing')
