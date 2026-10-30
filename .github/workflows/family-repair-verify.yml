@@ -1,0 +1,19 @@
+name: Verify repaired FAMILY read and counts
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [.github/workflows/family-repair-verify.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify real file read and exact calculated counts
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 integrations/openwebui/repair_verify.py
