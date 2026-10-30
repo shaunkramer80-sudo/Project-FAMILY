@@ -1,0 +1,21 @@
+name: FAMILY information checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - family_research/nfl_information_v1/**
+      - family_worker/**
+      - .github/workflows/family-information-check.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s family_research/nfl_information_v1/tests -v
+      - run: python3 -m unittest discover -s family_worker/tests -v

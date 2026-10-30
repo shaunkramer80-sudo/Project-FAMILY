@@ -1,0 +1,52 @@
+{
+  "status": "RETROSPECTIVE_DEVELOPMENT_DIAGNOSTIC",
+  "holdout": false,
+  "train_count": 1376,
+  "test_count": 1348,
+  "baseline_mae_yards": 21.341864490603363,
+  "candidate_mae_yards": 21.1576686781146,
+  "mae_gain_yards": 0.18419581248876327,
+  "baseline_rmse_yards": 29.319878430574136,
+  "candidate_rmse_yards": 28.699406117180317,
+  "candidate_fit": {
+    "means": [
+      37.05050872093023,
+      0.026405038759689917,
+      38.88408430232558,
+      95.23970445736434,
+      32.428779069767444
+    ],
+    "scales": [
+      25.030629906710953,
+      1.9110628720845064,
+      38.18383211472837,
+      61.62784053453538,
+      3.7125246666927665
+    ],
+    "coefficients": [
+      36.73473837209303,
+      12.79053017436451,
+      0.9650494998120959,
+      6.136506965028532,
+      1.6639411831463324,
+      -0.9678292690049336
+    ],
+    "ridge": 10.0,
+    "training_season": 2023,
+    "features": [
+      "prior6_receiving_yards",
+      "targets_recent3_minus_previous3",
+      "prior6_receiving_air_yards",
+      "opponent_prior6_position_receiving_yards",
+      "team_prior6_targets"
+    ]
+  },
+  "live_edge": null,
+  "limitation": "Reused seasons and today-captured historical files; no verified pregame publication clocks, odds, calibration, independent review or profitable edge.",
+  "excluded_count": 6470,
+  "excluded_reasons": {
+    "FEWER_THAN_SIX_PRIOR_TEAM_GAMES": 3220,
+    "MISSING_PLAYER_ROW_IN_PRIOR_TEAM_GAME": 3201,
+    "MISSING_OPPONENT_HISTORY": 49
+  }
+}

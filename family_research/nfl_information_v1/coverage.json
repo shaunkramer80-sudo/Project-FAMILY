@@ -1,0 +1,296 @@
+{
+  "schema": "FAMILY_NFL_INFORMATION_V1",
+  "allowed_seasons": [
+    2023,
+    2024
+  ],
+  "player_stat_rows": 11250,
+  "regular_season_rows": 10745,
+  "player_season_team_groups": 1129,
+  "team_cards": 32,
+  "ngs": [
+    {
+      "season": 2023,
+      "kind": "passing",
+      "total_rows": 620,
+      "regular_week_rows": 549,
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "players": 67
+    },
+    {
+      "season": 2023,
+      "kind": "receiving",
+      "total_rows": 1473,
+      "regular_week_rows": 1295,
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "players": 202
+    },
+    {
+      "season": 2023,
+      "kind": "rushing",
+      "total_rows": 623,
+      "regular_week_rows": 551,
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "players": 85
+    },
+    {
+      "season": 2024,
+      "kind": "passing",
+      "total_rows": 4,
+      "regular_week_rows": 2,
+      "weeks": [
+        1
+      ],
+      "players": 2
+    },
+    {
+      "season": 2024,
+      "kind": "receiving",
+      "total_rows": 8,
+      "regular_week_rows": 4,
+      "weeks": [
+        1
+      ],
+      "players": 4
+    },
+    {
+      "season": 2024,
+      "kind": "rushing",
+      "total_rows": 4,
+      "regular_week_rows": 2,
+      "weeks": [
+        1
+      ],
+      "players": 2
+    }
+  ],
+  "participation": [
+    {
+      "season": 2023,
+      "rows": 46168,
+      "fields": [
+        "nflverse_game_id",
+        "old_game_id",
+        "play_id",
+        "possession_team",
+        "offense_formation",
+        "offense_personnel",
+        "defenders_in_box",
+        "defense_personnel",
+        "number_of_pass_rushers",
+        "players_on_play",
+        "offense_players",
+        "defense_players",
+        "n_offense",
+        "n_defense",
+        "ngs_air_yards",
+        "time_to_throw",
+        "was_pressure",
+        "route",
+        "defense_man_zone_type",
+        "defense_coverage_type",
+        "offense_names",
+        "defense_names",
+        "offense_positions",
+        "defense_positions",
+        "offense_numbers",
+        "defense_numbers"
+      ],
+      "counts": {
+        "defense_man_zone_type": {
+          "UNKNOWN": 23252,
+          "ZONE_COVERAGE": 13233,
+          "MAN_COVERAGE": 9683
+        },
+        "defense_coverage_type": {
+          "UNKNOWN": 23252,
+          "COVER_3": 4087,
+          "COVER_4": 2745,
+          "COVER_1": 7512,
+          "COVER_0": 774,
+          "COVER_9": 455,
+          "COVER_6": 1158,
+          "2_MAN": 1397,
+          "COVER_2": 3517,
+          "COMBO": 1233,
+          "BLOWN": 38
+        },
+        "offense_formation": {
+          "UNKNOWN": 9209,
+          "SHOTGUN": 25459,
+          "UNDER CENTER": 10042,
+          "PISTOL": 1458
+        },
+        "route": {
+          "UNKNOWN": 26552,
+          "HITCH/CURL": 3251,
+          "IN/DIG": 1819,
+          "SCREEN": 2224,
+          "QUICK OUT": 3785,
+          "SLANT": 1326,
+          "GO": 1642,
+          "WHEEL": 301,
+          "POST": 840,
+          "DEEP OUT": 1335,
+          "SWING": 768,
+          "CORNER": 766,
+          "SHALLOW CROSS/DRAG": 1343,
+          "TEXAS/ANGLE": 216
+        },
+        "was_pressure": {
+          "FALSE": 39349,
+          "TRUE": 6819
+        }
+      },
+      "attribution": "FTN Data via nflverse",
+      "license": "CC-BY-SA-4.0",
+      "publication_limitation": "Released after postseason; not a verified pregame-available feed.",
+      "route_limitation": "Primary receiver route label only; NOT all-player routes run or complete XY trajectories."
+    },
+    {
+      "season": 2024,
+      "rows": 45919,
+      "fields": [
+        "nflverse_game_id",
+        "old_game_id",
+        "play_id",
+        "possession_team",
+        "offense_formation",
+        "offense_personnel",
+        "defenders_in_box",
+        "defense_personnel",
+        "number_of_pass_rushers",
+        "players_on_play",
+        "offense_players",
+        "defense_players",
+        "n_offense",
+        "n_defense",
+        "ngs_air_yards",
+        "time_to_throw",
+        "was_pressure",
+        "route",
+        "defense_man_zone_type",
+        "defense_coverage_type",
+        "offense_names",
+        "defense_names",
+        "offense_positions",
+        "defense_positions",
+        "offense_numbers",
+        "defense_numbers"
+      ],
+      "counts": {
+        "defense_man_zone_type": {
+          "UNKNOWN": 23511,
+          "ZONE_COVERAGE": 11369,
+          "MAN_COVERAGE": 11039
+        },
+        "defense_coverage_type": {
+          "UNKNOWN": 23511,
+          "COVER_2": 4527,
+          "2_MAN": 1701,
+          "COMBO": 436,
+          "COVER_1": 8322,
+          "COVER_6": 778,
+          "COVER_4": 1384,
+          "COVER_3": 3870,
+          "COVER_9": 336,
+          "COVER_0": 1016,
+          "BLOWN": 38
+        },
+        "offense_formation": {
+          "UNKNOWN": 9237,
+          "UNDER CENTER": 10426,
+          "SHOTGUN": 22859,
+          "PISTOL": 3397
+        },
+        "route": {
+          "UNKNOWN": 26809,
+          "SWING": 891,
+          "DEEP OUT": 1435,
+          "SCREEN": 1995,
+          "HITCH/CURL": 3299,
+          "GO": 1683,
+          "QUICK OUT": 3462,
+          "SHALLOW CROSS/DRAG": 1286,
+          "SLANT": 1085,
+          "POST": 838,
+          "CORNER": 949,
+          "IN/DIG": 1760,
+          "WHEEL": 229,
+          "TEXAS/ANGLE": 198
+        },
+        "was_pressure": {
+          "FALSE": 38838,
+          "TRUE": 7067,
+          "UNKNOWN": 14
+        }
+      },
+      "attribution": "FTN Data via nflverse",
+      "license": "CC-BY-SA-4.0",
+      "publication_limitation": "Released after postseason; not a verified pregame-available feed.",
+      "route_limitation": "Primary receiver route label only; NOT all-player routes run or complete XY trajectories."
+    }
+  ],
+  "current_rosters": false,
+  "live_market_quotes": false,
+  "protected_holdouts_opened": false,
+  "claimed_profitable_edge": false,
+  "raw_sources_republished_in_git": false
+}

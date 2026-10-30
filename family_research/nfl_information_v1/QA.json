@@ -1,0 +1,9 @@
+{
+  "source_hashes_verified": 10,
+  "feature_cases": 2724,
+  "all_feature_weeks_strictly_prior": true,
+  "independent_numpy_max_coefficient_difference": 3.907985046680551e-14,
+  "feature_unit_tests": 14,
+  "worker_unit_tests": 18,
+  "reviewer": "same assistant; not an independent person or agent"
+}

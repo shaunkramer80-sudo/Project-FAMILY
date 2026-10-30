@@ -32,3 +32,12 @@ Actions usage is subject to the existing account allowance.
 
 The initial job builds and tests a small reusable task-request helper. Its fixed
 independent acceptance tests are separate from the model's own tests.
+
+## Research context
+
+Jobs can add up to four context_paths under family_research/nfl_information_v1/
+(.md/.json/.txt, at most24KB combined). Exact content hashes are recorded in the
+job receipt. Set use_web:false for an offline report using supplied facts.
+Existing call/time limits remain. The information pack provides acquired
+historical coverage and36 feature/formula definitions, with gaps explicit.
+

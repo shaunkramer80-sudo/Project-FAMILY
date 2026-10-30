@@ -1,3 +1,13 @@
+# Current phone AI and NFL research
+
+[Open FAMILY](https://l21ah9yj21o9in-8080.proxy.runpod.net/) · [Background worker](family_worker/README.md) · [NFL information and mismatch research](family_research/nfl_information_v1/README.md)
+
+The NFL pack adds 106,069 historical source records, 32 team reference cards,
+36 declared feature/formula definitions and an actual bounded development test.
+Current lineup/price inputs and a validated profitable edge remain unestablished.
+
+---
+
 # PROJECT FAMILY — Engineering Foundation v0.1
 
 **Status:** Runnable local prototype, **RESEARCH_ONLY**. FORTRESS **HOLD**. VAULT **NO PROMOTION**.
@@ -59,3 +69,4 @@ A `FACT` classification requires a reference to an existing evidence sequence: `
 4. Deploy an authenticated phone-accessible application with backups, observability, and secure credential management.
 
 *Source references for doctrine: FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03, Oct 17, 2026; FAMILY_SHAUN_OPERATOR_PROFILE, Oct 19, 2026; latest FAMILY_MODE_HANDOFF_START_HERE, Oct 19, 2026. The doc references are not imported source files.*
+
