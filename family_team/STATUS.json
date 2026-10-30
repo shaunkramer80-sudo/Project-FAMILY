@@ -8,15 +8,15 @@
           "id": "01-data-contract",
           "agent": "REILEY / GENESIS",
           "job_id": "q1-foundation-v1-reiley",
-          "status": "queued",
-          "output_url": null,
-          "chat_url": null
+          "status": "completed",
+          "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/q1-foundation-v1-reiley/",
+          "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/27fec967-077b-48db-a913-dd74ecb8d49a"
         },
         {
           "id": "02-validator",
           "agent": "FORGE / NANDO",
           "job_id": "q1-foundation-v1-forge",
-          "status": "waiting_for_dependency",
+          "status": "queued",
           "output_url": null,
           "chat_url": null
         },
@@ -31,7 +31,7 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 4,
+  "daily_jobs_remaining": 3,
   "limits": {
     "maximum_jobs_per_day": 8,
     "maximum_model_requests_per_job": 2,
