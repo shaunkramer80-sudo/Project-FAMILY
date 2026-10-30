@@ -1,7 +1,35 @@
 {
   "id": "q1-foundation-v1-bill",
   "started_at": "2026-10-30T01:52:24.725533+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40988367308"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40988367308",
+  "context_sources": [
+    {
+      "path": "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md",
+      "sha256": "7f3b1865a9b190fb283227e6426ebcadddb7e8807fc29a36679aec3b0395248f"
+    },
+    {
+      "path": "family_worker/projects/q1-foundation-v1-forge-r2/q1_contract.py",
+      "sha256": "e9723c2f310591489764e04818a8b736235a9cb8552985215b401e36fd28e064"
+    },
+    {
+      "path": "family_worker/projects/q1-foundation-v1-forge-r2/test_q1_contract.py",
+      "sha256": "70fc16915980688531ef167d41dcaaef7b48457f48ccceabd14ae3c509b54be8"
+    },
+    {
+      "path": "family_worker/projects/q1-foundation-v1-forge-r2/README.md",
+      "sha256": "d40f15229565fc19f1b48bf5d9780511aaaa3385aeee3a3aaf967fb33fc7fca8"
+    }
+  ],
+  "model_requests": 1,
+  "tests": null,
+  "source_urls": [],
+  "finished_at": "2026-10-30T01:52:37.294198+00:00",
+  "output_commit": "ad46accf6ed79d993968029f210caa5069cf0cd3",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/q1-foundation-v1-bill/",
+  "files": [
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/65d670ba-49eb-4fc5-80aa-0b70b3311285"
 }
