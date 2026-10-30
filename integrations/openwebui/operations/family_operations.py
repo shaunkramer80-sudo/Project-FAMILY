@@ -203,7 +203,7 @@ class Tools:
         except (ValueError, UnicodeError, csv.Error) as exc:
             return json.dumps({"status":"BLOCKED","reason":str(exc)})
 
-    async def current_games(self, sport: str = "nfl", date: str = "") -> str:
+    async def current_games(self, sport: str = "nfl", date: str = "", __user__: dict = None) -> str:
         """Fetch a live ESPN schedule/scoreboard for nfl, nba, nhl or college-football, using YYYYMMDD. Empty date means today America/Chicago. Limited to seven days around today; source timestamps included. Does not claim injury checks or prediction probabilities."""
         try:
             if sport not in SPORTS: raise ValueError("Sport must be nfl, nba, nhl or college-football")
@@ -215,13 +215,28 @@ class Tools:
             events=raw.get("events",[])
             for event in events:
                 self._events[(sport,event["id"])]=time.time()
-            return json.dumps({"status":"FETCHED","source_url":url,"fetched_at_utc":datetime.now(timezone.utc).isoformat(),"date":chosen.isoformat(),"sport":sport,"games":[public_event(e) for e in events],"injury_status":"Not checked by scoreboard; call game_details for available provider context"},ensure_ascii=False)
+            registry=await Config.get('family_operations.events',{}) or {}
+            registry={k:v for k,v in registry.items() if isinstance(v,(int,float)) and time.time()-v<900}
+            registry.update({sport+':'+e['id']:time.time() for e in events})
+            await Config.upsert({'family_operations.events':registry})
+            output=io.StringIO()
+            writer=csv.DictWriter(output,fieldnames=['event_id','name','start_utc','status','home','away'])
+            writer.writeheader()
+            games=[public_event(e) for e in events]
+            for event in games:
+                writer.writerow({'event_id':event['event_id'],'name':event['name'],'start_utc':event['start_utc'],'status':(event.get('status') or {}).get('description'),
+                                 'home':next((x['team'] for x in event['teams'] if x['home_away']=='home'),''),
+                                 'away':next((x['team'] for x in event['teams'] if x['home_away']=='away'),'')})
+            artifact=json.loads(await self.save_report(sport.upper().replace('-','_')+'_SCHEDULE_'+chosen.isoformat()+'.csv',output.getvalue(),__user__)) if __user__ else None
+            return json.dumps({"status":"FETCHED","source_url":url,"fetched_at_utc":datetime.now(timezone.utc).isoformat(),"date":chosen.isoformat(),"sport":sport,"game_count":len(events),"games":games[:30],"events_truncated":len(games)>30,"complete_schedule":artifact,"injury_status":"Not checked by scoreboard; call game_details for available provider context"},ensure_ascii=False)
         except (ValueError,KeyError) as exc:
             return json.dumps({"status":"BLOCKED","reason":str(exc)})
 
     async def game_details(self, sport: str, event_id: str) -> str:
         """Get available lineup, injury, leader and statistical context for an event returned by current_games in the last 15 minutes. Empty/missing injury data is UNKNOWN, not proof players are healthy. ESPN context is not an official team clearance."""
-        if sport not in SPORTS or not re.fullmatch(r"[0-9]{6,15}",event_id) or time.time()-self._events.get((sport,event_id),0)>900:
+        registry=await Config.get('family_operations.events',{}) or {}
+        seen=max(self._events.get((sport,event_id),0),registry.get(sport+':'+event_id,0))
+        if sport not in SPORTS or not re.fullmatch(r"[0-9]{6,15}",event_id) or time.time()-seen>900:
             return json.dumps({"status":"BLOCKED","reason":"First obtain this event ID from current_games; do not invent event IDs"})
         url="https://site.api.espn.com/apis/site/v2/sports/"+SPORTS[sport]+"/summary?"+urlencode({"event":event_id})
         try:

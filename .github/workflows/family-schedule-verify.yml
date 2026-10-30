@@ -1,0 +1,23 @@
+name: Verify complete FAMILY schedule and game context
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [.github/workflows/family-schedule-verify.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check deterministic operations
+        run: python3 -m unittest discover -s integrations/openwebui/operations -p 'test_*.py' -v
+      - name: Verify complete schedule download and game detail access
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+          PYTHONPATH: integrations/openwebui
+        run: python3 integrations/openwebui/operations/verify_schedule.py

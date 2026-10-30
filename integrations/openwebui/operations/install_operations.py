@@ -102,9 +102,11 @@ def main():
         rows=list(csv.DictReader(io.StringIO(r.read().decode())))
     assert len(rows)==2 and sum(int(x['row_count']) for x in rows)==46
     print('CSV_DOWNLOAD_VERIFIED',json.dumps(calc['artifact']),flush=True)
-    current,live_chat=test_chat('FAMILY — live schedule source tested','Use current_games for sport nba, date 20261030. Return the number of games and list their teams with the source URL and fetch time. Do not give probabilities or ask questions.')
+    current,live_chat=test_chat('FAMILY — complete live schedule','Use current_games for sport nba, date 20261030. State its exact game_count and provide its complete_schedule download link. Keep this response to three short lines; do not enumerate the games or give probabilities.')
     live=tool_value(current,'current_games')
     assert live['status']=='FETCHED' and live['sport']=='nba' and live['date']=='2026-10-30'
+    assert live['game_count']==len(live['games']) and live['complete_schedule']['status']=='SAVED'
+    assert str(live['game_count']) in current.get('content','') and live['complete_schedule']['download_url'] in current.get('content','')
     print('LIVE_SOURCE_VERIFIED',json.dumps({'games':len(live['games']),'source':live['source_url'],'fetched':live['fetched_at_utc']}),flush=True)
     lesson,learning_chat=test_chat('FAMILY — persistent lesson saved','Use record_lesson to save this candidate: title Missing routes stay unknown; lesson The captured SF CSV has empty snap_count, routes_run and first_quarter_targets columns. Keep these unknown; a season-average table cannot establish first-quarter usage. evidence_path family_research/nfl_information_v1/phone_repair/SF_USAGE_TREND_2023_2024.csv. Save it once, then give the saved path. Do not queue work.')
     saved=tool_value(lesson,'record_lesson')
