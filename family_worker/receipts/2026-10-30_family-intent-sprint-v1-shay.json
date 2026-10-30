@@ -1,7 +1,35 @@
 {
   "id": "family-intent-sprint-v1-shay",
   "started_at": "2026-10-30T02:15:34.992826+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990614958"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990614958",
+  "context_sources": [
+    {
+      "path": "family_team/role_contexts/shay.md",
+      "sha256": "f08ab181b2980daed47a7f0991fcc825b802bc44e0b8ec1fd628413e99df3f16"
+    },
+    {
+      "path": "family_team/SPRINT_BRIEF.md",
+      "sha256": "84e5c6ca816fe3b8902f88d57e4a6aab2d8ad3c8feb8bd5d9f652bf8bf628120"
+    },
+    {
+      "path": "family_worker/projects/family-intent-sprint-v1-ned/README.md",
+      "sha256": "f61ed08099917cbca4674bee2d9351b4f434c3999b22d2744148211cf40ca93c"
+    },
+    {
+      "path": "family_worker/projects/family-intent-sprint-v1-clint/README.md",
+      "sha256": "a61a9702c3654dd0e71a2b6c330331ed3d5e5123df90ee1d170ce84a2dbd971d"
+    }
+  ],
+  "model_requests": 1,
+  "tests": null,
+  "source_urls": [],
+  "finished_at": "2026-10-30T02:15:44.119333+00:00",
+  "output_commit": "5f2549a28a93024bfaece068cd0f87b55b09cbe9",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-shay/",
+  "files": [
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/fb3957e6-ed56-40a8-8ab1-15786383047d"
 }
