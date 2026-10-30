@@ -1,3 +1,11 @@
+# College pattern-information expansion — Oct 30, 2026
+
+[Read the college data pack](family_research/college_play_context_20261030_v1/README.md) · [Structured pattern inputs](family_research/college_play_context_20261030_v1/COLLEGE_PATTERN_PACK.json)
+
+56 completed college games, 9,897 unique play records, and 1,706 passing/rushing/receiving player-category rows are now retained. Quarter/field-position context is available; routes, individual coverage and calibrated forecasting remain unresolved. This makes data available to repository consumers; it does not claim the remote AI loaded it or learned new model weights. Raw responses and hashes: [saved source archive](https://chatgpt.com/library?file_id=libfile_96f2e12ded9c8191a2b348de80a1b0fd&account_id=personal).
+
+---
+
 # Current phone AI and NFL research
 
 [Open FAMILY](https://l21ah9yj21o9in-8080.proxy.runpod.net/) · [Background worker](family_worker/README.md) · [NFL information and mismatch research](family_research/nfl_information_v1/README.md)
