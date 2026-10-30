@@ -1,0 +1,33 @@
+name: SHOTIME one requested report review
+on:
+  push:
+    branches: [codex/shotime-report-review-20261030]
+    paths: [family_reviews/oct30_v77/REQUEST.txt]
+permissions:
+  contents: read
+concurrency:
+  group: family-background-worker
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Check the bounded review client
+        run: python3 -m unittest discover -s family_reviews/oct30_v77 -p 'test_*.py' -v
+      - name: Verify saved SHOTIME connection and request one review
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 family_reviews/oct30_v77/review.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shotime-report-review-20261030
+          path: family_reviews/oct30_v77/output/
+          if-no-files-found: warn
+          retention-days: 14
