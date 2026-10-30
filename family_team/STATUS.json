@@ -2,7 +2,7 @@
   "missions": [
     {
       "mission": "q1-foundation-v1",
-      "state": "QUEUED_OR_READY",
+      "state": "BLOCKED_ON_FAILED_STAGE",
       "tasks": [
         {
           "id": "01-data-contract",
@@ -16,7 +16,7 @@
           "id": "02-validator",
           "agent": "FORGE / NANDO",
           "job_id": "q1-foundation-v1-forge",
-          "status": "queued",
+          "status": "failed",
           "output_url": null,
           "chat_url": null
         },
