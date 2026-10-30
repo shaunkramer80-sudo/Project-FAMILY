@@ -8,15 +8,15 @@
           "id": "01-reiley",
           "agent": "REILEY",
           "job_id": "family-intent-sprint-v1-reiley",
-          "status": "queued",
-          "output_url": null,
-          "chat_url": null
+          "status": "completed",
+          "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-reiley/",
+          "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/f325e247-449c-4aab-9aa3-547ffa0a425c"
         },
         {
           "id": "02-ned",
           "agent": "NED",
           "job_id": "family-intent-sprint-v1-ned",
-          "status": "waiting_for_dependency",
+          "status": "queued",
           "output_url": null,
           "chat_url": null
         },
@@ -69,7 +69,7 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 4,
+  "daily_jobs_remaining": 2,
   "limits": {
     "maximum_jobs_per_day": 12,
     "ordinary_jobs_per_day": 8,
