@@ -1,0 +1,41 @@
+{
+  "missions": [
+    {
+      "mission": "q1-foundation-v1",
+      "state": "QUEUED_OR_READY",
+      "tasks": [
+        {
+          "id": "01-data-contract",
+          "agent": "REILEY / GENESIS",
+          "job_id": "q1-foundation-v1-reiley",
+          "status": "queued",
+          "output_url": null,
+          "chat_url": null
+        },
+        {
+          "id": "02-validator",
+          "agent": "FORGE / NANDO",
+          "job_id": "q1-foundation-v1-forge",
+          "status": "waiting_for_dependency",
+          "output_url": null,
+          "chat_url": null
+        },
+        {
+          "id": "03-independent-review",
+          "agent": "BILL",
+          "job_id": "q1-foundation-v1-bill",
+          "status": "waiting_for_dependency",
+          "output_url": null,
+          "chat_url": null
+        }
+      ]
+    }
+  ],
+  "daily_jobs_remaining": 4,
+  "limits": {
+    "maximum_jobs_per_day": 8,
+    "maximum_model_requests_per_job": 2,
+    "concurrent_gpu_jobs": 1
+  },
+  "meaning": "REVIEW_READY is not production release or calibrated forecasting."
+}
