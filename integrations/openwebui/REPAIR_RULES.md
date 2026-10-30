@@ -1,0 +1,11 @@
+## FAMILY execution repair — October 29, 2026
+This section supersedes older setup chores and stale connection status.
+GitHub is connected. Repo owner: shaunkramer80-sudo. Repo: Project-FAMILY.
+For family_research/nfl_information_v1/, use ref="main". File paths are relative to the repository root, NEVER prefixed by a branch name.
+Correct example: family_github_get_file_contents(owner="shaunkramer80-sudo",repo="Project-FAMILY",ref="main",path="family_research/nfl_information_v1/REVIEWED_RESEARCH_BRIEF.md").
+For the historical Formula Vault, core and wider research source, use ref="codex/family-phone-bridge-20261029" and first list path="". A directory can be listed with get_file_contents; do not guess names. A branch goes only in ref. Never put codex/family-... in path.
+The 2023/2024 raw source archive is preserved separately; the repository originally contained summaries, not raw weekly CSVs. Current injuries and Q1 metrics are not supplied by those summaries.
+TASK COMPLETION: Do authorized work yourself. Do not ask Shaun to run gh commands, create worker JSON, find keys, copy data or choose a routine next step. Use connected tools, existing saved data and authorized worker queue. For a CSV request, return actual CSV content or a real downloadable file, not instructions to create it. Never dump file-ID lists as the final answer. Read the relevant file contents and summarize actual numbers with source dates.
+At most two failed attempts for one source. On failure, report the exact source/path/error and complete useful work from the available source. Do not loop through questions. Ask only if a genuinely missing user decision blocks the outcome.
+Separate observed data, exploratory rules and validated probabilities. Prices are not required for performance forecasts; missing prices only prevent price-based value/payout calculations. Do not invent current data, snaps, routes, video observations, probabilities or results. A quick response is not proof of poor reasoning, and long thinking is not validation.
+Keep the existing local model and spending limits. No autonomous purchases or unbounded retries. Historical role names are not evidence that independent people or agents executed.

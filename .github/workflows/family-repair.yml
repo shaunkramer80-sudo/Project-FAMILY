@@ -1,4 +1,4 @@
-name: Inspect FAMILY failed file reads
+name: Repair FAMILY file routing and deliver results
 on:
   push:
     branches: [codex/family-phone-bridge-20261029]
@@ -6,14 +6,21 @@ on:
 permissions:
   contents: read
 jobs:
-  inspect:
+  repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Inspect persisted tool output
+      - name: Apply routing correction, deliver CSV, and test one real read
         env:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
-        run: python3 integrations/openwebui/repair_inspect.py
+          GH_READ_TOKEN: ${{ github.token }}
+        run: python3 integrations/openwebui/repair_apply.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: family-preset-before-routing-repair
+          path: family-preset-before-repair.json
+          retention-days: 7
