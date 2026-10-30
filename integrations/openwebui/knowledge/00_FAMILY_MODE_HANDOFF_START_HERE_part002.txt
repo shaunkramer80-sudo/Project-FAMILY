@@ -1,0 +1,167 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 172-332
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+Canonical FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latestversion contains this correction. NewV2dailyPNG libfile_6587cfdb8e4c8191bcbda021fad8163e andweeklyPNG libfile_d3f3e5ab409c8191a5b7830ff874fbff showallfour sports;CFB/NFLprobabilitiesmarkedpending,existing7NBA/NHLforecastsand1abstentionunchanged. Visualinclusiondoesnotmeanfootballmodelsintegrated. Publicproviderschedulecapture25CFBOct31matches/12NFLNov1matches saved libfile_0d41dc257c548191b4bfb20071b780cb;notcompleteweekcensusorpredictivegrading. Initialdate-rangeHTTP400failuresretained, singledatecapture200succeeded.
+
+NEXT: recoverexistingCFB/NFLresearch/modelcheckpointsand integratecurrenteligibleevents into four-sport comparison. Do not restartresearch,openprotectedhistoricalholdoutsorforcewinner. Nofootballprobabilityissued. FORTRESSHOLD/VAULTNOPROMOTION. Repo scope/doctrine/renderer commit7b5acf9fe091028efa29037de098c0fea20311c5;priorCIpassese83remainhistoricaluntilnewheadchecked. Allpriorv230bytesfollowunchanged.
+
+---
+
+# OCT28 — FIRST PROSPECTIVE SET / V2 PAPER COA SAVED
+
+RELOAD FIRST: canonical FAMILY_COMMAND_STATE.json libfile_c08479ac664481919b4e510e72c78ce2 latest version. Continue this record; do not rerun or replace frozen forecasts. No cross-chat synchronization/background grading claim.
+
+ACTUAL CONTINUATION: read state3/handoff229 and rechecked repo branches/PR5. Captured currentESPNNBA/NHL sources; officialNHLAPI403 and otheroperational failures retained. Deterministic first4alphabeticalNBAplayers acrossMIA/ATL and first4SEAskaternames selected before calculation. NBAfreeze21:00:07UTC before23:00UTCtip;NHLfreeze21:02:23UTC beforeOct29 02:00UTCpuckdrop.7conditionalforecasts,1AaronWigginsabstention(3same-teampriors). NBA20+points:AndrewWiggins10.1062%,AsaNewell0.9958%,BamAdebayo60.1817%. NHL3+shots:AdamLarsson22.4803%,BenMeyers9.4215%,BerklyCatton20.5383%,BobbyMcMann47.8850%. These are model estimates conditional onplaying, not clinical clearance or wagering approval. Prospective outcomes notaccessed;accuracyunknown.
+
+INDEPENDENT CHECK:143priorrows,29sourcereceipts/clocks,7probabilities verified by separateAIaudit;nohuman gates. NBAactualboxscoreteamIDs verifyprior history; transportstricterthantraininglabelmethod. AuditorcaughtNHLUTCdate-vs-scheduledatemismatch;rebuiltalllogs usingETdates beforeforecast,originalpacketpreserved.68priorrowsmatchofficialNHLarchive shot/TOI/date;34neededonedaydateshift. No retraining.180focusedtests179pass/1existingdependency skip;bothnewcommitCIruns40769021536/40769013706success;historical133compatibility preserved. Newtestinvocationpathfailure retained then corrected.
+
+SAVED: exactV2master populated with8selectedrows,7modelprobabilitysliders,Silver/Gold/Platinum empiricalhistory rates,GradeC(roleunconfirmed),matchupsandHOLD. Not a newdesignapproval. NoDiamond;GoldVaultteamoutcomes unestimated;noinventedprices/teammodels/ROI. PNG PROJECT_DIAMOND_COA_2026-10-28.png libfile_bcf6242e949881918b9ccba1e12e9a2b v0. Evidence FAMILY_PROSPECTIVE_2026-10-28.zip libfile_cdfb86c1a5b48191b04151b44422614f v0,984859bytes,SHA256b8c5710febab4b67517148f763e3cfa6ea5c8b73a6127d2d778e0b4898848d51;86payloadhashes/CRCpass. Rawdata/receipts/privateevidence saved;code storedinprivateGit,notduplicatedinevidence. Codeincrement11files committed e83f8c9171e493c4237c26c62daaceba7e8fec35 oncodex/family-72h-20261028;PR5updated,nomerge/deploy.157coremodules/oldmodels/holdoutsunchanged.
+
+NEXT: afterbothgamesfinal,appendindependentofficial/providerfinalevidence forall8selectedcases;preserveDNP/void/missing andabstention;scoreall7frozenforecastswithouttuning. No automaticfuturejobinstalled. Overall90%objective stillnotmet;retrospectiveNBA86.14%/NHL78.66% unchanged. FORTRESS HOLD / VAULT NO PROMOTION. Nofunds,wagers,outreach orhumanapproval.
+
+Complete parent v229 bytes follow unchanged.
+
+---
+
+# OCT28 — MASTER CONTINUITY / 72-HOUR BUILD CHECKPOINT
+
+FIRST ON RUN PROJECT FAMILY: reload latest FAMILY_COMMAND_STATE.json, canonical Library libfile_c08479ac664481919b4e510e72c78ce2. That single machine-readable record contains the current commander doctrine, mission, decisions, owners, blockers, next action and verification receipts. Then read this latest handoff. Persistence supplies instructions to sessions that load it; no automatic cross-chat delivery or background execution is claimed.
+
+CURRENT COMMAND: SHAUN ordered a 72-hour NBA/NHL predictive-engine continuation on Oct28. Current explicit instruction restores the V2 design lock/master for this mission and overrides buttons-by-default; preserve the Oct19 V1 approval and all older work as history. Named roles are responsibilities, not claims of human execution or approval. No personal funds/wagers.
+
+ACTUAL: recovered235Git blobs byte-exactly at research parent68c59a8df8e297536795d23f48c0d75dfb9db838; BULK06v5 archive CRC/all9291payload hashes pass; SQLite integrity/FK pass,78281rows. Added prior-only player-stat pipeline and meaningful guards without changing157coremodules. Three candidates share60/20/20date partitions; two-day completion buffer; regular-censusNBA; NHLskaters; missing/DNP neverzero. Validation selected logistic for both sports. Retrospective capture-clock limits remain.
+
+TEST:176focused(175pass,1existingprivate-modelskip),133compatibilitypass,8newtests included. Independent AI audit reproduced60638predictions/1146283priorlinks/18metricpanels. Exact second-run cases/results/exclusions/abstentions match. Initial recovery-newline hash failure and replay path failure retained with corrections. No namedhuman signoff. NBA20+points:test5253,Brier0.09990414,accuracy86.14%,coverage93.06%,728misses. NHL3+shots:test8195,Brier0.15305027,accuracy78.66%,coverage85.36%,1749misses.90%overallobjective NOTMET. High-confidence subsets mostly/all BELOWthresholds, not90%overs. Allmisses retained.
+
+PERSISTED: code/doctrine/research freezes/audit on private repo branch codex/family-72h-20261028,commit f33d974c5678057dd425d6080ec0f3ee7c1bc35d; draftPR5 targets codex/clint-ops-01, not main. Evidence FAMILY_72H_CHECKPOINT_2026-10-28.zip libfile_a78ff4096cd481918d33daddb1c40a9e v0,12487794bytes,SHA2566b14b4011141c3ba603f5d8e485531278699f19a6584cd79ee0aef01d993ee17,21payloadhashes/CRCpass. Source archive remains libfile_94f18404960c8191a632080afa2c2686 v5; no duplicate source dataset. Repository pointer docs/FAMILY_COMMAND_STATE_LOCATION.json verified by exact-commit fetch. New CI status is recorded in state after final check; do not infer it from old runs.
+
+NEXT: capture a bounded current NBA/NHL player-log/roster/role packet, freeze genuine future-game forecasts before outcomes, independently score the complete prospective set. Current official-page discovery is not complete data capture. No live COA or Diamond released; V2 exactmasterloaded/visuallyinspected but not redesigned. FORTRESS HOLD / VAULT NO PROMOTION. No merge,deployment,wager,outreach or background schedule. Protectedholdouts remainsealed. Day1pipeline/day2researchtest complete within stated scope;Day3prospectiveforecast/COApending. Canonical state governs continuation and exact limitations.
+
+Prior canonical v228 complete bytes follow unchanged.
+
+---
+
+# OCT27 FAMILY INCOME SPRINT - $1,000+ HUMAN-BENEFIT SERVICES / PAID VALIDATION REQUIRED
+
+SHAUN explicitly rejects gambling and generic low-ticket gigs; urgent goal $20,000-$30,000 in about two months, with higher income desired. No current available cash was independently verified. Loaded canonical v227 and operator profile v2. Separate actual AI research lanes EDGE, RED TEAM and GENESIS/NED investigated offers; root integrated as ORACLE. This does not claim named humans, external engines or independent governance approvers executed or signed anything.
+
+RESULT: lead proposed pilot is a $2,500 bounded owner/key-person handoff for an owner-led service business with an actual hiring, absence or employee-departure trigger. Scope: three administrative/customer workflows, visual map, exceptions, editable files, one staff walkthrough and one revision. Two45min interviews, proposed16-24deliveryhours, five-business-day delivery only after input/staff/calendar confirmation. Proposed50%start/50%agreedhandoff; no invoices, payments, clients, outreach or commitments established. No safety-critical, licensed/regulated signoff or unapproved sensitive-data ingestion. Price is a hypothesis, not a validated SHAUN market.
+
+Other proposed lanes: up-to50-estimate cleanup/follow-up queue $1,500 (client sends); living legacy interview/story/photo/portrait $1,750; retiring founder ops+family story $3,500 and heirloom story index $1,500 remain unvalidated creative packaging hypotheses. Do not equate premium biography with an expensive AIposter or sell urgent memorial expertise before samples are solid.
+
+GENESIS: direct official prices from GreatLakesAdvisory ($950one/$3,500fiveSOP), Enable ($2,997up-to10), ProcessCaptain ($2,5003-5), InHerWords ($1,500interviewstory) support price categories ONLY. Trainual $1,000implementation alongside platform is counterevidence; generic AIbinder is insufficient. Jobber already automates followups. All reviewedOct27, providerclaims/askingprices not verifiedtransactions.
+
+NED: 8/10/12completedfullypaidprojects at$2,500=$20k/$25k/$30kgross. Ten at20deliveryhours plus80sales+20admin=300hours/8weeks=37.5h/week BEFOREtravel, conflicting with earlier4hstationarydaycap. Ten50%deposits=$12,500collected with deliveryobligations, not25kearned. Illustrative25kgross minus2kexpenses and25%profit-taxreserve=17,250retained; same assumptions25kretained needs35,333gross. Taxrate/reserve only illustrative; no affordability/fundingforecast or calibrated conversionrate.
+
+ACTUAL DELIVERABLE: FAMILY_INCOME_SPRINT_2026-10-27.pdf - six-page private working kit containing rankedoffer menu, customer-facing scoped offer draft, fictional workflow demo, checked scenario math, Oct28-30actions, Nov3cashgate and primary-source register. Renderedall6pages and checked revisedpages1/6, no overflow; counts/arithmetic checked. Demo is not a customer-tested implementation. No new visual master approval implied. Preserve source receipts/economic assumptions in this conversation work; no universal synchronization asserted.
+
+Local discovery prospects from official hiringpages: J&RHerraGeneva630-474-8661 (jrherra.com/contact-us/careers/), BulldogPlumbingBatavia630-313-9109 (bulldog-plumbing.com/employment/), TitanPlumbingStCharles630-907-9655 (bringthetitan.com/about-us/employment/). Public hiring is a relevance signal only; no operational problem, current vacancy date, budget or buyinginterest inferred; no contactmade.
+
+NEXT: complete/time a realistic permissioned sample and staff usability test, then qualify owners with actual deadlines and authority. Oct28sample+oilservice; Oct29fivequalifiedconversations activitytarget, notsalestarget; Oct30departure/parkedfollowthrough. Nov3ifnopaidpilot or specificlate-stagebuyer, prioritize matched contractdocumentation/operationswork while bounding the sales experiment. RobertHalf technical-writer listings show real contractcategory but qualifications/location/start/firstpay unknown; some listinglocationfields conflict, verifybeforeapplication. Currenttravel/family/passport obligations remain; no route or schedule changed. No jobapplication/outreach/spending authorization inferred from planning request.
+
+Complete canonical v227 bytes follow unchanged.
+
+---
+
+# ORACLE MILLION-SIMULATION STANDARD — COMMANDER LOCK, 2026-10-26
+
+SHAUN directed that Vernon/ORACLE be detailed and particular, normally examining 1,000,000 simulations per declared scenario rather than a single forecast. This is a requested operating standard, not a claim Vernon personally executed or approved a review. Use actual computation; retain assumptions, method, seeds, counts, disagreements, limitations, and failures. More draws reduce Monte Carlo noise, not model or source error. Never invent calibrated probabilities, agent work, player distributions, or approvals. Use inline compact phone-width slider/range bars; no picture, no sideways table scrolling. All relevant values should fit one screen where feasible. EDGE and RED TEAM must propose distinct assumptions; ORACLE must reconcile them and may overturn its prior judgment. Future sessions loading this handoff should retrieve this standard. Preserve FORTRESS HOLD / VAULT NO PROMOTION and all protected historical holdouts.
+
+TODAY'S EXECUTION: 1,000,000 actual new regulation games each for EDGE, RED TEAM, limited/out sensitivity, ORACLE = 4,000,000 games. ORACLE uses exactly 500,000 fresh draws from each lane, equal weighting explicitly an assumption. TD=7, FG=3, shared drives10/11/12. No overtime, field-position response, defensive scores, missed kicks, game-state adaptation or player stats modeled. Each team score equals7*TD+3*FG; shared drives and counts checked. Inputs are editorial drive probabilities, not fitted/validated frequencies. Seeds:20261026 EDGE,20261027 RED,20261028 limited/out,20261029+20261030 ORACLE. Original 10k exploratory method retained in conversation; final script updated to1m. Final inactives unresolved at run cutoff; Barkley full-work sensitivity is conditional.
+
+RESULT: ORACLE DAL478727 wins, PHI473251 wins,48022 regulation ties; mean21.90–21.83; marginal score medians21–21; both point10th–90th ranges10–34; margin10th–90th -17 to+17. Essentially even under equal weighting; earlier23–20 was editorial, not simulated most-likely score. EDGE DAL54.5174%, RED PHI54.1082%, limited/out DAL62.5771%, each retaining ties. No current market value or confidence claim.
+
+
+CHECKPOINT: libfile_e8a8eac4548c8191885836bcb9191980, /TREE_OF_KNOWLEDGE/ORACLE/SIMULATION_STANDARD/ORACLE_MILLION_SIMULATION_LOCK.zip. Reproducible code, results, standard and hash manifest. No universal synchronization claimed.
+
+Complete prior canonical v226 text follows.
+
+---
+
+# OCT20 CLINT COMMAND CENTER — TREE OF KNOWLEDGE CHECKPOINT LOCKED
+
+User requested preservation of the work and proper TREE OF KNOWLEDGE filing. Branch: /TREE_OF_KNOWLEDGE/v4/CLINT/COMMAND_CENTER/2026-10-20_1727/.
+Frozen checkpoint bundle: libfile_aa06c609180481919cc04c327198f753 (CLINT_TREE_LOCK_2026-10-20_1727.zip). Contains LOCK_CHECKPOINT.txt, structured ticket ledger, full HTML ledger, Army board, source frames, build code, visual reference, exact v225 parent handoff and SHA-256 manifest. Archive CRC and every payload hash verified before saving. Frozen by checkpoint/version convention; no platform write protection is claimed.
+Board libfile_bcd1964d53a481919b284d416437b42d and original board/ledger package libfile_a0cfae8c8a848191bfcbda05f89e8c0c moved to this branch with identities preserved. Source video libfile_3dd9465fe6988191a659e47625ef3c92 remains at its original location and is hashed in the checkpoint.
+Actual tally: 9 visible tickets / 40 declared legs; 6 open / 26 legs, 1 lost, 2 cashed out. Open $110 cash + $25 bonus; conditional all-open-win displayed payout $1,316.80. Completed cashouts paid $45; visible closed sample net -$25. Four offers total $76.66 are not paid returns. Displayed balance $0.58 is not total account P/L. White app-marked hit at 8 assists; Cunningham 7 versus 9 required and still live; George under 3.5 threes app-marked miss at 6, ticket lost. Eleven collapsed leg slots retain missing subjects/markets, and T09 ID remains unknown. Source device clock 17:27, timezone/alignment unverified. Board is a saved observational snapshot, not a live feed, predictive release or approved visual master.
+Next tracker move: load checkpoint JSON first; append new source/outcome events by ticket ID, retain this capture, recover collapsed details when supplied. No new picks, wagers, cashouts, source authenticity claims or live probabilities.
+Research continuity: VALUE BUILD 05 report libfile_d027af57bb6c8191b0785a467bded0e9 and evidence libfile_eb60aa794c3c8191a5999a7623693284 remain the latest completed research referenced by parent. Proposed VALUE BUILD 06 remains blocked role-permutation and training-window sensitivity with EDGE/RED TEAM separate; not run in this graphics/preservation task. All holdouts, unknowns, failures, SHAUN research, SHAY coordination and independent controls remain intact. Formula Vault remains separate; no new predictive formula is claimed.
+
+Complete canonical v225 follows unchanged.
+
+---
+
+# OCT20 CLINT VALUE BUILD 05 — FIVE-BAND CHALLENGER TESTED
+
+CLINT VALUE BUILD 05 — DIRECT FIVE-BAND WORKLOAD TEST
+Completed October 20, 2026. Report prepared 02:43 PM EDT.
+
+SHAUN — this model earns the next round. Learning the five workload ranges directly improved the primary score in all 21 test-season comparisons. Role information still adds value. Keep this as a research candidate alongside the combined baseline; the missing-outcome challenge and lack of untouched confirmation prevent a production or betting-value claim.
+
+ACTUAL RESULT
+Primary SOFTMAX_ROLE_WORKLOAD five-band log loss: 1.45221685 -> 1.43838149; gain +0.01383537, or 0.953% lower loss. Positive in 21/21 season comparisons. This percentage describes prediction error, not ROI or increased win probability.
+All 42 fits converged. Four models x 10,052 valid-feature test cases = 40,208 coherent probability vectors. The five ranges are 0–4, 5–9, 10–14, 15–19 and 20+ carries; >=5/10/15/20 probabilities are derived from those same masses. No sorting or projection repaired forecasts.
+Primary multiclass Brier gain +0.00453303 (19/21 positive); ranked probability score gain +0.00172722 (16/21 positive). Ranked score is the mean of the four threshold Briers, so it is not a fifth independent confirmation.
+
+FROZEN DATA AND METHOD
+The exact VALUE BUILD 04 input and both saved reference forecasts were reused. All 11,768 unique records and 47,072 threshold mappings remain. Allowed seasons: 1999–2019 and 2021–2022. The 21 training/test pairs use adjacent calendar seasons; no 2020 bridge. The primary score uses 9,552 known test outcomes; 500 valid-feature test outcomes remain unknown and receive predictions; 678 invalid-feature test records and 1,038 train-only records remain in the export. This is the existing prior-RB-leader next-game cohort, not all NFL players.
+Two direct multinomial softmax models use prior workload x=log(1+prior carries)-log(16), with or without the fixed prior-RB-share role flag. All five classes have symmetric coefficient vectors. Training minimizes summed multiclass negative log likelihood plus 0.5 times the sum of all squared coefficients, including intercepts. Ridge strength 1, zero initialization, Newton/Armijo rules and stopping tolerances were frozen before grading. Each training game is fitted once, not four times. No class weighting, test tuning or post-fit calibration.
+The primary comparison was declared as role-plus-workload against COMBINED_SHRUNK. Two secondary comparisons are workload-only against combined and role-plus-workload against workload-only. Only band outcomes are modeled; no within-band count likelihood or exact-count forecast is invented.
+Unknown rows have false scoring masks by design, but still get predictions when features and identities are valid. Known training/scoring rows must satisfy all original masks. This distinction was clarified and tested before any grading.
+
+ALL FOUR THRESHOLDS
+Positive gain means lower error than the combined reference. Each target retains all 21 season comparisons.
+Target | Brier gain | Better / worse seasons | Binary log-loss gain | Sharp missing-outcome Brier bounds
+>=5 | +0.00115725 | 18 / 3 | +0.00680857 | [+0.00021781, +0.00273957]
+>=10 | +0.00191337 | 15 / 6 | +0.00502761 | [-0.00015299, +0.00438390]
+>=15 | +0.00201890 | 15 / 6 | +0.00425479 | [-0.00098244, +0.00449822]
+>=20 | +0.00181937 | 17 / 4 | +0.00411685 | [-0.00077304, +0.00338756]
+
+The >=5 Brier improvement stays positive under the prespecified worst-case labels for all 500 valid-feature unknown test outcomes. The >=10/15/20 bounds include zero. This is conditional on the existing fits and eligible features; it does not solve missing training outcomes, source coverage, source clocks or model-selection uncertainty.
+
+PRIMARY SEASON RECORD — NO YEARS DROPPED
+Train -> Test | Known test cases | Five-band NLL gain
+1999 -> 2000 | 439 | +0.01554240
+2000 -> 2001 | 433 | +0.00246705
+2001 -> 2002 | 447 | +0.00760533
+2002 -> 2003 | 457 | +0.01676578
+2003 -> 2004 | 450 | +0.00177039
+2004 -> 2005 | 449 | +0.00209173
+2005 -> 2006 | 459 | +0.03093801
+2006 -> 2007 | 449 | +0.00851438
+2007 -> 2008 | 455 | +0.00133628
+2008 -> 2009 | 460 | +0.00182721
+2009 -> 2010 | 460 | +0.01520957
+2010 -> 2011 | 449 | +0.00384184
+2011 -> 2012 | 465 | +0.02375322
+2012 -> 2013 | 457 | +0.02258552
+2013 -> 2014 | 457 | +0.03155919
+2014 -> 2015 | 457 | +0.03283481
+2015 -> 2016 | 456 | +0.01223554
+2016 -> 2017 | 460 | +0.02490348
+2017 -> 2018 | 450 | +0.01151607
+2018 -> 2019 | 456 | +0.01611007
+2021 -> 2022 | 487 | +0.00598549
+
+LOSSES AND UNCERTAINTY
+Only 7 of 21 fixed-fit, team-cluster bootstrap intervals have a positive lower bound for the primary band score. The draws are conditional on training, use 1,000 resamples per panel and are not adjusted into independent evidence across repeated years, metrics or thresholds.
+Excluding prior-leader ties from TEST while keeping the fits unchanged leaves 9,375 known and 484 unknown cases. Primary mean band-score gain remains +0.01196539, but 2004 -> 2005 loses; 20/21 improve. That loss stays in the record.
+Primary multiclass Brier loses 1999 -> 2000 and 2008 -> 2009. Primary ranked score loses 2007 -> 2008, 2008 -> 2009, 2010 -> 2011, 2018 -> 2019 and 2021 -> 2022. Every full and no-tie comparison, including threshold-specific losses, is in EDGE ALL_COMPARISONS.csv and LOSING_PANELS.csv.
+Primary five-band NLL gain under rowwise sharp missing-label bounds: [-0.00178857, +0.03494235]. Therefore the 500 unknown outcomes could erase the overall observed gain. Assigning every unknown the same band gives favorable scenarios but does not establish a favorable sharp lower bound. No hypothetical label is written back as an outcome.
+
+WHAT WE LEARNED IN BULK
+The workload-only five-band model improves band NLL by +0.00729054 in 16/21 comparisons, yet worsens the mean ranked score and several threshold scores. Adding role improves band NLL by another +0.00654483 in 17/21 comparisons and brings all four primary mean threshold scores above combined. Flexible workload shape and role information both matter; neither alone is proof of future or priced value.
+The large outer-band shortage seen in the prior negative-binomial model is absent here. The table below is descriptive average probability versus observed frequency, not a claim of conditional calibration. The combined baseline remains closer for some ranges.
+Range | Observed | Combined mean probability | New role/workload mean probability
+0–4 | 6.03% | 5.86% | 6.38%
+5–9 | 13.18% | 12.73% | 13.08%
+10–14 | 25.32% | 24.90% | 25.10%
+15–19 | 25.30% | 25.22% | 24.83%
+20+ | 30.16% | 31.29% | 30.62%
+
+INDEPENDENT IMPLEMENTATION AND PRESERVED FAILURES
+EDGE and RED TEAM wrote separate implementations, froze their code before grading, froze results before cross-reading, and completed all 105 primary panels (84 threshold, 21 band) with three comparisons each. Independent reconciliation: 97,589 exact checks, zero failures, plus 134 original hash checks. All 42 training sets and class counts match. Largest coefficient difference 7.56e-9, probability difference 1.07e-9 and objective difference 1.14e-13; no reconciled difference exceeds 1e-8. These small numerical differences remain recorded.
+EDGE converged 36 fits by the gradient rule and six by the step/objective rule; RED TEAM converged 38 and four respectively. Do not call every fit a gradient-tolerance pass or claim the implementations were bit-identical.

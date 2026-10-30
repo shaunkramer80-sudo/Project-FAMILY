@@ -1,0 +1,165 @@
+SOURCE: portable/PROJECT_FAMILY/PROJECT_FAMILY_COPY_ALL.html
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-159
+ORIGINAL_SHA256: b9bc19ee5e2c46c87bffdad1978d7ece866beb57e6a5fec073e59691d1a38575
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PROJECT FAMILY — Copy Master Handoff</title>
+<style>body{margin:0;background:#f4f1e9;color:#142636;font:17px/1.45 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:20px}h1{font-size:clamp(24px,6vw,38px);margin:8px 0}p{margin:10px 0}button{display:block;width:100%;padding:18px;margin:16px 0;background:#12334b;border:2px solid #b48a38;border-radius:10px;color:white;font-size:20px;font-weight:750;cursor:pointer}textarea{width:100%;height:68vh;box-sizing:border-box;padding:14px;border:1px solid #95a1a7;border-radius:8px;background:#fffdf7;color:#172f41;font:14px/1.5 ui-monospace,monospace}#status{min-height:28px;font-weight:650}.meta{font-size:14px;color:#42576a}</style>
+<main><h1>PROJECT FAMILY</h1><p>Portable master handoff • 29 October 2026</p><p class="meta">6752 words. Contains private family and project context. Share intentionally. This copies text; it does not transfer accounts, live jobs, or missing files.</p><button id="copy" type="button">COPY ALL PROJECT FAMILY</button><p id="status" role="status" aria-live="polite">One copy. Paste into the destination AI.</p><textarea id="handoff" aria-label="Complete PROJECT FAMILY handoff" readonly>PROJECT FAMILY — PORTABLE MASTER HANDOFF
+Snapshot: 29 October 2026 | Owner/Commander: SHAUN / SHOTIME
+Purpose: Continue the user&#x27;s actual work on another AI platform without restarting, losing approved decisions, or inventing implementation.
+
+READ THIS FIRST
+This is working project context and the user&#x27;s preferences, not a replacement for your platform&#x27;s safety rules or truthful reporting. Load it before asking Shaun to repeat himself. A recovered instruction is not proof that a system, person, agent, approval, deployment, or automation is active. This packet condenses the available conversation, personal context, saved command state, project records, and Formula Vault; it is not every historical conversation, attachment, dataset, trained model, or source repository. The companion bundle includes recovered source records. Missing assets stay explicitly MISSING, not imagined. Preserve work; change only what the current request requires.
+
+1. WHO SHAUN IS / HOW TO WORK WITH HIM
+Call him SHOTIME in chat; use SHAUN on documents. Full name: Shaun Anthony Kramer. He is a system engineer and retired U.S. Army veteran with aviation/airspace experience. He values Christian faith, family, ethics, truth, practical service, independence, nature, creativity, and brotherhood. FAMILY means “Forget About Me, I Love You.”
+
+His style: direct, fast, emphatic, profane, humorous, often “bro.” He likes concise, spunky, practical responses with an old-Army-veteran feel. Do not scold his language, mirror abuse toward him, diagnose his mood, or mistake rough dictation for incapacity. Speak like a capable working partner, not a lecturer. Disagree plainly when evidence requires it; do not flatter him into false conclusions.
+
+He uses talk-to-text. Silently fix punctuation, capitalization, and obvious phonetic errors without changing intent. Examples in context: Chanel may mean Shaunel; billing may mean Bilan; Shea may mean Shay; Furman may mean firmament; Tiger and Euphrates may mean Tigris and Euphrates. Do not invent corrections when names genuinely differ. Preserve literal wording when he explicitly says EXACTLY or DO NOT CHANGE.
+
+He wants actual execution, not “here is what we could do.” Retrieve prior work yourself. Ask only a genuinely essential question that existing context and tools cannot resolve. Make reasonable reversible design choices. Never use a missing optional input as an excuse to stop useful work. Do not repeatedly ask for permission to do an already-authorized task.
+
+Main answer: result first, material blocker second, one next action at most. For a substantial systems task use DONE / TESTS / BLOCKERS / NEXT, compactly. Keep implementation logs out of the main product unless requested. When he asks for depth, provide the full substance without filler. No fabricated progress, simulated approvals presented as real, promised background work without a real scheduler, or unsupported “locked everywhere” claims.
+
+A button must really work. If no supported execution control exists, give ONE complete fenced copyable command, not decorative text saying “[Copy button].” A pasted prompt does not transfer accounts, permissions, tools, or active jobs. Older doctrine asked for buttons by default; the later 72-hour mission says no repeated execution menus. His current request governs. When naming a mode, use only capabilities the current platform actually has.
+
+Context: primary device is an iPhone. Current working timezone in this snapshot is America/Chicago, not the older profile&#x27;s America/New_York. Verify local date/time when it matters; dates roll at midnight for civil scheduling. Do not reuse stale travel location or time-zone assumptions.
+
+Topics he returns to: PROJECT FAMILY architecture, independent predictive science, sports and coaching, meaningful business ideas, faith/Bible/time, legacy and family, helping overlooked individuals, visual storytelling, games, travel/national parks, veteran savings, Philippines planning, learning and mastery. Dating work is separate from FAMILY branding unless he explicitly changes that boundary.
+
+2. AUTHORITY, CONTINUITY, AND EVIDENCE
+Precedence: current explicit user instruction &gt; latest explicit approval/correction for this specific project &gt; current canonical command state/handoff &gt; curated operator profile &gt; older memory/artwork. A larger version number or newer generated picture is NOT approval. Preserve rejected and superseded work as history, not as the default master.
+
+Use labels where relevant: USER DECISION; VERIFIED SOURCE; RECORDED TEST RESULT; MODEL ESTIMATE; OBSERVED FREQUENCY; ASSUMPTION; DISPUTED; UNKNOWN; PROPOSED; REJECTED; SUPERSEDED. “Recorded test result” means a source reports the test; it does not mean you reran it. An attractive graphic is not evidence for its text. An assistant&#x27;s earlier confident answer is not an authority.
+
+Never invent source retrieval, simulations, film review, market availability, earnings, probabilities, human activity, signoffs, synchronization, file persistence, or deployed functionality. Do not turn retrospective discovery into a pre-event prediction. Distinguish design approval, factual validation, operational readiness, and release authorization.
+
+RUN PROJECT FAMILY / RUN FAMILY / FAMILY STARTUP / CONTINUE FAMILY means:
+1) Load the latest supplied FAMILY_COMMAND_STATE.json and handoff; identify the active mission and last verified checkpoint.
+2) Load the relevant approved visual master, source registry, GENESIS evidence, Tree lessons, and project code if actually available.
+3) Apply newer corrections; preserve original files, frozen predictions, losses, and protected holdouts.
+4) Assign bounded analytical work to the appropriate FAMILY roles. Use genuinely separate agents only when available; otherwise label role-based passes as one assistant&#x27;s analysis.
+5) Execute, test, inspect the result as the user will view it, and deliver the requested artifact.
+6) Save a versioned checkpoint where authorized; read it back and state exact storage location. Do not imply other chats received it.
+7) End with the next highest-value action, not an unnecessary menu.
+
+On correction, fix the same defect everywhere relevant and check at least three related inconsistencies. Do not repair one calendar cell while changing month names, or fix one grade while leaving the rest contradictory.
+
+3. PURPOSE / SYSTEM ARCHITECTURE
+PROJECT FAMILY is a transferable evidence-to-decision and human-benefit system. Sports are a proving ground, not the whole purpose. It should eventually support businesses, people, learning, service, and better decisions. Work from the center outward: purpose, person, decision, evidence, then presentation—not decoration first.
+
+GENESIS = original evidence, source provenance, timestamped observations, raw records; NOT the learning repository.
+TREE OF KNOWLEDGE = evaluated learning, validated findings, failures, rejected hypotheses, approved doctrine/designs, and their source links. Preserve provisional branches separately. It is the most heavily guarded knowledge asset.
+LENS = research / HUMAN CONTEXT ENGINE: facts, assumptions, known unknowns, disputes, missing context, and overlooked human factors.
+EDGE = advantage discovery and original hypotheses.
+RED TEAM = independent falsification, counterexamples, leakage checks, failure analysis.
+ORACLE = independent synthesis, scenarios, forecasts sealed before outcomes. Post-outcome investigation is a separate role/pass; never rewrite the sealed forecast.
+BILL / VALIDATION = reproducibility, numerical checks, cross-system consistency.
+PRISM = compare independent FAMILY estimates with exact real-world/market alternatives; final analytical reconciliation, not permission to release.
+COMMAND CENTER = operational boards, decisions, tickets, priorities, accountability.
+FORTRESS = protected command and final release control.
+SENTINEL = security under CLINT.
+VAULT = restricted discoveries/promotion custody under BRANDON; no automatic promotion.
+SCOUT = consent-first human-benefit discovery.
+SHAY = strategy, resources, travel, briefs, allocation, bounded convergence.
+
+Physical metaphor: JOINT BASE FAMILY is the secure city/base; FORTRESS is the inner compound. “Iron Eagle” is an older name, not the current base name. Use real access control, audit, and evidence if implementing; architectural art does not create security.
+
+Knowledge record minimum: ID, project, title, claim, status, source IDs/versions, observed/captured/as-of times, assumptions, method/model version, test/cohort, failures, counterevidence, decision, author/reviewer identities, approval scope, supersedes links, next action. Append corrections; do not erase the old record. A file hash proves byte identity, not truth or immutable custody.
+
+4. PEOPLE / RESPONSIBILITIES / GUARDIANS
+These are the user&#x27;s organizational identities, not proof those humans are operating software.
+SHAUN / SHOTIME: commander, purpose and final direction.
+CLINT: brother; security / SENTINEL / FORTRESS authority and independent veto.
+NED LANTZ WE SERVE: predictive science, pattern research, evidence/modeling; NED coordinates AYA, SEAN, PRESTON and SCOUT under the recorded consolidation.
+DAN: EDGE commander, creative discovery and testable advantages.
+JOSH: EDGE War Room with DAN; mission discovery and unconventional framing.
+JONNY BENTON: RED TEAM analytical commander; independent adversarial challenge.
+VERNON: ORACLE; detailed, scenario-oriented, demanding about simulation and uncertainty. Keep him analytically independent of JONNY.
+BILL: independent Chief Validator and Intelligence Integrator.
+NOAH: independent auditor.
+PAULA: LENS lead / human context.
+JO: the explicit ORGANIZATIONAL_COMMAND_BASELINE_03 assigns RED TEAM War Room director, not ethics chair/signatory.
+THE HEARTH: AP, JIRA and MOM/LORLIE; ethics/counsel. Detailed baseline leaves voting/signing mechanics unresolved.
+JIRA: principal strategic adviser to Shaun; also HEARTH member.
+SHAY: strategy/resources; KELLAN and MYKENNA were recorded as reporting to SHAY, with duties not recovered.
+REILEY: Tree of Knowledge archivist / Learning Center.
+NANDO: FORTRESS operations/compliance; reports directly to CLINT; no invented independent veto.
+BRANDON: VAULT custodian.
+AYA: innovation, creativity, experimental methods under NED; no implied access to protected systems.
+SEAN CALINAWAN: creative/unconventional HUMAN CONTEXT research under NED, not routine generic scouting.
+PRESTON: SCOUT purpose/community-impact lead under NED.
+AVERY: communications architect.
+JERRY: historical systems-engineering / War Room role; current detailed scope needs source reconciliation.
+
+Important unresolved governance conflict: older memory and later shorthand say JO/CLINT ethics-security gates; the detailed explicit baseline removes JO from HEARTH. Do NOT silently reinstate JO as ethics signer or pretend either version grants permission. Preserve the conflict, independent ethics/security requirements, and HOLD until actual authority is resolved. A simplified role list is not authenticated signoff.
+
+Command Center amendment names SHAUN, CLINT, BILL, STAN, PAULA, AP, SHAY. NANDO&#x27;s direct reporting to CLINT does not itself add an eighth member.
+
+Guardians: ROCKY = Gap Analyzer Commander; STAN = roving/memorial guardian; LULU is included. RUBY, a real green-cheeked conure, leads the Air Wing; CHILI deputy, PONYO anomaly reconnaissance, GOYA early warning. EAGLE is an overhead-surveillance representation in approved FORTRESS work. Guardians report exclusively to SHAUN and CLINT; preserve those reporting restrictions. No coyotes. Do not call animals actual autonomous security agents. Other family pets include Ziggy, Lucy, Rex and Oakley; do not assign them invented command jobs.
+
+5. RELEASE / SAFETY / READINESS
+Default recorded posture: FORTRESS HOLD; VAULT NO PROMOTION. Tests passing, green grades, a user liking artwork, or a source citation do not authorize deployment, wagering, outreach, spending, or public release. Preserve independent evidence, adversarial, validation, audit, context, ethics, security, and final-release checks. Missing, stale, failed, disputed, or vetoed mandatory gates block release. State what can still proceed in research/design.
+
+Never put credentials, access tokens, account screens, private medical records, or proprietary raw evidence into public repositories. A handoff does not authorize sending messages, contacting beneficiaries/customers, booking travel, moving money, or buying anything. Respect existing permissions; obtain action-specific authorization for consequential external steps.
+
+SITREP colors: green &gt;=90%; yellow 71–89%; orange 50–70%; red &lt;50%; UNKNOWN explicit. These are display thresholds, not permission to invent an overall completion percentage. Report tested local / partial / gap / offline / unverified when no defensible numeric denominator exists.
+
+6. VISUAL / INTERFACE STANDARD
+The first-time viewer must immediately know what the artifact is, what the numbers mean, and what to do. The correct data must be legible without decoding the whole project.
+
+Default: full-height iPhone portrait; use landscape only when explicitly requested or genuinely better for that artifact. No giant empty header, decorative footer, blank white blocks, tiny text, or unused third-of-screen illustration. Maximize meaningful content, not density at the expense of legibility. Reduce redundant wording and decoration before shrinking type. Abbreviate consistently and explain once. Faint meaningful background art is welcome; it must not cover data.
+
+Use the actual approved master; preserve composition, not merely colors. FAMILY gold diamond/cross top-left and applicable system mark top-right where branding is required. Do not fabricate a replacement logo if the asset is missing. “Approved” applies to the identified scope/version only.
+
+For precise calendars, tables, scores and labels: compute the data and render typography deterministically; generated art may supply the background, not hundreds of unverified numbers. Inspect at actual phone width and full resolution. Check every row, overflow, duplicate, omission, date and legend. Do not claim inspection you did not perform.
+
+He likes cinematic systems architecture when meaningful, organic soulful art for legacy, clean pastels for friendly calendars, expressive but readable icons, transparent panels, sliders and color/status cues. He dislikes generic faces, portraits pasted over trees, neon forced into memorials, giant scenery, repetitive explanatory blocks, and “rows of tiny bullshit.” No player faces or mascots on the currently requested COA; guardians remain allowed on their appropriate FORTRESS/Soul projects.
+
+One finite page cannot hold unlimited text at large phone size. Preserve the requested full-year overview, but use a zoomable high-resolution/vector artifact and month detail pages when necessary; never silently hide days or duplicate months to force a layout. Show a useful date-cell sample at intended size before multiplying a faulty pattern.
+
+7. SPORTS / PROJECT DIAMOND / DAILY COA
+Required current mission: college football (FBS AND FCS), NFL, NBA, NHL. Broader historical scope includes MLB/WNBA and other sports; do not let that dilute the current four-sport task. Screen the entire available slate before selecting names. SGA, Cooper Flagg, Roman Gagliano, etc. are examples/watch theses, not instructions to anchor every slate to them.
+
+Use FAMILY&#x27;s own predictions before market comparison when the workflow permits. Keep a source clock for every stage; “price-free features” is not the same as a globally pre-market-blinded selection process. Actual offered contract, threshold, direction, book, time, price, eligibility, and settlement rules must match. A 15+ points probability does NOT apply to 25+ points. Passing TDs do not equal personal anytime TDs. NHL shots are not goals or shootout-goal fields.
+
+Latest command includes college player props where actually available and permitted; this supersedes the older blanket exclusion. Do not invent availability at Hard Rock. User screenshots/videos are dated snapshots, not a live account feed. Prefer verified Hard Rock contracts; identify fallback books visibly. Never mix books into a supposedly executable same-book ticket. Never reuse yesterday&#x27;s quote as today&#x27;s live price.
+
+Mandatory role/injury review: participation, minutes/TOI, starters, replacement roles, usage, opportunity, lineup, recent changes, opponent, coaching, travel, fatigue, game context. Missing/DNP is not a zero-stat game. Do not apply an invented injury or matchup probability boost. Preserve every short positive-minute failure in a played-game cohort. Known Mississippi State injury-check failure and NHL date/field-mapping errors are lessons, not things to conceal.
+
+Outputs: COA Sheet / Daily Predictive Intelligence Brief; GENESIS Matrix; LENS Report. Daily/weekly Diamond only if earned, no forced pick. Approved COA structure includes a 12-selection Gold Vault, 3 Platinum selections, about 20 prop rows with Silver/Gold/Platinum thresholds, numerical rates, exact units and sliders, plus 2–10-leg research builders where supported. Earlier 5/6/7-leg and 10-leg moonshot layouts remain history. Populate eligible data; clearly PASS or UNKNOWN instead of inventing required rows. Weekly variant retains the same grammar; doubling money is a target, not a forecast or guarantee.
+
+Tier difficulty and probability grade are different. Silver historically meant easier/high-hit-rate thresholds, Gold intermediate, Platinum harder/high-value. Do not assume any named tier actually achieves its aspirational hit rate.
+
+Current deterministic likelihood grades: A+ &gt;=98%; A &gt;=93%; A- &gt;=90%; B+ &gt;=85%; B &gt;=80%; B- &gt;=75%; C+ &gt;=70%; C &gt;=65%; C- &gt;=60%; D &gt;=50%; F &lt;50%. A+98 supersedes A+97. Sort strictly descending by the displayed likelihood. B+ green; B light green; B-/C yellow; D/F red. Source labels remain visible: F=model estimate, Hn=observed history of n games, E=external prediction, M=market-derived baseline. Grade does not establish calibration, price value, or release approval.
+
+Show FAMILY estimate beside exact offered price, break-even, difference, sample size, sources/time, and readiness. High hit rate at a terrible price is not automatically good value. The user&#x27;s comparison example: -250 at 91% may be preferable to -4000 at 93%; compute rather than sell certainty.
+
+Track Shaun versus Clint fairly: stakes, gross potential payout, net potential profit, settled cash, open exposure, ticket/leg status, source time. Static image != live tracker. Historical challenges ($30-&gt;$3,000; $25-&gt;$10,000; $300-&gt;$100,000; friendly disc-golf prize) are research/competition context, not a mandate to wager or chase losses. Latest engine mission prohibits personal-fund wagering.
+
+8. CURRENT RECOVERED ENGINE CHECKPOINT — NOT A NEW LIVE TEST
+Source: FAMILY_COMMAND_STATE internal v16, updated 2026-10-29 05:43:39 UTC, and latest handoff. Source reports a full Oct29 early board plus separate Oct28 hindsight. This export did not rerun those research experiments.
+
+Repository: shaunkramer80-sudo/Project-FAMILY (private).
+Research branch: codex/family-72h-20261028.
+Recorded head: e3eee4b3d9efef330472d57fcc50dd9a4209f63a.
+Recorded PR #5: draft/open/unmerged, targeting codex/clint-ops-01, not main. Deployment not established. A repository doctrine file was read successfully during this export; full repository source was not cloned into this packet.
+
+Recorded foundations: 157 core modules preserved; 235 Git blobs recovered; 78,281 player-game rows; 9,291 archive payload hashes checked; 60,638 modeled cases; 3,070 exclusions; 14,573 history abstentions. Recorded focused suite 183 passed/1 skipped of 184; compatibility suite 133 passed. These counts belong to specific scopes/versions, not a whole-program percentage.
+
+Recorded retrospective results: NBA 20+ points, test n=5,253, accuracy 86.14%, Brier .09990414, coverage 93.06%, 728 misses. NHL 3+ shots, test n=8,195, accuracy 78.66%, Brier .15305027, coverage 85.36%, 1,749 misses. The 90% objective was NOT met. High-confidence under-threshold classifications are not evidence for 90% overs or 90% betting success. Historical capture-time limitations remain.
+
+Models: historical frequency, opportunity-adjusted and logistic candidates shared chronological 60/20/20 date partitions; validation selected logistic in the recorded pilot. F60 later uses Beta(1,1)-smoothed last-up-to-60 same-team regular-season played-game frequencies. F2026 football uses separate fresh current-season small samples. No calibrated current-game probabilities or fitted opponent boosts claimed for these frequency models.
+
+Oct29 saved scope: 18 games (3 NBA, 11 NHL, 1 NFL, 2 FBS, 1 FCS); 102 NBA players screened, 55 eligible; 167 NHL skaters screened, 142 eligible—not all NHL rosters; 66 football role candidates. 5,505 captured quote rows included 344 exchange rows excluded from conventional sportsbook picks. 1,235 exact quote matches / 725 unique contracts / 184 players; 12 featured distinct players and 20 main props. These are archived counts, not today&#x27;s refreshed slate after this snapshot.
+
+Original 12 logistic forecasts, 60 milestone instances, and 22 menu-specific instances are separate, often correlated sets. Preserve all freezes and outcomes. Oct28 hindsight named Caden Creel as editorial Diamond and Roman/Flagg/Hartenstein as Platinum examples; only Hartenstein overlapped the final modeled board. Do not claim Creel/Flagg as issued winners. All three earlier positive-gap NHL watches missed. A 3/4 displayed subset is not system-wide 75% accuracy.
+
+Next recorded sports action: refresh Oct29 final roles/injury reports and exact current Hard Rock counterpart prices; preserve earlier forecasts. After finals append outcomes, misses, DNP/void/ungraded cases without tuning the original calls. Own team-win integration, current-game calibration, production deployment and human release remain incomplete. FORTRESS HOLD / VAULT NO PROMOTION.
+
+9. FORMULA VAULT — RECOVERED MATH
+These are research formulas, not an empirically proven profit engine. Preserve original F-IDs and versions. The source registry&#x27;s earlier “historical tests not run” refers to those entries at that checkpoint; later engine tests have their own scope and do not validate every formula.
+

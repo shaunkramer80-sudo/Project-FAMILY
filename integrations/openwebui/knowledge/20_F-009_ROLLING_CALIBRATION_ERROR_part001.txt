@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-009_ROLLING_CALIBRATION_ERROR.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: f97a034db5b7364904465abf6544582fb6a0d758f9391aa9885162df07305134
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-009 — Rolling calibration error
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`Brier=(1/n)*Σ_i(p_i-y_i)^2`
+
+## Preconditions and interpretation
+Only decisions before event outcome; binary outcomes y in {0,1}.
+
+## NED test protocol
+Compare against no-vig baseline across forward-chaining seasonal splits.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

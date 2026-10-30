@@ -1,0 +1,145 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 2297-2435
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+REPEATABLE CODE: Added python -m family legacy-check --models-archive PATH --renderer-archive PATH --output-root runtime/compatibility. It verifies pinned checkpoint hashes and original source-module pins, refuses changed existing files and symlink destinations, restores the five local private model dependencies, reconstructs the50 original Python test files and historical renderer in a fresh workspace, and retains complete test logs and hash-linked receipts. Empty test-package marker is added explicitly for import packaging; no assertion is altered. A fresh source copy with no private model directories restored all5 exact models and independently reproduced908/908 with0failures/0errors/0skips. This is a second author-run software reproduction, not an independent agent or human review.
+
+FOCUSED CHECKS: 46/46 local tests passed, including6 new synthetic recovery guard checks (wrong archive, duplicate members, changed dependencies, symlinks, idempotence and invalid/skipped test output). A source-only checkout ran46 tests with45pass/1explicit private-model skip. Its first copied-source attempt omitted a tracked mining-report fixture; that error is retained, and the corrected copy matches the actual repository contents. No test was weakened. Newer1,960-test suite remains NOTRUN. No new historical prediction grading, retuning or predictive improvement established.
+
+SOURCE: Updated https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/1 on codex/fl01-fl07-mining-20261019 at commit0d5b764d570f8826ca5dedd0e62c3c3edde3ea4a. All8 changed remote file hashes verified exactly. Private model payloads and full logs remain outside GitHub. Main remains unpromoted. Local Git checkpoint4a918e7 is a separate source-snapshot commit, not the remote commit identity. CI observations: 39340769799 completed/success at 0d5b764d570f8826ca5dedd0e62c3c3edde3ea4a; 39340762892 completed/success at 0d5b764d570f8826ca5dedd0e62c3c3edde3ea4a.
+
+EVIDENCE: FAMILY_DEPENDENCY_REPAIR01_EVIDENCE.zip, libfile_884bd025cddc8191a0fc215750b98ab3;117610bytes; SHA256 ae3c0e102bd22f8a932aa05819d1ef79c21573ca172dcbf3e7a0ce2347fc1a65. Contains15 actual logs/receipts plus manifest; no model payload or source-code mirror. Summary and repeat command: reports/DEPENDENCY_REPAIR01.json. Prior failed runs and mining negatives remain preserved.
+
+BIGGEST REMAINING RESEARCH GAP: the historical workload associations lack sufficiently authenticated dated role/availability and media context to establish a new predictive advantage. The old FL07 dependency blocker is resolved; it is no longer the reason to stop mining. NEXT: one bounded source-provenance batch for the first20 chronological eligible NFL RB workload cases, retaining misses and unknowns rather than choosing winners; collect dated role/availability and timecoded commentary where genuinely available. No fabricated publication clocks or future probabilities. MODE: Work recommendation, no automatic switch.
+
+Preserve frozen methods, protected NFL2025+/S22-2020/Minnesota–Purdue holdouts, original losses, sport exclusions, approved graphics, current publication safeguards and UCLA–Oregon historical-provenance HOLD. No financial actions, outreach, screenshots, new automation or archive lookup. Saving does not prove other chats adopted the changes. All prior canonical bytes remain unchanged below.
+
+---
+
+# FAMILY FL PRODUCTION — HISTORICAL MINING RUNTIME / OCTOBER 19, 2026
+
+Latest commander intent: keep mining lawful historical statistics, video, audio, transcripts and scanned material; connect recovered work to the private GitHub repository and continue the FAST LIGHT sprint. Historical outcomes are observed; an exploitable future advantage is not established by that fact. This increment is not a claim that every FL01–FL07 mission or operating gate is complete.
+
+## Actual published source and release boundary
+- Repository: https://github.com/shaunkramer80-sudo/Project-FAMILY (private, verified before publication).
+- PR #1: https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/1
+- Tested head: c7ecb39f821bf0705007f36ce970380d6962d100 on codex/fl01-fl07-mining-20261019.
+- Original main: 94e7b97215501b6dcc9f8d7f6b118235f3740e46. No main promotion succeeded. Automatic approval review rejected the merge because explicit shared-main authorization was not established. Do not bypass with a ref update.
+- Initial GitHub CI exposed two rendering errors caused by undeclared Pillow. Added Pillow==12.3.0 alongside numpy==2.3.5 and cryptography==50.0.2; no research methods or tests were weakened.
+- Corrected push CI PASS: https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/39339385281
+- Corrected PR CI PASS: https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/39339389293
+- Integration is a tested source branch plus actual local Repository/runtime/HTTP readback. No hosted authenticated production service is deployed; no claim other active chats have adopted the code.
+
+## Code and tests actually counted
+- 164 Python source files / 20,301 physical lines / 18,949 nonblank lines: 157 recovered family_edge modules plus 7 foundation/mining modules. Test source: 11 Python files / 904 lines. Most source is recovered existing work, not newly written here.
+- Current Repository, FilmDesk and all 157 recovered Python core modules remain byte-identical to their recovered pins. publication_reconciliation and development_closeout preserved.
+- 40/40 focused tests PASS locally with checkpoint models present. Source-only export/CI: 40 run, 39 pass, 1 explicitly skipped private-model dependency test. 133/133 preserved selected FL03–FL07 compatibility tests PASS locally and in corrected GitHub CI. These include labelled synthetic software fixtures, not authentic forecasts, market captures or independent human reviews.
+- Broad legacy attempts remain NOT PASSING: 787 tests / 8 failures / 27 errors, then 764 tests / 9 failures / 17 errors. Missing external renderer/validation hooks, model/source bindings and layout/import differences remain. The selected passing checks do not certify the whole historical application.
+- Automatic approval review blocked frozen-model payload and full diagnostic-log uploads to GitHub. Both are excluded from the committed tree. CFB/NBA unreferenced blob objects were created before the model block; they are not linked from the published tree. No rejected payload was uploaded through an alternative path to GitHub. Original local model files remain unchanged.
+- Full failed-suite diagnostics saved separately: FAMILY_FL01_PRIVATE_DIAGNOSTICS_01.zip, libfile_4a6a1b0d7ff8819182866d98941b2f90, SHA256 a0ff387d3e30a337c08f470dd9788836f73876cf8245abfbfecc84896b9f1dac. This is evidence only, not a source-code mirror.
+
+## Historical mining actually executed
+- FAMILY_FOUR_SPORT_BACKWARD_03.zip, libfile_3797b7021ab88191bb14224255f70ba5; SHA256 68ba07fb7a191f3f489ec33f9fe04f873f32628207181b250a3c28773852a368. Verified all 1,640 manifest members and complete archive membership; executed original restore_inputs.py, score_study.py and verify_study.py with network disabled.
+- 7,369 completed historical games across NFL 2023/2024, NBA/NHL 2022–23 and 2023–24, and CFB 2023/2024. Reproduced 610 exact sealed daily worker packets. Retained 491,187 observed threshold rows and 47,703 missing candidate/stat appearances, without treating absence as zero.
+- Preserved all 21 original workload groups and 84 cells. All 21 have positive high-versus-low direction in both original periods; 18 have positive unadjusted descriptive date-block intervals in both periods. Added 2,000 date-block resamples, seed830, preserving original groups/epochs and shared dates. No multiple-comparison-adjusted, causal or unseen predictive claim.
+- Example later-period historical association: NFL RB prior-three-game mean >=15 carries: 40+ rush yards 130/157 (82.8%); lower-workload group 149/446 (33.4%). Misses retained. This is not an estimated probability for a current player.
+- Original workload-scaling player methods did not improve. Small NFL-turnover and CFB-strength point changes retain date-based intervals spanning no improvement. No new predictive lift established.
+- Prior-stat availability uses the original next-calendar-day/noon assumption, not authenticated publication clocks. All inspected cases remain exploratory. Historical prices absent; current probabilities/value and ROI remain NOT ESTIMATED.
+- Latest genuine report ID: history-mine:cf06125597132a06f030febb9e75135385ad98eb1d533a73086f25f13ef4f97e. Canonical raw SHA256 598e1bd26cfe9dbf47d5fa7bf400f134e364b986081f343cd3e432a3e1440ab4. Exact Repository readback PASS; reimport twice left 2 report observations and 1 media capture unchanged, 0 duplicates added. Earlier report version retained.
+
+## Source recovery and additional evidence
+- Current core recovered from FAMILY_ALL_SYSTEMS09.zip, libfile_0db87c1001f4819199cba0502d0c2ebc, SHA256 11883a5272fc55c825cf1247edfc38942ff8402a0599225425956f1453ece5e0. Older FL07 archive supplied only missing unchanged CFB/NBA model dependencies; no rollback of newer modules.
+- BACKWARD08 libfile_fbbc89a75d848191aa1ae8835cb35211 recovered; no new grading performed. FL07 canonical libfile_3a579818ff2c8191a32a0818a25e69a4, FORECAST07 libfile_5068d30df8788191841805b011bcf0e1 and FL330 preparation libfile_894ed9fa021c8191b7b1be309d231704 inspected for dependencies, not treated as passing evidence for unexecuted suites.
+- Fresh public nflverse players.csv retrieved 2026-10-19T22:38:33.306346+00:00: 7,303,410 bytes, SHA256 87495575e01a608a52c453db95faad23bcf3c8e216d90c3cbd9b6a15b25afc6e. Exact GSIS joins matched 727/727 eligible NFL cohort identities to college metadata. College career statistics NOT ACQUIRED; name/college identity links are not performance evidence.
+- Supplied recording libfile_7827b98bd5d88191be27080c9a304296: 23.1 seconds, SHA256 43d23f9fc5dbcbef97c13e652041091775043f2c9041315dcd85341065d4bd5f. Actual ffprobe, six FilmDesk frames at 0/4/8/12/16/20 seconds and audio measurement (-91dB) completed. New ASR/transcription/semantic frame review NOTRUN. Source/event clock UNKNOWN and not pregame eligible. Private video and frames were not uploaded to GitHub.
+- VTT/SRT intake preserves cue times; scans/microfilm/microfiche can be registered with hashes. Zero new real scan/microfilm/OCR sources processed; OCR NOTRUN. Do not claim these media have already been semantically mined.
+
+## Next / mode / controls
+Biggest engineering blocker: missing legacy dependencies and authenticated source bindings prevent certifying a complete end-to-end production run. Immediate source-release step is explicit approval to merge tested PR #1; then one bounded FL02 dependency repair and full-suite rerun, preserving every failure. Recommended mode: Work, no automatic switch.
+
+Frozen A/B, cutoffs, rankings, original losses, protected NFL2025+/S22-2020/Minnesota–Purdue holdouts, UCLA–Oregon historical-provenance HOLD, approved designs, independent controls and sports exclusions remain unchanged. No archives, new historical grading, college player props, financial actions, purchases, outreach, screenshots or new automations. Current commander role corrections govern over older registry bytes; no independent reviews or approvals invented. This section is additive; all prior canonical text follows unchanged.
+
+---
+
+# STAN MEMORIAL — V7 FINAL AUTHORIZED REDRAW / V6 REJECTED AS REALISTIC — OCT19 17:43 ET
+
+LATEST USER CORRECTION: Shaun explicitly rejected V6 as far too realistic, ordered a COMPLETE return to the drawing board, and called this the LAST CHANCE. This consumes the one final V7 pass previously reserved. Do not generate further unsolicited versions or small corrective variants. Await his response; only a new explicit instruction reauthorizes further art.
+
+V7 GENERATED ONCE AND DISPLAYED, NOT YET USER-APPROVED:
+ /workspace/scratch/a2a2ac6ed949/generated_images/exec-b1384337-c759-4a8b-91b6-df0a7e181763.png
+A fresh ink/gouache allegorical life mural. Previous miniature/display renders were excluded as image inputs to avoid carrying their realistic finish. TWO actual confirmed Stan photographs were used strictly for identity. No 3D display base, photographed terrarium/sculpture or giant name slab. The world is drawn/painted with etched contours, broad textured shapes, blue/green water/foliage connections and a central pawprint/GENTLE STRENGTH. Small curving realms: own desert life, bowl/returning kindness, hand-contact affection, outdoor walk, pond closeness and compact home animal family. Central paths/water branch outward rather than a vertical sequence of rectangular panels.
+
+IDENTITY SOURCES AND PROMPT:
+IMG_0098(1).jpeg/libfile_f7342b7f4b2c819185f99a8adca7c68e, local stan_project/references/IMG_0098(1).jpeg.
+First-video frame039, source libfile_17e988d5116c81918fc984a411adcae9, local stan_project/video_frames/frame_039.png.
+Both re-viewed this turn, not unconfirmed dog candidates. V7 actual prompt: stan_project/v7_1743/actual_prompt.txt.
+Features specified: ivory face/legs, pale apricot ears/body, soft ears close to head, visible dark eyes, clean slender muzzle/dark nose, fairly lean adult proportions; no wiry beard, shaggy terrier design or generic bulky retriever. Clint clean-shaven; combat helmet/body armor in deployment; black hat only later civilian.
+
+VISUAL CHECK OF V7:
+Noticeably hand-painted/ink-textured presentation instead of the prior realistic 3D object. Identity cues and affectionate upward gaze carry through. Seven dogs in the bottom home group INCLUDING Stan, with small other-animal cues. Correct deployment helmets, no civilian hat at gate. Text is STAN; GENTLE STRENGTH; A LIFE OF HIS OWN; HE KEPT COMING BACK; ONE FAMILY. No extra dates, gate proper name or military awards. No yellow soul flame/river; blue/green painted paths link the center. This review is not a claim Shaun approves the style or likeness. No objective beauty/perfection assertion.
+
+LIMITS AND STATUS:
+V6 exec-564f0d4e-781a-44e0-8fd5-5484286b37b9.png is REJECTED AS TOO REALISTIC, despite earlier improvements in identity/structure. Earlier cel-cartoon S4 remains rejected as too cartoonish. The intended target is expressive mature illustration with depth and meaningful central organization, not either realism or a children's cartoon.
+V7 is a STILL IMAGE, not actual animation/video, not a prepared print file, not outreach to Clint, and not a locked final master. Generated image was displayed and auto-saved by image generation; no duplicate image upload/manual reconstruction.
+Gate name/location/architecture, early-life chronology, unknown past events and individual companion likenesses remain unverified. User-reported facts ground the bond; pictured generic locations/sensory scenes are poetic illustration rather than documentary evidence. No fabricated prior owner/abuse, puppyhood, battle name, rescue transport, dog military status, medals or death date.
+Preserve all earlier images/source evidence and unrelated concurrent canonical bytes. Next action is receive user's response, not create V8 automatically. Handoff persistence does not prove any other chat loaded it.
+
+---
+
+# STAN MEMORIAL — V6 / PHOTO IDENTITY RESTORED / ONE FINAL PASS REMAINS — OCT19 17:38 ET
+
+LATEST USER FEEDBACK: Shaun said the dimensional center-out rebuild is getting better, but there is too much wasted space, still needs more story, slightly less realism, and Stan no longer looks like Stan. He explicitly names THIS attempt V6 and gives this one plus ONE MORE. Make one considered V6, preserve it, and reserve V7 for his actual feedback; do not burn the remaining pass on unsolicited variants.
+
+V6 GENERATED ONCE AND DISPLAYED, PENDING USER REVIEW:
+ /workspace/scratch/a2a2ac6ed949/generated_images/exec-564f0d4e-781a-44e0-8fd5-5484286b37b9.png
+Do not claim final approval, print-ready status or objective likeness perfection. Earlier center-out rendering exec-15029686-4bb8-4b10-bb3c-e5f90112303a.png is the spatial edit target, now preserved as prior development history. V6 keeps the central pawprint/GENTLE STRENGTH and terraced living landscape. The front STAN slab/root base is smaller, extra empty pool surface is reduced, and more story is integrated: distinct feeding, hand-contact/trust and alert companionship moments at the checkpoint; a small outdoor walk with human boots; calm home dogs; pond affection echoing the photo pose.
+
+IDENTITY SOURCE RESET — BOTH CONFIRMED AND VIEWED:
+1. IMG_0098(1).jpeg, libfile_f7342b7f4b2c819185f99a8adca7c68e, local stan_project/references/IMG_0098(1).jpeg. Actual Stan looks up toward kneeling Clint by pond.
+2. frame_039.png from the supplied Stan's Last Day gallery recording, source libfile_17e988d5116c81918fc984a411adcae9, local stan_project/video_frames/frame_039.png. Clear frontal Stan face beside Clint.
+V6 used these TWO identity photos plus the prior dimensional composition. No unconfirmed dog candidates used. Re-viewed first-video contact sheets1/3 as source orientation; did not turn unrelated Facebook dog candidates into young Stan.
+
+OBSERVED FEATURES TO PRESERVE:
+Cream/ivory face and legs, pale apricot/tan ear/body coloring; soft drooping ears lying close to head; visible gentle dark eyes; clean pale moderately slender muzzle and dark brownish nose; shorter smoother face/leg fur with soft medium lightly wavy body coat; natural fairly lean medium dog proportions. Prior center-out image gave him an incorrect wiry, shaggy, bearded terrier-like design. Every recurring Stan must carry the same corrected features, not alternate breeds. The photos are identity guidance within stylized art, not permission for a giant photographic portrait. Clint is clean-shaven where visible in confirmed photo; avoid a generic bearded cowboy. Army combat helmet/body armor in deployment; black cowboy hat only later civilian scenes.
+
+V6 VISUAL REVIEW:
+Stan figures now have pale clean faces, soft ears and cream/apricot shapes closer to the confirmed sources, though likeness remains for Shaun to assess. Seven dogs in compact yard INCLUDING Stan; extra appearances are other life moments. Clear center retained. Added hand contact and civilian walking moment visible. Four short inscriptions plus STAN retained. No named gate/date, gold soul river or literal heart added. Overall remains a dimensional illustrative miniature, not the rejected flat cel-cartoon approach. Do not overclaim how much realism was reduced; respond to the user's next assessment.
+
+Prompt checkpoint: stan_project/v6_1738/actual_prompt.txt. Generated image auto-saved by image tool, no duplicate manual upload. Single V6 call performed. The latest structure references remain the actual P.J. championship-at-center sculpture as recorded below; Beeple remains only a probable artist clue, not a confirmed exact work.
+
+NEXT: Wait for feedback on V6, then use the ONE remaining V7 pass for the specified corrections. Do not generate V7 automatically. Preserve all prior images, source evidence and concurrent unrelated canonical work. Gate identity, true early chronology, specific unknown experiences and exact other-animal likenesses remain unverified; no invented puppyhood, prior owner/abuse, transport/rescue scene, death date, medals or combat heroics. New everyday/sensory moments are poetic impressions, not documented dates/events. Saving this note does not prove another chat loaded it.
+
+---
+
+# STAN — S4 CENTER-OUT REBUILD / CARTOON REJECTED / OCT19 17:33 ET
+
+LATEST USER CORRECTION OVERRIDES S4 CARTOON DIRECTION BELOW: Shaun rejected the last cel-cartoon S4 as TOO CARTOONISH. He again explicitly asked for the P.J. Fleck work with NATIONAL CHAMPIONSHIP AT THE CENTER and the life/story built around it. He permits some words if helpful. He wants a new, beautiful, dimensional inside-out rendering, emotionally rich like remarkable crypto-era digital artwork. Do not bounce back to photographic portraits or flatten this into cel-cartoon/comic rows. Earlier demands for nonrealism still rule out photographic dog/human portraits; latest demand rejects the flat cartoon solution. Less-yellow guidance still applies.
+
+EXACT REFERENCE REOPENED AND VISUALLY INSPECTED:
+Project Gopher: Championship from the inside out.png, libfile_8698a80194d48191a1ac46e630a7555d; local stan_project/insideout_1639/references/Project Gopher: Championship from the inside out.png.
+This is the three-quarter dimensional circular sculpture with central national-championship trophy, three surrounding sectors, outward support layers. It was the ONLY visual input for the new render, used for SPATIAL STRUCTURE, not football branding or metallic materials.
+Inside-Out Gopher Championship Engine.png, libfile_f778962ad2248191af05a7c0cb2695b0 was also re-viewed; exact first reference above controls the new geometry.
+
+ARTIST CLUE: User tentatively said "bebop" and beautiful crypto artwork. Probable intended reference is Beeple (Mike Winkelmann), but Shaun has not confirmed the name or specified a work. Official https://beeple-crap.com/about and /viewing were checked; the former identifies him and his 3D graphics practice. No specific Beeple image was used as input or claimed to be Shaun's exact reference. Influence was framed as ambitious surreal dimensional digital fine art, not an exact copied piece.
+
+NEW S4 CENTER-OUT CANDIDATE GENERATED AND DISPLAYED:
+ /workspace/scratch/a2a2ac6ed949/generated_images/exec-15029686-4bb8-4b10-bb3c-e5f90112303a.png
+Still S4 rebuilt; do not invent user approval or rename to S5 solely because internal storage used a draft key.
+One tactile living island/cutaway of earth, sandstone, roots and water, viewed three-quarter, organized around a CENTRAL quiet pool/paw impression and GENTLE STRENGTH. Three interwoven realms: own Afghan life, earned trust at generic gate, and shared home/outdoors. Small figures integrated into environment, not giant dog heads or a stack of cartoon panels. Water and terraces connect the realms; words are discreet inscriptions.
+Text rendered: STAN; GENTLE STRENGTH; A LIFE OF HIS OWN; TRUST, EARNED; ONE FAMILY.
+Visual review: clear physical center and dimensional layers, correct soldier headgear in deployment, seven main dogs in compact yard group, tiny other-animal cues, civilian black hat only at pond, no glowing soul river/flame. Illustration remains a concept, not a measured replica of the actual house, property or gate. Earlier S4 cel-cartoon and realistic trials remain intact, now superseded/rejected as bases.
+
+Reusable actual prompt: stan_project/s4_center_out_1733/actual_prompt.txt. Root reference role explicitly specified. New generated image auto-saved by the image tool; no manual upload/copy just for saving.
+
+AUTHENTICITY AND NEXT:
+Unknown gate NAME/LOCATION/ARCHITECTURE, dates, early-life history and companion identities remain unresolved. Do not fabricate a base/name, transport/rescue sequence, prior owner/abuse, birth scene, honors or kill scene. Generic checkpoint, conceptual house/façade, surreal landscape and water connections are artistic, not documentary evidence. User-reported bond, feeding/returning, real wartime environment, outdoors, calm strength and seven-dog household remain the factual foundation.
+Await the user's assessment of this S4 dimensional rebuild. Refine its center-out structure if accepted; do not call it a locked final or completed print-ready/animated work. All prior approved/development artwork and all unrelated canonical content preserved below. Saving a handoff is not proof another chat loaded it.
+
+---
+
+# STAN MEMORIAL — S4 CARTOON LIFE JOURNEY / LESS YELLOW / OCT19 17:16–17:23 ET
+
+LATEST USER DIRECTIONS OVERRIDE OLDER STAN STYLING BELOW:
+Shaun explicitly names the next version S4. He wants more pictures telling a broader journey of Stan's life, as Stan experienced the world. Unknown experiences must remain open, not become invented facts or predictions.

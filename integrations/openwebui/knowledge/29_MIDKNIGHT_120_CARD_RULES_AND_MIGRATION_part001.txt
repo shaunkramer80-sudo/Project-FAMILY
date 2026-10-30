@@ -1,0 +1,42 @@
+SOURCE: portable/PROJECT_FAMILY/source/MIDKNIGHT_120_CARD_RULES_AND_MIGRATION.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-36
+ORIGINAL_SHA256: 3d78797f0ccc3a2bd6d562d10e961b9820b10f6aaf7e4cc0ba344e8c4ea13a32
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# MIDKNIGHT DYNASTY — Canonical 120-Card Deck Lock
+**2026-10-11 | User confirmed scope: all six sports**
+
+## Binding decision
+Exactly **one shared 120-card master-deck specification** applies to **Football, Baseball, Basketball, Soccer, Hockey, and Golf**. Not 120 for football and 116 for other sports. The prior 116-card design is superseded as a future release requirement.
+
+### Source-authenticated historical composition
+- **96 numbered cards:** four colors, `red ●`, `blue ▲`, `green ■`, `purple ◆`; twelve rank values `0,1,2,3,4,5,6,7,8,9,10,15`; **two unique physical copies** of every color/rank combination.
+- **16 generic specialty cards** (`special`) — *not* yet divided into invented named subtypes.
+- **4 power cards** (`power`).
+- **4 penalty cards** (`penalty`).
+- **120 distinct physical cards total.**
+Historical source: `Football V1/football_v1_5.html`, function `deck120()`; SHA-256 `e60d2b74f6658cff2b9630ebe9824c84d14997d9f29f56840382667bc56635c2`.
+
+The old football prototype shuffles them into two 60-card packets, dealing eleven per side from the first packet. This is verified historical implementation, **not** a newly approved quarter rule for the other five sports.
+
+## Preservation of locked gameplay
+- Football: eleven-card hands, original downs/yardage/possession rules to be ported; reject the later seven-drive strength substitute as original authority.
+- Baseball: nine-card hands, rank matching, defensive power/Joker shutdown, one steal attempt per offensive inning, double-steal rule, bunts/fly matching rules all remain design requirements.
+- Other four sports: do not fabricate outcomes, unnamed power interactions, or special card roles.
+- Spades Plus is **interface usability only**, not visual art.
+
+## Mandatory compatibility reconciliation before activating live engine
+1. **Ranks and art:** current integrated game uses rank labels `2,3,...,10,J,Q,K,A`; historical 120 uses `0,1,...,10,15`. Its original Royal Deck assets do not currently provide matching face art for all historical rank values. Do not silently relabel cards or display a wrong face.
+2. **Baseball King/Ace:** approved one-steal rule includes King/Ace escape; the historic numeric deck does not contain literal K or A. Resolve mapping from an authentic user instruction, or request only this specific decision.
+3. **Special types:** historic 16 anonymous `special` cards and 4 `penalty` cards differ from the integrated 8 named specialty cards plus Jokers. Do not assume the 16 are four each of TIMEOUT, PENALTY, WILD, MOMENTUM.
+4. **Snapshots:** `sport-runtime.js` validates exact 116 physical IDs; any 120 activation needs a versioned, non-destructive snapshot migration. Historical 116 active games must not be silently reinterpreted as 120.
+5. **Card model integrations:** fix and test `deck.js`, `baseball-core.js`, `football-core.js`, `basketball-spades.js`, `team-sports-core.js`, `golf-core.js`, UI art resolver, journal/save modules and multiplayer bridges together.
+6. **Validation:** 120 unique physical IDs after every action and recycle; exact 11-card football and nine-card baseball initial deal; 60+60 only where approved; deterministic legal plays, full six-sport end-to-end, and recovery in actual Safari.
+
+## Honest implementation status
+`original-120-deck.js` and the accompanying tests implement the **exact historical card catalogue** and demonstrate deterministic, conserved two-packet/eleven-card deals. **The shipping six-sport gameplay engine has NOT yet been migrated**; its current `deck.js` still makes 116 cards. This checkpoint must not be deployed as though the 120-card game were playable. No shipping gameplay, artwork, user saves or Netlify site was changed.
+
+## Test evidence
+`node original-120-deck.test.cjs`: PASS — 120 unique physical IDs, exact 96/16/4/4 composition, two copies of each color/rank, two 60-card packets, 2,000 seeded 11-card deals with no duplicate or missing IDs.
+Existing independent six-sport engine suite: 720 completed matches (120 each) PASS **on preserved 116-card baseline**, not a 120-card validation.

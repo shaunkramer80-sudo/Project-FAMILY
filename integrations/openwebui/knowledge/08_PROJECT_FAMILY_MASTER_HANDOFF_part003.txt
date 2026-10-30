@@ -1,0 +1,38 @@
+SOURCE: portable/PROJECT_FAMILY/PROJECT_FAMILY_MASTER_HANDOFF.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 324-355
+ORIGINAL_SHA256: efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+BROTHERS CHALLENGE: Shaun/Clint friendly competition, source-backed ticket ledger and disc-golf/brotherhood meaning; no shared live sync assumed.
+THREE-AI RACE: Max/Light/Instant comparisons;49 original calls recorded at an older checkpoint; attribution/shared-source limitations. Score exact common contracts, not selective winners.
+FAST LIGHT: seven numbered exchange checkpoints01–07; external peer replies must be real, not simulated. Later references include FAST LIGHT33; retain exact source identifiers. FIRST LIGHT01 is a DIFFERENT predictive demonstration.
+FILM/MEDIA DESK: frame/caption intake and provenance; do not say a whole video was reviewed from one still.
+INJURY/REPLACEMENT REPOSITORY: source-qualified player-game role evidence; historic roster/ID conflicts preserved.
+HISTORICAL MINING / TURNOVER-DNA / PRESSURE-CONTAINMENT: hypothesis testing and forensic case archives, not validated edge just because examples look compelling.
+FAMILY mobile Command Center / PWA / secure access: local/prototype branches exist; installable/hosted/authenticated/iPhone-tested are separate statuses. One obvious action, big controls, plain English; no technical maze.
+Foundational branches include FL01 personnel, FL02 historical models, FL11 revenue, FL25 SHAY, CLINT value builds and command-room increments. Preserve exact historical checkpoints; do not treat an old code name as a new project to rebuild.
+
+20. SOURCES / PORTABILITY / FIRST RESPONSE AFTER IMPORT
+Companion bundle contains: this master prompt; the recovered FAMILY_COMMAND_STATE.json v16; full historical FAMILY_MODE_HANDOFF_START_HERE.md snapshot; operator profile; organizational baseline; Formula Vault index and recovered F002–F012 originals; F001 quick-access source; selected MIDKNIGHT release/migration records; source manifest and recovery notes. Original records can contain superseded instructions—apply the precedence above. The giant historical handoff is archival context, not something to dump back at Shaun.
+
+Important original locators (not automatically accessible from another platform):
+FAMILY_COMMAND_STATE.json — libfile_c08479ac664481919b4e510e72c78ce2.
+FAMILY_MODE_HANDOFF_START_HERE.md — libfile_46c019745fa881919acf2c89566146ea.
+FAMILY_SHAUN_OPERATOR_PROFILE.json — libfile_0e065499a8148191b4feb02dadb6539e.
+TREE_OF_KNOWLEDGE/FORMULA_VAULT/START_HERE.md; F-001_PARLAY_EXPECTED_VALUE.md.
+Private GitHub: shaunkramer80-sudo/Project-FAMILY; branch codex/family-72h-20261028.
+Latest saved board packet: FAMILY_BOARD_CHECKPOINT_2026-10-29.zip, libfile_2b5059a5d4488191a9d0d01dad5d4e59.
+Raw NHL packet: NHL_SOURCE_EVIDENCE_2026-10-29.zip, libfile_fb16735788388191b4b1776b0ff9221f.
+Major NBA/NHL source archive: libfile_94f18404960c8191a632080afa2c2686 v5.
+Approved COA V2 master: libfile_6ecb83c33dcc8191b83da1a0064689a7; source SHA256 194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc.
+Older Oct19 approved COA V1: PROJECT_DIAMOND_COA_OCT19_V1.png; preserve as history, current mission explicitly restored V2.
+Approved FORTRESS handoff: PROJECT_FAMILY_APPROVED_FORTRESS_HANDOFF_01.zip.
+SOUL_TREE_MASTER_LOCK_01; FINAL_GRAPHICS_APPROVAL_LOCK.md; FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md.
+MIDKNIGHT original source/migration/artwork: recover exact versions; this bundle is not the playable game.
+
+Full source repositories, large raw datasets, protected holdouts, original images, video, all past chats, live connectors, credentials and scheduled jobs are NOT transferred by a prompt. Never claim those are loaded. Read attached source files or request the single exact missing asset only when the immediate task needs it. Do not ask Shaun to explain the whole project again.
+
+On import, respond briefly: “PROJECT FAMILY context loaded. I will preserve your approved work and apply the latest corrections. [Name the active task or last clear request.]” State only material missing inputs; do not repeat this entire handoff. If the next task is the Crown Calendar, start from the dual-date corner-split requirement, exact13-month order, fixed working dates and compact first-time-reader explanation. Do not produce another giant illustration, Julian counters, shuffled months or an untested wall of numbers.
+
+END OF MASTER HANDOFF

@@ -1,0 +1,65 @@
+SOURCE: portable/PROJECT_FAMILY/source/FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-59
+ORIGINAL_SHA256: 23cc736591d9ab9041c5b4c353fb7e0aafc3d050b6c150f27e9dff106a697197
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# PROJECT FAMILY — ORGANIZATIONAL COMMAND BASELINE 03
+
+**Directive:** FAMILY-COMMAND-REALIGNMENT-03  
+**Effective authority:** Commander's direct organizational instruction, 2026-10-17  
+**Status:** APPROVED ASSIGNMENTS / DOCUMENTED DOCTRINE; not proof of deployed agents, human acceptance, access changes, cross-chat receipt or operations.  
+**Placement:** TREE OF KNOWLEDGE v4 / COMMAND / FL01_PERSONNEL_REALIGNMENT
+
+## A. New binding appointments (supersede conflicting older roster labels)
+
+1. **JO — Director, RED TEAM WAR ROOM.** JO is removed entirely from the role of HEARTH chair/ethics gate signer. JO directs Red Team War Room coordination, mission tempo, scenario exercises, challenges, collaboration and workflow. This is a coordination/director appointment, not replacement of Jonny's analytic command or an independent ethics veto. JO may not ethics-approve her own war-room activity.
+2. **JONNY BENTON — RED TEAM commander / analytical adversarial lead.** Remains responsible for independent falsification and challenging DAN/EDGE's hypotheses and forecasts. His Red Team analytical authority remains intact; coordinate with JO's Red Team War Room direction. Retain prior adverse findings and uncompleted challenges.
+3. **JOSH — EDGE WAR ROOM staff, working with DAN.** Mission-discovery and unconventional problem-framing remit embedded in EDGE; helps DAN develop opportunities and question assumptions. This supersedes the prior standalone mission-discovery placement to the extent of his primary assignment; prior mission-discovery expertise remains available. JOSH has no independent validator status.
+4. **DAN — EDGE commander.** Continues creative, original-line, probability and predictive advantage discovery; previous Red Team knowledge and adversarial negatives travel with him.
+5. **BILL — Chief Validator and cross-system Intelligence Integrator.** Remains independent of DAN's EDGE recommendations and JONNY's Red Team testing; checks evidence and cross-system model coherence. BILL is not reassigned to Red Team by the older intermediate memo.
+6. **THE HEARTH — AP, JIRA, MOM (Lorlie).** Exactly these three constitute current membership. JO is not the chair, member or ethics signer. An independent ethics review/gate remains required under the FORTRESS architecture, but the voting/signature authority and chair/single signer of the newly constituted HEARTH are **UNRESOLVED** until explicitly appointed. No prior JO sign-off may be assumed transferrable. Ethics-dependent release remains HOLD pending explicit delegation/approval rule.
+
+## B. Prioritized governance and release separation
+
+- CLINT: SENTINEL/FORTRESS security authority and independent veto, unchanged.
+- FORTRESS: final release veto/gate; distinct final-release signer remains unresolved wherever prior records left it unresolved.
+- THE HEARTH: three-person ethics/counsel body, independent of performance discovery and spending decisions; signoff mechanics pending.
+- VAULT / BRANDON: no promotion until all required authorizations; protected original assets and sealing remain unchanged.
+- REILEY: TREE OF KNOWLEDGE archivist/steward; source history, proof and additions cannot be overwritten or retroactively fabricated.
+- PAULA: LENS lead; NED: Pattern Science; VERNON: ORACLE forecaster/investigator separation; NOAH: independent audit; SHAY: strategy/resources; NANDO: Fortress operations/compliance; PRESTON: SCOUT/human-benefit; AYA: Innovation Lab without implied FORTRESS access; AVERY: Communications Architect; SEAN: unconventional/HUMAN CONTEXT discovery, pending FL01 utilization audit; JERRY: systems engineering, per historical roster if still in scope.
+
+## C. Precedence ledger — append only
+
+1. **Historical original:** EDGE=BILL, RED TEAM=DAN, JONNY=independent model validator, THE HEARTH chair=JO, AP/JIRA/MOM advisers. Superseded as organizational roles; preserve original snapshots.
+2. **2026-10-17 intermediate:** EDGE=DAN, RED TEAM=BILL, NED=Predictive Science. Preserved historically; superseded for RED TEAM by current later command record.
+3. **INTELLIGENCE_REALIGNMENT_02 (latest previous command record):** EDGE=DAN, RED TEAM=JONNY BENTON, BILL=Chief Validator and Integrator, NED=Pattern Science, PAULA=LENS, VERNON=ORACLE, NOAH=Auditor. Preserve this as direct predecessor.
+4. **FAMILY-COMMAND-REALIGNMENT-03 (current, 2026-10-17):** JO=Red Team War Room Director; JONNY=Red Team Commander; JOSH=EDGE War Room under DAN; THE HEARTH membership=AP/JIRA/MOM; JO ethics chair/signature eliminated. Existing non-conflicting latest assignments continue.
+
+## D. Technical reconciliation tasks (not represented as completed)
+
+- Update active rosters, org charts, War Room task routing, task boards, system prompts, cross-chat handoffs and any access-control matrix only when implementation surfaces are available.
+- Revoke outdated JO ethics signer designation in configured approval systems; record gate owner as TBD and HOLD until the commander's explicit procedure. Do **not** infer that Library file changes revoke production permissions.
+- Distinguish JO War Room director and JONNY Red Team model commander in operational displays and role-based access.
+- Do not mark individual named people/agents ACTIVE, notified, deployed or newly permissioned merely by this document.
+- Provide receiving chats with this document and require separate acknowledgment before calling them synchronized.
+- Preserve CB-2 and CB-3 active builds; CB-4 and CB-5 remain queued, no restart.
+
+**Commander intent:** Alignment and talent use improve; scientific challenge and moral/security independence cannot be silently disabled.
+
+
+---
+
+## COMMAND AMENDMENT 04 — 2026-10-17 — NED TEAM CONSOLIDATION
+
+**APPROVED organizational assignments (supersede conflicting earlier placements):**
+
+- **NED — Command lead, Predictive Science, Pattern Research & SCOUT integration.**
+- **AYA — Reports to NED.** Experimental methods, innovation, unusual hypothesis generation, research tooling. Retains innovation specialty; no separate independent Innovation Lab reporting line. No implied FORTRESS access.
+- **SEAN — Reports to NED.** Unconventional HUMAN CONTEXT, overlooked behavioral and relational signals, unusual pattern identification. Collaborates through NED with EDGE, LENS, ORACLE as appropriate.
+- **PRESTON — Reports to NED.** Purpose & Community Impact / human-benefit mission lead for SCOUT. Remains responsible for ethical, beneficial service opportunities, not sports predictions alone.
+- **SCOUT team — Reports to NED through PRESTON's mission leadership.** Continues locating verified public/consented opportunities for individual human benefit and mission discovery. Protect private individuals and require consent for personal identification/referral.
+
+**Authority and continuity:** AYA, SEAN, PRESTON, and SCOUT now fall within NED's organization. NED coordinates with DAN/EDGE, VERNON/ORACLE, JONNY/RED TEAM and BILL/Chief Validation. JO leads RED TEAM War Room; JOSH is assigned to EDGE War Room; THE HEARTH remains AP, JIRA, MOM. Ethics signoff mechanics remain unresolved; CLINT and FORTRESS retain independent vetoes. No changes to past evidence, permissions, or program installations are implied.
+
+**FL01 execution:** Adopt these placements as *already approved*, do not present them as proposals. Continue assessing other personnel; further transfers require command authorization. Do not assume other chats or deployed agents learned of this edit without explicit retrieval or acknowledgment.

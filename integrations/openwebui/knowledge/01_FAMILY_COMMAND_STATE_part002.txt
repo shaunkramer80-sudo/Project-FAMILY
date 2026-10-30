@@ -1,0 +1,529 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 339-861
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+    "Registeredprice-freebroadNBA102/NHL167/football66playercandidates;frozenallownmodelgridsbeforetodaysgames",
+    "IndependentAIreplayed11651priorplayer-gamerows,56608gridentriesincludingexplicitabstentions,4697propquotedirections,1235finaljoinedrowsand725uniquecontracts",
+    "FixedNHLdefense-heavyselectionbeforepricejoin,expandedforwards;heldinjuriesandlargeminutes/TOIchanges;originalstage/failuresretained",
+    "Joinedexactactualbookcontracts;12distinctpositive-gapfeaturedplayers,20mainprops,12samebookbuilderswithboundsnotinventedjointP",
+    "VerifiedofficialNBAOct29_12:15AMETreport: CLEATL/NOPnotyetsubmitted;finalrolespending;PettawayOUT/Crowderuncertain/Jacobsn1handled",
+    "CompletedseparateOct28hindsightDiamondCreel/PlatinumRomanFlaggHartenstein;onlyHartensteinwasonthefinalmodeledboard;all3earlierpositivegapNHLwatchesmissesretained",
+    "Scoredorretainedungradedalloriginal12logistic/Aaronabstention,60F60and22exactmenuforecastinstancesfromsixactualfinalproviderboxes;no retuning",
+    "CreatedtodayPNG/hindsightPNG/sixpagePDFusingexactV2art;all6pagesandPNGsvisuallyreviewedandboundschecked",
+    "Saved5newartifactsincludingcompact805payloadcheckpointandfull3715payloadNHLsourcebundle;bothCRC/allhashespass",
+    "Rechecked8Gitbranches/PR5draftopenunmerged/unchangedS3head;bothlatestCIrunssuccess;noGitmutation/merge/deploy"
+  ],
+  "blockers": [
+    {
+      "item": "No current HardRock account/directbook quote feed in attachments",
+      "consequence": "TodayusesclearlynamedDK/FD/BetRivers/MGMpublicaggregatorsnapshots,notverifiedHardRockoffers.Accountavailabilityandquoteupdatetimeunknown."
+    },
+    {
+      "item": "Earlyday final participation and roles pending",
+      "consequence": "OfficialNBAreportstillnotyetsubmittedforseveralteams;sourceinjury/roleflagsheld. Refreshbeforeevening;allprobabilitiesconditionalonplaying."
+    },
+    {
+      "item": "Models unvalidated for current-game calibration; football small samples",
+      "consequence": "F2026featuredpriors5-8only;noopponent/minutesadjustmentfitted. Modelgapnotprovenvalue/ROI.90%objectiveunmet."
+    },
+    {
+      "item": "FCS player prop quotes unavailable atcapture",
+      "consequence": "SCST@Morganretainedwithactualnamedteamquotes;noinventedplayerpropsorownteamprobability."
+    },
+    {
+      "item": "Own team-win model integration and production deployment incomplete",
+      "consequence": "Teamrowsremainpricedmarketreferences,notFAMILYteamforecasts. Todayoperationalartifacts/evidencearesaved;newcodeisnotclaimedmerged/deployed."
+    },
+    {
+      "item": "Hindsight selection and repeated correlated targets",
+      "consequence": "Creel/Flaggnotretroactiveforecastwins;Romanpasspreserved.Oneoriginalplayerabsentfinalboxungraded.Classificationpanelsarenotindependentbetaccuracy."
+    },
+    {
+      "item": "No independent human release approval",
+      "consequence": "FORTRESSHOLD/VAULTNOPROMOTION;greenlikelihoodgradesdonotimplywagerrelease."
+    }
+  ],
+  "next_action": "Refresh Oct29 final lineups/injury reports and verify current exact HardRock counterparts/prices for the ranked early-board contracts before evening use; preserve frozen versions.",
+  "verification_receipts": {
+    "archive_manifest_payloads": 9291,
+    "archive_crc": "PASS",
+    "sqlite_integrity": "ok",
+    "foreign_key_violations": 0,
+    "source_git_blobs": 235,
+    "initial_recovery_failure": "168 tests:166 passed,1 hash failure,1 skip;extra newline corrected, log preserved",
+    "latest_ci": [
+      {
+        "run": 40017978494,
+        "conclusion": "success",
+        "sha": "55fafd20fac71908f6c9bc55a75dd7ff502eb064"
+      }
+    ],
+    "focused_tests": {
+      "ran": 184,
+      "passed": 183,
+      "skipped": 1,
+      "failures": 0
+    },
+    "compatibility_tests": {
+      "ran": 133,
+      "passed": 133
+    },
+    "independent_result_audit": {
+      "status": "PASS_WITH_SCOPE_LIMITATIONS",
+      "cases": 60638,
+      "prior_source_links": 1146283,
+      "metric_panels": 18
+    },
+    "exact_reproduction": true,
+    "source_exclusions": 3070,
+    "history_abstentions": 14573,
+    "all_source_rows": 78281,
+    "modeled_rows": 60638,
+    "ci_new_commit": {
+      "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a",
+      "runs": [
+        {
+          "id": 40773864926,
+          "status": "completed",
+          "conclusion": "success",
+          "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a"
+        },
+        {
+          "id": 40773855779,
+          "status": "completed",
+          "conclusion": "success",
+          "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a"
+        }
+      ]
+    },
+    "handoff_persistent_readback": {
+      "version": 229,
+      "bytes": 778815,
+      "sha256": "14ceaa3956aaf9f557bcaa1a512fa0aae726a88a695f236b5b1a393bd910d3dd",
+      "all_v228_bytes_preserved": true
+    },
+    "state_previous_persistent_readback": {
+      "library_version": 2,
+      "internal_version": 2,
+      "byte_exact": true
+    },
+    "prospective_audit": {
+      "status": "PASS_WITH_RESEARCH_SCOPE_LIMITATIONS",
+      "prior_rows": 143,
+      "source_receipts_checked": 29,
+      "frozen_forecasts": 7,
+      "abstentions": 1,
+      "human_release": false
+    },
+    "root_new_operational_failures": "Incorrect test working directory and missingrequests dependency corrected; retained evidence;no modelchange",
+    "information_audit": {
+      "market_rows_checked": 61,
+      "vault_events": 12,
+      "supplemental_football_events": 3,
+      "quote_scenarios": 5,
+      "Roman_boxscore_checks": 28,
+      "Roman_quote_checks": 17,
+      "all7oldprobabilitiesunchanged": true,
+      "futureoutcomesgraded": false
+    },
+    "information_packaging": "Version0retainedinitialtestlogsnapshot;version1rebuiltwithcomplete184testlogandhashverifiedpayloads",
+    "daily_coa": {
+      "raw_http200": 19,
+      "market_rows": 18,
+      "player_rows": 13,
+      "unique_players": 9,
+      "frozen_unchanged": 7,
+      "data_audit": "PASS_WITH_SCOPE_LIMITATIONS",
+      "layout_guards": "PASS",
+      "PDF_pages_visually_checked": 4,
+      "archive_payload_hashes": 49,
+      "archive_crc": "PASS",
+      "new_forecast_accuracy": "PENDING; no outcomes accessed"
+    },
+    "hardrock_current_comparison": {
+      "independent_audit": "PASS_WITH_RESEARCH_AND_SNAPSHOT_LIMITATIONS",
+      "counts": {
+        "new_forecasts": 5,
+        "prior_rows": 100,
+        "original_own_probabilities_unchanged": 7,
+        "total_own_forecasts": 12,
+        "HR_exact_new_direction_matches": 10,
+        "priced_players": 6,
+        "positive_model_gap_watches": 3,
+        "price_passes": 3
+      },
+      "checks": {
+        "new_source_manifest_hashes": 320,
+        "new_raw_receipt_hashes": 156,
+        "same_team_S_shots_TOI_ET_date_prior_replays": 100,
+        "new_frozen_independent_coefficient_replays": 5,
+        "original_comparison_forecast_history_boundaries": 13,
+        "new_HR_exact_direction_probability_matches": 10,
+        "priced_player_grade_BE_edge_replays": 6,
+        "Frechet_non_independence_bounds_and_book_checks": 2,
+        "model_fair_price_rounding_replays": 6
+      },
+      "new_forecast_before_event": true,
+      "old7unchanged": true,
+      "pages_visually_checked": 4,
+      "archive_payloads": 382,
+      "archive_crc": "PASS",
+      "new_predictive_accuracy": "PENDING; no outcomes graded"
+    },
+    "milestone_extension": {
+      "independent_audit": {
+        "status": "PASS_WITH_RESEARCH_AND_SOURCE_SCOPE_LIMITATIONS",
+        "audited_at_utc": "2026-10-29T00:14:07.843214+00:00",
+        "auditor": "Separate AI milestone_audit agent; not human approval",
+        "checks": {
+          "manifest_payload_hashes": 446,
+          "independent_last60_window_selections": 10,
+          "NHL_unique_prior_replays": 240,
+          "NHL_forecast_replays": 12,
+          "NHL_HTTP200_hash_replays": 190,
+          "NBA_reused_raw_HTTP_hash_replays": 6,
+          "NBA_reused_source_hash_replays": 206,
+          "NBA_archived_projection_hash_replays": 200,
+          "NBA_unique_prior_replays": 345,
+          "NBA_forecast_replays": 48,
+          "NBA_new_HTTP200_hash_replays": 25,
+          "original_forecast_values_unchanged": 7,
+          "original_five_freeze_hash_unchanged": 1,
+          "Roman_current_TD_play_replay": 1,
+          "board_frozen_target_joins": 60,
+          "strict_descending_section_checks": 4,
+          "parlay_bound_and_grade_checks": 3,
+          "old_price_math_and_grade_checks": 6,
+          "readiness_HTTP200_hash_replays": 3
+        },
+        "failures": [],
+        "limitations": [
+          "F60 estimates are smoothed historical played-game frequencies, not demonstrated current-game calibration or 98% proven future certainty.",
+          "NBA legacy box summaries are byte-verified archived projections, not original raw HTTP bytes.",
+          "Positive minutes includes short appearances; DNP and injured no-play appearances are excluded by declared played-game conditioning.",
+          "Original twelve forecasts were not retuned; new targets/model remain separate.",
+          "Current unquoted milestones do not prove sportsbook availability or price value.",
+          "Roman achieved a personal TD, but earlier stored graphic has unresolved issue-time/probability conflicts and does not certify a second prospective win."
+        ],
+        "artifact_sha256": {
+          "milestones28/nhl/FORECAST_FREEZE.json": "c76468d2403c20a98516e8fad0fb9e94dc5a28bab8f1f29c7d48e6f600167a84",
+          "milestones28/nba/FORECAST_FREEZE.json": "db4f70051455de555d8a0489faae2d1db1af65d1f8bc269d4d25ee85a3614dbd",
+          "milestones28/roman_review/ROMAN_DECISION_REVIEW.json": "71915043d2c6fb651530cf768da427b236e4a914799de15c076bd4c66644ee7b",
+          "milestones28/MILESTONE_COA_DATA.json": "a349453d2f3b609a8ec3ac454a97ed5a65771a410f9d85ae4288d281e395f0ba"
+        },
+        "board_data_audited": true,
+        "visual_QA_scope": "Data audit only; root must inspect final rendered artifact"
+      },
+      "visual_and_delivery": {
+        "status": "PASS_INDEPENDENT_DATA_AND_ROOT_VISUAL_QA",
+        "at_utc": "2026-10-29T00:19:01.261407+00:00",
+        "new_estimates": 60,
+        "new_player_events": 10,
+        "selected_prior_player_games": 585,
+        "original_frozen_estimates_unchanged": 12,
+        "grade_A_plus_floor": 0.98,
+        "strict_descending_sections": 4,
+        "PDF_pages": 6,
+        "all_PDF_pages_rendered_and_visually_reviewed": true,
+        "PNG_visually_reviewed": true,
+        "overflow": false,
+        "source_master_sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+        "data_sha256": "a349453d2f3b609a8ec3ac454a97ed5a65771a410f9d85ae4288d281e395f0ba",
+        "independent_audit_sha256": "6f70178e43b7f7f22520c92b14456ee58fdd7ec9ed34e903ca6ee96f8acc8df2",
+        "generated_source_hashes": {
+          "PDF": "cd370bd72bb186284b02d867cd46ee69c0b45b7f88bc9dd65c677f16697f4f1a",
+          "PNG": "6089fea17bb3a43e104a14bee6ef45f3dc30841873ab892f7e6c5d449c1bc005"
+        },
+        "hash_scope": "Generated local source before Library retention transforms; not claimed stored signed PDF hash",
+        "new_predictive_outcome_accuracy": "NOT YET SCORED",
+        "new_model_calibrated": false,
+        "prices_new_alt_lines": "UNVERIFIED",
+        "Roman": "Actual personalTD achieved; original pass retained, no retrospective Diamond created",
+        "failures_preserved": [
+          "NBA legacy source rawHTTP versus archived projection hash distinction",
+          "NHL initial changing-runlog manifest hash check failure",
+          "Independent audit wrapper development failures",
+          "ESPN browser-facing game page search service unavailable; rawAPI200 preserved"
+        ],
+        "no_wagers": true,
+        "no_human_approval": true
+      },
+      "archive": {
+        "file": "/workspace/scratch/01dd35c88a39/milestones28/FAMILY_MILESTONE_CHECKPOINT_2026-10-28.zip",
+        "bytes": 7955765,
+        "sha256": "dac50652c1471a3a0524b93eb6bf1217f4cdedf2a383a75556081a4458c5f9d8",
+        "payloads": 477,
+        "CRC": "PASS",
+        "all_payload_hashes": "PASS",
+        "QA": "PASS_INDEPENDENT_DATA_AND_ROOT_VISUAL_QA"
+      },
+      "source_startup": {
+        "state13_read": true,
+        "handoff234_bytes": 791813,
+        "handoff234_sha256": "59c0a36ce64ac2642e7ede062de5fcb99f4ae60154e2ac5cec4edd0bfe2b6806",
+        "profile_version": 2
+      },
+      "artifact_writes_verified": [
+        {
+          "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.pdf",
+          "id": "libfile_72874827dc488191b0918fb01366f231",
+          "file_id": "file_0000000061fc81f58858bf24580f833c",
+          "version": 6,
+          "generated_source_bytes": 6618514,
+          "generated_source_sha256": "cd370bd72bb186284b02d867cd46ee69c0b45b7f88bc9dd65c677f16697f4f1a",
+          "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+          "write_verified": true,
+          "local_metadata_applied": true
+        },
+        {
+          "name": "PROJECT_DIAMOND_DAILY_COA_2026-10-28.png",
+          "id": "libfile_bbf1649958b48191a0acdfefec4cff04",
+          "file_id": "file_0000000091c081f5b3f2beb62563c0c8",
+          "version": 6,
+          "generated_source_bytes": 3833794,
+          "generated_source_sha256": "6089fea17bb3a43e104a14bee6ef45f3dc30841873ab892f7e6c5d449c1bc005",
+          "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+          "write_verified": true,
+          "local_metadata_applied": true
+        },
+        {
+          "name": "FAMILY_MILESTONE_CHECKPOINT_2026-10-28.zip",
+          "id": "libfile_01a43bd04a3c8191984a3e021b9a90f1",
+          "file_id": "file_00000000c0a8822f8f2c1bac937263f9",
+          "version": 0,
+          "generated_source_bytes": 7955765,
+          "generated_source_sha256": "dac50652c1471a3a0524b93eb6bf1217f4cdedf2a383a75556081a4458c5f9d8",
+          "hash_scope": "Generatedlocalbytes, notassertedstoredsignedPDFbytes",
+          "write_verified": true,
+          "local_metadata_applied": true
+        }
+      ]
+    },
+    "actual_menu_correction": {
+      "exact_visible_market_rows": 22,
+      "priced_directions": 6,
+      "collapsed_menu_rows_price_unknown": 16,
+      "formula_replays": 22,
+      "all_rows_sorted": true,
+      "original_NBA_freeze_unchanged": true,
+      "current_target_outcomes_used": false
+    },
+    "actual_menu_correction_independent_audit": {
+      "status": "PASS_WITH_FREQUENCY_AND_RECORDED_MENU_LIMITATIONS",
+      "audited_at_utc": "2026-10-29T00:51:57.653115+00:00",
+      "auditor": "Separate AI milestone_audit agent; not human approval",
+      "checks": {
+        "exact_visible_menu_or_direction_rows": 22,
+        "collapsed_menu_rows_with_unknown_prices": 16,
+        "exact_visible_priced_directions": 6,
+        "formula_grade_last10_season_miss_replays": 22,
+        "break_even_gap_replays": 6,
+        "strict_descending_order_checks": 1,
+        "previous_freeze_or_data_hash_checks": 4,
+        "source_video_hash_checks": 1,
+        "frames_visually_reviewed": 4
+      },
+      "failures": [],
+      "artifact_sha256": {
+        "available28/AVAILABLE_MARKET_BOARD.json": "2e426d7254f5a810126a9111546464d088690839c9600776b6b1b0cdd174d178",
+        "available28/HARD_ROCK_REALISTIC_BOARD_2026-10-28.txt": "7f3803056386bbac112f945ea9aa8cc61d4af7e2430bc45c40e6e19ca654f809"
+      },
+      "key_replays": [
+        {
+          "market": "SGA 25+ points",
+          "hits": 48,
+          "n": 60,
+          "probability": 0.7903225806451613,
+          "grade": "B-"
+        },
+        {
+          "market": "SGA 3+ rebounds",
+          "hits": 45,
+          "n": 60,
+          "probability": 0.7419354838709677,
+          "grade": "C+"
+        },
+        {
+          "market": "Hartenstein UNDER3.5 assists",
+          "hits": 34,
+          "n": 51,
+          "probability": 0.660377358490566,
+          "grade": "C"
+        },
+        {
+          "market": "SGA UNDER31.5 points",
+          "hits": 34,
+          "n": 60,
+          "probability": 0.5645161290322581,
+          "grade": "D"
+        }
+      ],
+      "limitations": [
+        "Recorded 19:45 menu snapshot, not a continuous feed or guarantee of present account availability.",
+        "Collapsed labels expose thresholds but not individual prices; 25+ is the lowest points label visible in this supplied recording only.",
+        "F60 means the unchanged smoothed played-game historical-frequency model; current-game calibration and outcome accuracy are not demonstrated.",
+        "Source/menu selection occurred after viewing the book; no globally blinded price test claimed.",
+        "Original forecasts, misses and source packets remain unchanged. No target outcomes, new fit, wager or human release approval.",
+        "No account/payment data or screenshots are included in the audit artifact."
+      ]
+    },
+    "oct29_independent_audit": {
+      "status": "PASS_WITH_RESEARCH_AND_SNAPSHOT_LIMITATIONS",
+      "at_utc": "2026-10-29T05:32:45.100399+00:00",
+      "auditor": "Independent audit29 AI agent; no namedhuman release approval",
+      "reports": {
+        "INITIAL_AUDIT.json": {
+          "sha256": "bd86b4213e7ccca158684fc37cb70030cf9566c80737d8540c5a9047f4c8ccf6",
+          "status": "PASS_NBA_AND_CENSUS_PENDING_NHL_JOIN",
+          "checks": {
+            "slate_events": 18,
+            "market_raw_hashes": 19,
+            "manifest_hashes": 281,
+            "NBA_reused_HTTP_hashes": 101,
+            "NBA_reused_sources": 1033,
+            "NBA_archive_projection_hashes": 932,
+            "NBA_fresh_HTTP_hashes": 136,
+            "NBA_independent_windows": 102,
+            "NBA_prior_rows": 2992,
+            "NBA_grid_replays": 10200
+          }
+        },
+        "NHL_AUDIT.json": {
+          "sha256": "5a41fe24813668764114b1c6bf29807421f0c9e3faa6851877a0f5f0d8b1724d",
+          "status": "PASS_WITH_RESEARCH_LIMITATIONS",
+          "checks": {
+            "payload_hashes": 3713,
+            "raw_HTTP_hashes": 1659,
+            "opportunity_team_rank_replays": 22,
+            "independent_windows": 142,
+            "prior_rows": 8259,
+            "forecast_grid_rows": 2272
+          }
+        },
+        "FOOTBALL_AUDIT.json": {
+          "sha256": "94e050b12e85625f5fc4c300491bb975f3368bde2e21df7a8c39ebd81637a7d3",
+          "status": "PASS_WITH_SHORTSAMPLE_LIMITATIONS",
+          "checks": {
+            "raw_HTTP_hashes": 162,
+            "log_field_replays": 4795,
+            "actual_box_log_checks": 2403,
+            "prior_player_games": 400,
+            "grid_threshold_replays": 44136,
+            "players": 66
+          }
+        },
+        "MARKET_HTML_AUDIT.json": {
+          "sha256": "95374552af97143bcfcab86a8316ceec58098c6b6ecd9d214dfcd820fe709375",
+          "status": "PASS",
+          "checks": {
+            "pages": 17,
+            "player_market_rows": 1980,
+            "unique_exact_quote_rows": 4697
+          }
+        },
+        "FINAL_JOIN_AUDIT.json": {
+          "sha256": "2f5c00430826a9608f96987410050dd2938d2010643758d40aa321d0e8df2c2d",
+          "status": "PASS_WITH_SCOPE_LIMITATIONS",
+          "checks": {
+            "exact_quote_model_math_role_replays": 1235,
+            "descending_sections": 4,
+            "football_join_rows": 522,
+            "samebook_parlay_bounds_top_ranked_legs": 12,
+            "unique_contracts_checked": 725
+          }
+        },
+        "HINDSIGHT_AUDIT.json": {
+          "sha256": "bccf506be7b67c6ae0cca4da6c28b74f4ec48be6b003c898a70bc9f2b271d8b0",
+          "status": "PASS_WITH_HINDSIGHT_SCOPE_LIMITATIONS",
+          "checks": {
+            "all_F60_outcome_replays": 60,
+            "original_forecasts_plus_abstention": 13,
+            "exact_menu_outcome_replays": 22,
+            "old_priced_rows_replayed": 6
+          }
+        }
+      },
+      "football_delivery_manifest_payloads_checked": 361,
+      "bound_current_board_sha256": "ea9a6e43333d29a37b3be820c96f11a489bb1fd7423f670c5dc55fd8d4cfcefc",
+      "bound_hindsight_sha256": "301535d00610acdf15eb4e72c0c70d00289308399203ea8f81d66d56c89389ca",
+      "limitations": [
+        "Source/math/coverage/eligibility verified, no current-gamecalibration or predictive-superiority proof.",
+        "Price-free model inputs in separate AI lanes; marketcapturepredatesfreezesglobally,notapremarketblindtest.",
+        "Publicbookaggregator snapshots are notHardRock/account-verified or continuouslylive.",
+        "Allparticipationconditional; finalofficialinjuries/lineupsandSGPticketpricesunverified.",
+        "Repeated/nestedforecasts and post-outcome editorialselections arenotindependentbetaccuracyorROI.",
+        "UserattachedOct28resultsareoutcomeevidence,notOct29marketavailability."
+      ]
+    },
+    "oct29_visual_QA": {
+      "status": "PASS_INDEPENDENT_SOURCE_DATA_AND_ROOT_VISUAL_QA",
+      "at_utc": "2026-10-29T05:37:30.943098+00:00",
+      "board_date_CDT": "2026-10-29",
+      "current_board_sha256": "ea9a6e43333d29a37b3be820c96f11a489bb1fd7423f670c5dc55fd8d4cfcefc",
+      "hindsight_data_sha256": "301535d00610acdf15eb4e72c0c70d00289308399203ea8f81d66d56c89389ca",
+      "source_master_sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+      "games": 18,
+      "by_sport": {
+        "NBA": 3,
+        "NHL": 11,
+        "NFL": 1,
+        "FBS": 2,
+        "FCS": 1
+      },
+      "NBA_roster_census": 102,
+      "NHL_opportunity_screen": 167,
+      "football_player_candidates": 66,
+      "independent_prior_player_game_replays": 11651,
+      "matched_model_quote_directions": 1235,
+      "unique_matched_contracts": 725,
+      "featured_distinct_players": 12,
+      "main_prop_distinct_players": 20,
+      "same_book_parlay_builder_checks": 12,
+      "visual_review": {
+        "PDF_pages": 6,
+        "all_pages_rendered_and_visually_reviewed": true,
+        "today_PNG_reviewed": true,
+        "hindsight_PNG_reviewed": true,
+        "bounds_pass": true,
+        "source_code_prefix_F_S_moved_from_percent_to_history_to_avoid_grade_confusion": true,
+        "cross_game_builder_label_corrected_from_SGP_to_parlay": true
+      },
+      "new_models_calibrated": false,
+      "prices": "PUBLIC_NAMED_FALLBACK_BOOK_SNAPSHOTS_NOT_HARD_ROCK_ACCOUNT",
+      "new_today_outcomes_accessed": false,
+      "hindsight_winner_selected": true,
+      "hindsight_original_positive_gap_NHL_watches": "0of3hits;preserved",
+      "original_freezes_unchanged": true,
+      "preserved_failures": [
+        "NHLstage1defense-heavyTOIscreen;expandedpricefreewithtop4forwards",
+        "NBAinitialgenericavailabilitylabelcorrectedwithoutnumericchanges",
+        "FootballinitialATDyespolarityjoinbugcorrectedbeforeintegration",
+        "Independentwrappernormalization/identityerrorspreserved",
+        "Rootrenderinitialsyntaxandwidthfailurespreserved"
+      ],
+      "no_wagers": true,
+      "no_human_approval": true
+    },
+    "oct29_archives": {
+      "compact": {
+        "file": "/workspace/scratch/01dd35c88a39/board29/FAMILY_BOARD_CHECKPOINT_2026-10-29.zip",
+        "bytes": 9405281,
+        "sha256": "bc48e3485753621d390c4494a85914b914ac4e4d5146be02d9e0fc682c2213f9",
+        "payloads": 805,
+        "CRC": "PASS",
+        "all_payload_hashes": "PASS",
+        "NHL_raw_separately_preserved": true
+      },
+      "NHLfull": {
+        "created_at": "2026-10-29T05:25:43.029137+00:00",
+        "file": "/workspace/scratch/01dd35c88a39/board29/NHL_SOURCE_EVIDENCE_2026-10-29.zip",
+        "bytes": 63454417,
+        "sha256": "71825bf76cbce0f1bf064e3d4840d71bb4ce53c4821ac3874074c3816603c969",
+        "payloads": 3715,
+        "zip_items_including_manifest": 3716,
+        "CRC": "PASS",
+        "every_payload_SHA256": "PASS",
+        "source_freeze_unchanged": "f82d1cd59a13c86765aca6f24842152347a43f919c4e4d9c621e8a07745173ea",
+        "scope": "FullNHLpublicsourcebodies/receipts/modelpriors/grids/registration/roles;onecopyrawcache;compactstage1metadata;mutablelogsandaccountUIexcluded"

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-10-29",
+  "repository": "shaunkramer80-sudo/Project-FAMILY",
+  "branch": "codex/family-phone-bridge-20261029",
+  "status": "SELECTED_CONTEXT_APPROVED_PRESET_PUBLISHED_READ_BACK",
+  "hash_scope": "Hashes below describe extracted UTF-8 repository snapshot bytes, not the original Library file bytes.",
+  "sources": [
+    {
+      "path": "integrations/openwebui/context/CURRENT_CHECKPOINT_2026-10-29.md",
+      "sha256": "7855132ea92314e9f1243b4887c0c7233d2b4ff5870d8b25f82f0b4dca202843",
+      "bytes": 5279,
+      "library_file_id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": "237",
+      "scope": "latest Oct29 block only; full historical source read, not exported"
+    },
+    {
+      "path": "integrations/openwebui/context/FAMILY_SHAUN_OPERATOR_PROFILE.json",
+      "sha256": "717357259bac1309892d3472ce718350cf2f7a732c54abe3b17b2f5d4051e8c0",
+      "bytes": 13922,
+      "library_file_id": "libfile_0e065499a8148191b4feb02dadb6539e",
+      "version": "2",
+      "scope": "complete extracted text, 191 lines"
+    },
+    {
+      "path": "integrations/openwebui/context/LATEST_OPERATOR_DIRECTION.md",
+      "sha256": "9972ab5870ce96e7bdc5cc9ec55d94f162d4b04d9cc00ef28ae354b0a006fa27",
+      "bytes": 3701,
+      "scope": "Current explicit user directions and observed runtime state from this conversation"
+    },
+    {
+      "path": "integrations/openwebui/context/PROJECT_FAMILY_MASTER_HANDOFF.txt",
+      "sha256": "efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88",
+      "bytes": 52257,
+      "library_file_id": "libfile_2ecfa224606c819199c35570ec2e028a",
+      "version": null,
+      "scope": "complete extracted text, 355 lines"
+    }
+  ],
+  "exclusions": [
+    "credentials",
+    "raw account/payment records",
+    "protected raw model payloads and datasets",
+    "old ticket-history blocks of the historical handoff",
+    "original artwork and media not retrieved for this integration"
+  ],
+  "authorization": "User explicitly replied Yes, approved to the stated terminal/setup/private GitHub and AI Pod context-transfer scope on October 29, 2026."
+}

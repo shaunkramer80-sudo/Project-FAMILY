@@ -1,0 +1,30 @@
+SOURCE: portable/PROJECT_FAMILY/source/MIDKNIGHT_BASEBALL_SLICE14_RELEASE_NOTES.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-24
+ORIGINAL_SHA256: f4da68d9f35301ebe4acffdfd6735ef7468a3fd282badfa8a2072456973188de
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# MIDKNIGHT BASEBALL — Slice 14 verified local checkpoint
+Parent: Slice 13 saved source. Scope: baseball-only standalone preview.
+
+## Changes
+- Added explicit pageFrozen lifecycle guard to prevent queued cinematics and field cues from resuming while pagehide has fired, even before visibilitychange.
+- A persistent storage write that silently fails verification now falls back to session memory and exposes SESSION ONLY status.
+- Storage event conflict detection applies only to actual localStorage events in persistent mode.
+- Optimistic write conflict check is scoped to persistent mode; previous save-conflict and corrupt-record safeguards remain.
+
+## Executed verification
+- node test_engine.cjs: 600 seeded complete games, 54,734 card checks, six motion scenarios: PASS.
+- python test_slice12.py: four mobile Chromium viewport checks: PASS.
+- python test_browser_s11.py: 98-play complete 9-inning Chromium game, 116 cards, one stretch, saved/resumed, journal exactly once, no page errors: PASS.
+- python test_visibility_s11.py: paused contact replay and resumed approach/retrieve/throw/slide, cleared cues, no errors: PASS.
+- node test_slice14.cjs: seven static persistence safeguards: PASS.
+- deck.js, baseball-core.js, match-journal.js SHA256 identical to Slice 13: PASS.
+- node --check src/app.js: PASS.
+
+## Not verified / release blockers
+- Physical iPhone Safari/WebKit, real iOS tab eviction and Private Browsing persistence.
+- True concurrent-tab storage-event race and fault-injected silent-write failure under Safari (the static safeguards passed, not end-to-end fault injection).
+- Hardware safe-area layout, touch latency, and unaccelerated full-game experience.
+- Other sports and FAMILY integration not bundled in this baseball-only source; not modified and not integration-regression-tested.
+- Standalone file:// persistence may vary by browser; no hosting or deployment.

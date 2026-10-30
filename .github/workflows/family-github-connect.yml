@@ -1,0 +1,21 @@
+name: Connect FAMILY GitHub
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [integrations/openwebui/connect_github.py, .github/workflows/family-github-connect.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Connect authorized private repository
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+        run: python3 integrations/openwebui/connect_github.py

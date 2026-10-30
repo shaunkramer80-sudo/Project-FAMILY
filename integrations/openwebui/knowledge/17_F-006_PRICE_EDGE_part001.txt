@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-006_PRICE_EDGE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 7228113186231b291d561c9a1be8153fde015c70fd141972cc2928a35931b446
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-006 — Price edge
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`edge = p_model*d - 1`
+
+## Preconditions and interpretation
+p_model must be out-of-sample calibrated; decimal odds d include returned stake.
+
+## NED test protocol
+Track edge deciles vs realized net return, confidence intervals and closing-line value.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

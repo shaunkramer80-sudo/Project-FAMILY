@@ -1,10 +1,11 @@
 {
-  "schema": "FAMILY_ORGANIZATION_01",
+  "schema": "FAMILY_ORGANIZATION_02",
   "authority": [
     "Current commander directive",
     "libfile_9dc87b7a656c819196150830631e56b3",
     "libfile_a7df8abef0508191b9264f02f2220c77",
-    "Commander immediate assignment KELLAN and MYKENNA to SHAY; 2026-10-18T03:12:35-04:00"
+    "Commander immediate assignment KELLAN and MYKENNA to SHAY; 2026-10-18T03:12:35-04:00",
+    "SHAUN explicit Oct29 2026: Reiley links Genesis and Tree of Knowledge; Ned works in Genesis and creative expansion."
   ],
   "command_sectors": [
     "SHAUN",
@@ -91,13 +92,13 @@
     },
     {
       "id": "REILEY",
-      "label": "REILEY / GENESIS",
+      "label": "REILEY \u2014 GENESIS / TREE OF KNOWLEDGE bridge",
       "sector": "SHAUN",
       "parent": "SHAUN",
       "members": [
-        "REILEY",
-        "GENESIS"
-      ]
+        "REILEY"
+      ],
+      "role": "Bridge GENESIS and the TREE OF KNOWLEDGE; preserve intent, source history and verified learning in both directions."
     },
     {
       "id": "ORACLE",
@@ -116,7 +117,7 @@
     },
     {
       "id": "NED",
-      "label": "PREDICTIVE SCIENCE",
+      "label": "NED \u2014 GENESIS / CREATIVE EXPLORATION",
       "sector": "SHAUN",
       "parent": "SHAUN",
       "members": [
@@ -124,7 +125,8 @@
         "AYA",
         "SEAN",
         "PRESTON"
-      ]
+      ],
+      "role": "Work primarily in GENESIS; expand creative directions, then turn hypotheses into falsifiable experiments and predictive science."
     },
     {
       "id": "SHAUN_BIRDS",
@@ -286,6 +288,16 @@
       "role": "Assigned to work for SHAY; detailed duties not specified by commander",
       "authority": "Direct commander instruction 2026-10-18T03:12:35-04:00",
       "execution": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "GENESIS",
+      "label": "GENESIS \u2014 creation and possibility",
+      "parent": "SHAUN",
+      "sector": "SHAUN",
+      "members": [
+        "GENESIS"
+      ],
+      "role": "Creative incubation informed by REILEY and explored by NED; return checked learning to the TREE OF KNOWLEDGE."
     }
   ],
   "conflicts": [
@@ -315,7 +327,7 @@
     "FORTRESS"
   ],
   "voting": "Two of three records a decision only; never overrides independent release controls",
-  "routing_scope": "INTENDED_ORGANIZATION_NOT_LIVE_CONNECTIVITY",
+  "routing_scope": "EXECUTABLE_CONTEXT_ROUTING_NOT_UNIVERSAL_MODEL_OR_HUMAN_CONNECTIVITY",
   "cycle_doctrine": {
     "cycle": [
       "EVIDENCE",
@@ -354,5 +366,37 @@
       "entrypoint": "EdgeDiscovery.run",
       "sector": "CLINT"
     }
-  }
+  },
+  "knowledge_links": [
+    {
+      "from": "GENESIS",
+      "to": "REILEY",
+      "relationship": "ideas and context intake"
+    },
+    {
+      "from": "REILEY",
+      "to": "TREE_OF_KNOWLEDGE",
+      "relationship": "source-preserving knowledge stewardship"
+    },
+    {
+      "from": "TREE_OF_KNOWLEDGE",
+      "to": "REILEY",
+      "relationship": "recover established context and corrections"
+    },
+    {
+      "from": "REILEY",
+      "to": "GENESIS",
+      "relationship": "bring relevant memory into new creation"
+    },
+    {
+      "from": "GENESIS",
+      "to": "NED",
+      "relationship": "creative exploration"
+    },
+    {
+      "from": "NED",
+      "to": "GENESIS",
+      "relationship": "new hypotheses and test designs"
+    }
+  ]
 }

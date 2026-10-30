@@ -1,0 +1,635 @@
+SOURCE: FAMILY_COMMAND_STATE.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 862-1490
+ORIGINAL_SHA256: e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+      }
+    },
+    "oct29_Git_readonly": {
+      "checked_at": "2026-10-29T05:41:28.355Z",
+      "repository": "shaunkramer80-sudo/Project-FAMILY",
+      "branches": [
+        {
+          "name": "codex/clint-ops-01",
+          "sha": "68c59a8df8e297536795d23f48c0d75dfb9db838"
+        },
+        {
+          "name": "codex/family-72h-20261028",
+          "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a"
+        },
+        {
+          "name": "codex/fl01-fl07-mining-20261019",
+          "sha": "79be7e5fd2270a056deef41ce61268cd23a61530"
+        },
+        {
+          "name": "feature/phase1-mobile-command-center-20261023",
+          "sha": "a460aa33f6650dc93848583e90444217e2398d48"
+        },
+        {
+          "name": "feature/phase2-installable-pwa-20261023",
+          "sha": "55fafd20fac71908f6c9bc55a75dd7ff502eb064"
+        },
+        {
+          "name": "feature/phase3-secure-access-20261023",
+          "sha": "55fafd20fac71908f6c9bc55a75dd7ff502eb064"
+        },
+        {
+          "name": "fl02/four-sport-history-v0.3",
+          "sha": "94e7b97215501b6dcc9f8d7f6b118235f3740e46"
+        },
+        {
+          "name": "main",
+          "sha": "94e7b97215501b6dcc9f8d7f6b118235f3740e46"
+        }
+      ],
+      "pr": {
+        "url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/5",
+        "number": 5,
+        "state": "open",
+        "draft": true,
+        "merged": false,
+        "head": "codex/family-72h-20261028",
+        "head_sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a",
+        "base": "codex/clint-ops-01"
+      },
+      "ci": [
+        {
+          "id": 40773864926,
+          "status": "completed",
+          "conclusion": "success",
+          "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a"
+        },
+        {
+          "id": 40773855779,
+          "status": "completed",
+          "conclusion": "success",
+          "sha": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a"
+        }
+      ],
+      "deployment": "No deployment performed in this task; remote deployment status not independently established by these reads",
+      "local_source_directory": "Recovered source files, not a git checkout; Git CLI read failed and connector verified refs instead",
+      "no_git_mutations": true
+    }
+  },
+  "release": {
+    "FORTRESS": "HOLD",
+    "VAULT": "NO_PROMOTION",
+    "predictions_released": 0,
+    "Diamond": null,
+    "research_forecasts_frozen": 12,
+    "prospective_results": "PENDING_ORIGINAL_7_AND_NEW_5"
+  },
+  "persistence_scope": "Only sessions that load this state/handoff; no automatic cross-chat synchronization or background execution",
+  "doctrine_path": "repo/docs/FAMILY_72H_COMMAND_DOCTRINE.json",
+  "command_doctrine": {
+    "schema_version": "1.0",
+    "commander": "SHAUN",
+    "issued_date": "2026-10-28",
+    "trigger": "RUN PROJECT FAMILY",
+    "startup": [
+      "Reload canonical FAMILY_COMMAND_STATE first and continue latest verified checkpoint",
+      "Read latest FAMILY_MODE_HANDOFF_START_HERE.md, TREE_OF_KNOWLEDGE, GENESIS, approved COA V2 lock and exact visual master, latest operating checkpoint",
+      "Inspect private shaunkramer80-sudo/Project-FAMILY branches, PRs, code, tests and deployment evidence",
+      "Prefer newest explicit commander decision; preserve earlier work and failures",
+      "Persist versioned machine-readable command state and doctrine; verify writes and report exact locations; never imply universal cross-chat delivery"
+    ],
+    "mission": "Working independently tested four-sport predictive intelligence engine: college football, NFL, NBA, NHL",
+    "build_order": {
+      "day1": "Audit and integrate existing NBA/NHL player-game histories, injury/role evidence, model code and backtests; repair essential gaps; reproducible prediction pipeline",
+      "day2": "Historical-frequency, opportunity-adjusted and ML candidates; strict as-of features; chronological holdouts; leakage checks; Brier, calibration, accuracy, coverage and every miss; freeze best defensible model",
+      "day3": "Timestamped independent forecasts and iPhone COA from V2 master: Diamond of the Day only if earned, Gold Vault, Silver/Gold/Platinum thresholds, percentages, sliders, grades, player matchup evidence and release status"
+    },
+    "model_doctrine": {
+      "probabilities_before_sportsbooks": true,
+      "accuracy_objective": 0.9,
+      "accuracy_scope": "Defined out-of-sample prediction set, not a per-wager requirement",
+      "evaluate_separately": [
+        "calibration",
+        "coverage",
+        "selectivity",
+        "uncertainty",
+        "potential value"
+      ],
+      "prohibited": [
+        "fabricated results, film review, simulations, sources or approvals",
+        "opening protected holdouts without specific authorization",
+        "personal-fund wagering",
+        "overwriting or silently discarding completed work"
+      ]
+    },
+    "responsibilities": {
+      "NED_GENESIS": "Evidence, quality, scientific modeling",
+      "EDGE": "Measurable predictive advantages",
+      "RED_TEAM": "Assumptions, leakage, failures",
+      "ORACLE": "Independent scenario reconciliation and frozen forecasts",
+      "BILL": "Calculation/reproducibility verification",
+      "NOAH": "Independent audit",
+      "SHAY": "Resources, efficiency, convergence",
+      "JO_CLINT": "Separate ethics/security gates preserved per current order; no invented signoff",
+      "FORTRESS": "Final release control",
+      "TREE_OF_KNOWLEDGE": "Validated lessons and failures",
+      "VAULT": "No promotion without evidence"
+    },
+    "role_scope": "Analytical responsibilities unless actual independent agents or authorized people execute; never claim named humans acted",
+    "efficiency": [
+      "Reuse code/data/design/research",
+      "Bounded tests before broad research",
+      "Autonomous routine technical decisions",
+      "Ask only essential permissions, expenses or consequential security actions",
+      "No technical menus or repeated execution buttons",
+      "Preserve approved visuals",
+      "Run real tests",
+      "Checkpoint meaningful progress",
+      "Prefer parallel independent work with verified integration"
+    ],
+    "delivery": [
+      "DONE",
+      "TESTS",
+      "BLOCKERS",
+      "NEXT: one highest-value action",
+      "MODE"
+    ],
+    "precedence_note": "Current explicit request restores V2 for this mission and supersedes earlier buttons-by-default. Oct19 V1 and prior governance conflicts remain historical evidence. No automatic future execution or background runtime is established.",
+    "sports_scope": {
+      "required": [
+        "COLLEGE_FOOTBALL",
+        "NFL",
+        "NBA",
+        "NHL"
+      ],
+      "daily_diamond": "Best-supported eligible play across all four sports actually available that day; no sport excluded, no automatic sport allocation",
+      "weekly_diamond": "Best-supported eligible weekly opportunity across the same four-sport pool",
+      "football_reuse": "Recover and integrate existing CFB/NFL histories/models; NBA/NHL pilot is one subset, not the full mission",
+      "approval": "Explicit SHAUN correction2026-10-28; collegefootball must be included",
+      "college_markets": "Current explicit SHAUN correctionOct28: college football player props INCLUDED, RomanGaglianoATD/passing/rushing examples; supersedes older no-college-player-props instruction. Exactsource/rulesverificationstillrequired."
+    },
+    "information_priority": "Information-firstworkingboard: names,teams,lines,source-labelledpercentages,editorialgrades,G/Y/Randshortuncertainties. Do not let perfection stall usable evidence. Separate intuition, observedfrequency,calibratedmodelP andbookimpliedP."
+  },
+  "repository_checkpoint": {
+    "branch": "codex/family-72h-20261028",
+    "commit": "e3eee4b3d9efef330472d57fcc50dd9a4209f63a",
+    "pr": "https://github.com/shaunkramer80-sudo/Project-FAMILY/pull/5",
+    "base": "codex/clint-ops-01",
+    "main_merged": false,
+    "deployed": false,
+    "readback": "prospective_player.py exact text fetched from exactcommit;matches audited/local bytes",
+    "changed_files_increment": 11
+  },
+  "evidence_checkpoint": {
+    "library_file_id": "libfile_a78ff4096cd481918d33daddb1c40a9e",
+    "version": 0,
+    "name": "FAMILY_72H_CHECKPOINT_2026-10-28.zip",
+    "bytes": 12487794,
+    "sha256": "6b14b4011141c3ba603f5d8e485531278699f19a6584cd79ee0aef01d993ee17",
+    "payload_hashes_verified": 21,
+    "crc": "PASS",
+    "source_database_unchanged": true,
+    "source_archive_not_duplicated": "Retrieve BULK06 v5 from original Library identity; source code at exact Git commit"
+  },
+  "predictive_metrics": {
+    "scope": "RETROSPECTIVE_CHRONOLOGICAL_RECONSTRUCTION_ONLY",
+    "release": "HOLD",
+    "source_sha256": "1864f6bb487a18dfdd0d98c5aabbad7937d98f28522723342d87886f1126f1af",
+    "source_unchanged": true,
+    "sports": {
+      "NBA": {
+        "target": "PTS>=20",
+        "selected_model": "logistic",
+        "test": {
+          "n": 5253,
+          "brier": 0.09990414022583358,
+          "logloss": 0.3286862786829931,
+          "accuracy": 0.8614125261755188,
+          "ece": 0.021651250531261112,
+          "confidence90_n": 3290,
+          "confidence90_coverage": 0.6263087759375595,
+          "confidence90_accuracy": 0.9531914893617022,
+          "observed_positive_rate": 0.16428707405292214
+        },
+        "coverage": 0.9305580159433127,
+        "always_below_accuracy": 0.8357129259470779,
+        "date_min": "2026-03-11",
+        "date_max": "2026-04-13"
+      },
+      "NHL": {
+        "target": "shots>=3",
+        "selected_model": "logistic",
+        "test": {
+          "n": 8195,
+          "brier": 0.15305026750092945,
+          "logloss": 0.4744247835977437,
+          "accuracy": 0.7865771812080536,
+          "ece": 0.014699552292659781,
+          "confidence90_n": 1131,
+          "confidence90_coverage": 0.1380109823062843,
+          "confidence90_accuracy": 0.9274977895667551,
+          "observed_positive_rate": 0.22489322757779134
+        },
+        "coverage": 0.8535569211540465,
+        "always_below_accuracy": 0.7751067724222087,
+        "date_min": "2026-03-30",
+        "date_max": "2026-10-19"
+      }
+    },
+    "warning": "90% overall objective not demonstrated; selected high-confidence subsets are predominantly/all below threshold, not prop-over success. Historical captures retrospective; no prospective release."
+  },
+  "accuracy_objective_met": false,
+  "lessons": [
+    "NBA source REGULAR label insufficient:189rows/10events outside regular-game census excluded",
+    "NHL missing-shot goalie schemas excluded, never filled zero",
+    "No target-day or previous-day history; two-UTC-date completion buffer",
+    "Poisson opportunity challenger loses Brier versus selected logistic; failures retained",
+    "All captures retrospectively acquired; chronological separation is not historical authenticated source custody",
+    "High confidence90 subset mostly below20NBA (3273/3290) and entirely below3NHL (1131/1131); not high-confidence overs",
+    "NBA always-below test baseline83.57%;NHL77.51%;do not confuse class imbalance with strong predictive edge",
+    "Current no-opportunity/role confirmation or opponent model; no Diamond earned",
+    "NewcurrentNHL ESPNUTC dates differ from training officialNHL schedule dates;34of68overlaprows shift1day. UseETschedule dates consistently;originalpacket retained",
+    "FutureNBAverifiedsame-team transport is stricter than originaltraining labels; portability unvalidated",
+    "Alphabetrule yieldsAaronWiggins3priors:abstain,not replace",
+    "Real prospective forecasting can start before clinical/role confirmation, but only conditional research with HOLD;never infer healthy from feedabsence"
+  ],
+  "phase_status": {
+    "day1": "Existing archive integrated; reproducible prior-stat pipeline complete; injury/role labels preserved but excluded from features because temporal evidence is insufficient",
+    "day2": "Three candidates tested and software-audited; model frozen for research;90%objective notmet",
+    "day3": "Firstboundedprospectivepilot complete:7conditionalfrozenforecasts+1abstention;V2paperCOA saved;independentsoftwareauditpasses.Outcomegrading/predictivevalidation/release remainpending."
+  },
+  "execution_mode": "AUTONOMOUS_BOUNDED_EXECUTION_REUSE_FROZEN_MODEL_VERIFY_SOURCES_AND_MARKET_CONTRACTS",
+  "prospective_checkpoint": {
+    "evidence": {
+      "library_file_id": "libfile_cdfb86c1a5b48191b04151b44422614f",
+      "name": "FAMILY_PROSPECTIVE_2026-10-28.zip",
+      "version": 0,
+      "bytes": 984859,
+      "sha256": "b8c5710febab4b67517148f763e3cfa6ea5c8b73a6127d2d778e0b4898848d51",
+      "payloads": 86,
+      "crc": "PASS"
+    },
+    "coa": {
+      "library_file_id": "libfile_bcf6242e949881918b9ccba1e12e9a2b",
+      "name": "PROJECT_DIAMOND_COA_2026-10-28.png",
+      "version": 0,
+      "sha256": "e2066ccafe9037ea948e148383e2582e3324d4b8eec8be2c90da0c8845f64af8",
+      "master_sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+      "visual_qa": "all8rows/fullnames/7markers/thresholds/holdfooter checked;oldexample data masked"
+    },
+    "selected_cases": 8,
+    "frozen_forecasts": 7,
+    "abstentions": 1,
+    "NBA_freeze": "2026-10-28T21:00:07.720267+00:00",
+    "NHL_freeze": "2026-10-28T21:02:23.861148+00:00",
+    "events": [
+      {
+        "sport": "NBA",
+        "id": "401909881",
+        "matchup": "MIA at ATL",
+        "start": "2026-10-28T23:00Z"
+      },
+      {
+        "sport": "NHL",
+        "id": "401892599",
+        "matchup": "TOR at SEA",
+        "start": "2026-10-29T02:00Z"
+      }
+    ],
+    "outcomes_accessed": false,
+    "prospective_accuracy": null,
+    "forecast_summary": [
+      {
+        "short_name": "A. Wiggins",
+        "name": "Aaron Wiggins",
+        "probability": null,
+        "sport": "NBA",
+        "team": "ATL",
+        "opponent": "MIA",
+        "target_label": "20+ PTS",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 3
+      },
+      {
+        "short_name": "A. Wiggins",
+        "name": "Andrew Wiggins",
+        "probability": 0.10106198184654965,
+        "sport": "NBA",
+        "team": "MIA",
+        "opponent": "ATL",
+        "target_label": "20+ PTS",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "features": [
+          12.1,
+          5.058655947976695,
+          7.8,
+          27.45,
+          26.2,
+          0.4408014571948998,
+          2,
+          20
+        ],
+        "target": 20,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 10,
+            "observed_hits": 14,
+            "sample": 20,
+            "beta1_1_rate": 0.6818181818181818
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 15,
+            "observed_hits": 5,
+            "sample": 20,
+            "beta1_1_rate": 0.2727272727272727
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 20,
+            "observed_hits": 2,
+            "sample": 20,
+            "beta1_1_rate": 0.13636363636363635
+          }
+        ],
+        "prior_mean": 12.1,
+        "model_sha256": "997b6be14b2cf047af080ccaa0661399285a3d51b34e1b8b50698bfa6facabc6",
+        "scope": "CONDITIONAL_ON_PLAYING_RESEARCH_ONLY",
+        "release": "HOLD"
+      },
+      {
+        "short_name": "A. Newell",
+        "name": "Asa Newell",
+        "probability": 0.009958103738225609,
+        "sport": "NBA",
+        "team": "ATL",
+        "opponent": "MIA",
+        "target_label": "20+ PTS",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "features": [
+          4.35,
+          4.339066719929529,
+          5.8,
+          11.45,
+          12.6,
+          0.3799126637554585,
+          5,
+          20
+        ],
+        "target": 20,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 10,
+            "observed_hits": 2,
+            "sample": 20,
+            "beta1_1_rate": 0.13636363636363635
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 15,
+            "observed_hits": 1,
+            "sample": 20,
+            "beta1_1_rate": 0.09090909090909091
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 20,
+            "observed_hits": 0,
+            "sample": 20,
+            "beta1_1_rate": 0.045454545454545456
+          }
+        ],
+        "prior_mean": 4.35,
+        "model_sha256": "997b6be14b2cf047af080ccaa0661399285a3d51b34e1b8b50698bfa6facabc6",
+        "scope": "CONDITIONAL_ON_PLAYING_RESEARCH_ONLY",
+        "release": "HOLD"
+      },
+      {
+        "short_name": "B. Adebayo",
+        "name": "Bam Adebayo",
+        "probability": 0.601816827504254,
+        "sport": "NBA",
+        "team": "MIA",
+        "opponent": "ATL",
+        "target_label": "20+ PTS",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "features": [
+          21.85,
+          15.723469718862946,
+          14.4,
+          34.6,
+          30.4,
+          0.6315028901734104,
+          2,
+          20
+        ],
+        "target": 20,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 10,
+            "observed_hits": 17,
+            "sample": 20,
+            "beta1_1_rate": 0.8181818181818182
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 15,
+            "observed_hits": 15,
+            "sample": 20,
+            "beta1_1_rate": 0.7272727272727273
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 20,
+            "observed_hits": 11,
+            "sample": 20,
+            "beta1_1_rate": 0.5454545454545454
+          }
+        ],
+        "prior_mean": 21.85,
+        "model_sha256": "997b6be14b2cf047af080ccaa0661399285a3d51b34e1b8b50698bfa6facabc6",
+        "scope": "CONDITIONAL_ON_PLAYING_RESEARCH_ONLY",
+        "release": "HOLD"
+      },
+      {
+        "name": "Adam Larsson",
+        "probability": 0.22480251247012686,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 1,
+            "observed_hits": 16,
+            "sample": 20,
+            "beta1_1_rate": 0.7727272727272727
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 2,
+            "observed_hits": 8,
+            "sample": 20,
+            "beta1_1_rate": 0.4090909090909091
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 3,
+            "observed_hits": 4,
+            "sample": 20,
+            "beta1_1_rate": 0.22727272727272727
+          }
+        ],
+        "sport": "NHL",
+        "team": "SEA",
+        "opponent": "TOR",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+        "short_name": "A. Larsson",
+        "target_label": "3+ SOG"
+      },
+      {
+        "name": "Ben Meyers",
+        "probability": 0.09421479202614177,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 1,
+            "observed_hits": 11,
+            "sample": 20,
+            "beta1_1_rate": 0.5454545454545454
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 2,
+            "observed_hits": 3,
+            "sample": 20,
+            "beta1_1_rate": 0.18181818181818182
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 3,
+            "observed_hits": 2,
+            "sample": 20,
+            "beta1_1_rate": 0.13636363636363635
+          }
+        ],
+        "sport": "NHL",
+        "team": "SEA",
+        "opponent": "TOR",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+        "short_name": "B. Meyers",
+        "target_label": "3+ SOG"
+      },
+      {
+        "name": "Berkly Catton",
+        "probability": 0.2053830184935728,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 1,
+            "observed_hits": 16,
+            "sample": 20,
+            "beta1_1_rate": 0.7727272727272727
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 2,
+            "observed_hits": 8,
+            "sample": 20,
+            "beta1_1_rate": 0.4090909090909091
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 3,
+            "observed_hits": 5,
+            "sample": 20,
+            "beta1_1_rate": 0.2727272727272727
+          }
+        ],
+        "sport": "NHL",
+        "team": "SEA",
+        "opponent": "TOR",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+        "short_name": "B. Catton",
+        "target_label": "3+ SOG"
+      },
+      {
+        "name": "Bobby McMann",
+        "probability": 0.47884965802972224,
+        "tiers": [
+          {
+            "tier": "SILVER",
+            "threshold": 1,
+            "observed_hits": 19,
+            "sample": 20,
+            "beta1_1_rate": 0.9090909090909091
+          },
+          {
+            "tier": "GOLD",
+            "threshold": 2,
+            "observed_hits": 17,
+            "sample": 20,
+            "beta1_1_rate": 0.8181818181818182
+          },
+          {
+            "tier": "PLATINUM",
+            "threshold": 3,
+            "observed_hits": 12,
+            "sample": 20,
+            "beta1_1_rate": 0.5909090909090909
+          }
+        ],
+        "sport": "NHL",
+        "team": "SEA",
+        "opponent": "TOR",
+        "grade": "C: role/participation unconfirmed",
+        "prior_n": 20,
+        "model_sha256": "9327a456b32e4a91554bbc6ad601dfdf1ced176e4c6ca56e971ff9a0920c35a3",
+        "short_name": "B. McMann",
+        "target_label": "3+ SOG"
+      }
+    ]
+  },
+  "weekly_visual": {
+    "library_file_id": "libfile_e03bacc29bb081919b9501a1fe6c68fc",
+    "name": "PROJECT_DIAMOND_WEEKLY_COA_2026-10-26.png",
+    "version": 0,
+    "week": "2026-10-26 through 2026-11-01",
+    "scope": "Weekly V2 watchboard; Wednesday7forecastpilot only; no week-wide predictions or Diamond issued",
+    "visual_qa": "Exact V2 master; all8rows/7markers visible, nooverflow; inspected"
+  },
+  "sports_scope": {
+    "required": [
+      "COLLEGE_FOOTBALL",
+      "NFL",
+      "NBA",
+      "NHL"
+    ],
+    "daily_diamond": "Best-supported eligible play across all four sports actually available that day; no sport excluded, no automatic sport allocation",
+    "weekly_diamond": "Best-supported eligible weekly opportunity across the same four-sport pool",
+    "football_reuse": "Recover and integrate existing CFB/NFL histories/models; NBA/NHL pilot is one subset, not the full mission",
+    "approval": "Explicit SHAUN correction2026-10-28; collegefootball must be included",
+    "college_markets": "Current explicit SHAUN correctionOct28: college football player props INCLUDED, RomanGaglianoATD/passing/rushing examples; supersedes older no-college-player-props instruction. Exactsource/rulesverificationstillrequired."
+  },
+  "scope_correction_artifacts": {
+    "daily": "libfile_6587cfdb8e4c8191bcbda021fad8163e",
+    "weekly": "libfile_d3f3e5ab409c8191a5b7830ff874fbff",
+    "source_schedule_evidence": "libfile_0d41dc257c548191b4bfb20071b780cb",
+    "scope": "CFBOct31andNFLNov1schedulecapturesonly;notfullweekcensus;nofootballprobabilitiesyet",
+    "supersedes": "Two-sport visual framing; originalforecasts/sourceevidence preserved"
+  },
+  "information_checkpoint": {
+    "report": {
+      "library_file_id": "libfile_cf308dc2a29c819194180950bc7303f8",
+      "name": "FAMILY_INFORMATION_BOARD_2026-10-28.txt",
+      "version": 0
+    },
+    "evidence": {
+      "library_file_id": "libfile_c61d27a38b148191b64b27a649109c28",
+      "name": "FAMILY_INFORMATION_EVIDENCE_2026-10-28.zip",
+      "version": 1,

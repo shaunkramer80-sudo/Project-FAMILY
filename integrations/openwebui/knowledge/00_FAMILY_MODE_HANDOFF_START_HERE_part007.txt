@@ -1,0 +1,467 @@
+SOURCE: FAMILY_MODE_HANDOFF_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1063-1523
+ORIGINAL_SHA256: f413d2277a0aba92ee12b37ea4116f6b2835aa2de096b091b42bf4bbdf3b8403
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+      "group": "AI comparison",
+      "id": "7347913611769151766",
+      "stake": "15.00",
+      "potential_return": "65.42",
+      "potential_profit": "50.42",
+      "displayed_odds": 336,
+      "legs": [
+        {
+          "name": "New Jersey Devils",
+          "team": "NHL",
+          "market": "+1.5 GOALS",
+          "event": "vs Colorado",
+          "time_et": "7:00 PM",
+          "accepted_price": -250,
+          "status": "Open"
+        },
+        {
+          "name": "Montreal Canadiens",
+          "team": "NHL",
+          "market": "MONEYLINE",
+          "event": "vs San Jose",
+          "time_et": "7:00 PM",
+          "accepted_price": -200,
+          "status": "Open"
+        },
+        {
+          "name": "Kyle Connor",
+          "team": "Winnipeg Jets",
+          "market": "OVER 2.5 SHOTS",
+          "event": "at St. Louis",
+          "time_et": "8:00 PM",
+          "accepted_price": -170,
+          "status": "Open"
+        },
+        {
+          "name": "Carolina Hurricanes",
+          "team": "NHL",
+          "market": "MONEYLINE",
+          "event": "at Vancouver",
+          "time_et": "10:00 PM",
+          "accepted_price": -325,
+          "status": "Open"
+        }
+      ],
+      "note": "",
+      "status": "Open"
+    },
+    {
+      "key": "S1",
+      "title": "SHAUN / SIX-LEG",
+      "group": "Shaun additions",
+      "id": "3543594775770956054",
+      "stake": "25.00",
+      "potential_return": "910.79",
+      "potential_profit": "885.79",
+      "displayed_odds": 3543,
+      "legs": [
+        {
+          "name": "Paul George",
+          "team": "Boston Celtics",
+          "market": "UNDER 2.5 THREES",
+          "event": "at Detroit",
+          "time_et": "3:00 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "Boston Celtics",
+          "team": "NBA",
+          "market": "MONEYLINE",
+          "event": "at Detroit",
+          "time_et": "3:00 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "Tyrese Maxey",
+          "team": "Philadelphia 76ers",
+          "market": "20+ POINTS",
+          "event": "at New York",
+          "time_et": "7:00 PM",
+          "accepted_price": -150,
+          "status": "Open"
+        },
+        {
+          "name": "Missouri State",
+          "team": "College football",
+          "market": "MONEYLINE",
+          "event": "at Delaware",
+          "time_et": "7:00 PM",
+          "accepted_price": 135,
+          "status": "Open"
+        },
+        {
+          "name": "New Jersey Devils",
+          "team": "NHL",
+          "market": "+1.5 GOALS",
+          "event": "vs Colorado",
+          "time_et": "7:00 PM",
+          "accepted_price": -250,
+          "status": "Open"
+        },
+        {
+          "name": "Dylan Harper",
+          "team": "San Antonio Spurs",
+          "market": "OVER 19.5 PTS + AST",
+          "event": "vs Oklahoma City",
+          "time_et": "9:30 PM",
+          "accepted_price": -125,
+          "status": "Open"
+        }
+      ],
+      "note": "Boston win + George under are an accepted same-game pair (+269).",
+      "status": "Open"
+    },
+    {
+      "key": "S2",
+      "title": "SHAUN / FIVE-LEG",
+      "group": "Shaun additions",
+      "id": "7037865990385959191",
+      "stake": "25.00",
+      "potential_return": "452.16",
+      "potential_profit": "427.16",
+      "displayed_odds": 1709,
+      "legs": [
+        {
+          "name": "Cade Cunningham",
+          "team": "Detroit Pistons",
+          "market": "OVER 8.5 ASSISTS",
+          "event": "vs Boston",
+          "time_et": "3:00 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "Derrick White",
+          "team": "Boston Celtics",
+          "market": "OVER 4.5 ASSISTS",
+          "event": "at Detroit",
+          "time_et": "3:00 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "team": "San Antonio Spurs",
+          "market": "DOUBLE-DOUBLE: YES",
+          "event": "vs Oklahoma City",
+          "time_et": "9:30 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "De'Aaron Fox",
+          "team": "San Antonio Spurs",
+          "market": "OVER 5.5 ASSISTS",
+          "event": "vs Oklahoma City",
+          "time_et": "9:30 PM",
+          "accepted_price": null,
+          "status": "Open"
+        },
+        {
+          "name": "Sebastian Aho",
+          "team": "Carolina Hurricanes",
+          "market": "OVER 0.5 ASSISTS",
+          "event": "at Vancouver",
+          "time_et": "10:00 PM",
+          "accepted_price": -120,
+          "status": "Open"
+        }
+      ],
+      "note": "Cade + White (+248); Wembanyama + Fox (+183): accepted same-game pairs.",
+      "status": "Open"
+    },
+    {
+      "key": "S3",
+      "title": "SHAUN / BOOSTED FOUR",
+      "group": "Shaun additions",
+      "id": "639650031258960151",
+      "stake": "20.00",
+      "potential_return": "110.72",
+      "potential_profit": "90.72",
+      "displayed_odds": 412,
+      "legs": [
+        {
+          "name": "New York Knicks",
+          "team": "NBA",
+          "market": "MONEYLINE",
+          "event": "vs Philadelphia",
+          "time_et": "7:00 PM",
+          "accepted_price": -185,
+          "status": "Open"
+        },
+        {
+          "name": "Columbus Blue Jackets",
+          "team": "NHL",
+          "market": "MONEYLINE",
+          "event": "vs Toronto",
+          "time_et": "7:00 PM",
+          "accepted_price": -145,
+          "status": "Open"
+        },
+        {
+          "name": "Minnesota Wild",
+          "team": "NHL",
+          "market": "+1.5 GOALS",
+          "event": "at Edmonton",
+          "time_et": "9:00 PM",
+          "accepted_price": -210,
+          "status": "Open"
+        },
+        {
+          "name": "Detroit Red Wings",
+          "team": "NHL",
+          "market": "+1.5 GOALS",
+          "event": "at Seattle",
+          "time_et": "9:40 PM",
+          "accepted_price": -300,
+          "status": "Open"
+        }
+      ],
+      "note": "10% profit boost included: +$8.25. Do not add it again.",
+      "status": "Open"
+    },
+    {
+      "key": "S4",
+      "title": "SHAUN / FIVE-LEG + RAPTORS",
+      "group": "Shaun additions",
+      "id": "8213315199755747607",
+      "stake": "20.00",
+      "potential_return": "84.97",
+      "potential_profit": "64.97",
+      "displayed_odds": 325,
+      "legs": [
+        {
+          "name": "Jalen Brunson",
+          "team": "New York Knicks",
+          "market": "20+ POINTS",
+          "event": "vs Philadelphia",
+          "time_et": "7:00 PM",
+          "accepted_price": -475,
+          "status": "Open"
+        },
+        {
+          "name": "David Pastrnak",
+          "team": "Boston Bruins",
+          "market": "OVER 2.5 SHOTS",
+          "event": "at Dallas",
+          "time_et": "8:00 PM",
+          "accepted_price": -210,
+          "status": "Open"
+        },
+        {
+          "name": "Kirill Kaprizov",
+          "team": "Minnesota Wild",
+          "market": "3+ SHOTS",
+          "event": "at Edmonton",
+          "time_et": "9:00 PM",
+          "accepted_price": -220,
+          "status": "Open"
+        },
+        {
+          "name": "Shai Gilgeous-Alexander",
+          "team": "Oklahoma City Thunder",
+          "market": "25+ POINTS",
+          "event": "at San Antonio",
+          "time_et": "9:30 PM",
+          "accepted_price": -325,
+          "status": "Open"
+        },
+        {
+          "name": "Toronto Raptors",
+          "team": "NBA",
+          "market": "MONEYLINE",
+          "event": "vs Chicago",
+          "time_et": "WED 21 / 7:30 PM",
+          "accepted_price": -400,
+          "status": "Open"
+        }
+      ],
+      "note": "Raptors play Wednesday Oct 21. This ticket runs beyond today.",
+      "status": "Open"
+    }
+  ],
+  "ai_attribution": "Models not assigned; numeric labels preserve accepted ticket order.",
+  "notes": [
+    "No new bet or cash-out executed by assistant.",
+    "All 8 displayed tickets are open. Live tennis is not a settled win.",
+    "All prices and returns are from accepted receipts; do not replace with research prices.",
+    "Older $25 lost three-leg ticket is visible; its date is not expanded. Preserved here but excluded from the current open-ticket totals.",
+    "Final returns depend on all legs winning and sportsbook settlement rules."
+  ],
+  "totals": {
+    "open_ticket_count": 8,
+    "leg_count": 47,
+    "all_staked": "160.00",
+    "other_staked": "135.00",
+    "other_all_win_return": "1750.65",
+    "other_all_win_profit": "1615.65",
+    "all_eight_win_return": "29506.82",
+    "other_all_win_wallet": "1751.23",
+    "today_six_short_stakes": "115.00",
+    "today_six_short_if_all_win_return": "1665.68",
+    "today_six_short_if_all_win_wallet": "1666.26"
+  }
+}
+```
+
+---
+
+# OCT20 INJURY / REPLACEMENT REPOSITORY 01 — ACTUAL BUILD
+
+SHAUN authorizes injury and backup evidence mining to reduce uncertainty, including testing whether replacements outperform starters. Built separate additive SQLite repository; current core checkpoint not changed/replayed. Saved FAMILY_INJURY_REPLACEMENT_REPOSITORY_01.zip, libfile_94f18404960c8191a632080afa2c2686 v0. Includes executable build.py, SQLite, original official NBA 06:00ET Oct20 PDF, extracted text, README and hashes. PDF SHA256 c15f0e880296eaa8c3a8a65c8db63d5d7d1cf5f2a28116704696cb72b7e0f403. Direct primary download succeeded after web open failed; first Python requests attempt failed because module absent, urllib succeeded.
+
+16 source-grounded availability rows across BOS/DET/PHI/OKC/SAS; reasons are not all injuries (personal/GLeague preserved). NYK team block MISSING, not healthy. Zero confirmed replacement rows, outcomes or forecasts; never promote named beneficiaries without role evidence. Tables cover sources, availability, coverage, replacement roles, outcomes and forecasts. Publication/acquisition separate; as-of query requires both <= cutoff. Application append-only triggers protect updates/deletes, not tamper-proof storage. Repeated import idempotent; tests pass for no duplicates, mutation rejection, pre-cutoff exclusion, missing team and unknown replacements; ZIP CRC pass. No calibrated advantage or live auto-feed.
+
+Read handoff203 in full, operator2, original CLOSEOUT_ROLE_STABILITY_RECEIPT; reread concurrent204 top before preserving all204 content below. Prior workload filter NO CLEAR IMPROVEMENT remains authoritative. Current mining source not unpacked; this artifact is a separate extension, not integrated production code. Next: acquire dated primary roster/rotation/coach evidence, stable IDs and workload histories; prioritize PHI/SAS roles and missing NYK block; NFL historical development only2023-24, protectedNFL2025+ stays sealed. Preserve hypotheses versus facts, committee roles, teammate/opponent context and all failures. No wagers/outreach/automation/remote adoption/independent validation claimed.
+
+---
+
+# OCT20 NON-HOCKEY REVISION — CONDITIONAL FIVE, ORIGINAL RETAINED
+
+User likes prior $25 five-leg draft but asks to replace hockey. Replaced Hughes assist, Hagel assist, Caufield goal with Paul George UNDER2.5 made threes (+112 BetUS article), Boston Celtics ML (-115 DraftKings/ESPN API), Missouri State Bears ML at Delaware (+130 DraftKings/ESPN API). Retained Dylan Harper O23.5 PRA (-130 Action Network analyst quote, book unverified). One additional explicit line correction: Tyrese Maxey O21.5PTS(-105bet365) becomes O19.5PTS/20+(-150 publicly attributed Hard Rock via Covers) for the app-specific threshold. Original reference is preserved below and in FRESH_FIVE_REFERENCE.json; new draft is NON_HOCKEY_FIVE_REFERENCE.json.
+
+Unadjusted mixed-source product 26.8805128205 / +2588.05128205 = $672.01282 gross on25, NOT executable combined odds. Boston ML and George under share a game and require actual SGP pricing; do not promise this return or convert product into a forecast probability. Actual +2500 returns650; +3300 returns850 on25 cash. New draft remains conditional and unplaced.
+
+Evidence: BetUS Oct19 PaulGeorge U2.5 threes+112; ESPN prior2025-26 regular-season George log19/37 under2.5 (not high-confidence lock). Official06:00 NBA report downloaded/read: Maxey,Harper,George not listed, not final lineup clearance. Chet was considered and excluded due quadriceps/preseason concerns. Missouri State official preview: QB Henry Belin IV300yards2TD first MSUstart; Delaware official recap: backupTylerBell306yards2TDfirststart. Delaware MinicucciOUT is NOT sufficient argument for a safe fade; Missouri State is the volatile underdog leg. No promised margin or guaranteed pick. No wagers/cashouts/new bonus usage executed or evidenced. Prior accepted-six count110stake and wallet50.58 remain last evidenced amounts. Known selected contracts not repeated, but unidentified accepted props and prior same-game exposure prevent a zero-overlap guarantee. Sports preference now avoid NHL where alternatives exist. Full names and text only.
+
+---
+
+# OCT20 SECOND25REQUEST — FRESH FIVE-PLAYER CONDITIONAL REFERENCE
+
+Userrequestsadditional25drafttarget650-850withoutrepeatingearlierbets. No confirmationpreviousfourlegwasplaced;walletstilllastobserved50.58,accepted110unchanged. Five-playercandidate:TyreseMaxeyPHIO21.5PTS(-105bet365/Covers);DylanHarperSASO23.5PRA(-130publishedanalystquote/Yahoo);JackHughesNJDO0.5AST(-125HardRock/Covers);BrandonHagelTBLO0.5AST(+110HardRock/Covers);ColeCaufieldMTLanytimegoal(+100DK/BleacherNationsearch). MixedbookquotesNOTHardRockcombinedoffer. Exactreferenceproduct26.1138461538/+2511.38461538;25gross652.85/net627.85ifallwinatthoseprices. Needactualcombined+2500to+3300totarget650-850. Cannotclaimsolid/high-probability/optimized/value/code-backedticket. No sportsbook action.
+
+Five distinctgames/players; noidentifiedsamecontractasacceptedslipsorthepriorfourleg. ExistinggameexposurepersistsandtwocollapsedAIpropsunidentified,sozerohiddenoverlapunproven. Caufieldmustscoregoal,notmerelypoint. Harperstartingroletheesisfrompublishedanalysis,notfittedFAMILYprediction. RemovedTownsremainsout. NBAofficial06:00PDFactuallyfetchedandread:Maxey/Harpernotlisted,NYKsectionstillabsent. ReviewedNHL05:41:57feedHughes/Hagel/Caufieldnotlisted;notfinalavailability.
+
+ResearchdiscardedCastleU5.5REB37/69asnotstrong;Maxeycorrectpriorregular22+PTS57/73,20+PTS63/73.Initialone-gameMaxeyparsewasplay-insection,correctedbeforefinal,no1/1forecast. CaufieldCoverspagewasstaleOct17andNOTusedfortodayprice. TodayBleacherNationsearch+100andYahooHarper-130searchreceiptsread;fullpageopensfailed/429soqualitylimitretained. SourceJSONwork/ticket_650/FRESH_FIVE_REFERENCE.json. Allpastversions/calls/missesretainedbelow.
+
+---
+
+# OCT20 $25 TO $350-400 REQUEST — FOUR-LEG PUBLIC-QUOTE CANDIDATE
+
+User rejects prior sixlegcards, reportsClint75into592 (unverifiedwhethergross), targets25gross350-400. Mathematicaltargetdecimal14-16/American+1300to+1500;Clintif592grosssameprice25gross197.33. No newwagerreceipt, wallet50.58andaccepted110unchanged. Fullnames/teamidentificationrequired;Townsremainsremoved.
+
+Candidatefourprops: DerrickWhiteBostonO4.5AST+110,CadeCunninghamDetroitO8.5AST-130,DeAaronFoxSanAntonioO5.5AST+115,SebastianAhoCarolinaO0.5AST-120. AllCoverspublicHardRockattributedquotes,notaccountverified:White/CadeupdatelabelOct20 05:53ET;FoxOct19 23:45ET;AhoOct20 05:22ET. Simpleproduct14.6448076923decimal/+1364.48076923;25gross366.12019231. White/Cadesamegame:SGPplusrepricing/correlationmeans366.12NOTactualquotedreturn. Requireactualcombinedslip+1300to+1500formatch;do notsilentlyraise thresholdsoraddlegs. Noeasiest/optimal/calibratedprobability/positiveEVclaim. Publiccountsnotforecasts.
+
+Userprevioussinglesbanpreserved;freshcard4legsnotexecution. LastofficialNBAavailability05:30andNHLfeed05:41remainlastcheckednotfinal. NewlocalreferenceJSONwork/pattern_369/four_leg_350_reference.json. Preserveallpreviousversions/rejections/missesbelow. RestoredcanonicalbasenameFAMILY_MODE_HANDOFF_START_HERE.md on sameidentity.
+
+---
+
+# OCT20 TOWNS REMOVED / DOUBLE-DOUBLE VARIANT AND CADE REPLACEMENT
+
+User excludesTownsbecauseavailabilityunclearandrequestsbroaderpropsincludingdouble-double. No confirmedTownsinjuryfound; missingNYKofficialsectionpreventscoverageclearance. Townsremovedfromcurrentdraft,preservedhistorically. AvoidOUT/Q/DTD/GTDplayersandneverpromotemissingreportstohealthy.
+
+Revisedconditional369-A25:White4AST,WembanyamaDDYES,Robertson2SOG,Horvat2SOG,Eichel2SOG,Raymond2SOG. Revisedconditional369-B25:CadeCunningham6AST,Fox4AST,Aho1point,Draisaitl1point,MacKinnon2SOG,Kucherov1point. Eachsixdistinctgames;somecross-card/existinggameexposure persists. CadecorrectESPNid4432166recovered;primarygamelog60/67regularseason6AST,51/67eightAST,38/67DD. WembyDD42/67versus8REB57/67:DDharder,notsafetyupgrade. Covers05:39ETpublicHardRockDD-240(70.588%breakeven),notverifiedaccountquote;historical62.687%notforecastorsufficientpricededge. No guaranteedreturn.
+
+NBA05:30officialPDFactuallyread:BOS/DET/SASselectedWhite/Cade/Wemby/Foxnotlisted,notfinallineupconfirmation. Reviewedteam-levelESPNNHLinjuryentriesasof09:41:57UTC:selectednamesnotlisted.Nozero-riskclaim. Hischier2SOGcandidate5/8rejectedasweakerfill;Devilsofficialpreviewlistsotherinjuriesandmorningupdatepending,noHischierflag. Noassistantwagers,newuseracceptanceoraccountaction. Fulloldoriginalsdrafts/missesremainbelow;v200retainedverbatim.
+
+---
+
+# OCT20 PATTERN-CARD REQUEST — 369 THEME, TWO CONDITIONAL SIX-LEG DRAFTS
+
+User clarifies3/6/9 are personal lucky numbers, not predicted sports signals. Authorizes planning fullremaining50, two25sixlegcards or three if justified. Latest confirmed wallet50.58 andsixacceptedtickets110stakes unchanged. No newwager/cashout confirmed. Currentrequesttextonly.
+
+Read fullcanonical199/operator2 and original CLOSEOUT_ROLE_STABILITY_RECEIPT.md. NFL workloadfilter showedNO CLEAR forecastimprovement; neverclaimcode-backedNBA/NHLedge. LatestTHROUGHPUT08 synthesis172contexts preparednotexecuted. No newmodelrun/independentreview.
+
+Draft369-A $25: White4+AST;Towns8+REB;Wembanyama8+REB;Horvat2+SOG;Eichel2+SOG;Raymond2+SOG. Draft369-B $25:Fox4+AST;Robertson2+SOG;Aho1+point;Draisaitl1+point;MacKinnon2+SOG;Kucherov1+point. Conditionalresearchonly, allHardRockquotesNULL, finalactives/linesnotconfirmed. Exactthresholdsrequired; no substitutionraisingthem. Ifbothactuallyplaced50risk/0.58cash, notcurrentbalance.
+
+Primarycounts NBA2025-26regular: White4AST63/77,Towns8REB66/78,Wemby8REB57/67,Fox4AST63/76;NHLbeforeOct20:Horvat2SOG8/8,Eichel2SOG9/10,Raymond2SOG7/8,Robertson2SOG7/8,Aho1point8/10,Draisaitl1point7/8,MacKinnon2SOG7/9,Kucherov1point6/8. NHLsmall samplesandallhistoricalcountsnotforecastprobabilities. Contrary NBApostseason White4AST2/7,Wemby8REB15/22 retained. No calibratedjointP/edge/returnclaim. FreshofficialNBA05:30PDFactuallyretrievedandread;NYKsectionabsentnotallhealthy. OtherknownNBAcandidatesnotlistedOUT,butnotfinalclearance. NoNHLfinalclearance. NewHorvatindividualNHLlogretrievedsuccessfullycorrectsolderunavailable403state;8/8twoSOG,notjust26/8mean.
+
+No exactnewplayerduplicatedacrosscards; noidentifiedopposingcontractagainstknownportfolio,butoldcollapsedpropsunidentifiedandseveralgamesrepeat. Noindependenceclaim. Avoidnewbonusassumptions. SourceandJSONlocalwork/pattern_369/conditional_cards.json;allolderoriginalsandmissesretainedbelow.
+
+---
+
+# OCT20 05:35 — WALLET $50.58; NEW FIVE-LEG ACCEPTED AT $20 / $84.97
+
+Actually viewed user ScreenRecording_10-20-2026 05-35-00_1.mp4 (Library libfile_4266a504d53081919c29aa29fee08bc2),11.233333s. Extracted22frames at2fps, visually reviewed fullcontactsheet plusfull-resolutionframes1,11,15. Wallet50.58, exactly20less thanprevious70.58. New acceptedfiveleg ID8213315199755747607, stake20, displayed+325, gross84.97/net64.97ifwin. Fivecollapsedlabels: Over19.5,Over2.5,Over2.5,Over24.5,Raptors. No individual players/markets/date expanded. This resembles CardAplusRaptorsbutdon'tpromote inference tofact. The84.97isALREADYthefive-legreturn, notfour-legbeforeaddition. Cash-out OFFER20 observed,notexecuted.
+
+ImportantRaptorsdatecheck: officialNBA Toronto schedule searchresult listsToronto vsChicagoOct21. IfthisistheaddedTorontoRaptorsleg, theticketcannotpayawinOct20. Actualfifthlegopponent/date remainunexpanded; don'tstateitcertainlyistomorrow'sgamewithoutreceipt. PreservesamecautionaspriorManchesterCitySaturdayissue. Today'sofficialNBA schedulehasthreegamesBOSDET/PHINYK/OKCSASandnoToronto.
+
+Five shorteraccepted tickets potentialgross:84.97+110.72+62.59+64+65.42=387.70. Cash50.58plusallfiveshorterwinninggross=438.28, conditionalandNOTtoday-guaranteedbecauseRaptorsdateunresolved. Five shorterstakes85; withtheaccepted17leg25,total110currentpendingstakes. The17leg27756.17 remainsseparate,lastSaturdayfixtureinpriorfullreceipt. Big17IDnewlyvisible2324392971853758768. Allunsettled;nocashoutsperformed. Anotherlost25threelegisvisiblelowerdownbutdatenotexpanded; don'tdeductitagaintodayorcountasanewloss. CardBstillnotconfirmedplaced; stopsusingold70.58or135allocationsascurrentfunds.
+
+Compact response should confirm50.58,clarifyfiveleg84.97alreadyincludesfifth,Raptorsdateflag,andavoidautomaticnewwagerrecommendationswhileconcludingreceiptcheck. No needanotherimage. Allpriororiginalsretainedbelow.
+
+Structured receipt:
+
+```json
+{
+  "source_video": {
+    "path": "upload/ScreenRecording_10-20-2026 05-35-00_1.mp4",
+    "library_file_id": "libfile_4266a504d53081919c29aa29fee08bc2",
+    "sha256": "def07fb51d4602ba7d28e9806674dff052a588e6355cdebf73b4abdb503beb97",
+    "duration_seconds": 11.233333,
+    "sampled_frames": 22,
+    "inspection": "All sampled frames inspected in contact sheet; full-resolution key frames1,11,15 inspected."
+  },
+  "observed_clock": "2026-10-20 05:35 America/New_York",
+  "wallet_usd": "50.58",
+  "new_accepted_ticket": {
+    "id": "8213315199755747607",
+    "legs": 5,
+    "stake_usd": "20.00",
+    "displayed_american_odds": 325,
+    "potential_gross_payout_usd": "84.97",
+    "potential_profit_usd": "64.97",
+    "collapsed_selection_labels": [
+      "Over 19.5",
+      "Over 2.5",
+      "Over 2.5",
+      "Over 24.5",
+      "Raptors"
+    ],
+    "unverified": [
+      "Player identities and stat types are not expanded",
+      "Raptors opponent, market and event date are not expanded"
+    ],
+    "status": "accepted; unsettled result shown",
+    "cash_out_offer_usd": "20.00"
+  },
+  "other_observed_tickets": [
+    {
+      "id": "639650031258960151",
+      "stake_usd": "20.00",
+      "potential_gross_payout_usd": "110.72",
+      "boost": "10 percent profit;8.25added"
+    },
+    {
+      "id": "2977640492726092055",
+      "stake_usd": "15.00",
+      "potential_gross_payout_usd": "62.59"
+    },
+    {
+      "id": "4412800856525766935",
+      "stake_usd": "15.00",
+      "potential_gross_payout_usd": "64.00"
+    },
+    {
+      "id": "7347913611769151766",
+      "stake_usd": "15.00",
+      "potential_gross_payout_usd": "65.42"
+    },
+    {
+      "id": "2324392971853758768",
+      "stake_usd": "25.00",
+      "potential_gross_payout_usd": "27756.17",
+      "long_ticket": "17legs; no sweat up to25bonus; includesSaturdayOct24inpriorfullreceipt"
+    }
+  ],
+  "totals": {
+    "five_short_tickets_stakes_usd": "85.00",
+    "five_short_tickets_if_all_win_gross_usd": "387.70",
+    "cash_plus_five_short_if_all_win_usd": "438.28",
+    "six_current_pending_ticket_stakes_usd": "110.00",
+    "prior_wallet_usd": "70.58",
+    "wallet_decrease_usd": "20.00"
+  },
+  "notes": [
+    "No new completed wins or cash-outs established.",
+    "Another lost25 three-leg card is visible below; date not expanded, do not deduct it again from observed50.58 or assume it is part of current six tickets.",
+    "The accepted new card resembles four-prop draft A plus Raptors, but identities not asserted from collapsed labels.",
+    "Draft B remains unconfirmed as placed.",

@@ -1,0 +1,17 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/00_FORMULA_VAULT_START_HERE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-11
+ORIGINAL_SHA256: 9100bffde68a8f03be74087c038f02d0113711f62687529e7a1250e6adba2f87
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# PROJECT FAMILY — FORMULA VAULT QUICK ACCESS
+
+Canonical branch: `/TREE_OF_KNOWLEDGE/FORMULA_VAULT/`
+
+Open `/TREE_OF_KNOWLEDGE/FORMULA_VAULT/START_HERE.md` for the formula index.
+
+First entry: `F-001_PARLAY_EXPECTED_VALUE.md`.
+
+Cash parlay EV per dollar staked: `EV = P(all legs win) × G − 1`, where G is the gross decimal payout multiplier (including returned stake). Formula recorded, empirical model validation pending. Bonus bets need distinct treatment.
+
+Future formulas: F-002, F-003, etc. Keep numbered, versioned, and status-gated.

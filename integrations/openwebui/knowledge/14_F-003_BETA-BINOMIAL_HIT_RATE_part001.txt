@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-003_BETA-BINOMIAL_HIT_RATE.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 186c8f02baf75b4fecacbcd3eefa88fc4ef6d8ce104c6d5e5447f58dd10d18bc
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-003 — Beta-binomial hit rate
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`p_smooth = (w + α)/(n + α + β)`
+
+## Preconditions and interpretation
+Only use historical events eligible for the same market and cohort; prior α,β pre-registered.
+
+## NED test protocol
+Compare Brier score and log loss to raw sample rates on chronological held-out windows.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

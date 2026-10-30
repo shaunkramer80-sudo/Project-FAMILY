@@ -1,0 +1,21 @@
+SOURCE: portable/PROJECT_FAMILY/formula_vault/F-008_PARLAY_PAYOFF_AND_TARGET_FEASIBILITY.md
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-15
+ORIGINAL_SHA256: 8e98a00376aa2c69e65daca5da3082579e15d29be4d67b6260c8b80f45c764e6
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+# F-008 — Parlay payoff and target feasibility
+
+Version: 0.1 | Date: 2026-10-20 | Status: RESEARCH ONLY; no historical validation or wagering release
+
+## Formula
+`G = Π_i d_i; target_hit=I(stake*G >= target); EV=P(all)*G-1`
+
+## Preconditions and interpretation
+Cash ticket; sportsbook eligibility, odds, start and settlement rules must be exact.
+
+## NED test protocol
+Enumerate 2–17 legs under predeclared constraints; compare hit rate, price and risk.
+
+## Controls
+Keep protected holdouts unopened. Fit features, priors, groupings and thresholds using past-only train data; chronological walk-forward tests; archive failures, missing values, input timestamps, count and uncertainty. Independent EDGE/RED TEAM review; no VAULT promotion absent FORTRESS gate.

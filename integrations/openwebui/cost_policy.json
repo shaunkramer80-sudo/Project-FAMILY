@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "status": "PREPARED_NOT_INSTALLED",
+  "current_pod_id": "l21ah9yj21o9in",
+  "observed_rate_usd_per_hour": 2.60,
+  "rate_source": "User RunPod Details screenshot, October 29 2026",
+  "default_session_minutes": 60,
+  "estimated_compute_per_session_usd": 2.60,
+  "max_active_pods": 1,
+  "base_model": "gpt-oss:20b",
+  "paid_model_api_calls_enabled_by_this_bridge": false,
+  "model_downloads_enabled_by_this_bridge": false,
+  "background_llm_jobs_enabled_by_this_bridge": false,
+  "knowledge_update_strategy": "hash-based incremental sync",
+  "automatic_credit_top_up": "DO_NOT_ENABLE; account setting not yet inspected",
+  "stop_mechanism": "Configure and verify RunPod automatic stop during authenticated setup",
+  "limits": [
+    "This policy file does not itself stop a Pod or enforce a billing cap.",
+    "GPU charges continue while the Pod runs, even with no chat requests.",
+    "Stopping compute can leave storage charges; verify account billing separately.",
+    "If automatic stop cannot be verified, do not claim it is armed."
+  ]
+}

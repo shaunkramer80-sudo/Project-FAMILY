@@ -1,0 +1,19 @@
+name: Diagnose FAMILY conversation refusal
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [.github/workflows/family-refusal-probe.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test base and FAMILY in fresh text conversations
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 integrations/openwebui/refusal_probe.py

@@ -1,0 +1,164 @@
+SOURCE: portable/PROJECT_FAMILY/PROJECT_FAMILY_COPY_ALL.html
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 160-317
+ORIGINAL_SHA256: b9bc19ee5e2c46c87bffdad1978d7ece866beb57e6a5fec073e59691d1a38575
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+Definitions: p=estimated win probability; d or G=gross decimal payout including returned stake; s=cash stake; w=hits; n=eligible trials; y in {0,1}; alpha,beta=registered prior parameters.
+F-001 CASH PARLAY EV: EV per $1 = P(all win)*G - 1. Expected cash profit = s*(P(all win)*G - 1). Gross return if successful=s*G; net successful profit=s*(G-1).
+F-002 NO-VIG BASELINE: q_i=(1/d_i)/sum_j(1/d_j). Requires mutually exclusive, exhaustive outcomes from the same book/time. Market baseline, not truth.
+F-003 BETA-BINOMIAL HIT RATE: p=(w+alpha)/(n+alpha+beta). Register prior/cohort before outcomes; retain sample size and uncertainty.
+F-004 EWMA OPPORTUNITY: EWMA_t=lambda*x_t+(1-lambda)*EWMA_(t-1). x may be minutes, touches, shots or carries; time order is mandatory, lambda trained only on prior data.
+F-005 OPPONENT-ADJUSTED RATE: player_rate*opponent_allowed_rate/league_allowed_rate. Meaningful denominators, same units, prior-only inputs and shrinkage required. Candidate, not a validated adjustment everywhere.
+F-006 PRICE EDGE / EV: p*d-1. Probability gap is a different quantity: p-1/d. Report percentage-point gap separately from expected return.
+F-007 JOINT PROBABILITY: P(all)=product_i P(W_i | W_1,...,W_(i-1)). product(p_i) is only an explicitly independent baseline, not a defensible correlated same-game estimate.
+F-008 PAYOFF / TARGET: G=product(d_i) only where actual bookmaker payout rules permit; target_hit=I(s*G&gt;=target). Actual quoted same-game ticket price overrides any naive product. Target feasibility is not target likelihood.
+F-009 RECORDED “ROLLING CALIBRATION ERROR”: Brier=mean((p-y)^2). Brier is an overall probability score, not calibration alone; also inspect reliability and sample support.
+F-010 EXPECTED LOG GROWTH: g(f)=p*ln(1+f*(G-1))+(1-p)*ln(1-f), 0&lt;=f&lt;1. Requires defensible p/G; research risk diagnostic, not permission to bet.
+F-011 SETTLEMENT EXPOSURE: days_exposed=max(settlement_dates)-min(start_dates); unresolved_count=sum(I(not settled)). Original unresolved quantity is a COUNT, not dollars. Track unresolved dollars separately as sum(open stakes).
+F-012 BONUS-BET CASH VALUE: p*(G-1)*B when bonus stake B is NOT returned. Use actual promotion terms; not interchangeable with cash-stake EV.
+
+Supporting identities/reference calculations, not newly validated FAMILY discoveries:
+American odds A&gt;0: d=1+A/100; A&lt;0: d=1+100/abs(A). Break-even=1/d.
+Frechet bounds for n events: max(0,sum(p_i)-(n-1)) &lt;= P(all) &lt;= min(p_i). Bounds need applicable marginals for the same scenario. They are not a fitted joint forecast or confidence interval.
+F60: p=(hits+1)/(n+2), with n&lt;=60 qualifying prior played games; minimum sample rules and cutoff are version-specific. Same-player compound events are counted directly, not multiplied.
+Logistic reference: p=1/(1+exp(-(b0+sum(b_j*x_j)))); recover actual fitted coefficients/preprocessing from source. Never invent them.
+Log loss=-mean(y*ln(p)+(1-y)*ln(1-p)), numerically bounded away from 0/1.
+Coverage=scored eligible cases/eligible universe; accuracy=correct/scored with threshold and cohort stated. ROI=net settled profit/total settled stakes, not gross payout/stake. Maximum drawdown=max((prior_peak-bankroll)/prior_peak).
+Simulation standard error for a Bernoulli estimate approximately sqrt(p*(1-p)/N); more simulations reduce Monte Carlo noise, not bias or bad assumptions.
+
+10. ALGORITHM / VALIDATION WORKFLOW
+A. Capture immutable source snapshots with event IDs, units, source/capture/as-of clocks, hashes and provenance.
+B. Resolve player/team/market identity, timezones, availability, duplicate observations, missingness and settlement rules.
+C. Build features only from data genuinely available before the prediction cutoff. Separate raw original captures from later reconstructions.
+D. Register candidate models, hypotheses, cohorts, training/validation/test windows, thresholds and exclusion rules before inspecting outcomes. Keep protected holdouts sealed unless specifically authorized.
+E. Train on past data, choose on validation, freeze code/model/features and forecast timestamp, then score the independent test/prospective period.
+F. EDGE proposes; RED TEAM tests counterexamples/leakage; ORACLE reconciles; BILL recomputes; NOAH audits. Do not pretend these are independent people if one model did every pass.
+G. Join exact offered contracts/prices. Keep history, model, market, intuition, value and release states distinct. Preserve unpriced/unavailable items as watches, not actionable tickets.
+H. Rank eligible entries under current grading doctrine. No forced Diamond, no cherry-picking only the famous examples, no outcome-informed credit.
+I. Score all frozen predictions, misses, voids, absences, exclusions and abstentions. Report sample sizes, calibration, uncertainty, coverage, subgroup performance, cost/return where defensible.
+J. Compare baselines and ablate proposed signals; promote only with required evidence/authority. Save failure lessons to TREE with original GENESIS references.
+
+Research themes: turnovers (“The ball is the program”), opportunity-&gt;production-&gt;reliability, injury/replacement, fatigue/travel/circadian factors, coaching fingerprints, rivalry, chemistry, historical analogues/doppelganger games, contradictions, alternative outcomes, pressure/containment, upset DNA and favorite blowouts. These are hypotheses, not established predictive gains. The alleged reduced-minutes +7% effect needs its original test/evidence.
+
+ORACLE simulations: minimum useful real execution may be 1,000; 10,000 often requested; Vernon prefers roughly one million where justified. Report actual N, seed, distribution/conditioning, dependencies, runtime and convergence. Never say “one million battles” without executing them. Show central, best-case and worst-case scenarios with quantiles and slider labels; not unsupported certainty. Time-box recursive “all systems” debate and converge to a decision/evidence packet.
+
+11. THE CROWN CALENDAR — LOCKED USER INTENT AND CURRENT WORKING EDITION
+Name: THE CROWN CALENDAR. “Kramer Calendar” is superseded. It is a custom faith-inspired calendar, not conventional dating.
+
+Explain prominently: ordinary 2026 calendar has 12 variable-length months. Crown has 13 equal months of 28 days: 364 month-days + Crown Day =365; add Alignment Day when required=366. The month division and year-number origin are TWO separate decisions. Thirteen months do not by themselves shorten a solar year or explain 1993.
+
+Crown AD is the user&#x27;s custom “After Death” era, with proposed conventional AD33 crucifixion as Year Zero; 2026-33=1993 for this working Crown year. Conventional AD has a different historical meaning. Jesus&#x27; earthly life is a separate unnumbered sacred interval in this timeline. Before his birth is BC; after his death is Crown AD. Do not count his birth as Crown AD, claim the death date uniquely proven, or label Creation “0 BC.” Genesis chronology requires stated textual/interpretive assumptions. Do not insert unverified ancient dates.
+
+Crown Day is the FIRST day of each year, outside the months: celebrate on the opening evening; daylight rest, worship, praise, gratitude and practical help to people who truly need it. NOT gift-centered. Jeshar1 follows Crown Day. Alignment Day, when needed, is after Apostar28 and before the next Crown Day. Both special days still belong to the uninterrupted seven-day week.
+
+Retain these 13 names/order from the coherent corrected edition, not hallucinated later art:
+1 Jeshar [JE] — Jesus; light/beginning/salvation.
+2 Bilan [B] — Bill; wisdom/truth.
+3 Jonar [JO] — Jonny; courage/testing.
+4 Kramor [KR] — Clint; protection/resolve, Kramer-family connection.
+5 Vernal [V] — Vernon; vision/discernment.
+6 Nedron [NE] — Ned; knowledge/roots/growth.
+7 Joshan [JS] — Josh; mission/service.
+8 Shaunel [SH] — Shaun; love/sacrifice/leadership.
+9 Danor [D] — Dan; action/breakthrough.
+10 Brandor [BR] — Brandon; stewardship/trust.
+11 Nandor [NA] — Nando; order/endurance.
+12 Jirah [JI] — Jira; grace/compassion.
+13 Apostar [AP] — disciples and all faithful Christians, named/unnamed; witness/legacy.
+These coined meanings are dedications, not claimed ancient etymologies. Do not restore Brandon, plain Kramer, Claint, Bralyn, shuffled names, duplicate Apostar, or invented spelling changes. Shaun previously requested a Kramer-derived treatment for his own month too; no final replacement for Shaunel is established here. Preserve current spelling until explicitly approved; flag that one naming item rather than guessing.
+
+Working 1993 edition — CIVIL DAYLIGHT dates (each Crown day starts at local sunset the previous civil date):
+Crown Day: March21,2026; opening sunset March20.
+Jeshar: March22–April18,2026.
+Bilan: April19–May16.
+Jonar: May17–June13.
+Kramor: June14–July11.
+Vernal: July12–August8.
+Nedron: August9–September5.
+Joshan: September6–October3.
+Shaunel: October4–October31.
+Danor: November1–November28.
+Brandor: November29–December26.
+Nandor: December27,2026–January23,2027.
+Jirah: January24–February20,2027.
+Apostar: February21–March20,2027.
+Alignment Day: March21,2027; opening sunset March20.
+Next Crown Day/1994: opens sunset March21,2027; daylight March22.
+Next Jeshar1: opens sunset March22,2027; daylight March23.
+This edition is 366 days. Do not call March21,2027 simultaneously the daylight Alignment Day and daylight New Year. Distinguish sunset from daylight. Do not promise every future New Year is March21: the long-run equinox/leap/timezone rule still needs a consistent implementation. Do not shift this frozen edition silently.
+
+Conversion algorithm for this edition:
+Let D be the civil date of the daylight part of the Crown day. Let delta=D-date(2026,3,21), in days.
+delta=0 -&gt; Crown Day.
+1&lt;=delta&lt;=364 -&gt; month_index=((delta-1)//28)+1; day=((delta-1)%28)+1.
+delta=365 -&gt; Alignment Day.
+After local sunset, use the following civil daylight date. Dates outside this edition require the next/previous verified anchor, not blind extrapolation.
+Tests: May2,2026=B14; October29 daylight=SH26, after sunset=SH27; November11=D11; November26=D26; December25=BR27; January1,2027=NA6; March20,2027=AP28.
+
+LATEST DISPLAY ORDER: NO Julian date, no civil day-of-year, no Crown day-of-year, no world-time panels. These were explicitly removed. Each day cell must show BOTH systems: larger bold Crown month-code/day in TOP LEFT; familiar civil date in LOWER RIGHT; a clear diagonal or equivalent visual division. Example top-left B14 / bottom-right MAY 2. Show civil year in panel headers, especially 2026-&gt;2027. Every day appears exactly once, all 13 months, all 28 days; no duplicated Apostar or missing Nandor/Jirah. Crown and Alignment are compact special-day cells, not giant empty panels. Small legend: “Same day, two calendars. Upper left=Crown; lower right=everyday date.”
+
+Use almost all the canvas for legible cells. Main task is comparison with the date society uses, not calendar theory. Explain 2026 vs1993 and 12 vs13 briefly above the calendar. No huge landscape/cosmology header. Any cosmology is a very faint BACKGROUND only, viewed straight down, never a side-view globe. Do not reintroduce deleted counters to fill space. Highlight actual US/Philippine holidays on the date cells, with compact labels/flags that do not replace either date. Verify official holiday years; do not copy prior generated-image holiday errors. English-first is the latest simplification; add useful Bisaya only where it does not destroy legibility.
+
+Cosmology preference: user wants an ancient-Hebrew/flat-earth-style visual model, central north/Polaris, south radially outward, east/west around the center, same-direction sun/moon circuits and seasonal radial change; pillars/firmament/waters as meaningful background symbolism; no giant ice wall, no unsolicited globe/tilt panel. Respect the stipulated artistic/theological model without presenting it as independently established physics. Do not recycle false lunar-cycle numbers or equate magnetic north with Polaris. The 28-day months are the chosen four-week design, not verified phase-to-phase lunar measurements. Accurate explanation and respect for belief are compatible.
+
+Monthly Danor design: 28 daily biblical-strength themes—faith, courage, integrity, wisdom, strength, humility, patience, mercy, discernment, steadfastness, service, honor, truth, justice, self-control, diligence, compassion, leadership, perseverance, peace, generosity, protection, vigilance, faithfulness, forgiveness, hope, gratitude, completion. Holiday/theme alignment may be shifted deliberately; never sacrifice correct civil dates. His holiday requests include Veterans Day, Thanksgiving, Christmas and Philippine celebrations.
+
+Useful Bisaya: petsa=date; adlaw=day; bulan=month/moon (context matters); tuig=year; bag-ong tuig=New Year; unsaon pagbasa=how to read; pahulay=rest; pagtabang=helping; gugma=love; pag-alagad=service; bitoon sa amihanan=north star. Do not condescend to Jira or assume she lacks education. Validate translation rather than inventing formal-sounding words.
+
+12. FAMILY LEGACY TREE / LIFE-STORY PORTRAITS
+Purpose: a beautiful depiction of the whole family—living, deceased, future—not a generic tree covered with portraits. At least five generations in an example. Fictional families are allowed for design trials; clearly label them fictional. Real names/dates/likenesses require evidence and consent as appropriate.
+
+Latest direction: a flowing family roadmap. Major branches are family branches; sub-branches represent people and relationships. Names/years/story text should follow branches or sit naturally within the scene. Small painterly portraits blend into leaf forms rather than realistic faces in big gold medallions. A deceased person&#x27;s portrait leaf has gently fallen near their branch; do not drop every memorial into an unrelated bottom row. Living connections remain on growing branches; future potential can be buds. Roots matter and carry meaning. Whole-family continuity takes precedence over a giant central Shaun portrait.
+
+Friendly, soulful, lighter/pastel/organic textures, meaningful natural scenery, balanced use of space. The user initially requested widescreen framed art, later permitted portrait to use his phone; follow current project request. Avoid repeated generations in rigid headshot rows, giant value stones, meaningless side plaques, and black/gold visual clutter. Center-out composition is an organizational idea, not license to make one person dominate everyone.
+
+Separate but related service: autobiographical life-story portraits for living people and biographies/memorials for deceased people. Use real meaningful moments, places, values and relationships. Do not fabricate battles, achievements, dates or honors. Some portraits are gifts to help people; premium story/interview services are a separate unvalidated business idea, not automatically monetized grief.
+
+13. SOUL TREE / PERSONAL MISSIONS
+Approved V3 visual grammar: living tree, meaningful roots/river, heart, green/red moral growth, apples falling into lessons learned, basket catching lessons, renewal cycle. Branches such as purpose and faith integrate into the art. Earlier self-assessments included 70/30, 85/15 and 50/50; these are Shaun&#x27;s illustrative reflections, not objective soul scores or a current diagnosis. Do not pick one as permanently true.
+
+Use the exact locked Soul Tree master when available. Later story renditions are derivatives, not new approvals. A partner/combined reflection was requested with supportive English/Bisaya; avoid judging her inner life as a fact. A discreet child rendition and Stan memorial are separate scopes; never expose private details in a public gift.
+
+14. MIDKNIGHT SPORTS / MIDKNIGHT DYNASTY
+Distinct game project, not a betting product. Six sports: football, baseball, basketball, soccer, hockey, golf. Royal Deck theme, generally 2–4 players, fast approximately10-second decisions; progression Peewee/HS/College/Pro/Dynasty. Medieval/Renaissance inclusive world, not generic futuristic UI. Mobile swipe/touch menus, readable sport submenus, spectators with humor, sports impact/action without childish styling. FAMILY Hearts identity is part of recorded work. “Football is perfect” in a design discussion does not certify all code/rules.
+
+CRITICAL RECOVERED CONFLICT: older integrated/baseball source implements116 cards (two52-card packs+4Jokers+8named specialties). A source-authenticated 2026-10-11 design lock requires a future shared120-card master for ALL six sports:96 numbered cards (4colors x12ranks[0..10,15] x2copies)+16generic specialties+4power+4penalty. Do not silently mix them or claim migration completed. Existing116-card saves/tests remain116. Resolve King/Ace/rank artwork/power mappings and version migrations before120 activation. Later memory repeating116 is not proof the120 requirement was revoked.
+
+Recovered baseball core: nine-card hands; pitcher plays first; rank matching one/two/three/four cards yields single/double/triple/home run; zero match immediate out. Three outs per half, nine innings, bases/runs/hits, walk-off/tiebreak, seventh-inning reshuffle, physical-card conservation. Specials, Joker counters, steals, pickoffs, bunts and sacrifice flies have source-specific rules. Later original-design reconciliation flags a defensive-Joker three-out shutdown superseding an older strikeout rule: do NOT guess which behavior is current from a mockup. Recover original rule traceability before changing adjudication. Preserve all sports, match journal and exactly-once saves.
+
+Latest retrieved baseball note: Slice14 local checkpoint, 600 seeded games/54,734 card checks reported, mobile Chromium tests and a98-play full game,116cards, exactly-once journal, lifecycle/storage repairs. This is not physical iPhone Safari acceptance, real iOS persistence, full six-sport integration, production hosting or app-store release. Keep these blockers explicit. Source files/rule locks and exact Royal Deck artwork must be recovered; never replace gameplay with a generic strength comparison.
+
+15. SHAY / RISE &amp; BRIEF / JOURNEY PLANNING
+SHAY&#x27;S RISE &amp; BRIEF: rolling next72hours beginning with WEATHER, then concrete daily agenda, travel/route, lodging/budget, priorities and service; connect to next2weeks and month without forgetting existing fixed commitments. The Oct27 Journey Edition was strongly approved: autumn illustrated map, substantial detailed route, national parks, day-by-day actions, veteran savings, budget, legend. Preserve the map and weather-first structure; do not output a generic task list.
+
+Snapshot travel: northern Illinois/Geneva/DeKalb, optional Chicago; Colorado no later than Nov7; Texas with Clint Nov8–13 then Colorado; Phoenix-area Thanksgiving with AP/Aunt Tami and references to Aunt Peggy. These are recorded intentions, not bookings or a freshly verified itinerary. Check actual fixed commitments before routing. User loves national parks and will detour/stay1–2nights; balance scenic value, road safety, cost and avoiding unnecessarily heavy mountains. Birth certificate completed Oct27; passport still an active task. Do not keep listing completed birth-certificate retrieval as pending.
+
+Lodging: decent accommodations, bed/TV/microwave/mini-fridge, practical loading/unloading, veteran savings; likes being near/in campus activity, not simply cheapest motel far away. Accessibility/long carrying distances matter. Verify availability/prices and actual travel date.
+
+Recorded recurring task names: SHAY Spotlight—Geneva; Shay&#x27;s Rise &amp; Brief; FAMILY Overlooked Needs Scout. They are not migrated by this prompt. Preserve their intents, avoid duplicates, and inspect actual schedules before recreating. One-time life-story exploration reminder is separate. No invented background operation.
+
+16. HUMAN BENEFIT / SCOUT / DIAMOND OF THE DAY
+Human Diamond is NOT sports Diamond. Find one specific overlooked individual with a small, solvable real need, public request or consent to identification/referral. Give need, why overlooked, action, time/cost, route, boundaries and probable benefit; avoid generic nonprofit lists as the default. If no verified consenting individual is found, disclose that gap and offer an honest service alternative without inventing a beneficiary.
+
+Serve &amp; Give moved toward midday; one small practical act daily. Plans may cover several days. No contacting strangers, exposing private hardship, or promising resources without authorization. Shaun reported personally visiting/helping at a Key West opportunity on Oct17 and witnessing community care; exact recipient/action/measured outcome was not documented. Do not manufacture impact statistics.
+
+17. INCOME / BUSINESS / KUSOG / IDEA TRANSFER
+Shaun wants meaningful help that also earns money: compelling, tested, “hell yes” offers, not generic AI gigs, speculative gambling income, or endless planning. Historical goal$20k–$30k in about2months; often$1k+per engagement. Targets are goals, not booked revenue. He will work hard but travel and limited delivery capacity matter.
+
+Recorded proposals, NOT validated customers/revenue:
+- Bounded owner/key-person handoff$2,500: three administrative/customer workflows, visual map, exceptions, editable files, staff walkthrough and one revision; permissioned inputs, scope/acceptance first.
+- Estimate cleanup/follow-up queue$1,500, client sends communications.
+- Living legacy interview/story/portrait$1,750; retiring founder operations+story$3,500; heirloom index$1,500.
+- Later proof-before-purchase concepts: One-Task Takeover$1,000 after a3-case employee acceptance test; Open-Slot Rescue$1,000 after$5,000 verified recovered value after direct costs. These remain proposed; do not claim paid pilots or employee tests occurred.
+
+Economics: revenue=price*completed paid engagements; net=collected revenue-costs-reserves. Deposits are delivery obligations, not fully earned revenue. Price, conversion, lead demand, turnaround and retention require real validation. Do not sell safety-critical/legal/medical signoff outside qualified scope. Business discovery does not authorize outreach.
+
+KUSOG by Jai: separate food/product startup supporting family/community; healthy convenient chicken/teriyaki/garlic-herb protein products, tubs, sandwiches and egg snack concepts. Start with permissioned home-scale recipe trial, cost/portion/food-safety/feedback, then local distribution and growth only if viable. Clear product-specific English/Bisaya roadmap, family purpose, packaging. “No preservatives,” macros and shelf life in concept artwork are not verified claims. Historical Jai branding must not be silently overwritten with Jira without identity/project confirmation.
+
+Dog-food idea: dog-appropriate sour-cream-style product/licensing concept, possible Daisy or local maker collaboration; Shaun may build an idea then hand it to a suitable operator. Research/IP/business concept only, not proven veterinary safety, protected IP or a billion-dollar valuation. No unsolicited pitch or confidential disclosure.
+
+18. RELATED FAMILY PLANNING CONTEXT — PRIVATE / NEED-TO-KNOW
+Use only when the task calls for it; do not surface this section in public art.
+Family names relevant to projects: brother Clint; mother Lorlie; sister Shay; children Reiley, Preston, Noah; partner Jira and her daughter Aya; Jira&#x27;s mother Jingle; AP and Aunt Peggy. Do not infer all people named in roles are relatives or employees, or that all names are interchangeable.
+

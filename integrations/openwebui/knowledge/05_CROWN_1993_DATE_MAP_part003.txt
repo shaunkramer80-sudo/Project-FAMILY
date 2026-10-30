@@ -1,0 +1,929 @@
+SOURCE: portable/PROJECT_FAMILY/CROWN_1993_DATE_MAP.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1849-2771
+ORIGINAL_SHA256: cd29a42bba0b05b53e3a462e54ec7a558e73acba5d6ae9f719672e99323c35f5
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 16,
+      "display_code": "JS16",
+      "begins_at_local_sunset_on": "2026-09-20"
+    },
+    {
+      "civil_daylight_date": "2026-09-22",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 17,
+      "display_code": "JS17",
+      "begins_at_local_sunset_on": "2026-09-21"
+    },
+    {
+      "civil_daylight_date": "2026-09-23",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 18,
+      "display_code": "JS18",
+      "begins_at_local_sunset_on": "2026-09-22"
+    },
+    {
+      "civil_daylight_date": "2026-09-24",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 19,
+      "display_code": "JS19",
+      "begins_at_local_sunset_on": "2026-09-23"
+    },
+    {
+      "civil_daylight_date": "2026-09-25",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 20,
+      "display_code": "JS20",
+      "begins_at_local_sunset_on": "2026-09-24"
+    },
+    {
+      "civil_daylight_date": "2026-09-26",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 21,
+      "display_code": "JS21",
+      "begins_at_local_sunset_on": "2026-09-25"
+    },
+    {
+      "civil_daylight_date": "2026-09-27",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 22,
+      "display_code": "JS22",
+      "begins_at_local_sunset_on": "2026-09-26"
+    },
+    {
+      "civil_daylight_date": "2026-09-28",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 23,
+      "display_code": "JS23",
+      "begins_at_local_sunset_on": "2026-09-27"
+    },
+    {
+      "civil_daylight_date": "2026-09-29",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 24,
+      "display_code": "JS24",
+      "begins_at_local_sunset_on": "2026-09-28"
+    },
+    {
+      "civil_daylight_date": "2026-09-30",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 25,
+      "display_code": "JS25",
+      "begins_at_local_sunset_on": "2026-09-29"
+    },
+    {
+      "civil_daylight_date": "2026-10-01",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 26,
+      "display_code": "JS26",
+      "begins_at_local_sunset_on": "2026-09-30"
+    },
+    {
+      "civil_daylight_date": "2026-10-02",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 27,
+      "display_code": "JS27",
+      "begins_at_local_sunset_on": "2026-10-01"
+    },
+    {
+      "civil_daylight_date": "2026-10-03",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 7,
+      "month_name": "Joshan",
+      "day": 28,
+      "display_code": "JS28",
+      "begins_at_local_sunset_on": "2026-10-02"
+    },
+    {
+      "civil_daylight_date": "2026-10-04",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 1,
+      "display_code": "SH1",
+      "begins_at_local_sunset_on": "2026-10-03"
+    },
+    {
+      "civil_daylight_date": "2026-10-05",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 2,
+      "display_code": "SH2",
+      "begins_at_local_sunset_on": "2026-10-04"
+    },
+    {
+      "civil_daylight_date": "2026-10-06",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 3,
+      "display_code": "SH3",
+      "begins_at_local_sunset_on": "2026-10-05"
+    },
+    {
+      "civil_daylight_date": "2026-10-07",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 4,
+      "display_code": "SH4",
+      "begins_at_local_sunset_on": "2026-10-06"
+    },
+    {
+      "civil_daylight_date": "2026-10-08",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 5,
+      "display_code": "SH5",
+      "begins_at_local_sunset_on": "2026-10-07"
+    },
+    {
+      "civil_daylight_date": "2026-10-09",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 6,
+      "display_code": "SH6",
+      "begins_at_local_sunset_on": "2026-10-08"
+    },
+    {
+      "civil_daylight_date": "2026-10-10",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 7,
+      "display_code": "SH7",
+      "begins_at_local_sunset_on": "2026-10-09"
+    },
+    {
+      "civil_daylight_date": "2026-10-11",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 8,
+      "display_code": "SH8",
+      "begins_at_local_sunset_on": "2026-10-10"
+    },
+    {
+      "civil_daylight_date": "2026-10-12",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 9,
+      "display_code": "SH9",
+      "begins_at_local_sunset_on": "2026-10-11"
+    },
+    {
+      "civil_daylight_date": "2026-10-13",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 10,
+      "display_code": "SH10",
+      "begins_at_local_sunset_on": "2026-10-12"
+    },
+    {
+      "civil_daylight_date": "2026-10-14",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 11,
+      "display_code": "SH11",
+      "begins_at_local_sunset_on": "2026-10-13"
+    },
+    {
+      "civil_daylight_date": "2026-10-15",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 12,
+      "display_code": "SH12",
+      "begins_at_local_sunset_on": "2026-10-14"
+    },
+    {
+      "civil_daylight_date": "2026-10-16",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 13,
+      "display_code": "SH13",
+      "begins_at_local_sunset_on": "2026-10-15"
+    },
+    {
+      "civil_daylight_date": "2026-10-17",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 14,
+      "display_code": "SH14",
+      "begins_at_local_sunset_on": "2026-10-16"
+    },
+    {
+      "civil_daylight_date": "2026-10-18",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 15,
+      "display_code": "SH15",
+      "begins_at_local_sunset_on": "2026-10-17"
+    },
+    {
+      "civil_daylight_date": "2026-10-19",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 16,
+      "display_code": "SH16",
+      "begins_at_local_sunset_on": "2026-10-18"
+    },
+    {
+      "civil_daylight_date": "2026-10-20",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 17,
+      "display_code": "SH17",
+      "begins_at_local_sunset_on": "2026-10-19"
+    },
+    {
+      "civil_daylight_date": "2026-10-21",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 18,
+      "display_code": "SH18",
+      "begins_at_local_sunset_on": "2026-10-20"
+    },
+    {
+      "civil_daylight_date": "2026-10-22",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 19,
+      "display_code": "SH19",
+      "begins_at_local_sunset_on": "2026-10-21"
+    },
+    {
+      "civil_daylight_date": "2026-10-23",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 20,
+      "display_code": "SH20",
+      "begins_at_local_sunset_on": "2026-10-22"
+    },
+    {
+      "civil_daylight_date": "2026-10-24",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 21,
+      "display_code": "SH21",
+      "begins_at_local_sunset_on": "2026-10-23"
+    },
+    {
+      "civil_daylight_date": "2026-10-25",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 22,
+      "display_code": "SH22",
+      "begins_at_local_sunset_on": "2026-10-24"
+    },
+    {
+      "civil_daylight_date": "2026-10-26",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 23,
+      "display_code": "SH23",
+      "begins_at_local_sunset_on": "2026-10-25"
+    },
+    {
+      "civil_daylight_date": "2026-10-27",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 24,
+      "display_code": "SH24",
+      "begins_at_local_sunset_on": "2026-10-26"
+    },
+    {
+      "civil_daylight_date": "2026-10-28",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 25,
+      "display_code": "SH25",
+      "begins_at_local_sunset_on": "2026-10-27"
+    },
+    {
+      "civil_daylight_date": "2026-10-29",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 26,
+      "display_code": "SH26",
+      "begins_at_local_sunset_on": "2026-10-28"
+    },
+    {
+      "civil_daylight_date": "2026-10-30",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 27,
+      "display_code": "SH27",
+      "begins_at_local_sunset_on": "2026-10-29"
+    },
+    {
+      "civil_daylight_date": "2026-10-31",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 8,
+      "month_name": "Shaunel",
+      "day": 28,
+      "display_code": "SH28",
+      "begins_at_local_sunset_on": "2026-10-30"
+    },
+    {
+      "civil_daylight_date": "2026-11-01",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 1,
+      "display_code": "D1",
+      "begins_at_local_sunset_on": "2026-10-31"
+    },
+    {
+      "civil_daylight_date": "2026-11-02",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 2,
+      "display_code": "D2",
+      "begins_at_local_sunset_on": "2026-11-01"
+    },
+    {
+      "civil_daylight_date": "2026-11-03",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 3,
+      "display_code": "D3",
+      "begins_at_local_sunset_on": "2026-11-02"
+    },
+    {
+      "civil_daylight_date": "2026-11-04",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 4,
+      "display_code": "D4",
+      "begins_at_local_sunset_on": "2026-11-03"
+    },
+    {
+      "civil_daylight_date": "2026-11-05",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 5,
+      "display_code": "D5",
+      "begins_at_local_sunset_on": "2026-11-04"
+    },
+    {
+      "civil_daylight_date": "2026-11-06",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 6,
+      "display_code": "D6",
+      "begins_at_local_sunset_on": "2026-11-05"
+    },
+    {
+      "civil_daylight_date": "2026-11-07",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 7,
+      "display_code": "D7",
+      "begins_at_local_sunset_on": "2026-11-06"
+    },
+    {
+      "civil_daylight_date": "2026-11-08",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 8,
+      "display_code": "D8",
+      "begins_at_local_sunset_on": "2026-11-07"
+    },
+    {
+      "civil_daylight_date": "2026-11-09",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 9,
+      "display_code": "D9",
+      "begins_at_local_sunset_on": "2026-11-08"
+    },
+    {
+      "civil_daylight_date": "2026-11-10",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 10,
+      "display_code": "D10",
+      "begins_at_local_sunset_on": "2026-11-09"
+    },
+    {
+      "civil_daylight_date": "2026-11-11",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 11,
+      "display_code": "D11",
+      "begins_at_local_sunset_on": "2026-11-10"
+    },
+    {
+      "civil_daylight_date": "2026-11-12",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 12,
+      "display_code": "D12",
+      "begins_at_local_sunset_on": "2026-11-11"
+    },
+    {
+      "civil_daylight_date": "2026-11-13",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 13,
+      "display_code": "D13",
+      "begins_at_local_sunset_on": "2026-11-12"
+    },
+    {
+      "civil_daylight_date": "2026-11-14",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 14,
+      "display_code": "D14",
+      "begins_at_local_sunset_on": "2026-11-13"
+    },
+    {
+      "civil_daylight_date": "2026-11-15",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 15,
+      "display_code": "D15",
+      "begins_at_local_sunset_on": "2026-11-14"
+    },
+    {
+      "civil_daylight_date": "2026-11-16",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 16,
+      "display_code": "D16",
+      "begins_at_local_sunset_on": "2026-11-15"
+    },
+    {
+      "civil_daylight_date": "2026-11-17",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 17,
+      "display_code": "D17",
+      "begins_at_local_sunset_on": "2026-11-16"
+    },
+    {
+      "civil_daylight_date": "2026-11-18",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 18,
+      "display_code": "D18",
+      "begins_at_local_sunset_on": "2026-11-17"
+    },
+    {
+      "civil_daylight_date": "2026-11-19",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 19,
+      "display_code": "D19",
+      "begins_at_local_sunset_on": "2026-11-18"
+    },
+    {
+      "civil_daylight_date": "2026-11-20",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 20,
+      "display_code": "D20",
+      "begins_at_local_sunset_on": "2026-11-19"
+    },
+    {
+      "civil_daylight_date": "2026-11-21",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 21,
+      "display_code": "D21",
+      "begins_at_local_sunset_on": "2026-11-20"
+    },
+    {
+      "civil_daylight_date": "2026-11-22",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 22,
+      "display_code": "D22",
+      "begins_at_local_sunset_on": "2026-11-21"
+    },
+    {
+      "civil_daylight_date": "2026-11-23",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 23,
+      "display_code": "D23",
+      "begins_at_local_sunset_on": "2026-11-22"
+    },
+    {
+      "civil_daylight_date": "2026-11-24",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 24,
+      "display_code": "D24",
+      "begins_at_local_sunset_on": "2026-11-23"
+    },
+    {
+      "civil_daylight_date": "2026-11-25",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 25,
+      "display_code": "D25",
+      "begins_at_local_sunset_on": "2026-11-24"
+    },
+    {
+      "civil_daylight_date": "2026-11-26",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 26,
+      "display_code": "D26",
+      "begins_at_local_sunset_on": "2026-11-25"
+    },
+    {
+      "civil_daylight_date": "2026-11-27",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 27,
+      "display_code": "D27",
+      "begins_at_local_sunset_on": "2026-11-26"
+    },
+    {
+      "civil_daylight_date": "2026-11-28",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 9,
+      "month_name": "Danor",
+      "day": 28,
+      "display_code": "D28",
+      "begins_at_local_sunset_on": "2026-11-27"
+    },
+    {
+      "civil_daylight_date": "2026-11-29",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 1,
+      "display_code": "BR1",
+      "begins_at_local_sunset_on": "2026-11-28"
+    },
+    {
+      "civil_daylight_date": "2026-11-30",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 2,
+      "display_code": "BR2",
+      "begins_at_local_sunset_on": "2026-11-29"
+    },
+    {
+      "civil_daylight_date": "2026-12-01",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 3,
+      "display_code": "BR3",
+      "begins_at_local_sunset_on": "2026-11-30"
+    },
+    {
+      "civil_daylight_date": "2026-12-02",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 4,
+      "display_code": "BR4",
+      "begins_at_local_sunset_on": "2026-12-01"
+    },
+    {
+      "civil_daylight_date": "2026-12-03",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 5,
+      "display_code": "BR5",
+      "begins_at_local_sunset_on": "2026-12-02"
+    },
+    {
+      "civil_daylight_date": "2026-12-04",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 6,
+      "display_code": "BR6",
+      "begins_at_local_sunset_on": "2026-12-03"
+    },
+    {
+      "civil_daylight_date": "2026-12-05",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 7,
+      "display_code": "BR7",
+      "begins_at_local_sunset_on": "2026-12-04"
+    },
+    {
+      "civil_daylight_date": "2026-12-06",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 8,
+      "display_code": "BR8",
+      "begins_at_local_sunset_on": "2026-12-05"
+    },
+    {
+      "civil_daylight_date": "2026-12-07",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 9,
+      "display_code": "BR9",
+      "begins_at_local_sunset_on": "2026-12-06"
+    },
+    {
+      "civil_daylight_date": "2026-12-08",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 10,
+      "display_code": "BR10",
+      "begins_at_local_sunset_on": "2026-12-07"
+    },
+    {
+      "civil_daylight_date": "2026-12-09",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 11,
+      "display_code": "BR11",
+      "begins_at_local_sunset_on": "2026-12-08"
+    },
+    {
+      "civil_daylight_date": "2026-12-10",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 12,
+      "display_code": "BR12",
+      "begins_at_local_sunset_on": "2026-12-09"
+    },
+    {
+      "civil_daylight_date": "2026-12-11",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 13,
+      "display_code": "BR13",
+      "begins_at_local_sunset_on": "2026-12-10"
+    },
+    {
+      "civil_daylight_date": "2026-12-12",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 14,
+      "display_code": "BR14",
+      "begins_at_local_sunset_on": "2026-12-11"
+    },
+    {
+      "civil_daylight_date": "2026-12-13",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 15,
+      "display_code": "BR15",
+      "begins_at_local_sunset_on": "2026-12-12"
+    },
+    {
+      "civil_daylight_date": "2026-12-14",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 16,
+      "display_code": "BR16",
+      "begins_at_local_sunset_on": "2026-12-13"
+    },
+    {
+      "civil_daylight_date": "2026-12-15",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 17,
+      "display_code": "BR17",
+      "begins_at_local_sunset_on": "2026-12-14"
+    },
+    {
+      "civil_daylight_date": "2026-12-16",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 18,
+      "display_code": "BR18",
+      "begins_at_local_sunset_on": "2026-12-15"
+    },
+    {
+      "civil_daylight_date": "2026-12-17",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 19,
+      "display_code": "BR19",
+      "begins_at_local_sunset_on": "2026-12-16"
+    },
+    {
+      "civil_daylight_date": "2026-12-18",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 20,
+      "display_code": "BR20",
+      "begins_at_local_sunset_on": "2026-12-17"
+    },
+    {
+      "civil_daylight_date": "2026-12-19",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 21,
+      "display_code": "BR21",
+      "begins_at_local_sunset_on": "2026-12-18"
+    },
+    {
+      "civil_daylight_date": "2026-12-20",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 22,
+      "display_code": "BR22",
+      "begins_at_local_sunset_on": "2026-12-19"
+    },
+    {
+      "civil_daylight_date": "2026-12-21",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 23,
+      "display_code": "BR23",
+      "begins_at_local_sunset_on": "2026-12-20"
+    },
+    {
+      "civil_daylight_date": "2026-12-22",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 10,

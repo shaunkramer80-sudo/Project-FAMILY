@@ -1,0 +1,903 @@
+SOURCE: portable/PROJECT_FAMILY/CROWN_1993_DATE_MAP.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 2772-3668
+ORIGINAL_SHA256: cd29a42bba0b05b53e3a462e54ec7a558e73acba5d6ae9f719672e99323c35f5
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+      "month_name": "Brandor",
+      "day": 24,
+      "display_code": "BR24",
+      "begins_at_local_sunset_on": "2026-12-21"
+    },
+    {
+      "civil_daylight_date": "2026-12-23",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 25,
+      "display_code": "BR25",
+      "begins_at_local_sunset_on": "2026-12-22"
+    },
+    {
+      "civil_daylight_date": "2026-12-24",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 26,
+      "display_code": "BR26",
+      "begins_at_local_sunset_on": "2026-12-23"
+    },
+    {
+      "civil_daylight_date": "2026-12-25",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 27,
+      "display_code": "BR27",
+      "begins_at_local_sunset_on": "2026-12-24"
+    },
+    {
+      "civil_daylight_date": "2026-12-26",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 10,
+      "month_name": "Brandor",
+      "day": 28,
+      "display_code": "BR28",
+      "begins_at_local_sunset_on": "2026-12-25"
+    },
+    {
+      "civil_daylight_date": "2026-12-27",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 1,
+      "display_code": "NA1",
+      "begins_at_local_sunset_on": "2026-12-26"
+    },
+    {
+      "civil_daylight_date": "2026-12-28",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 2,
+      "display_code": "NA2",
+      "begins_at_local_sunset_on": "2026-12-27"
+    },
+    {
+      "civil_daylight_date": "2026-12-29",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 3,
+      "display_code": "NA3",
+      "begins_at_local_sunset_on": "2026-12-28"
+    },
+    {
+      "civil_daylight_date": "2026-12-30",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 4,
+      "display_code": "NA4",
+      "begins_at_local_sunset_on": "2026-12-29"
+    },
+    {
+      "civil_daylight_date": "2026-12-31",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 5,
+      "display_code": "NA5",
+      "begins_at_local_sunset_on": "2026-12-30"
+    },
+    {
+      "civil_daylight_date": "2027-01-01",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 6,
+      "display_code": "NA6",
+      "begins_at_local_sunset_on": "2026-12-31"
+    },
+    {
+      "civil_daylight_date": "2027-01-02",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 7,
+      "display_code": "NA7",
+      "begins_at_local_sunset_on": "2027-01-01"
+    },
+    {
+      "civil_daylight_date": "2027-01-03",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 8,
+      "display_code": "NA8",
+      "begins_at_local_sunset_on": "2027-01-02"
+    },
+    {
+      "civil_daylight_date": "2027-01-04",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 9,
+      "display_code": "NA9",
+      "begins_at_local_sunset_on": "2027-01-03"
+    },
+    {
+      "civil_daylight_date": "2027-01-05",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 10,
+      "display_code": "NA10",
+      "begins_at_local_sunset_on": "2027-01-04"
+    },
+    {
+      "civil_daylight_date": "2027-01-06",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 11,
+      "display_code": "NA11",
+      "begins_at_local_sunset_on": "2027-01-05"
+    },
+    {
+      "civil_daylight_date": "2027-01-07",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 12,
+      "display_code": "NA12",
+      "begins_at_local_sunset_on": "2027-01-06"
+    },
+    {
+      "civil_daylight_date": "2027-01-08",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 13,
+      "display_code": "NA13",
+      "begins_at_local_sunset_on": "2027-01-07"
+    },
+    {
+      "civil_daylight_date": "2027-01-09",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 14,
+      "display_code": "NA14",
+      "begins_at_local_sunset_on": "2027-01-08"
+    },
+    {
+      "civil_daylight_date": "2027-01-10",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 15,
+      "display_code": "NA15",
+      "begins_at_local_sunset_on": "2027-01-09"
+    },
+    {
+      "civil_daylight_date": "2027-01-11",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 16,
+      "display_code": "NA16",
+      "begins_at_local_sunset_on": "2027-01-10"
+    },
+    {
+      "civil_daylight_date": "2027-01-12",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 17,
+      "display_code": "NA17",
+      "begins_at_local_sunset_on": "2027-01-11"
+    },
+    {
+      "civil_daylight_date": "2027-01-13",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 18,
+      "display_code": "NA18",
+      "begins_at_local_sunset_on": "2027-01-12"
+    },
+    {
+      "civil_daylight_date": "2027-01-14",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 19,
+      "display_code": "NA19",
+      "begins_at_local_sunset_on": "2027-01-13"
+    },
+    {
+      "civil_daylight_date": "2027-01-15",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 20,
+      "display_code": "NA20",
+      "begins_at_local_sunset_on": "2027-01-14"
+    },
+    {
+      "civil_daylight_date": "2027-01-16",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 21,
+      "display_code": "NA21",
+      "begins_at_local_sunset_on": "2027-01-15"
+    },
+    {
+      "civil_daylight_date": "2027-01-17",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 22,
+      "display_code": "NA22",
+      "begins_at_local_sunset_on": "2027-01-16"
+    },
+    {
+      "civil_daylight_date": "2027-01-18",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 23,
+      "display_code": "NA23",
+      "begins_at_local_sunset_on": "2027-01-17"
+    },
+    {
+      "civil_daylight_date": "2027-01-19",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 24,
+      "display_code": "NA24",
+      "begins_at_local_sunset_on": "2027-01-18"
+    },
+    {
+      "civil_daylight_date": "2027-01-20",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 25,
+      "display_code": "NA25",
+      "begins_at_local_sunset_on": "2027-01-19"
+    },
+    {
+      "civil_daylight_date": "2027-01-21",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 26,
+      "display_code": "NA26",
+      "begins_at_local_sunset_on": "2027-01-20"
+    },
+    {
+      "civil_daylight_date": "2027-01-22",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 27,
+      "display_code": "NA27",
+      "begins_at_local_sunset_on": "2027-01-21"
+    },
+    {
+      "civil_daylight_date": "2027-01-23",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 11,
+      "month_name": "Nandor",
+      "day": 28,
+      "display_code": "NA28",
+      "begins_at_local_sunset_on": "2027-01-22"
+    },
+    {
+      "civil_daylight_date": "2027-01-24",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 1,
+      "display_code": "JI1",
+      "begins_at_local_sunset_on": "2027-01-23"
+    },
+    {
+      "civil_daylight_date": "2027-01-25",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 2,
+      "display_code": "JI2",
+      "begins_at_local_sunset_on": "2027-01-24"
+    },
+    {
+      "civil_daylight_date": "2027-01-26",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 3,
+      "display_code": "JI3",
+      "begins_at_local_sunset_on": "2027-01-25"
+    },
+    {
+      "civil_daylight_date": "2027-01-27",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 4,
+      "display_code": "JI4",
+      "begins_at_local_sunset_on": "2027-01-26"
+    },
+    {
+      "civil_daylight_date": "2027-01-28",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 5,
+      "display_code": "JI5",
+      "begins_at_local_sunset_on": "2027-01-27"
+    },
+    {
+      "civil_daylight_date": "2027-01-29",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 6,
+      "display_code": "JI6",
+      "begins_at_local_sunset_on": "2027-01-28"
+    },
+    {
+      "civil_daylight_date": "2027-01-30",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 7,
+      "display_code": "JI7",
+      "begins_at_local_sunset_on": "2027-01-29"
+    },
+    {
+      "civil_daylight_date": "2027-01-31",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 8,
+      "display_code": "JI8",
+      "begins_at_local_sunset_on": "2027-01-30"
+    },
+    {
+      "civil_daylight_date": "2027-02-01",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 9,
+      "display_code": "JI9",
+      "begins_at_local_sunset_on": "2027-01-31"
+    },
+    {
+      "civil_daylight_date": "2027-02-02",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 10,
+      "display_code": "JI10",
+      "begins_at_local_sunset_on": "2027-02-01"
+    },
+    {
+      "civil_daylight_date": "2027-02-03",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 11,
+      "display_code": "JI11",
+      "begins_at_local_sunset_on": "2027-02-02"
+    },
+    {
+      "civil_daylight_date": "2027-02-04",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 12,
+      "display_code": "JI12",
+      "begins_at_local_sunset_on": "2027-02-03"
+    },
+    {
+      "civil_daylight_date": "2027-02-05",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 13,
+      "display_code": "JI13",
+      "begins_at_local_sunset_on": "2027-02-04"
+    },
+    {
+      "civil_daylight_date": "2027-02-06",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 14,
+      "display_code": "JI14",
+      "begins_at_local_sunset_on": "2027-02-05"
+    },
+    {
+      "civil_daylight_date": "2027-02-07",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 15,
+      "display_code": "JI15",
+      "begins_at_local_sunset_on": "2027-02-06"
+    },
+    {
+      "civil_daylight_date": "2027-02-08",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 16,
+      "display_code": "JI16",
+      "begins_at_local_sunset_on": "2027-02-07"
+    },
+    {
+      "civil_daylight_date": "2027-02-09",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 17,
+      "display_code": "JI17",
+      "begins_at_local_sunset_on": "2027-02-08"
+    },
+    {
+      "civil_daylight_date": "2027-02-10",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 18,
+      "display_code": "JI18",
+      "begins_at_local_sunset_on": "2027-02-09"
+    },
+    {
+      "civil_daylight_date": "2027-02-11",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 19,
+      "display_code": "JI19",
+      "begins_at_local_sunset_on": "2027-02-10"
+    },
+    {
+      "civil_daylight_date": "2027-02-12",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 20,
+      "display_code": "JI20",
+      "begins_at_local_sunset_on": "2027-02-11"
+    },
+    {
+      "civil_daylight_date": "2027-02-13",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 21,
+      "display_code": "JI21",
+      "begins_at_local_sunset_on": "2027-02-12"
+    },
+    {
+      "civil_daylight_date": "2027-02-14",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 22,
+      "display_code": "JI22",
+      "begins_at_local_sunset_on": "2027-02-13"
+    },
+    {
+      "civil_daylight_date": "2027-02-15",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 23,
+      "display_code": "JI23",
+      "begins_at_local_sunset_on": "2027-02-14"
+    },
+    {
+      "civil_daylight_date": "2027-02-16",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 24,
+      "display_code": "JI24",
+      "begins_at_local_sunset_on": "2027-02-15"
+    },
+    {
+      "civil_daylight_date": "2027-02-17",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 25,
+      "display_code": "JI25",
+      "begins_at_local_sunset_on": "2027-02-16"
+    },
+    {
+      "civil_daylight_date": "2027-02-18",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 26,
+      "display_code": "JI26",
+      "begins_at_local_sunset_on": "2027-02-17"
+    },
+    {
+      "civil_daylight_date": "2027-02-19",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 27,
+      "display_code": "JI27",
+      "begins_at_local_sunset_on": "2027-02-18"
+    },
+    {
+      "civil_daylight_date": "2027-02-20",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 12,
+      "month_name": "Jirah",
+      "day": 28,
+      "display_code": "JI28",
+      "begins_at_local_sunset_on": "2027-02-19"
+    },
+    {
+      "civil_daylight_date": "2027-02-21",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 1,
+      "display_code": "AP1",
+      "begins_at_local_sunset_on": "2027-02-20"
+    },
+    {
+      "civil_daylight_date": "2027-02-22",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 2,
+      "display_code": "AP2",
+      "begins_at_local_sunset_on": "2027-02-21"
+    },
+    {
+      "civil_daylight_date": "2027-02-23",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 3,
+      "display_code": "AP3",
+      "begins_at_local_sunset_on": "2027-02-22"
+    },
+    {
+      "civil_daylight_date": "2027-02-24",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 4,
+      "display_code": "AP4",
+      "begins_at_local_sunset_on": "2027-02-23"
+    },
+    {
+      "civil_daylight_date": "2027-02-25",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 5,
+      "display_code": "AP5",
+      "begins_at_local_sunset_on": "2027-02-24"
+    },
+    {
+      "civil_daylight_date": "2027-02-26",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 6,
+      "display_code": "AP6",
+      "begins_at_local_sunset_on": "2027-02-25"
+    },
+    {
+      "civil_daylight_date": "2027-02-27",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 7,
+      "display_code": "AP7",
+      "begins_at_local_sunset_on": "2027-02-26"
+    },
+    {
+      "civil_daylight_date": "2027-02-28",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 8,
+      "display_code": "AP8",
+      "begins_at_local_sunset_on": "2027-02-27"
+    },
+    {
+      "civil_daylight_date": "2027-03-01",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 9,
+      "display_code": "AP9",
+      "begins_at_local_sunset_on": "2027-02-28"
+    },
+    {
+      "civil_daylight_date": "2027-03-02",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 10,
+      "display_code": "AP10",
+      "begins_at_local_sunset_on": "2027-03-01"
+    },
+    {
+      "civil_daylight_date": "2027-03-03",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 11,
+      "display_code": "AP11",
+      "begins_at_local_sunset_on": "2027-03-02"
+    },
+    {
+      "civil_daylight_date": "2027-03-04",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 12,
+      "display_code": "AP12",
+      "begins_at_local_sunset_on": "2027-03-03"
+    },
+    {
+      "civil_daylight_date": "2027-03-05",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 13,
+      "display_code": "AP13",
+      "begins_at_local_sunset_on": "2027-03-04"
+    },
+    {
+      "civil_daylight_date": "2027-03-06",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 14,
+      "display_code": "AP14",
+      "begins_at_local_sunset_on": "2027-03-05"
+    },
+    {
+      "civil_daylight_date": "2027-03-07",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 15,
+      "display_code": "AP15",
+      "begins_at_local_sunset_on": "2027-03-06"
+    },
+    {
+      "civil_daylight_date": "2027-03-08",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 16,
+      "display_code": "AP16",
+      "begins_at_local_sunset_on": "2027-03-07"
+    },
+    {
+      "civil_daylight_date": "2027-03-09",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 17,
+      "display_code": "AP17",
+      "begins_at_local_sunset_on": "2027-03-08"
+    },
+    {
+      "civil_daylight_date": "2027-03-10",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 18,
+      "display_code": "AP18",
+      "begins_at_local_sunset_on": "2027-03-09"
+    },
+    {
+      "civil_daylight_date": "2027-03-11",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 19,
+      "display_code": "AP19",
+      "begins_at_local_sunset_on": "2027-03-10"
+    },
+    {
+      "civil_daylight_date": "2027-03-12",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 20,
+      "display_code": "AP20",
+      "begins_at_local_sunset_on": "2027-03-11"
+    },
+    {
+      "civil_daylight_date": "2027-03-13",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 21,
+      "display_code": "AP21",
+      "begins_at_local_sunset_on": "2027-03-12"
+    },
+    {
+      "civil_daylight_date": "2027-03-14",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 22,
+      "display_code": "AP22",
+      "begins_at_local_sunset_on": "2027-03-13"
+    },
+    {
+      "civil_daylight_date": "2027-03-15",
+      "weekday": "Monday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 23,
+      "display_code": "AP23",
+      "begins_at_local_sunset_on": "2027-03-14"
+    },
+    {
+      "civil_daylight_date": "2027-03-16",
+      "weekday": "Tuesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 24,
+      "display_code": "AP24",
+      "begins_at_local_sunset_on": "2027-03-15"
+    },
+    {
+      "civil_daylight_date": "2027-03-17",
+      "weekday": "Wednesday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 25,
+      "display_code": "AP25",
+      "begins_at_local_sunset_on": "2027-03-16"
+    },
+    {
+      "civil_daylight_date": "2027-03-18",
+      "weekday": "Thursday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 26,
+      "display_code": "AP26",
+      "begins_at_local_sunset_on": "2027-03-17"
+    },
+    {
+      "civil_daylight_date": "2027-03-19",
+      "weekday": "Friday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 27,
+      "display_code": "AP27",
+      "begins_at_local_sunset_on": "2027-03-18"
+    },
+    {
+      "civil_daylight_date": "2027-03-20",
+      "weekday": "Saturday",
+      "crown_year": 1993,
+      "month_number": 13,
+      "month_name": "Apostar",
+      "day": 28,
+      "display_code": "AP28",
+      "begins_at_local_sunset_on": "2027-03-19"
+    },
+    {
+      "civil_daylight_date": "2027-03-21",
+      "weekday": "Sunday",
+      "crown_year": 1993,
+      "month_number": null,
+      "month_name": "Alignment Day",
+      "day": null,
+      "display_code": "ALIGN",
+      "begins_at_local_sunset_on": "2027-03-20"
+    }
+  ]
+}

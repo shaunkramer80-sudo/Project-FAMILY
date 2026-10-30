@@ -1,0 +1,142 @@
+SOURCE: portable/PROJECT_FAMILY/MANIFEST.json
+CLASSIFICATION: SOURCE RECORD; OLDER INSTRUCTIONS MAY BE SUPERSEDED
+LINES: 1-136
+ORIGINAL_SHA256: 8bf2d85827c6823603a4286eb89e20faf77841cd9a3a3756d6cf8ff9cd5f1a8b
+Current user instructions and 00_CURRENT_OPERATOR.md take precedence.
+
+{
+  "created_on": "2026-10-29",
+  "scope": "Enumerated private transfer; not all source code/data",
+  "files": [
+    {
+      "path": "CROWN_1993_DATE_MAP.json",
+      "bytes": 95313,
+      "sha256": "cd29a42bba0b05b53e3a462e54ec7a558e73acba5d6ae9f719672e99323c35f5"
+    },
+    {
+      "path": "PROJECT_FAMILY_COPY_ALL.html",
+      "bytes": 54486,
+      "sha256": "b9bc19ee5e2c46c87bffdad1978d7ece866beb57e6a5fec073e59691d1a38575"
+    },
+    {
+      "path": "PROJECT_FAMILY_MASTER_HANDOFF.md",
+      "bytes": 52257,
+      "sha256": "efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88"
+    },
+    {
+      "path": "PROJECT_FAMILY_MASTER_HANDOFF.txt",
+      "bytes": 52257,
+      "sha256": "efc759187801d9d47732a45b078045980d7f717db3e9762a9a0e8f28be03ef88"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 2170,
+      "sha256": "5df78867def88778f222aa994bbd3bf779ea814c3e70a33b59a544fa5bad34d9"
+    },
+    {
+      "path": "SOURCES_AND_LIMITS.md",
+      "bytes": 2979,
+      "sha256": "947646e51c373a4d5f9351efbb1ccc169b3e68391b6fab30601bd5c868c87b01"
+    },
+    {
+      "path": "formula_vault/00_FORMULA_VAULT_START_HERE.md",
+      "bytes": 545,
+      "sha256": "9100bffde68a8f03be74087c038f02d0113711f62687529e7a1250e6adba2f87"
+    },
+    {
+      "path": "formula_vault/F-002_NO-VIG_BASELINE.md",
+      "bytes": 741,
+      "sha256": "1b971a2540e7249986edd51863771f92e4c7c52f330129adbc2cf1110fc1d860"
+    },
+    {
+      "path": "formula_vault/F-003_BETA-BINOMIAL_HIT_RATE.md",
+      "bytes": 735,
+      "sha256": "186c8f02baf75b4fecacbcd3eefa88fc4ef6d8ce104c6d5e5447f58dd10d18bc"
+    },
+    {
+      "path": "formula_vault/F-004_EXPONENTIALLY_WEIGHTED_OPPORTUNITY.md",
+      "bytes": 735,
+      "sha256": "3c4b9dcdc2615f0f6c09acae08541889a5cae48a9907967568e60d7028a1bd4d"
+    },
+    {
+      "path": "formula_vault/F-005_OPPONENT-ADJUSTED_OPPORTUNITY.md",
+      "bytes": 733,
+      "sha256": "fc806f159a5f3dc1f59f13c1514f7c1d7dd6d91efd71fbdc81b45e2332a13cc8"
+    },
+    {
+      "path": "formula_vault/F-006_PRICE_EDGE.md",
+      "bytes": 695,
+      "sha256": "7228113186231b291d561c9a1be8153fde015c70fd141972cc2928a35931b446"
+    },
+    {
+      "path": "formula_vault/F-007_JOINT_PARLAY_PROBABILITY.md",
+      "bytes": 749,
+      "sha256": "fd65d95f3c84632c0236e66614c8b8ef44720fc2e267e388e4e05a80e05f8c3a"
+    },
+    {
+      "path": "formula_vault/F-008_PARLAY_PAYOFF_AND_TARGET_FEASIBILITY.md",
+      "bytes": 764,
+      "sha256": "8e98a00376aa2c69e65daca5da3082579e15d29be4d67b6260c8b80f45c764e6"
+    },
+    {
+      "path": "formula_vault/F-009_ROLLING_CALIBRATION_ERROR.md",
+      "bytes": 686,
+      "sha256": "f97a034db5b7364904465abf6544582fb6a0d758f9391aa9885162df07305134"
+    },
+    {
+      "path": "formula_vault/F-010_EXPECTED_LOG_BANKROLL_GROWTH.md",
+      "bytes": 733,
+      "sha256": "8ed9dc5c7a796208f69eb56ab3e69083ccbed26a9210415a2db2b69244025111"
+    },
+    {
+      "path": "formula_vault/F-011_SAME-DAY_SETTLEMENT_EXPOSURE.md",
+      "bytes": 760,
+      "sha256": "3e8016f7d913422cb5c03d1e3e1106eb73608d8bfc17267637654f54870821c2"
+    },
+    {
+      "path": "formula_vault/F-012_BONUS_BET_EXPECTED_CASH_VALUE.md",
+      "bytes": 737,
+      "sha256": "893181f777aa98b27327981e97888c8135c76f30eee1ded744e35be8a2826933"
+    },
+    {
+      "path": "formula_vault/START_HERE.md",
+      "bytes": 2107,
+      "sha256": "ece210398db286a8b6ebdfbbe17e4dc911dc0f81300310cbcd590b2be4292487"
+    },
+    {
+      "path": "source/FAMILY_COMMAND_STATE.json",
+      "bytes": 270485,
+      "sha256": "e146aad4c50888b436a7afac9b426c8b0a1b5fd9d568a99226d3047baf6e1bb4"
+    },
+    {
+      "path": "source/FAMILY_MODE_HANDOFF_START_HERE.md",
+      "bytes": 803231,
+      "sha256": "56dedd01c1bf97b9a05dc7f59926c7bb4a39600a230e8b50557ba734ad9c1bd4"
+    },
+    {
+      "path": "source/FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03.md",
+      "bytes": 7548,
+      "sha256": "23cc736591d9ab9041c5b4c353fb7e0aafc3d050b6c150f27e9dff106a697197"
+    },
+    {
+      "path": "source/FAMILY_SHAUN_OPERATOR_PROFILE.json",
+      "bytes": 13922,
+      "sha256": "717357259bac1309892d3472ce718350cf2f7a732c54abe3b17b2f5d4051e8c0"
+    },
+    {
+      "path": "source/MIDKNIGHT_120_CARD_RULES_AND_MIGRATION.md",
+      "bytes": 4094,
+      "sha256": "3d78797f0ccc3a2bd6d562d10e961b9820b10f6aaf7e4cc0ba344e8c4ea13a32"
+    },
+    {
+      "path": "source/MIDKNIGHT_BASEBALL_SLICE14_RELEASE_NOTES.md",
+      "bytes": 1893,
+      "sha256": "f4da68d9f35301ebe4acffdfd6735ef7468a3fd282badfa8a2072456973188de"
+    },
+    {
+      "path": "source/MIDKNIGHT_DYNASTY_v7.7_RELEASE_NOTES.md",
+      "bytes": 5150,
+      "sha256": "29ad7a5581b6a5394a705f2751ea96f269b4d86ee92df9cf4960e642bdb07b41"
+    }
+  ]
+}
