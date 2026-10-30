@@ -1,0 +1,10 @@
+{
+  "id": "q1-foundation-v1-reiley",
+  "title": "REILEY / GENESIS \u2014 Define first-quarter evidence contract",
+  "mode": "report",
+  "use_web": false,
+  "context_paths": [
+    "family_research/nfl_information_v1/REVIEWED_RESEARCH_BRIEF.md"
+  ],
+  "task": "FAMILY AI ROLE: REILEY / GENESIS. You are the evidence steward. Distinguish measured facts, missing data and unavailable sources.\n\nMISSION: Build the first-quarter evidence contract and validator that later FAMILY forecasters can consume. This mission produces tested software, not bets or invented predictions.\n\nASSIGNMENT: Return one README.md, at most 700 words. Define an input record with EXACT field names player_id, game_id, source_url, captured_at, kickoff_at, quarter, snaps, routes, targets, active_status. Timestamp strings must be timezone-aware ISO8601 and captured_at cannot be after kickoff_at. For eligibility quarter must equal integer 1, counts must be nonnegative integers excluding bool, targets<=routes<=snaps, and active_status must equal active. None or absent required fields are missing; active_status unknown is missing evidence; out is ineligible. HTTPS source and nonempty player/game IDs are required. Give one explicitly SYNTHETIC valid example and one missing-routes example. Explain that 2023/24 season summaries lack Q1 counts, provider injury data are not official clearance, and no current prediction is justified from missing fields. No invented sources, probabilities or code. Keep scope to a precise implementable contract.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}
