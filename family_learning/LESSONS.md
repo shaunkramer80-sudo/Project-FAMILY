@@ -15,3 +15,8 @@ New experience goes into `family_learning/candidates/` and the recent index. It 
 8. **Complete schedule beats a shortened answer.** The first live NBA source returned ten games but the model's prose listed eight. The tool now returns explicit game_count plus a complete CSV. The corrected live test checked the ten CSV rows and exact reply count. Evidence: family_operations/OPERATIONS_RECEIPT.json, run40986998235. Never claim a partial listing is the whole slate.
 
 9. **A reviewer can misread correct code.** BILL's Q1 review claimed that an exact-int guard allowed booleans and that timestamps lacked timezone checks. Source inspection and the unchanged external acceptance tests refuted those claims. Preserve the critique and the correction; do not alter code merely because a model says it is wrong. Evidence: family_team/PRIMARY_REVIEW.md and worker run40988284321.
+
+
+## Verified correction — intent sprint toy-score failure
+
+NED's CSV-sum proposal, CLINT's endorsement, and SHAY's fixed-score fallback do not test a Q1 forecasting question. A warning-printing counter does not stop a GPU. Never promote agreement among roles sharing a model as independent evidence. See family_team/SPRINT_REVIEW.md and the three preserved sprint reports. Primary code now checks supplied source-game and timing lineage with14 tests; real source authentication/data acquisition and predictive validation remain separate work.
