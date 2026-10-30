@@ -1,0 +1,13 @@
+{
+  "id": "nfl-source-challenge-v1",
+  "title": "NFL data gaps and next mismatch experiments",
+  "mode": "report",
+  "use_web": false,
+  "context_paths": [
+    "family_research/nfl_information_v1/DATA_BRIEF.md",
+    "family_research/nfl_information_v1/FEATURE_REGISTRY.json",
+    "family_research/nfl_information_v1/PROTOCOL.md",
+    "family_research/nfl_information_v1/model_diagnostic.json"
+  ],
+  "task": "SHAUN wants useful predictive insight from real player movement, opportunity, efficiency and matchup information, with cost control. Read the supplied source material. Write a concise README.md research report (at most800 words) with: 1. exactly what data is acquired vs missing; 2. five ranked testable mismatch hypotheses, stating mechanism, required source/denominator, pregame timing rule, target outcome, baseline, evaluation metric and a clear condition that would falsify each idea; 3. why 25+ yards is not a claim of75 yards or2 touchdowns; 4. next acquisition priorities using existing/free sources first. Mention the real 0.1842-yard MAE gain without calling it a profitable edge, calibration, independent confirmation or live prediction. Treat all untested hypotheses as untested. Historical participation is postseason-published and2024NGS is partial. No fabricated game/player examples, probabilities, current prices or source reading; no web call needed because sources are supplied. No code, installs or other files. Return the required JSON envelope with summary and files containing README.md."
+}

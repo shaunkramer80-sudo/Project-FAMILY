@@ -1,0 +1,10 @@
+{
+  "library_file_id": "libfile_aaff89aa129481919eacb000f307fa22",
+  "file_name": "FAMILY_NFL_INFORMATION_SOURCE_2026-10-29.zip",
+  "sha256": "fcfe2c8b2a298a4bee1650c195edbf73d9c37a056f78835d64e64b8dc6e7f52d",
+  "size_bytes": 7144899,
+  "source_files": 10,
+  "contains": "Raw source bytes, exact hashes, strict-prior feature rows and all exclusion records. No credentials or private conversations.",
+  "use": "retrospective development only; no protected holdout or live price data",
+  "preservation": "Resolve the existing Library identity rather than claiming these raw files are embedded in Git or the AI model weights."
+}

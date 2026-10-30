@@ -62,3 +62,13 @@ No paid feeds or model calls are used by these commands. They fetch only the
 declared season files. New provider revisions create different source hashes;
 use the preserved original bytes for an exact replay. The existing RunPod still
 bills while running; these data tools do not control its power state.
+
+## Checked opportunity arithmetic
+
+opportunity_projection.py implements expected receiving production from supplied
+routes, target rate, catch rate and yards per catch; a clearly labelled Poisson
+at-least-one benchmark; and quote EV with pushes. Missing inputs stay None.
+The primary assistant wrote this helper and its five fixed acceptance checks
+pass (19 feature/helper tests total). Two worker code attempts failed before
+publication; they remain in the receipt history, not disguised as successes.
+The next worker job is a bounded source and hypothesis review.

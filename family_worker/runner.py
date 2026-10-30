@@ -282,7 +282,9 @@ def test_files(files, acceptance=None):
             output = log.read(20000).decode(errors="replace")
         count = re.search(r"Ran (\d+) tests?", output)
         if run.returncode != 0 or not count or int(count.group(1)) < 1:
-            raise Failure("Generated tests failed; unverified code was not published")
+            failure=Failure("Generated tests failed; unverified code was not published")
+            failure.test_diagnostics={'exit_code':run.returncode,'log':output[-8000:]}
+            raise failure
         return {"passed": True, "count": int(count.group(1)), "log": output[-8000:],
                 "network": "disabled", "credentials": "not mounted", "timeout_seconds": 60}
 
@@ -361,6 +363,8 @@ def run():
         if hasattr(exc,'model_requests'):
             evidence['model_requests'] = exc.model_requests
             evidence['response_metadata'] = exc.response_metadata
+        if hasattr(exc,'test_diagnostics'):
+            evidence['test_diagnostics'] = exc.test_diagnostics
     gh.put(receipt_path, json.dumps(evidence, indent=2), "FAMILY worker result " + job_id)
     status = "# FAMILY background worker\n\nLatest job: " + job_id + "\n\nStatus: " + evidence["status"] + "\n\n"
     status += evidence.get("chat_url", evidence.get("output_url", evidence.get("error", ""))) + "\n"
