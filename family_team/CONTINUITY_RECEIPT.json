@@ -1,0 +1,12 @@
+{
+  "status": "SAVED_AND_READ_BACK",
+  "model": "shotime-family",
+  "base_model": "gpt-oss:20b",
+  "model_calls": 0,
+  "system_sha256": "8805e263af907bb1a8901c445d6bccc81a45d4e13b14041c37703bbdc7938129",
+  "knowledge_collections_preserved": 1,
+  "tools_preserved": [
+    "family_operations"
+  ],
+  "role_contexts": 40
+}
