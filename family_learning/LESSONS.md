@@ -1,0 +1,13 @@
+# FAMILY — verified operating lessons
+
+These are tested operating corrections, not trained model weights or validated betting signals.
+
+1. **Branch is not a folder.** In failed phone calls on October29, branch names were prefixed to file paths. Real successful read: `main`, path `family_research/nfl_information_v1/phone_repair/SF_USAGE_RESULT.json`. The helper now routes files automatically. Evidence: `family_research/nfl_information_v1/phone_repair/REPAIR_RECEIPT.json`.
+2. **Keep denominators distinct.** The first repaired model reply wrongly labelled five flagged cases as all eligible cases and three failures as all flagged cases. The final exact JSON read passed: 46 eligible, five flagged, two above baseline, three not above. Use calculated fields; never count only displayed examples.
+3. **Missing is not zero.** Current snapshots have no all-player routes, true offensive snap totals or Q1 target counts. On-field FTN records include special teams; counting all as offensive snaps is wrong. Empty numeric CSV entries and nonfinite values remain missing in the calculations.
+4. **Historical is not current.** The 2023/2024 files are reused development data. Fetch current game/availability evidence separately. Current schedule access does not itself verify injuries or player roles.
+5. **Evidence beats pattern stories.** Five SF cases met the exploratory target-rise rule; only two exceeded the six-game yardage baseline next game. This is not validation of a profitable breakout rule. Keep counterexamples and all eligible rows.
+6. **Forecasting does not require a price.** Missing sportsbook prices block only price-based value/payout calculations. Forecast uncertainty still requires honest measurement.
+7. **A file must actually exist.** For a file request, create it with `save_report` or `analyze_csv`, and return the resulting download URL. Never substitute a shell command, file ID list, or promise.
+
+New experience goes into `family_learning/candidates/` and the recent index. It remains unverified until a reproducible check supports promotion. A model must not declare its own invented observation verified, alter frozen tests after seeing outcomes, open protected holdouts, or promote an untested formula.
