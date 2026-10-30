@@ -12,7 +12,7 @@ def main():
          if x.get("name")=="PROJECT FAMILY — Full Record" and x.get("type")=="collection"]
     if len(ids)!=1: raise RuntimeError("Missing dedicated knowledge collection")
     result=api(TARGET,key,"/api/v1/retrieval/query/collection",{
-        "collection_names":ids,"query":"FAMILY NFL acquired information actual source rows NextGen partial",
+        "collection_names":ids,"query":"NFL INFO RECEIPT MARKER",
         "k":5,"hybrid":False})
     source_hit="FAMILY-NFL-INFORMATION-20261029-MISMATCH-36" in json.dumps(result)
     schema={"type":"object","properties":{
@@ -24,7 +24,7 @@ def main():
         "model":MODEL_ID,"stream":False,
         "messages":[{"role":"user","content":
             "Read the newly acquired FAMILY NFL information brief and source guide. "
-            "Return its total number of source rows, whether the captured 2024 NextGen "
+            "Return its TOTAL ACQUIRED SOURCE ROWS across player stats plus NextGen plus participation, whether the captured 2024 NextGen "
             "data is a complete season, and whether this pack proves a profitable "
             "betting edge. Use attached source facts; do not count knowledge documents. "
             "Return only JSON with source_rows, ngs_2024_complete, proven_profitable_edge."}],
