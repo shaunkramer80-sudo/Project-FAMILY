@@ -1,0 +1,15 @@
+{
+  "role_id": "clint",
+  "max_requests": 1,
+  "max_output_tokens": 2400,
+  "id": "family-intent-sprint-v1-clint",
+  "title": "CLINT \u2014 Clint challenge",
+  "mode": "report",
+  "use_web": false,
+  "context_paths": [
+    "family_team/role_contexts/clint.md",
+    "family_team/SPRINT_BRIEF.md",
+    "family_worker/projects/family-intent-sprint-v1-ned/README.md"
+  ],
+  "task": "FAMILY AI ROLE: CLINT. Use your supplied role context and commander intent. One finite report, no follow-up questions.\n\nMISSION: Carry SHAUN's spirit and intent into a concrete FAMILY build plan, with Reiley bridging Genesis and the Tree of Knowledge, Ned exploring creation, Clint challenging and Shay converging.\n\nASSIGNMENT: Read Ned's actual output. Produce README.md in at most240words: the strongest direction, three concrete failure modes, and a better test for each. Preserve useful creativity. Consider EDGE, RED TEAM, LENS and guardian perspectives; do not claim those individual roles separately ran.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}
