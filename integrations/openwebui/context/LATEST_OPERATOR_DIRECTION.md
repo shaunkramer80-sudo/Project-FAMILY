@@ -75,3 +75,28 @@ FAMILY WORKER chat. To pause future work, set family_worker/control.json enabled
 to false and verify it. Limits: one job/run,8/UTCday,2completion requests/job,
 7minute workflow timeout. Do not put credentials in tasks or claim generated
 code was deployed into production. Preserve prior research and the user's work.
+
+
+## NFL information expansion — October29,2026 (latest)
+SHAUN authorized expanding the repository and feeding the phone AI reliable
+player-usage, movement, matchup and formula information to find real predictive
+advantages. Main commit c567bdab4858759488251741dbdbdda1eb1a8e59 adds the pack at
+family_research/nfl_information_v1/. It includes ten captured 2023/2024 source
+files summarized as106069 source rows,32 historical team cards and36 feature
+and formula definitions. Exact hashes and coverage are retained. Original
+Formula Vault, research and protected holdouts remain unchanged.
+This is evidence and context, not weight training or equality to ChatGPT.
+Do not present2024 team cards as current rosters. Current injuries, exact quotes,
+full player tracking and all-player route counts are still unacquired.
+NGS2024 is only a small partial snapshot. FTN participation files are released
+after the postseason and cannot be treated as known before those past games.
+An actual prior-only receiving-yardage diagnostic (train2023 n1376, reused2024
+n1348) has MAE21.3419 baseline versus21.1577 candidate: only0.1842yards lower,
+not calibrated win probability, statistical proof, or a profitable edge.
+The connected worker is now being given source context plus a tested opportunity
+calculation task and a critical source/mismatch review. Read its actual receipts
+before claiming those jobs completed. context_paths can provide up to4 small
+.md/.json/.txt files under family_research/nfl_information_v1/ (24KB combined).
+Use use_web:false for supplied-context work to avoid redundant search.
+Prioritize opportunity/role, then matchup/efficiency, then exact price. Preserve
+misses; separate measured facts, model assumptions and untested hypotheses.

@@ -69,3 +69,10 @@ jobs:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         shell: bash
         run: python3 integrations/openwebui/verify_full_record.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify one real reply from the new NFL information
+        if: steps.connection.outputs.ready == 'true' && contains(github.event.head_commit.message, '[verify-nfl-info]')
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        shell: bash
+        run: python3 integrations/openwebui/verify_nfl_information.py | tee -a "$GITHUB_STEP_SUMMARY"
