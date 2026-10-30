@@ -71,7 +71,7 @@ def publish_status(gh,states):
     lines+=['','One GPU, three finite stages. Maximum two model calls per stage. Failed stages block their dependents.','',
             'SHAY coordinates the handoffs. NED, ORACLE, RED TEAM and NOAH are planned for later missions; they have not all run.','',
             'Completed software and reports still require review. This is not a calibrated prediction engine or a production release.','',
-            'Refresh this page for the latest recorded status. Use the normal FAMILY chat for new instructions.']
+            '[Read the primary review and corrections](https://github.com/shaunkramer80-sudo/Project-FAMILY/blob/main/family_team/PRIMARY_REVIEW.md)', '', 'Refresh this page for the latest recorded status. Use the normal FAMILY chat for new instructions.']
     content='\n'.join(lines)
     try: saved=json.loads(gh.read('family_team/chat.json'))
     except Exception: saved=None
