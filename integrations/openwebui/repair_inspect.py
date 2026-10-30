@@ -26,5 +26,15 @@ for mid,m in msgs.items():
     else: print(k,safe(v))
 record=api(TARGET,key,"/api/v1/models/export?ids="+MODEL_ID)[0]
 print("MODEL_META",safe({k:v for k,v in record.get("meta",{}).items() if k in ["toolIds","capabilities"]}))
-o=api(TARGET,key,"/openapi.json")
-print("RELEVANT_ENDPOINTS",safe({p:list(v) for p,v in o.get("paths",{}).items() if ("tool" in p or "config" in p) and not "oauth" in p}))
+
+for m in msgs.values():
+ if m.get("role")=="assistant" and "get_file_contents" in json.dumps(m):
+  out=m.get("output")
+  print("OUTPUT_TYPE",type(out).__name__)
+  if isinstance(out,list):
+   for item in out:
+    if "get_file_contents" in json.dumps(item) or item.get("type") in ("function_call_output","tool_result"):
+     print("OUTPUT_ITEM",safe(item))
+  else: print("OUTPUT",safe(out))
+cfg=api(TARGET,key,"/api/v1/configs/tool_servers")
+print("CONNECTIONS",safe([{k:v for k,v in c.items() if k not in ("key","headers")} for c in cfg.get("TOOL_SERVER_CONNECTIONS",[])]))
