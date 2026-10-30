@@ -11,19 +11,34 @@
       "role_instruction": "You are the evidence steward. Distinguish measured facts, missing data and unavailable sources.",
       "mode": "report",
       "depends_on": [],
-      "context_paths": ["family_research/nfl_information_v1/REVIEWED_RESEARCH_BRIEF.md"],
+      "context_paths": [
+        "family_research/nfl_information_v1/REVIEWED_RESEARCH_BRIEF.md"
+      ],
       "task": "Return one README.md, at most 700 words. Define an input record with EXACT field names player_id, game_id, source_url, captured_at, kickoff_at, quarter, snaps, routes, targets, active_status. Timestamp strings must be timezone-aware ISO8601 and captured_at cannot be after kickoff_at. For eligibility quarter must equal integer 1, counts must be nonnegative integers excluding bool, targets<=routes<=snaps, and active_status must equal active. None or absent required fields are missing; active_status unknown is missing evidence; out is ineligible. HTTPS source and nonempty player/game IDs are required. Give one explicitly SYNTHETIC valid example and one missing-routes example. Explain that 2023/24 season summaries lack Q1 counts, provider injury data are not official clearance, and no current prediction is justified from missing fields. No invented sources, probabilities or code. Keep scope to a precise implementable contract."
     },
     {
       "id": "02-validator",
-      "job_id": "q1-foundation-v1-forge",
+      "job_id": "q1-foundation-v1-forge-r2",
       "agent": "FORGE / NANDO",
       "title": "Build and test Q1 input validator",
       "role_instruction": "Implement the exact contract with small standard-library Python. Do not execute code on the host or change production.",
       "mode": "code",
-      "depends_on": ["01-data-contract"],
-      "dependency_files": {"01-data-contract": ["README.md"]},
-      "task": "Return q1_contract.py, test_q1_contract.py and README.md only. Implement validate(record) returning a dict with eligible: bool, missing: sorted list of field names, errors: list of human-readable strings. Required fields player_id, game_id, source_url, captured_at, kickoff_at, quarter, snaps, routes, targets, active_status. Missing/None/empty string fields go into missing. active_status unknown goes into missing; any value except active is ineligible. quarter must be integer 1 and bool is invalid. snaps/routes/targets must be nonnegative integers excluding bool; targets<=routes<=snaps. source_url must be a valid https URL with a host. player_id/game_id must be nonempty strings. Timestamps must be timezone-aware ISO8601 and captured_at<=kickoff_at. Never mutate the input and never replace missing values with zero. Bad input including None, strings or lists must return eligible false without throwing. Only eligible true if both missing and errors are empty and all rules pass. No I/O, network, dependencies, fitting, predictions or synthetic data in real forecasts. Add unittests. Keep module below 120 lines. Fixed external acceptance tests will also run. README describes actual behavior, not a claim you ran tests."
+      "depends_on": [
+        "01-data-contract"
+      ],
+      "dependency_files": {
+        "01-data-contract": [
+          "README.md"
+        ]
+      },
+      "task": "Produce q1_contract.py by copying the supplied primary-reviewed q1_contract_reference.py EXACTLY, without changing behavior. Add test_q1_contract.py with meaningful unittest checks and README.md stating this uses a primary-assistant reference repair, not code invented independently. In particular, malformed non-dict input must return ineligible, bool True is not integer quarter 1, HTTPS URL must have a host, missing fields belong in missing and need not duplicate errors. Preserve the scope limits from Q1_REPAIR_NOTES.md: this checks historical feature snapshots and cannot validate real event provenance or calibration. Return only these three files in the required JSON. The unchanged fixed external acceptance tests will run.",
+      "previous_attempts": [
+        "q1-foundation-v1-forge"
+      ],
+      "context_paths": [
+        "family_worker/projects/primary-q1-repair/q1_contract_reference.py",
+        "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md"
+      ]
     },
     {
       "id": "03-independent-review",
@@ -32,9 +47,22 @@
       "title": "Review validator independently",
       "role_instruction": "Review the supplied implementation independently of its builder. Do not infer acceptance just because tests passed; identify gaps and counterexamples.",
       "mode": "report",
-      "depends_on": ["02-validator"],
-      "dependency_files": {"02-validator": ["q1_contract.py", "test_q1_contract.py", "README.md"]},
-      "task": "Return one README.md below 900 words. Review the supplied q1_contract.py and tests against the exact evidence contract. Identify at least three adversarial input cases and whether code handles them; cite function behavior, not invented execution. Verdict must be PASS_FOR_FURTHER_REVIEW, REVISE, or HOLD. State what still prevents real forecasts: no acquired Q1 routes/snaps, no calibration/backtest, no official live active-roster check in this module. You cannot approve production, place bets, rewrite source or claim independent model identity. Preserve substantive disagreement."
+      "depends_on": [
+        "02-validator"
+      ],
+      "dependency_files": {
+        "02-validator": [
+          "q1_contract.py",
+          "test_q1_contract.py",
+          "README.md"
+        ]
+      },
+      "task": "Return one README.md below 900 words. Review the supplied q1_contract.py and tests against the exact evidence contract. Identify at least three adversarial input cases and whether code handles them; cite function behavior, not invented execution. Verdict must be PASS_FOR_FURTHER_REVIEW, REVISE, or HOLD. State what still prevents real forecasts: no acquired Q1 routes/snaps, no calibration/backtest, no official live active-roster check in this module. You cannot approve production, place bets, rewrite source or claim independent model identity. Preserve substantive disagreement. Explicitly assess the reference repair and its limited ability to verify source-game provenance. If checks only validate structure, say so; never approve live forecasting.",
+      "context_paths": [
+        "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md"
+      ]
     }
-  ]
+  ],
+  "revision": 2,
+  "revision_reason": "Reviewed repair after first generated validator failed fixed acceptance. Original receipt and draft retained."
 }

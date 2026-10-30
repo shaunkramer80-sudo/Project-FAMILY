@@ -344,7 +344,7 @@ def run():
         evidence['context_sources'] = context_receipts
         result, requests = generate(prepared, key)
         evidence["model_requests"] = requests
-        acceptance = {"first-worker-job":"task_request_v1", "nfl-opportunity-v1":"opportunity_v1", "nfl-opportunity-v2":"opportunity_v1", "q1-foundation-v1-forge":"q1_contract_v1"}.get(job_id)
+        acceptance = {"first-worker-job":"task_request_v1", "nfl-opportunity-v1":"opportunity_v1", "nfl-opportunity-v2":"opportunity_v1", "q1-foundation-v1-forge":"q1_contract_v1", "q1-foundation-v1-forge-r2":"q1_contract_v1"}.get(job_id)
         tests = test_files(result["files"], acceptance) if job["mode"] == "code" else None
         evidence["tests"] = tests
         report = "# " + job.get("title", job_id) + "\n\n" + result["summary"] + "\n\n"
