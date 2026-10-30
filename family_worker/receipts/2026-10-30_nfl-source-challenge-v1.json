@@ -1,7 +1,35 @@
 {
   "id": "nfl-source-challenge-v1",
   "started_at": "2026-10-30T00:11:35.013848+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40978100403"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40978100403",
+  "context_sources": [
+    {
+      "path": "family_research/nfl_information_v1/DATA_BRIEF.md",
+      "sha256": "afe2044377bd293c0bbd5432829cb52e54185237e7ca8edf982dc26a4c7b3a6f"
+    },
+    {
+      "path": "family_research/nfl_information_v1/FEATURE_REGISTRY.json",
+      "sha256": "c43901a2c6f0692f7da26b73fe5a40d6083179d4c6de61e3991409e9b6f2d74f"
+    },
+    {
+      "path": "family_research/nfl_information_v1/PROTOCOL.md",
+      "sha256": "542e32e90d65f6686673ce33418ec6b65d60119091c0496fd8c6c041227a24f9"
+    },
+    {
+      "path": "family_research/nfl_information_v1/model_diagnostic.json",
+      "sha256": "1b6289a97870e71479e70a4600a364708da8d972866b318c7fcf5efb3d7aa64b"
+    }
+  ],
+  "model_requests": 1,
+  "tests": null,
+  "source_urls": [],
+  "finished_at": "2026-10-30T00:11:53.935142+00:00",
+  "output_commit": "aba6cd815f0e5fd407d20e07edcd783047309fef",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/nfl-source-challenge-v1/",
+  "files": [
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/8fc4c3d0-6c5d-42a8-bf82-b2179e228b4a"
 }
