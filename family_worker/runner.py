@@ -205,6 +205,7 @@ def generate(job, key):
               "No network, installation, credentials, external commands or modification of the host. "
               "Do not claim tests have run. Output at most six files, total 80000 bytes. "
               "For report jobs, output a README.md; distinguish facts from proposals and missing evidence. "
+              "Never invent numerical baselines or source coverage; use UNKNOWN where the supplied evidence does not provide them. "
               "You are creating artifacts; you cannot change your own worker or production app.")
     messages = [{"role": "system", "content": system},
                 {"role": "user", "content": job["task"]}]
@@ -295,6 +296,8 @@ def publish_chat(key, job, result, evidence):
               + "\nTests: " + (str(evidence["tests"]["count"]) + " passed in an isolated container."
                                  if evidence.get("tests") else "Report job; no code executed.")
               + "\nThis is an actual completed job. No change to the production AI or research models was deployed.")
+    if job['mode']=='report':
+        report += '\nResearch draft: execution completed; factual and statistical review is still required before relying on its claims.'
     uid, aid = "request-" + job["id"], "result-" + job["id"]
     stamp = int(time.time())
     messages = [

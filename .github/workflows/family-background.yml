@@ -33,8 +33,14 @@ jobs:
         env:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         run: python3 family_worker/install_chat.py
+      - name: Deliver the reviewed NFL brief
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[publish-research-review]')
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 family_worker/publish_research_brief.py
       - name: Run one queued job
         env:
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
           FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
         run: python3 family_worker/runner.py
+

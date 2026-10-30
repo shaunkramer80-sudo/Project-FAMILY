@@ -1,5 +1,9 @@
 # FAMILY NFL — acquired information and next research task
 
+TOTAL ACQUIRED SOURCE ROWS: 106,069 (106069).
+Breakdown: 11,250 player-stat + 2,732 NextGen + 92,087 participation rows = 106,069.
+These are source rows across three datasets, not unique games or independent observations.
+
 
 
 Actual source rows: 11,250 player-stat rows; 2,732 next-gen rows; 92,087 participation rows.
