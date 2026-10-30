@@ -24,15 +24,15 @@
           "id": "03-clint",
           "agent": "CLINT",
           "job_id": "family-intent-sprint-v1-clint",
-          "status": "queued",
-          "output_url": null,
-          "chat_url": null
+          "status": "completed",
+          "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-clint/",
+          "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/7004c8aa-3756-405c-a18b-56b9d3a25434"
         },
         {
           "id": "04-shay",
           "agent": "SHAY",
           "job_id": "family-intent-sprint-v1-shay",
-          "status": "waiting_for_dependency",
+          "status": "queued",
           "output_url": null,
           "chat_url": null
         }
@@ -69,7 +69,7 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 1,
+  "daily_jobs_remaining": 0,
   "limits": {
     "maximum_jobs_per_day": 12,
     "ordinary_jobs_per_day": 8,
