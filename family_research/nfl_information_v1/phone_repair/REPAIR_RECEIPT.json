@@ -1,0 +1,23 @@
+{
+  "status": "REPAIRED_AND_TESTED",
+  "date": "2026-10-29",
+  "cause": "Branch names were incorrectly prefixed to repository paths; a branch lacking the NFL pack was queried.",
+  "changes": [
+    "Explicit main/bridge routing",
+    "Result-first and bounded-failure instructions",
+    "Exact machine-count preservation",
+    "Publisher retains repair rules"
+  ],
+  "read_test": {
+    "run": 40984751332,
+    "result": "completed actual MCP file read; freeform answer mislabeled denominators"
+  },
+  "count_test": {
+    "run": 40984903465,
+    "result": "completed actual MCP JSON read and exact 46/5/2/3 response"
+  },
+  "result_chat": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/ee52fc6f-1f44-4e96-a988-e1e7d7a8804f",
+  "csv_sha256": "9c8a6e22525b4620699c7f00c4e0c5d1d778b08e2b2860073cbc8e7f276dc1cb",
+  "scope": "Historical exploratory SF target trend; not validated live forecasting, snap/route/quarter/video ingestion, or a general guarantee of factual accuracy.",
+  "spending": "Existing local model; no purchases; bounded verification only"
+}

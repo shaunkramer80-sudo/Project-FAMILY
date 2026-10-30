@@ -26,6 +26,6 @@ p=args.output_dir/'SF_USAGE_TREND_2023_2024.csv'
 with p.open('w') as f:
  w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(out)
 flags=[r for r in out if r['target_rise_without_yard_rise']]
-result={'eligible_rows':len(out),'flagged_rows':len(flags),'rows':flags,'source':'2023/2024 reused development data; exploratory, not validated','missing':['snap_count','routes_run','first_quarter_targets']}
+result={'eligible_rows':len(out),'flagged_rows':len(flags),'rows':flags,'source':'2023/2024 reused development data; exploratory, not validated','missing':['snap_count','routes_run','first_quarter_targets'],'summary_counts':{'eligible_player_games':len(out),'flagged_player_games':len(flags),'flagged_above_six_game_yard_baseline':sum(x['next_game_receiving_yards']>x['prior6_yard_baseline'] for x in flags),'flagged_not_above_six_game_yard_baseline':sum(x['next_game_receiving_yards']<=x['prior6_yard_baseline'] for x in flags)}}
 (args.output_dir/'SF_USAGE_RESULT.json').write_text(json.dumps(result,indent=2))
 print(json.dumps(result,indent=2))
