@@ -8,6 +8,7 @@ on:
       - integrations/openwebui/knowledge/**
       - integrations/openwebui/sync_full_record.py
       - integrations/openwebui/verify_full_record.py
+      - integrations/openwebui/verify_nfl_information.py
       - integrations/openwebui/SHOTIME_FAMILY_IMPORT.json
       - integrations/openwebui/publish_snapshot.py
       - integrations/openwebui/family_bridge.py
