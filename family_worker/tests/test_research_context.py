@@ -33,5 +33,7 @@ class ContextTests(unittest.TestCase):
         with patch.object(runner,'http',return_value=response) as http:
             runner.generate(dict(self.job([]),use_web=False),'fake')
             self.assertFalse(http.call_args.args[2]['features']['web_search'])
+            self.assertEqual('json_schema',http.call_args.args[2]['response_format']['type'])
+            self.assertEqual(runner.OUTPUT_SCHEMA,http.call_args.args[2]['params']['format'])
 
 if __name__=='__main__':unittest.main()

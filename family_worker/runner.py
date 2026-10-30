@@ -27,6 +27,10 @@ MAX_REQUESTS = 2
 MAX_DAILY_JOBS = 8
 MAX_CONTEXT_BYTES = 24000
 ID = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
+OUTPUT_SCHEMA = {"type":"object", "properties": {
+    "summary":{"type":"string"},
+    "files":{"type":"object","additionalProperties":{"type":"string"},"minProperties":1,"maxProperties":6}},
+    "required":["summary","files"],"additionalProperties":False}
 
 
 class Failure(RuntimeError):
@@ -208,8 +212,9 @@ def generate(job, key):
     for attempt in range(MAX_REQUESTS):
         response = http(APP + "/api/chat/completions", {"x-api-key": key}, {
             "model": MODEL, "messages": messages, "stream": False, "tools": [],
+            "response_format": {"type":"json_schema", "json_schema":{"name":"family_worker_result","strict":True,"schema":OUTPUT_SCHEMA}},
             "max_tokens": 7000,
-            "params": {"num_ctx": 16384, "num_predict": 7000, "think": "low", "temperature": 0.1,
+            "params": {"num_ctx": 16384, "num_predict": 7000, "think": "low", "temperature": 0.1, "format": OUTPUT_SCHEMA,
                        "function_calling": "legacy"},
             "features": {"web_search": job.get("use_web", job["mode"] == "report")},
             "background_tasks": {"title_generation": False, "tags_generation": False,
@@ -223,6 +228,10 @@ def generate(job, key):
             return value, attempt + 1
         except Failure as exc:
             last = exc
+            last.model_requests = attempt + 1
+            last.response_metadata = {'answer_characters':len(content),
+                'finish_reason':response.get('choices',[{}])[0].get('finish_reason'),
+                'error_present':bool(response.get('error'))}
             messages.extend([{"role": "assistant", "content": content[:50000]},
                              {"role": "user", "content": "Correct this output error: " + str(exc) + ". Return only the complete JSON."}])
     raise last
@@ -330,7 +339,7 @@ def run():
         evidence['context_sources'] = context_receipts
         result, requests = generate(prepared, key)
         evidence["model_requests"] = requests
-        acceptance = {"first-worker-job":"task_request_v1", "nfl-opportunity-v1":"opportunity_v1"}.get(job_id)
+        acceptance = {"first-worker-job":"task_request_v1", "nfl-opportunity-v1":"opportunity_v1", "nfl-opportunity-v2":"opportunity_v1"}.get(job_id)
         tests = test_files(result["files"], acceptance) if job["mode"] == "code" else None
         evidence["tests"] = tests
         report = "# " + job.get("title", job_id) + "\n\n" + result["summary"] + "\n\n"
@@ -349,6 +358,9 @@ def run():
     except Exception as exc:
         evidence.update(status="failed", finished_at=now(),
                         error=str(exc) if isinstance(exc, Failure) else type(exc).__name__)
+        if hasattr(exc,'model_requests'):
+            evidence['model_requests'] = exc.model_requests
+            evidence['response_metadata'] = exc.response_metadata
     gh.put(receipt_path, json.dumps(evidence, indent=2), "FAMILY worker result " + job_id)
     status = "# FAMILY background worker\n\nLatest job: " + job_id + "\n\nStatus: " + evidence["status"] + "\n\n"
     status += evidence.get("chat_url", evidence.get("output_url", evidence.get("error", ""))) + "\n"

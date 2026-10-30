@@ -1,0 +1,11 @@
+{
+  "id": "nfl-opportunity-v2",
+  "title": "NFL opportunity formulas \u2014 strict output repair",
+  "mode": "code",
+  "use_web": false,
+  "context_paths": [
+    "family_research/nfl_information_v1/DATA_BRIEF.md",
+    "family_research/nfl_information_v1/FEATURE_REGISTRY.json"
+  ],
+  "task": "Output compact implementations and tests, at most150 lines total. Build opportunity_projection.py, test_opportunity_projection.py and README.md using Python standard library only. Read the supplied real research context. This is a new inspectable calculation helper, NOT a trained model or claim of profitable edge. Required APIs: project_receiving(routes, targets_per_route, catch_rate, yards_per_catch) returns the numeric product, or None if any input is None; routes and yards_per_catch must be nonnegative, both rates in [0,1]. poisson_at_least_one(rate) returns -math.expm1(-rate), or None for None; rate >=0. Label it explicitly a Poisson benchmark, not an empirical touchdown probability. market_ev(win_probability, decimal_odds, push_probability=0.0) returns None if any input is None, otherwise a dict with expected_profit_per_unit = win_probability*decimal_odds + push_probability - 1, and break_even_win_probability = (1-push_probability)/decimal_odds. Probabilities each in [0,1], their sum <=1, decimal odds >1. For all APIs reject booleans, nonnumeric, NaN, infinity and invalid ranges with ValueError; propagate missing None instead of invented zero. No file/network/process operations. Include comprehensive unittest tests for valid, missing, nonfinite, push and boundary cases. Explain that opportunity, efficiency and price require independent verified inputs; no uncalibrated formula upgrades a mean into an over-line probability, 75 yards or two touchdowns. Do not modify prior models or use current-season data. Independent acceptance tests will import those exact function names and signatures. Finish with short factual summary; the runner executes tests."
+}
