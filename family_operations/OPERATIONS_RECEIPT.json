@@ -1,0 +1,48 @@
+{
+  "status": "CORE_OPERATIONS_VERIFIED",
+  "local_checks": 8,
+  "deployment_run": 40986768637,
+  "schedule_correction_run": 40986998235,
+  "installed_tools": [
+    "read_project",
+    "analyze_csv",
+    "save_report",
+    "current_games",
+    "game_details",
+    "queue_research",
+    "record_lesson"
+  ],
+  "verified": [
+    "actual CSV calculation",
+    "owner-authenticated downloadable file",
+    "same bytes mirrored to private GitHub",
+    "current NBA schedule source",
+    "complete ten-event CSV",
+    "model returned exact ten-event count",
+    "game-context endpoint",
+    "persistent candidate lesson and index"
+  ],
+  "prior_failure_retained": "Initial prose schedule response said eight games while provider returned ten. Added explicit game_count and complete CSV; final test checked both.",
+  "learning": {
+    "verified_rules": "family_learning/LESSONS.md",
+    "candidates": "family_learning/candidates/",
+    "recent": "family_learning/RECENT.json",
+    "weights_retrained": false,
+    "automatic_promotion": false
+  },
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261030&limit=100",
+  "unknown_or_unconnected": [
+    "general free-form model accuracy",
+    "current calibrated predictive edge",
+    "video/vision",
+    "email/calendar/SMS/iMessage/whole-phone access",
+    "persistent RunPod volume",
+    "automatic GPU stop"
+  ],
+  "results": {
+    "csv": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/0a1369f4-2c81-402c-9661-e27d44943e4f",
+    "schedule": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/6dc58b63-bfe6-4846-ab26-1a099f89b867",
+    "lesson": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/9943d33e-28de-484e-8013-79dc8449029c"
+  },
+  "no_new_paid_provider": true
+}

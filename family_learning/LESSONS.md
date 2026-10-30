@@ -11,3 +11,5 @@ These are tested operating corrections, not trained model weights or validated b
 7. **A file must actually exist.** For a file request, create it with `save_report` or `analyze_csv`, and return the resulting download URL. Never substitute a shell command, file ID list, or promise.
 
 New experience goes into `family_learning/candidates/` and the recent index. It remains unverified until a reproducible check supports promotion. A model must not declare its own invented observation verified, alter frozen tests after seeing outcomes, open protected holdouts, or promote an untested formula.
+
+8. **Complete schedule beats a shortened answer.** The first live NBA source returned ten games but the model's prose listed eight. The tool now returns explicit game_count plus a complete CSV. The corrected live test checked the ten CSV rows and exact reply count. Evidence: family_operations/OPERATIONS_RECEIPT.json, run40986998235. Never claim a partial listing is the whole slate.
