@@ -1,7 +1,31 @@
 {
   "id": "family-intent-sprint-v1-clint",
   "started_at": "2026-10-30T02:14:56.689670+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990548268"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990548268",
+  "context_sources": [
+    {
+      "path": "family_team/role_contexts/clint.md",
+      "sha256": "b8e850fe48ca61deb8a4635a563274c3095978f092f8c431fdca3750b192c0bc"
+    },
+    {
+      "path": "family_team/SPRINT_BRIEF.md",
+      "sha256": "84e5c6ca816fe3b8902f88d57e4a6aab2d8ad3c8feb8bd5d9f652bf8bf628120"
+    },
+    {
+      "path": "family_worker/projects/family-intent-sprint-v1-ned/README.md",
+      "sha256": "f61ed08099917cbca4674bee2d9351b4f434c3999b22d2744148211cf40ca93c"
+    }
+  ],
+  "model_requests": 1,
+  "tests": null,
+  "source_urls": [],
+  "finished_at": "2026-10-30T02:15:04.938906+00:00",
+  "output_commit": "5bf3e572ae8ed2df11ac39a8655e767f9f53aeea",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-clint/",
+  "files": [
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/7004c8aa-3756-405c-a18b-56b9d3a25434"
 }
