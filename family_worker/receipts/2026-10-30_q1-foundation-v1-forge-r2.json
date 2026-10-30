@@ -1,7 +1,40 @@
 {
   "id": "q1-foundation-v1-forge-r2",
   "started_at": "2026-10-30T01:51:33.007097+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40988284321"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40988284321",
+  "context_sources": [
+    {
+      "path": "family_worker/projects/primary-q1-repair/q1_contract_reference.py",
+      "sha256": "1526147c61e2845701203b4b282900cf4915505a84024026e92ac862d429d92f"
+    },
+    {
+      "path": "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md",
+      "sha256": "7f3b1865a9b190fb283227e6426ebcadddb7e8807fc29a36679aec3b0395248f"
+    },
+    {
+      "path": "family_worker/projects/q1-foundation-v1-reiley/README.md",
+      "sha256": "e4d88ead5c645e5b3fb21c1ff9a5122c4aa9c37c41c4f098bf779e0106519e12"
+    }
+  ],
+  "model_requests": 1,
+  "tests": {
+    "passed": true,
+    "count": 18,
+    "log": "test_active_status_unknown (test_q1_contract.TestQ1Contract.test_active_status_unknown) ... ok\ntest_captured_after_kickoff (test_q1_contract.TestQ1Contract.test_captured_after_kickoff) ... ok\ntest_incomplete_timestamp (test_q1_contract.TestQ1Contract.test_incomplete_timestamp) ... ok\ntest_invalid_quarter (test_q1_contract.TestQ1Contract.test_invalid_quarter) ... ok\ntest_invalid_source_url (test_q1_contract.TestQ1Contract.test_invalid_source_url) ... ok\ntest_missing_fields (test_q1_contract.TestQ1Contract.test_missing_fields) ... ok\ntest_negative_counts (test_q1_contract.TestQ1Contract.test_negative_counts) ... ok\ntest_non_dict_input (test_q1_contract.TestQ1Contract.test_non_dict_input) ... ok\ntest_routes_exceed_snaps (test_q1_contract.TestQ1Contract.test_routes_exceed_snaps) ... ok\ntest_targets_exceed_routes (test_q1_contract.TestQ1Contract.test_targets_exceed_routes) ... ok\ntest_valid_record (test_q1_contract.TestQ1Contract.test_valid_record) ... ok\ntest_count_and_quarter_rules (test_worker_acceptance.ExternalContractTests.test_count_and_quarter_rules) ... ok\ntest_late_and_naive_time_rejected (test_worker_acceptance.ExternalContractTests.test_late_and_naive_time_rejected) ... ok\ntest_missing_routes_is_not_zero (test_worker_acceptance.ExternalContractTests.test_missing_routes_is_not_zero) ... ok\ntest_no_mutation_and_malformed (test_worker_acceptance.ExternalContractTests.test_no_mutation_and_malformed) ... ok\ntest_source_and_identity (test_worker_acceptance.ExternalContractTests.test_source_and_identity) ... ok\ntest_status_unknown_and_out (test_worker_acceptance.ExternalContractTests.test_status_unknown_and_out) ... ok\ntest_valid_and_zero_targets (test_worker_acceptance.ExternalContractTests.test_valid_and_zero_targets) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.001s\n\nOK\n",
+    "network": "disabled",
+    "credentials": "not mounted",
+    "timeout_seconds": 60
+  },
+  "source_urls": [],
+  "finished_at": "2026-10-30T01:52:01.908443+00:00",
+  "output_commit": "82c9565abd45556bb53a9df9ab418fde2f7a57c9",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/q1-foundation-v1-forge-r2/",
+  "files": [
+    "q1_contract.py",
+    "test_q1_contract.py",
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/68b4f3d5-3a11-48d2-858f-4ee98b448c68"
 }
