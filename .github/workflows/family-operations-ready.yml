@@ -1,0 +1,19 @@
+name: Publish FAMILY operational start page
+on:
+  push:
+    branches: [codex/family-phone-bridge-20261029]
+    paths: [.github/workflows/family-operations-ready.yml]
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish verified start page without model calls
+        env:
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 integrations/openwebui/publish_operations_ready.py
