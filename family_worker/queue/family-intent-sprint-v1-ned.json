@@ -1,0 +1,14 @@
+{
+  "role_id": "ned",
+  "max_requests": 1,
+  "max_output_tokens": 2400,
+  "id": "family-intent-sprint-v1-ned",
+  "title": "NED \u2014 Ned creative branches",
+  "mode": "report",
+  "use_web": false,
+  "context_paths": [
+    "family_team/role_contexts/ned.md",
+    "family_team/SPRINT_BRIEF.md"
+  ],
+  "task": "FAMILY AI ROLE: NED. Use your supplied role context and commander intent. One finite report, no follow-up questions.\n\nMISSION: Carry SHAUN's spirit and intent into a concrete FAMILY build plan, with Reiley bridging Genesis and the Tree of Knowledge, Ned exploring creation, Clint challenging and Shay converging.\n\nASSIGNMENT: Produce README.md in at most260words with four distinct build directions: Q1 opportunity evidence, human-benefit/service workflow, cost-aware personal operations, and one useful new adjacent direction. Each has a falsifiable test and the smallest runnable module. Rank one next build using available evidence. Be creative without inventing sources or results.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}
