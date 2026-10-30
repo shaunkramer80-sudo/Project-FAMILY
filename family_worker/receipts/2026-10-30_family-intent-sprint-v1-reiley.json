@@ -1,7 +1,27 @@
 {
   "id": "family-intent-sprint-v1-reiley",
   "started_at": "2026-10-30T02:13:36.173046+00:00",
-  "status": "running",
+  "status": "completed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990407735"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/40990407735",
+  "context_sources": [
+    {
+      "path": "family_team/role_contexts/reiley.md",
+      "sha256": "d1a170fdbdf76aedafa4f095330ec4559091638483d95c9eacb0f57b8efdfa2b"
+    },
+    {
+      "path": "family_team/SPRINT_BRIEF.md",
+      "sha256": "84e5c6ca816fe3b8902f88d57e4a6aab2d8ad3c8feb8bd5d9f652bf8bf628120"
+    }
+  ],
+  "model_requests": 1,
+  "tests": null,
+  "source_urls": [],
+  "finished_at": "2026-10-30T02:13:51.016160+00:00",
+  "output_commit": "4be82905a7702c510859712b749abc8fd99791b5",
+  "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-reiley/",
+  "files": [
+    "README.md"
+  ],
+  "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/f325e247-449c-4aab-9aa3-547ffa0a425c"
 }
