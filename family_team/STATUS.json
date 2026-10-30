@@ -2,7 +2,7 @@
   "missions": [
     {
       "mission": "q1-foundation-v1",
-      "state": "BLOCKED_ON_FAILED_STAGE",
+      "state": "QUEUED_OR_READY",
       "tasks": [
         {
           "id": "01-data-contract",
@@ -15,8 +15,8 @@
         {
           "id": "02-validator",
           "agent": "FORGE / NANDO",
-          "job_id": "q1-foundation-v1-forge",
-          "status": "failed",
+          "job_id": "q1-foundation-v1-forge-r2",
+          "status": "queued",
           "output_url": null,
           "chat_url": null
         },
@@ -31,7 +31,7 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 3,
+  "daily_jobs_remaining": 2,
   "limits": {
     "maximum_jobs_per_day": 8,
     "maximum_model_requests_per_job": 2,
