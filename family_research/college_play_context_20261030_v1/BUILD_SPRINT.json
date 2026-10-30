@@ -1,0 +1,29 @@
+{
+  "id": "college-build-sprint-20261030",
+  "status": "QUEUED_NOT_EXECUTED",
+  "date": "2026-10-30",
+  "jobs": [
+    {
+      "id": "college-build-20261030-01-features",
+      "title": "NED — college history and leakage-safe features",
+      "path": "family_worker/queue/college-build-20261030-01-features.json",
+      "max_model_requests": 1
+    },
+    {
+      "id": "college-build-20261030-02-evaluation",
+      "title": "BILL — chronological forecast scoring and calibration checks",
+      "path": "family_worker/queue/college-build-20261030-02-evaluation.json",
+      "max_model_requests": 1
+    },
+    {
+      "id": "college-build-20261030-03-challenge",
+      "title": "RED TEAM — challenge the new college histories",
+      "path": "family_worker/queue/college-build-20261030-03-challenge.json",
+      "max_model_requests": 1
+    }
+  ],
+  "scope": "College feature construction, honest chronological evaluation and independent challenge. No wagering or production deployment.",
+  "budget": "Existing worker controls unchanged. 8 ordinary jobs per UTC day; current date-specific prior sprint allowance unchanged. Each new initial job allows only one model request.",
+  "data": "family_research/college_play_context_20261030_v1/COLLEGE_PATTERN_PACK.json",
+  "next": "Daily four-run follow-up checks actual receipts, independently tests outputs on the preserved dataset, then queues at most one justified bounded correction per run. No fabricated completion or calibration."
+}
