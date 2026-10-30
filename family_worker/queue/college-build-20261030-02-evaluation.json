@@ -1,0 +1,10 @@
+{
+  "id": "college-build-20261030-02-evaluation",
+  "title": "BILL — chronological forecast scoring and calibration checks",
+  "role_id": "bill",
+  "mode": "code",
+  "max_requests": 1,
+  "max_output_tokens": 6000,
+  "use_web": false,
+  "task": "College research build. Use only supplied facts. Standard-library Python only; no network, secrets, account changes, wagers or deployment. Do not fabricate model training, test results, player routes, injury status or confidence. Missing is unknown; absent boxscore is not zero. Save compact code/tests/README outputs using the worker's required JSON file format. Build evaluate_forecasts.py and tests. This is an evaluator, not a trained model. Each row contains case_id, forecast_created_at, event_start, actual_known_at, predicted_yards, baseline_yards, actual_yards, optional probability and binary_actual. Validate aware timestamps; require forecast_created_at < event_start and actual_known_at >= event_start. Reject duplicate case_id and nonfinite numbers. Report paired MAE for model and baseline on exactly same eligible cases, sample counts, excluded-row reasons and per-case errors retaining losses. For rows with valid probability [0,1] and binary outcome {0,1}, report Brier and reliability bins with predicted mean/observed fraction/count; never call tiny bins calibrated or infer profit without historical quotes. Support sequential train/test split on unique event dates; same-date records must stay together and no future observations may train earlier folds. Include deterministic tests for duplicate IDs, late forecasts, wrong timestamps, missing values, probabilities 0/1, baseline-mask equality, same-date split boundary, and exact Brier/MAE arithmetic. Keep the API small and document that this tool does not establish a predictive edge."
+}
