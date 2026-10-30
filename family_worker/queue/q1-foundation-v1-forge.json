@@ -1,0 +1,10 @@
+{
+  "id": "q1-foundation-v1-forge",
+  "title": "FORGE / NANDO \u2014 Build and test Q1 input validator",
+  "mode": "code",
+  "use_web": false,
+  "context_paths": [
+    "family_worker/projects/q1-foundation-v1-reiley/README.md"
+  ],
+  "task": "FAMILY AI ROLE: FORGE / NANDO. Implement the exact contract with small standard-library Python. Do not execute code on the host or change production.\n\nMISSION: Build the first-quarter evidence contract and validator that later FAMILY forecasters can consume. This mission produces tested software, not bets or invented predictions.\n\nASSIGNMENT: Return q1_contract.py, test_q1_contract.py and README.md only. Implement validate(record) returning a dict with eligible: bool, missing: sorted list of field names, errors: list of human-readable strings. Required fields player_id, game_id, source_url, captured_at, kickoff_at, quarter, snaps, routes, targets, active_status. Missing/None/empty string fields go into missing. active_status unknown goes into missing; any value except active is ineligible. quarter must be integer 1 and bool is invalid. snaps/routes/targets must be nonnegative integers excluding bool; targets<=routes<=snaps. source_url must be a valid https URL with a host. player_id/game_id must be nonempty strings. Timestamps must be timezone-aware ISO8601 and captured_at<=kickoff_at. Never mutate the input and never replace missing values with zero. Bad input including None, strings or lists must return eligible false without throwing. Only eligible true if both missing and errors are empty and all rules pass. No I/O, network, dependencies, fitting, predictions or synthetic data in real forecasts. Add unittests. Keep module below 120 lines. Fixed external acceptance tests will also run. README describes actual behavior, not a claim you ran tests.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}
