@@ -113,5 +113,11 @@
     "snap_count",
     "routes_run",
     "first_quarter_targets"
-  ]
+  ],
+  "summary_counts": {
+    "eligible_player_games": 46,
+    "flagged_player_games": 5,
+    "flagged_above_six_game_yard_baseline": 2,
+    "flagged_not_above_six_game_yard_baseline": 3
+  }
 }
