@@ -47,6 +47,11 @@ def build_record(root=ROOT):
         data = (root / 'context' / name).read_bytes()
         hashes[name] = hashlib.sha256(data).hexdigest()
         parts.append('SOURCE: ' + name + '\n' + data.decode('utf-8'))
+    repair_path = root / 'REPAIR_RULES.md'
+    if repair_path.exists():
+        repair_data = repair_path.read_bytes()
+        hashes['REPAIR_RULES.md'] = hashlib.sha256(repair_data).hexdigest()
+        parts.append(repair_data.decode('utf-8'))
     record['params']['system'] = '\n\n'.join(parts)
     return record, hashes
 
