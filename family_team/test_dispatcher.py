@@ -18,7 +18,7 @@ class DispatcherTests(unittest.TestCase):
     def test_pass_handoff(self):
         r={'q1-foundation-v1-reiley':{'status':'completed','files':['README.md']}}
         stage=next_stage(self.m,r);self.assertEqual(stage['id'],'02-validator')
-        job=make_job(self.m,stage,r);self.assertEqual(job['context_paths'],['family_worker/projects/q1-foundation-v1-reiley/README.md'])
+        job=make_job(self.m,stage,r);self.assertEqual(job['context_paths'],stage.get('context_paths',[])+['family_worker/projects/q1-foundation-v1-reiley/README.md'])
     def test_missing_output_stops(self):
         with self.assertRaises(ValueError):make_job(self.m,self.m['tasks'][1],{'q1-foundation-v1-reiley':{'status':'completed','files':[]}})
     def test_no_release_from_completed_reports(self):

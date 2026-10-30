@@ -5,6 +5,7 @@ on:
     paths:
       - family_team/missions/**
       - family_team/dispatcher.py
+      - family_team/test_dispatcher.py
       - family_worker/receipts/**
       - .github/workflows/family-team.yml
   workflow_dispatch:
