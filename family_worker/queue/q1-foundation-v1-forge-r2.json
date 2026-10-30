@@ -1,0 +1,12 @@
+{
+  "id": "q1-foundation-v1-forge-r2",
+  "title": "FORGE / NANDO \u2014 Build and test Q1 input validator",
+  "mode": "code",
+  "use_web": false,
+  "context_paths": [
+    "family_worker/projects/primary-q1-repair/q1_contract_reference.py",
+    "family_worker/projects/primary-q1-repair/Q1_REPAIR_NOTES.md",
+    "family_worker/projects/q1-foundation-v1-reiley/README.md"
+  ],
+  "task": "FAMILY AI ROLE: FORGE / NANDO. Implement the exact contract with small standard-library Python. Do not execute code on the host or change production.\n\nMISSION: Build the first-quarter evidence contract and validator that later FAMILY forecasters can consume. This mission produces tested software, not bets or invented predictions.\n\nASSIGNMENT: Produce q1_contract.py by copying the supplied primary-reviewed q1_contract_reference.py EXACTLY, without changing behavior. Add test_q1_contract.py with meaningful unittest checks and README.md stating this uses a primary-assistant reference repair, not code invented independently. In particular, malformed non-dict input must return ineligible, bool True is not integer quarter 1, HTTPS URL must have a host, missing fields belong in missing and need not duplicate errors. Preserve the scope limits from Q1_REPAIR_NOTES.md: this checks historical feature snapshots and cannot validate real event provenance or calibration. Return only these three files in the required JSON. The unchanged fixed external acceptance tests will run.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}
