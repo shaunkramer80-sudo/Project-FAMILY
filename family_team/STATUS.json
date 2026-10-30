@@ -2,7 +2,7 @@
   "missions": [
     {
       "mission": "family-intent-sprint-v1",
-      "state": "QUEUED_OR_READY",
+      "state": "REVIEW_READY_NOT_RELEASED",
       "tasks": [
         {
           "id": "01-reiley",
@@ -32,9 +32,9 @@
           "id": "04-shay",
           "agent": "SHAY",
           "job_id": "family-intent-sprint-v1-shay",
-          "status": "queued",
-          "output_url": null,
-          "chat_url": null
+          "status": "completed",
+          "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/family-intent-sprint-v1-shay/",
+          "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/fb3957e6-ed56-40a8-8ab1-15786383047d"
         }
       ]
     },
