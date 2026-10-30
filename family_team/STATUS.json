@@ -2,7 +2,7 @@
   "missions": [
     {
       "mission": "q1-foundation-v1",
-      "state": "REVIEW_READY_NOT_RELEASED",
+      "state": "QUEUED_OR_READY",
       "tasks": [
         {
           "id": "01-data-contract",
@@ -23,15 +23,15 @@
         {
           "id": "03-independent-review",
           "agent": "BILL",
-          "job_id": "q1-foundation-v1-bill",
-          "status": "completed",
-          "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/q1-foundation-v1-bill/",
-          "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/65d670ba-49eb-4fc5-80aa-0b70b3311285"
+          "job_id": "q1-foundation-v1-bill-r2",
+          "status": "queued",
+          "output_url": null,
+          "chat_url": null
         }
       ]
     }
   ],
-  "daily_jobs_remaining": 1,
+  "daily_jobs_remaining": 0,
   "limits": {
     "maximum_jobs_per_day": 8,
     "maximum_model_requests_per_job": 2,
