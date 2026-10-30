@@ -7,6 +7,8 @@ import json
 import os
 from datetime import datetime, timezone
 from family_worker.runner import GitHub, MAX_DAILY_JOBS, http, APP
+from family_worker.budget import can_run, remaining, sprint_ids
+from family_team.runtime import role_path, validate_role_context_paths
 
 
 def validate_mission(mission):
@@ -46,6 +48,8 @@ def mission_state(mission,receipts):
 
 def make_job(mission,task,receipts):
     context=list(task.get('context_paths',[]))
+    if task.get('role_id'):
+        context.insert(0,role_path(task['role_id']))
     for dependency in task.get('depends_on',[]):
         previous=next(t for t in mission['tasks'] if t['id']==dependency)
         receipt=receipts[previous['job_id']]
@@ -54,7 +58,8 @@ def make_job(mission,task,receipts):
         if any(name not in receipt.get('files',[]) for name in names):raise ValueError('Required dependency output missing')
         context += ['family_worker/projects/'+previous['job_id']+'/'+name for name in names]
     if len(context)>4:raise ValueError('At most four source files fit one task')
-    return {'id':task['job_id'],'title':task['agent']+' — '+task['title'],
+    validate_role_context_paths(task.get('role_id'),context)
+    return {**{k:task[k] for k in ('role_id','max_requests','max_output_tokens') if k in task}, 'id':task['job_id'],'title':task['agent']+' — '+task['title'],
             'mode':task['mode'],'use_web':False,'context_paths':context,
             'task':'FAMILY AI ROLE: '+task['agent']+'. '+task['role_instruction']+'\n\nMISSION: '+mission['objective']+'\n\nASSIGNMENT: '+task['task']+'\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data.'}
 
@@ -62,14 +67,14 @@ def make_job(mission,task,receipts):
 def publish_status(gh,states):
     key=os.environ.get('OPEN_WEBUI_API_KEY')
     if not key:return None
-    lines=['# FAMILY — mission control','','First mission: build the first-quarter data contract and tested validator.','','| AI role | Status | Output |','|---|---|---|']
+    lines=['# FAMILY — mission control','','Current build: preserve FAMILY intent, expand creative directions, challenge the work and return a concrete build order.','','| AI role | Status | Output |','|---|---|---|']
     for mission in states:
         for t in mission['tasks']:
             url=t.get('chat_url') or t.get('output_url')
             output='[Open result]('+url+')' if url else 'Pending'
             lines.append('| '+t['agent']+' | '+t['status']+' | '+output+' |')
-    lines+=['','One GPU, three finite stages. Maximum two model calls per stage. Failed stages block their dependents.','',
-            'SHAY coordinates the handoffs. NED, ORACLE, RED TEAM and NOAH are planned for later missions; they have not all run.','',
+    lines+=['','One existing GPU. Finite staged work; the new intent sprint permits one model call per stage. Failed stages block their dependents.','',
+            'REILEY connects GENESIS and the TREE OF KNOWLEDGE. NED explores new directions from GENESIS. CLINT challenges and SHAY coordinates. [Full 40-role context roster](https://github.com/shaunkramer80-sudo/Project-FAMILY/blob/main/family_team/agents.json). A configured role is not a completed job.','',
             'Completed software and reports still require review. This is not a calibrated prediction engine or a production release.','',
             '[Read the primary review and corrections](https://github.com/shaunkramer80-sudo/Project-FAMILY/blob/main/family_team/PRIMARY_REVIEW.md)', '', 'Refresh this page for the latest recorded status. Use the normal FAMILY chat for new instructions.']
     content='\n'.join(lines)
@@ -99,7 +104,7 @@ def run():
             receipts[receipt['id']]=receipt
     pending=[f for f in gh.listing('family_worker/queue') if f.get('type')=='file' and f['name'].endswith('.json') and f['name'][:-5] not in receipts]
     today=datetime.now(timezone.utc).date().isoformat()
-    available=MAX_DAILY_JOBS-sum(f['name'].startswith(today+'_') for f in files)
+    available=remaining(control,files,today)
     queued=[];states=[]
     for f in gh.listing('family_team/missions'):
         if f.get('type')!='file' or not f['name'].endswith('.json'):continue
@@ -107,12 +112,12 @@ def run():
         if not mission.get('enabled'):continue
         task=next_stage(mission,receipts)
         state=mission_state(mission,receipts)
-        if task and not pending and available>0:
+        if task and not pending and can_run(control,files,task['job_id'],today):
             job=make_job(mission,task,receipts)
             gh.put('family_worker/queue/'+job['id']+'.json',json.dumps(job,indent=2),'Queue FAMILY team stage '+job['id'])
             queued.append(job['id']);pending.append({'name':job['id']+'.json'});available-=1
         states.append({'mission':mission['id'],'state':state,'tasks':[{'id':t['id'],'agent':t['agent'],'job_id':t['job_id'],'status':receipts.get(t['job_id'],{}).get('status','queued' if any(p['name']==t['job_id']+'.json' for p in pending) else 'waiting_for_dependency'),'output_url':receipts.get(t['job_id'],{}).get('output_url'),'chat_url':receipts.get(t['job_id'],{}).get('chat_url')} for t in mission['tasks']]})
-    body=json.dumps({'missions':states,'daily_jobs_remaining':available,'limits':{'maximum_jobs_per_day':MAX_DAILY_JOBS,'maximum_model_requests_per_job':2,'concurrent_gpu_jobs':1},'meaning':'REVIEW_READY is not production release or calibrated forecasting.'},indent=2)+'\n'
+    body=json.dumps({'missions':states,'daily_jobs_remaining':available,'limits':{'maximum_jobs_per_day':MAX_DAILY_JOBS+len(sprint_ids(control,today)),'ordinary_jobs_per_day':MAX_DAILY_JOBS,'date_scoped_sprint_jobs':len(sprint_ids(control,today)),'maximum_model_requests_per_job':2,'concurrent_gpu_jobs':1},'meaning':'REVIEW_READY is not production release or calibrated forecasting.'},indent=2)+'\n'
     try:previous=gh.read('family_team/STATUS.json')
     except Exception:previous=''
     if previous!=body:gh.put('family_team/STATUS.json',body,'Update finite FAMILY mission status')
@@ -121,3 +126,4 @@ def run():
 
 
 if __name__=='__main__':run()
+

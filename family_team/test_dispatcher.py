@@ -1,11 +1,8 @@
 import copy
 import json
-import sys
-import types
 import unittest
 from pathlib import Path
-sys.modules['family_worker.runner']=types.SimpleNamespace(GitHub=object,MAX_DAILY_JOBS=8,http=None,APP='https://example.invalid')
-from dispatcher import next_stage,mission_state,make_job,validate_mission
+from family_team.dispatcher import next_stage,mission_state,make_job,validate_mission
 
 
 class DispatcherTests(unittest.TestCase):
@@ -30,3 +27,4 @@ class DispatcherTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+

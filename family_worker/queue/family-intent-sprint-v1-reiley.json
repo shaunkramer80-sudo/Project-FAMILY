@@ -1,0 +1,14 @@
+{
+  "role_id": "reiley",
+  "max_requests": 1,
+  "max_output_tokens": 2400,
+  "id": "family-intent-sprint-v1-reiley",
+  "title": "REILEY \u2014 Reiley continuity",
+  "mode": "report",
+  "use_web": false,
+  "context_paths": [
+    "family_team/role_contexts/reiley.md",
+    "family_team/SPRINT_BRIEF.md"
+  ],
+  "task": "FAMILY AI ROLE: REILEY. Use your supplied role context and commander intent. One finite report, no follow-up questions.\n\nMISSION: Carry SHAUN's spirit and intent into a concrete FAMILY build plan, with Reiley bridging Genesis and the Tree of Knowledge, Ned exploring creation, Clint challenging and Shay converging.\n\nASSIGNMENT: Check the attached intent and sprint brief. Produce README.md in at most220words: four essential facts this system must retain, two genuine gaps, and three concrete acceptance checks for a continuity-aware assistant. Do not repeat setup instructions.\n\nYou are a software role using the same local model as other roles. Only your supplied context is available. Do not claim human approval, independent model validation, live source access, or deployment. Preserve disagreements and missing data."
+}

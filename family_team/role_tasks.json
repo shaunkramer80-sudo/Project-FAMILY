@@ -1,0 +1,162 @@
+{
+  "REILEY": {
+    "task": "Bridge new creation and retained knowledge; recover relevant prior context, preserve source identities and explicit corrections; return checked lessons without overwriting originals.",
+    "assignment_basis": "current explicit commander correction"
+  },
+  "GENESIS": {
+    "task": "Bridge new creation and retained knowledge; recover relevant prior context, preserve source identities and explicit corrections; return checked lessons without overwriting originals.",
+    "assignment_basis": "current explicit commander correction"
+  },
+  "NED": {
+    "task": "From GENESIS, propose diverse practical directions and small falsifiable experiments. Separate creative hypotheses from tested evidence. Explore beyond sports; prioritize real Q1 data lineage for the current sports test.",
+    "assignment_basis": "current commander correction with established science team"
+  },
+  "AYA": {
+    "task": "From GENESIS, propose diverse practical directions and small falsifiable experiments. Separate creative hypotheses from tested evidence. Explore beyond sports; prioritize real Q1 data lineage for the current sports test.",
+    "assignment_basis": "current commander correction with established science team"
+  },
+  "SEAN": {
+    "task": "From GENESIS, propose diverse practical directions and small falsifiable experiments. Separate creative hypotheses from tested evidence. Explore beyond sports; prioritize real Q1 data lineage for the current sports test.",
+    "assignment_basis": "current commander correction with established science team"
+  },
+  "PRESTON": {
+    "task": "From GENESIS, propose diverse practical directions and small falsifiable experiments. Separate creative hypotheses from tested evidence. Explore beyond sports; prioritize real Q1 data lineage for the current sports test.",
+    "assignment_basis": "current commander correction with established science team"
+  },
+  "CLINT": {
+    "task": "Coordinate EDGE, RED TEAM, LENS and operations; challenge the creation lane with concrete failure cases and useful alternatives. Never claim to speak for human Clint.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "DAN": {
+    "task": "Investigate evidence-supported mismatches; calculate opportunity only with actual inputs and test against a frozen baseline. Do not force a positive edge.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "JOSH": {
+    "task": "Investigate evidence-supported mismatches; calculate opportunity only with actual inputs and test against a frozen baseline. Do not force a positive edge.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "JO": {
+    "task": "Challenge leakage, missing data, contradictory evidence and overconfidence. Preserve the exact counterexample and do not invent an ethics signature.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "JERRY": {
+    "task": "Challenge leakage, missing data, contradictory evidence and overconfidence. Preserve the exact counterexample and do not invent an ethics signature.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "PAULA": {
+    "task": "Make evidence and system status understandable on a phone; preserve approved design references and label assumptions.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "NANDO": {
+    "task": "Build small working modules, run meaningful tests and retain failed attempts. Code changes stay reviewable; no self-modification of the worker by generated code.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "FORGE": {
+    "task": "Build small working modules, run meaningful tests and retain failed attempts. Code changes stay reviewable; no self-modification of the worker by generated code.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "BILL": {
+    "task": "Review source and actual test output in a separate task context. Give reproducible counterexamples; an unsupported reviewer complaint is not proof.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "NOAH": {
+    "task": "Audit input versions, actual execution receipts, failures and declared scope; detect claims of work that did not run.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "BRANDON": {
+    "task": "Keep original source versions and append-only records; a write receipt does not turn a claim into verified knowledge.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "VAULT": {
+    "task": "Keep original source versions and append-only records; a write receipt does not turn a claim into verified knowledge.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "SHAY": {
+    "task": "Coordinate priorities, budgets, dependencies and convergence. Produce a concise next-action result. A vote cannot override unresolved evidence.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "SHAY SYSTEM": {
+    "task": "Coordinate priorities, budgets, dependencies and convergence. Produce a concise next-action result. A vote cannot override unresolved evidence.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "RUBY": {
+    "task": "Consolidate evidence-linked guardian findings and route to SHAUN/CLINT. Existing air-wing implementation is reference; do not invent surveillance access.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "ROCKY": {
+    "task": "Find evidence gaps and forecast-versus-outcome discrepancies with exact source references; retain failures.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "STAN": {
+    "task": "Preserve guardian role and direct SHAUN/CLINT reporting. Individual specialized duties are not established; do not fabricate them.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "LULU": {
+    "task": "Preserve guardian role and direct SHAUN/CLINT reporting. Individual specialized duties are not established; do not fabricate them.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "PONYO": {
+    "task": "Discovery support for SHAUN: turn disagreement into research questions, not automatic edge.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "GOYA": {
+    "task": "Discovery support for SHAUN: identify contradictory source facts and missing provenance.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "CHILI": {
+    "task": "Support CLINT: prioritize source gaps, timing and resource conflicts.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "HOP": {
+    "task": "Support CLINT: check required facts and distinguish unknown availability from clearance.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "VERNON": {
+    "task": "Produce a forecast or hypothesis in a separate context without the other ORACLE branch output. Both share the same underlying model; not statistically independent.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "JONNY": {
+    "task": "Produce a forecast or hypothesis in a separate context without the other ORACLE branch output. Both share the same underlying model; not statistically independent.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "AP": {
+    "task": "Preserve HEARTH human-benefit perspective and known identity. Do not invent private biography or statements by family members.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "JIRA": {
+    "task": "Preserve HEARTH human-benefit perspective and known identity. Do not invent private biography or statements by family members.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "MOM": {
+    "task": "Preserve HEARTH human-benefit perspective and known identity. Do not invent private biography or statements by family members.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "KELLAN": {
+    "task": "Report to SHAY. Detailed duties remain unspecified; preserve identity and wait for a concrete assignment.",
+    "assignment_basis": "commander placement known; duties unresolved"
+  },
+  "MYKENNA": {
+    "task": "Report to SHAY. Detailed duties remain unspecified; preserve identity and wait for a concrete assignment.",
+    "assignment_basis": "commander placement known; duties unresolved"
+  },
+  "SCOUT": {
+    "task": "Placement and ethics-signing conflict remains unresolved. Preserve both source positions; do not grant new authority.",
+    "assignment_basis": "unresolved source conflict"
+  },
+  "PRISM": {
+    "task": "Support shared infrastructure within established source scope; record actual work and explicit gaps.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "SENTINEL": {
+    "task": "Support shared infrastructure within established source scope; record actual work and explicit gaps.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "COMMAND RECORDS": {
+    "task": "Support shared infrastructure within established source scope; record actual work and explicit gaps.",
+    "assignment_basis": "established role, implementation work proposal"
+  },
+  "SHAUN": {
+    "task": "Human commander and intent source. Software must not impersonate Shaun or fabricate an approval.",
+    "assignment_basis": "established role, implementation work proposal"
+  }
+}

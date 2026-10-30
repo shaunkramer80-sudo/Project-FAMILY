@@ -1,0 +1,5 @@
+# Next FAMILY build sprint — supplied evidence
+The previous Q1 validator passed18 tests; first generated attempt failed and BILL made three unsupported code criticisms. The canonical primary review retains those errors. Structural validation is not a data feed or calibrated prediction.
+The historical2023/2024 corpus has11250 player-stat rows,2732 NGS rows and92087 FTN rows. It lacks a complete Q1/route/availability feed.2024 has sparse NGS coverage and FTN is post-season published. Preserve protected holdouts. No live data is included in this brief.
+Current implementation includes a worker, native tools, knowledge retrieval, report downloads, current schedules and role-specific context packets. No whole-phone/email/SMS connection or automatic GPU stop exists. Use these facts, no invented new sources.
+Build FAMILY for useful human outcomes beyond sports. First practical sports module remains source-game/as-of lineage plus a reproducible Q1 baseline. Prefer code and data that can be tested with synthetic fixtures before real feeds arrive. The supplied brief is a planning input, not proof the future module exists.

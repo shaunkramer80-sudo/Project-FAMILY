@@ -1,4 +1,14 @@
 {
   "enabled": true,
-  "verification": "idle-check-after-first-completed-job"
+  "verification": "idle-check-after-first-completed-job",
+  "sprint_allowance": {
+    "utc_date": "2026-10-30",
+    "job_ids": [
+      "family-intent-sprint-v1-reiley",
+      "family-intent-sprint-v1-ned",
+      "family-intent-sprint-v1-clint",
+      "family-intent-sprint-v1-shay"
+    ],
+    "basis": "SHAUN explicitly directed this finite build sprint; four existing-GPU one-call jobs only. Ordinary daily cap unchanged."
+  }
 }

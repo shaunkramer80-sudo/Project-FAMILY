@@ -1,63 +1,530 @@
 {
-  "schema": "FAMILY_EXECUTION_ROLES_V1",
+  "schema": "FAMILY_ROLE_CONTEXTS_V2",
   "base_model": "gpt-oss:20b",
-  "runtime": "existing bounded worker; separate request contexts",
-  "security_boundary": "Same model/provider. Separate contexts are not independent intelligence or OS isolation.",
-  "current_mission": "q1-foundation-v1",
+  "meaning": "Versioned software role contexts, not people, omniscience or independent models.",
+  "intent_sha256": "55ddeeb997088d29f570d7670679b1113c74c2d0f1647bfbb47818a6ce9ef820",
+  "registry_sha256": "eb057383f8c1824ec8bfe3d14c0cd1be76b02b1640d5193e5942167cf1db8fcb",
   "roles": [
     {
-      "id": "shay",
-      "name": "SHAY",
-      "work": "coordinate dependencies, budget and final status",
-      "current_execution": "deterministic dispatcher; AI synthesis later"
+      "name": "AP",
+      "node": "HEARTH",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "THE HEARTH",
+      "context_path": "family_team/role_contexts/ap.md",
+      "context_sha256": "cbdc5bc23384dea810a851b143b78fbc829e0f05a48b634885e8c885ae763b3d",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
     },
     {
-      "id": "reiley",
-      "name": "REILEY / GENESIS",
-      "work": "source inventory and exact Q1 data contract",
-      "current_execution": "stage 1"
+      "name": "AYA",
+      "node": "NED",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Work primarily in GENESIS; expand creative directions, then turn hypotheses into falsifiable experiments and predictive science.",
+      "context_path": "family_team/role_contexts/aya.md",
+      "context_sha256": "96b32d67219e84257f44adc7ea9c333aca4470dfce6c92d40e8f3b78d42d0560",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
     },
     {
-      "id": "forge",
-      "name": "FORGE / NANDO",
-      "work": "implement and test evidence validator",
-      "current_execution": "stage 2, requires stage 1"
-    },
-    {
-      "id": "bill",
       "name": "BILL",
-      "work": "separate-context implementation review",
-      "current_execution": "stage 3, requires stage 2"
+      "node": "BILL",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Independent validation",
+      "context_path": "family_team/role_contexts/bill.md",
+      "context_sha256": "dd4dc028a7efc8b73b4d8bc143cfb60a5b4a4e633cc77d28eafc60e447708173",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
     },
     {
-      "id": "ned",
+      "name": "BRANDON",
+      "node": "BRANDON",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Vault custody",
+      "context_path": "family_team/role_contexts/brandon.md",
+      "context_sha256": "c763de06c4610125aa7d7b5b000cd217ce6e8f63a35363d22a8e7a140a13c79e",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "CHILI",
+      "node": "CLINT_BIRDS",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "DISCOVERY SUPPORT",
+      "context_path": "family_team/role_contexts/chili.md",
+      "context_sha256": "3f04869a4e06a39db54633aee1a0152f16cff7c243442c57097e824399fc5337",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "CLINT",
+      "node": "CLINT",
+      "sector": "CLINT",
+      "reports_to": [],
+      "assignment": "Command and coordination",
+      "context_path": "family_team/role_contexts/clint.md",
+      "context_sha256": "b8e850fe48ca61deb8a4635a563274c3095978f092f8c431fdca3750b192c0bc",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "COMMAND RECORDS",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/command_records.md",
+      "context_sha256": "49521d45b57b94efad487dd2c3ff4d4beb8e0471e533a2275e9345a01bf1ef5b",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "DAN",
+      "node": "EDGE",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "EDGE",
+      "context_path": "family_team/role_contexts/dan.md",
+      "context_sha256": "2eba8734efb926cfd5fc996d3ee8fbc9bfef697b307d0843d7c3777c2e5e73b5",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "FORGE",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/forge.md",
+      "context_sha256": "422d9108bee63fdf2e793cbcfec8f4ea59688e6911bb4353bd209ebb51f65cfb",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "GENESIS",
+      "node": "GENESIS",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Creative incubation informed by REILEY and explored by NED; return checked learning to the TREE OF KNOWLEDGE.",
+      "context_path": "family_team/role_contexts/genesis.md",
+      "context_sha256": "999f4327aa6baa9853fc80a4afcb2bb9f15cdaf0c2b4c03244247a985480a5fe",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "GOYA",
+      "node": "SHAUN_BIRDS",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "DISCOVERY SUPPORT",
+      "context_path": "family_team/role_contexts/goya.md",
+      "context_sha256": "d955871673c53792948bfcb51acaa6fa4e494885561b519c60aa633379721005",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "HOP",
+      "node": "CLINT_BIRDS",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "DISCOVERY SUPPORT",
+      "context_path": "family_team/role_contexts/hop.md",
+      "context_sha256": "ce1750a56c4029fb58768ebcc6f2c35e2f0345be1a1622356e08129184ed5c13",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "JERRY",
+      "node": "RED_TEAM",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "RED TEAM",
+      "context_path": "family_team/role_contexts/jerry.md",
+      "context_sha256": "8f62ff226a9712a05a1a158a41d6089d1d8cd54e52c963debd2c194fbc61fac2",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "JIRA",
+      "node": "HEARTH",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "THE HEARTH",
+      "context_path": "family_team/role_contexts/jira.md",
+      "context_sha256": "6c055939d0ab0eb594237fe9aee3eeef0276f588a7322643695a090dce9c30b0",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "JO",
+      "node": "RED_TEAM",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "RED TEAM",
+      "context_path": "family_team/role_contexts/jo.md",
+      "context_sha256": "bb26501a2caa30c3994dd4c5c2eb8f094451794b7fe4b512e335f9337b6d2e0f",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "JONNY",
+      "node": "ORACLE",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "ORACLE",
+      "context_path": "family_team/role_contexts/jonny.md",
+      "context_sha256": "d2cc1ab70425c36e403e14bd84e961647207dc344a9d034a649ddd3ca332f142",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "JOSH",
+      "node": "EDGE",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "EDGE",
+      "context_path": "family_team/role_contexts/josh.md",
+      "context_sha256": "42d7c12e921a272ebdfea0ae3f028852fdf96812fb284ec5005ae7376ab71d25",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "KELLAN",
+      "node": "KELLAN",
+      "sector": "SHAY",
+      "reports_to": [
+        "SHAY"
+      ],
+      "assignment": "Assigned to work for SHAY; detailed duties not specified by commander",
+      "context_path": "family_team/role_contexts/kellan.md",
+      "context_sha256": "7da984b4308f2f0eb76667548cf4b9b41b56c1a34f9fc85823b7e4e25c2b6e33",
+      "assignment_status": "UNRESOLVED",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "LULU",
+      "node": "GUARDIANS",
+      "sector": "CLINT",
+      "reports_to": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "assignment": "GUARDIANS",
+      "context_path": "family_team/role_contexts/lulu.md",
+      "context_sha256": "ba01923abe7e25b513695b8021a29a6ba7d6fec2594e39dde780f72c93695f3e",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "MOM",
+      "node": "HEARTH",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "THE HEARTH",
+      "context_path": "family_team/role_contexts/mom.md",
+      "context_sha256": "cc379a257f1f2ccf55907b240ed457b14269ba742ea62048016ac506768221a5",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "MYKENNA",
+      "node": "MYKENNA",
+      "sector": "SHAY",
+      "reports_to": [
+        "SHAY"
+      ],
+      "assignment": "Assigned to work for SHAY; detailed duties not specified by commander",
+      "context_path": "family_team/role_contexts/mykenna.md",
+      "context_sha256": "597a3d9b9540eb2804ec52bfa59d711924141d82d0ef06ba26e7e7d907133c48",
+      "assignment_status": "UNRESOLVED",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "NANDO",
+      "node": "NANDO",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "OPERATIONS",
+      "context_path": "family_team/role_contexts/nando.md",
+      "context_sha256": "b686112a4f8dd60269fec0331faf7bfe8d21d83a5e645d70f62a46c4213ca42b",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
       "name": "NED",
-      "work": "baseline and calibrated prediction experiments",
-      "current_execution": "planned after data foundation"
+      "node": "NED",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Work primarily in GENESIS; expand creative directions, then turn hypotheses into falsifiable experiments and predictive science.",
+      "context_path": "family_team/role_contexts/ned.md",
+      "context_sha256": "76e8c975816cffde221526c993e73c7238febd9fd7a2201008c4184210d90348",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
     },
     {
-      "id": "oracle_vernon",
-      "name": "ORACLE / VERNON",
-      "work": "forecast proposal in its own context",
-      "current_execution": "planned"
-    },
-    {
-      "id": "oracle_jonny",
-      "name": "ORACLE / JONNY",
-      "work": "second forecast proposal without seeing VERNON draft",
-      "current_execution": "planned"
-    },
-    {
-      "id": "red_team",
-      "name": "RED TEAM / JO + JERRY",
-      "work": "challenge leakage, failures and apparent edge",
-      "current_execution": "planned"
-    },
-    {
-      "id": "noah",
       "name": "NOAH",
-      "work": "audit inputs, versions, outcomes and retained failures",
-      "current_execution": "planned"
+      "node": "NOAH",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Independent audit",
+      "context_path": "family_team/role_contexts/noah.md",
+      "context_sha256": "2117d52923e89bcd54fde9016610eca7c53654ac0d88f98d57a7ef65a07fdaab",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "PAULA",
+      "node": "LENS",
+      "sector": "CLINT",
+      "reports_to": [
+        "CLINT"
+      ],
+      "assignment": "LENS",
+      "context_path": "family_team/role_contexts/paula.md",
+      "context_sha256": "11f32adfeefec4b2939ad7c8aee749c4a78f54066f2d6054ec5607b8dd43a2fb",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "PONYO",
+      "node": "SHAUN_BIRDS",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "DISCOVERY SUPPORT",
+      "context_path": "family_team/role_contexts/ponyo.md",
+      "context_sha256": "4efb96bac204afd5715c9326f17d9167da8434f0e26d14da613df1a3ff07ab3a",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "PRESTON",
+      "node": "NED",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Work primarily in GENESIS; expand creative directions, then turn hypotheses into falsifiable experiments and predictive science.",
+      "context_path": "family_team/role_contexts/preston.md",
+      "context_sha256": "cadd4b15874234e685e489aa6ea6feb96ce8cd33c79b0a3ea2ed2356a2617568",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "PRISM",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/prism.md",
+      "context_sha256": "ce3a441c5fb9cb5ce5e05879c1ddee0487605b4ba394b1b3896039fc8c24913e",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "REILEY",
+      "node": "REILEY",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Bridge GENESIS and the TREE OF KNOWLEDGE; preserve intent, source history and verified learning in both directions.",
+      "context_path": "family_team/role_contexts/reiley.md",
+      "context_sha256": "d1a170fdbdf76aedafa4f095330ec4559091638483d95c9eacb0f57b8efdfa2b",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "ROCKY",
+      "node": "GUARDIANS",
+      "sector": "CLINT",
+      "reports_to": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "assignment": "GUARDIANS",
+      "context_path": "family_team/role_contexts/rocky.md",
+      "context_sha256": "233078133080fc1abcc7d3686147e907cd333c330f4c2183c75472f2e4068bc1",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "RUBY",
+      "node": "GUARDIANS",
+      "sector": "CLINT",
+      "reports_to": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "assignment": "GUARDIANS",
+      "context_path": "family_team/role_contexts/ruby.md",
+      "context_sha256": "53120b14c6ace4b8bdf979448a132d36fa3971b6f572f8637b828dc1cc3fc6e5",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SCOUT",
+      "node": "SCOUT",
+      "sector": "UNRESOLVED",
+      "reports_to": [
+        null
+      ],
+      "assignment": "SCOUT \u2014 placement unresolved",
+      "context_path": "family_team/role_contexts/scout.md",
+      "context_sha256": "c7a6f614627cf0ab6cf6e2d28f33a8b436eab57a5c9cc9aeee5627f0d34e62a1",
+      "assignment_status": "UNRESOLVED",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SEAN",
+      "node": "NED",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "Work primarily in GENESIS; expand creative directions, then turn hypotheses into falsifiable experiments and predictive science.",
+      "context_path": "family_team/role_contexts/sean.md",
+      "context_sha256": "c00d0db04351b1147fdf79d132f3cd9d1ec64b161ecadd595b21585ae44677f2",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SENTINEL",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/sentinel.md",
+      "context_sha256": "7350f4dcd990a34a0c4ce161783f2d8b2c4c1c45f2f981a83cd14d508fa69fe6",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SHAUN",
+      "node": "SHAUN",
+      "sector": "SHAUN",
+      "reports_to": [],
+      "assignment": "Command and coordination",
+      "context_path": "family_team/role_contexts/shaun.md",
+      "context_sha256": "750c327402e294c0850ccf9f5a0f918b5e97c64d9602dff18529fd0e75805bc6",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SHAY",
+      "node": "STRATEGY",
+      "sector": "SHAY",
+      "reports_to": [
+        "SHAY"
+      ],
+      "assignment": "Strategy / resources / shared outcomes",
+      "context_path": "family_team/role_contexts/shay.md",
+      "context_sha256": "f08ab181b2980daed47a7f0991fcc825b802bc44e0b8ec1fd628413e99df3f16",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "SHAY SYSTEM",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/shay_system.md",
+      "context_sha256": "d4b5403c85d66daf0c524145aa1f75b5e60087b6d3adff6e6050ea170176bf05",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "STAN",
+      "node": "GUARDIANS",
+      "sector": "CLINT",
+      "reports_to": [
+        "SHAUN",
+        "CLINT"
+      ],
+      "assignment": "GUARDIANS",
+      "context_path": "family_team/role_contexts/stan.md",
+      "context_sha256": "f11db17e0ffa1d5e13f71f5c1b179eaff0b28ecf609c33cb6ab0ae383c97314a",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "VAULT",
+      "node": "INFRASTRUCTURE",
+      "sector": "SHARED",
+      "reports_to": [
+        "TREE_OF_KNOWLEDGE"
+      ],
+      "assignment": "Shared infrastructure",
+      "context_path": "family_team/role_contexts/vault.md",
+      "context_sha256": "95b9f932cae5014dc42fe4432619e5a3e90cee0e282de3c139fa73374e3f0a53",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
+    },
+    {
+      "name": "VERNON",
+      "node": "ORACLE",
+      "sector": "SHAUN",
+      "reports_to": [
+        "SHAUN"
+      ],
+      "assignment": "ORACLE",
+      "context_path": "family_team/role_contexts/vernon.md",
+      "context_sha256": "4fea484e978b9da1e305088a3c13ea46b29fb7e43d4fdc87505e04babd00dd5f",
+      "assignment_status": "READY",
+      "execution_status": "NOT_CLAIMED_BY_CONTEXT_COMPILER"
     }
-  ]
+  ],
+  "model_calls": 0
 }

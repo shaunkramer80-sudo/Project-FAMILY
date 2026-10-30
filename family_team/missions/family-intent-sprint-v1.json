@@ -1,0 +1,77 @@
+{
+  "id": "family-intent-sprint-v1",
+  "enabled": true,
+  "revision": 1,
+  "objective": "Carry SHAUN's spirit and intent into a concrete FAMILY build plan, with Reiley bridging Genesis and the Tree of Knowledge, Ned exploring creation, Clint challenging and Shay converging.",
+  "tasks": [
+    {
+      "id": "01-reiley",
+      "agent": "REILEY",
+      "role_id": "reiley",
+      "job_id": "family-intent-sprint-v1-reiley",
+      "title": "Reiley continuity",
+      "mode": "report",
+      "depends_on": [],
+      "context_paths": [
+        "family_team/SPRINT_BRIEF.md"
+      ],
+      "role_instruction": "Use your supplied role context and commander intent. One finite report, no follow-up questions.",
+      "task": "Check the attached intent and sprint brief. Produce README.md in at most220words: four essential facts this system must retain, two genuine gaps, and three concrete acceptance checks for a continuity-aware assistant. Do not repeat setup instructions.",
+      "max_requests": 1,
+      "max_output_tokens": 2400
+    },
+    {
+      "id": "02-ned",
+      "agent": "NED",
+      "role_id": "ned",
+      "job_id": "family-intent-sprint-v1-ned",
+      "title": "Ned creative branches",
+      "mode": "report",
+      "depends_on": [],
+      "context_paths": [
+        "family_team/SPRINT_BRIEF.md"
+      ],
+      "role_instruction": "Use your supplied role context and commander intent. One finite report, no follow-up questions.",
+      "task": "Produce README.md in at most260words with four distinct build directions: Q1 opportunity evidence, human-benefit/service workflow, cost-aware personal operations, and one useful new adjacent direction. Each has a falsifiable test and the smallest runnable module. Rank one next build using available evidence. Be creative without inventing sources or results.",
+      "max_requests": 1,
+      "max_output_tokens": 2400
+    },
+    {
+      "id": "03-clint",
+      "agent": "CLINT",
+      "role_id": "clint",
+      "job_id": "family-intent-sprint-v1-clint",
+      "title": "Clint challenge",
+      "mode": "report",
+      "depends_on": [
+        "02-ned"
+      ],
+      "context_paths": [
+        "family_team/SPRINT_BRIEF.md"
+      ],
+      "role_instruction": "Use your supplied role context and commander intent. One finite report, no follow-up questions.",
+      "task": "Read Ned's actual output. Produce README.md in at most240words: the strongest direction, three concrete failure modes, and a better test for each. Preserve useful creativity. Consider EDGE, RED TEAM, LENS and guardian perspectives; do not claim those individual roles separately ran.",
+      "max_requests": 1,
+      "max_output_tokens": 2400
+    },
+    {
+      "id": "04-shay",
+      "agent": "SHAY",
+      "role_id": "shay",
+      "job_id": "family-intent-sprint-v1-shay",
+      "title": "Shay build order",
+      "mode": "report",
+      "depends_on": [
+        "02-ned",
+        "03-clint"
+      ],
+      "context_paths": [
+        "family_team/SPRINT_BRIEF.md"
+      ],
+      "role_instruction": "Use your supplied role context and commander intent. One finite report, no follow-up questions.",
+      "task": "Read Ned and Clint. Produce README.md in at most240words: one build order with exact module inputs, outputs and three acceptance cases; one backup direction; one cost decision. Distinguish generated proposal from completed code. Do not turn this into questions for Shaun.",
+      "max_requests": 1,
+      "max_output_tokens": 2400
+    }
+  ]
+}

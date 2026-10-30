@@ -1,0 +1,30 @@
+{
+  "scope": "Recovered approved history plus current explicit correction; not all account conversations",
+  "author": "Primary assistant compiled; named roles did not author these source packets",
+  "sources": [
+    {
+      "kind": "latest_explicit_user_direction",
+      "client_date": "2026-10-29",
+      "summary": "Reiley links Genesis and Tree of Knowledge; Ned primarily in Genesis and creative branching; preserve FAMILY spirit, Clint, people and pets."
+    },
+    {
+      "library_file_id": "libfile_46c019745fa881919acf2c89566146ea",
+      "version": "256",
+      "sha256": "b1f498a7f4cb9b0c307ec0363694d6d67c6686d23028e47ddb258c1be647bc10"
+    },
+    {
+      "library_file_id": "libfile_0e065499a8148191b4feb02dadb6539e",
+      "version": "2",
+      "sha256": "717357259bac1309892d3472ce718350cf2f7a732c54abe3b17b2f5d4051e8c0"
+    },
+    {
+      "repository_source": "family_edge/organization_registry.json",
+      "prior_commit": "0d33aae6522bfc2fd1b9892d52fa123aecd9d864"
+    },
+    {
+      "repository_source": "family_edge/guardian_airwing.py",
+      "scope": "Existing role implementation reference; current registry overrides older routing conflicts"
+    }
+  ],
+  "retention": "Original corpus and historical failed outputs preserved; secrets never imported"
+}

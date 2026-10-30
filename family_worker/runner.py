@@ -18,6 +18,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from family_worker.budget import can_run
+from family_team.runtime import validate_role_context_paths
+
 REPO = "shaunkramer80-sudo/Project-FAMILY"
 APP = "https://l21ah9yj21o9in-8080.proxy.runpod.net"
 MODEL = "gpt-oss:20b"
@@ -130,11 +133,15 @@ def validate_job(job, filename):
     if len(set(paths)) != len(paths):
         raise Failure("Repeated research context path")
     for path in paths:
-        if not isinstance(path, str) or not path.startswith(("family_research/nfl_information_v1/", "family_worker/projects/")):
+        if not isinstance(path, str) or not path.startswith(("family_research/nfl_information_v1/", "family_worker/projects/", "family_team/role_contexts/", "family_team/SPRINT_BRIEF.md")):
             raise Failure("Research context path is outside the allowed directory")
         parsed = PurePosixPath(path)
         if any(part.startswith('.') for part in parsed.parts) or parsed.suffix not in (('.md','.json','.txt','.py') if path.startswith('family_worker/projects/') else ('.md','.json','.txt')) or '\\' in path:
             raise Failure("Research context must be a safe small text file")
+    validate_role_context_paths(job.get('role_id'), paths)
+    for key, low, high in [('max_requests',1,MAX_REQUESTS),('max_output_tokens',500,7000)]:
+        if key in job and (type(job[key]) is not int or not low <= job[key] <= high):
+            raise Failure('Invalid bounded model request setting')
     if 'use_web' in job and type(job['use_web']) is not bool:
         raise Failure("use_web must be true or false")
     return job_id
@@ -210,12 +217,12 @@ def generate(job, key):
     messages = [{"role": "system", "content": system},
                 {"role": "user", "content": job["task"]}]
     last = None
-    for attempt in range(MAX_REQUESTS):
+    for attempt in range(job.get('max_requests', MAX_REQUESTS)):
         response = http(APP + "/api/chat/completions", {"x-api-key": key}, {
             "model": MODEL, "messages": messages, "stream": False, "tools": [],
             "response_format": {"type":"json_schema", "json_schema":{"name":"family_worker_result","strict":True,"schema":OUTPUT_SCHEMA}},
-            "max_tokens": 7000,
-            "params": {"num_ctx": 16384, "num_predict": 7000, "think": "low", "temperature": 0.1, "format": OUTPUT_SCHEMA,
+            "max_tokens": job.get("max_output_tokens",7000),
+            "params": {"num_ctx": 16384, "num_predict": job.get("max_output_tokens",7000), "think": "low", "temperature": 0.1, "format": OUTPUT_SCHEMA,
                        "function_calling": "legacy"},
             "features": {"web_search": job.get("use_web", job["mode"] == "report")},
             "background_tasks": {"title_generation": False, "tags_generation": False,
@@ -324,14 +331,15 @@ def run():
     finished = gh.listing("family_worker/receipts")
     used = {f["name"] for f in finished if f.get("type") == "file"}
     today = datetime.now(timezone.utc).date().isoformat()
-    if sum(f["name"].startswith(today + "_") for f in finished) >= MAX_DAILY_JOBS:
-        print(json.dumps({"status": "DAILY_LIMIT", "model_requests": 0})); return
     recorded_ids = {name.split("_", 1)[-1] for name in used}
     pending = [f for f in gh.listing("family_worker/queue")
                if f.get("type") == "file" and f["name"].endswith(".json") and f["name"] not in recorded_ids]
     if not pending:
         print(json.dumps({"status": "IDLE", "model_requests": 0})); return
-    item = sorted(pending, key=lambda f: f["name"])[0]
+    eligible = [f for f in pending if can_run(control,finished,f["name"].removesuffix(".json"),today)]
+    if not eligible:
+        print(json.dumps({"status":"DAILY_LIMIT","model_requests":0})); return
+    item = sorted(eligible, key=lambda f: f["name"])[0]
     job = json.loads(gh.read(item["path"]))
     job_id = validate_job(job, item["name"])
     receipt_path = "family_worker/receipts/" + today + "_" + job_id + ".json"
@@ -384,4 +392,5 @@ if __name__ == "__main__":
     except Failure as exc:
         print(json.dumps({"status": "BLOCKED", "error": str(exc)}), flush=True)
         raise SystemExit(1)
+
 

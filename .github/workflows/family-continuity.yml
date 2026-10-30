@@ -1,0 +1,37 @@
+name: Publish FAMILY continuity and role contexts
+on:
+  push:
+    branches: [main]
+    paths:
+      - family_team/PHONE_CONTEXT.md
+      - family_team/INTENT.md
+      - family_team/runtime.py
+      - family_team/role_tasks.json
+      - family_team/organization_registry.json
+      - family_team/publish_continuity.py
+      - .github/workflows/family-continuity.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: family-continuity-publisher
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify contexts and generate deterministic source packets
+        run: |
+          python3 -m family_team.runtime
+          python3 -m unittest discover -s family_team -p 'test_*.py' -v
+          python3 -m unittest discover -s family_worker/tests -p 'test_*.py' -v
+      - name: Publish to the existing model with no inference calls
+        env:
+          FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
+          OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
+        run: python3 -m family_team.publish_continuity

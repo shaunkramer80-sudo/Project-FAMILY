@@ -6,6 +6,8 @@ on:
       - family_team/missions/**
       - family_team/dispatcher.py
       - family_team/test_dispatcher.py
+      - family_worker/control.json
+      - family_worker/budget.py
       - family_worker/receipts/**
       - .github/workflows/family-team.yml
   workflow_dispatch:
@@ -24,9 +26,12 @@ jobs:
           ref: main
           persist-credentials: false
       - name: Check mission dependency and failure gates
-        run: python3 -m unittest discover -s family_team -p 'test_dispatcher.py' -v
+        run: |
+          python3 -m unittest discover -s family_team -p 'test_*.py' -v
+          python3 -m unittest discover -s family_worker/tests -p 'test_*.py' -v
       - name: Dispatch at most one ready stage and publish status
         env:
           FAMILY_GITHUB_TOKEN: ${{ secrets.FAMILY_GITHUB_TOKEN }}
           OPEN_WEBUI_API_KEY: ${{ secrets.FAMILY_OPEN_WEBUI_API_KEY }}
         run: python3 -m family_team.dispatcher
+
