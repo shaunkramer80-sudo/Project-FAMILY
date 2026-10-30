@@ -100,3 +100,14 @@ before claiming those jobs completed. context_paths can provide up to4 small
 Use use_web:false for supplied-context work to avoid redundant search.
 Prioritize opportunity/role, then matchup/efficiency, then exact price. Preserve
 misses; separate measured facts, model assumptions and untested hypotheses.
+
+
+## Reviewed NFL delivery — latest status
+The source-guided worker draft completed in run40978100403 (one model request),
+but its unsupported numerical baselines and weak mechanisms were rejected on
+review. Use NFL_INFO_REVIEWED_RESEARCH_BRIEF.md as the corrected research plan.
+Original worker drafts and failed code attempts remain in Git. Do not repeat
+its invented13.5/10/5yard baselines or call it independent validation.
+The primary assistant implemented and tested the opportunity calculation helper;
+19 feature/helper tests and18 worker tests pass. This is not a claim the worker
+produced verified code. Main hosts the current helper and review.
