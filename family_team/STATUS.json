@@ -69,7 +69,7 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 5,
+  "daily_jobs_remaining": 4,
   "limits": {
     "maximum_jobs_per_day": 8,
     "ordinary_jobs_per_day": 8,
