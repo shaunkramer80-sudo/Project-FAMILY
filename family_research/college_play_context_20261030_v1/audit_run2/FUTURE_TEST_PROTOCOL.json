@@ -1,0 +1,45 @@
+{
+  "id": "college-prospective-protocol-run2-20261031",
+  "frozen_at": "2026-10-31T20:20:36.305627+00:00",
+  "source_cutoff": "2026-10-30T00:00:00Z",
+  "status": "SPECIFICATION_ONLY_NO_UNSEEN_OUTCOMES_EVALUATED",
+  "eligible_test_events": "Only events starting after frozen_at, whose outcomes are not in any already inspected pack. Keep this file immutable; amendments create a new cohort/version. Require independent pre-event role/availability timestamps for historically actionable claims.",
+  "evaluation": "All eligible observed player-category rows; retain missing appearances as ungradable, not zero. Report unique games/players, ties/losses, missingness and same-case baseline errors. Do not call rows independent, bootstrap draws new observations, or descriptive fractions calibrated probabilities.",
+  "hypotheses": [
+    {
+      "id": "H1-volume-persistence",
+      "categories": [
+        "rushing",
+        "receiving"
+      ],
+      "minimum_prior_observed_games": 5,
+      "signal": "last two observed CAR/REC mean >= 1.5 times preceding three mean, with preceding-three mean > 0",
+      "forecast": "Next observed CAR/REC = latest-two mean; paired comparator = latest-three mean, for all signal-positive subjects. Record signal-negative subjects separately.",
+      "endpoint": "Mean absolute CAR/REC error on identical future rows; report whether proposed method beats comparator and retain every loss. REC is catches, not targets or routes."
+    },
+    {
+      "id": "H2-explosive-persistence",
+      "categories": [
+        "rushing",
+        "receiving"
+      ],
+      "minimum_prior_observed_games": 5,
+      "signal": "LONG >=10 rushing or >=20 receiving in at least two of latest three observed games",
+      "forecast": "Binary next-observed-game LONG crossing same threshold; comparator = most recent observed game crossing.",
+      "endpoint": "Paired accuracy, full confusion table, per-game records and sample counts; also report signal-negative subjects. LONG is longest gain, not count/rate of explosive plays."
+    },
+    {
+      "id": "H3-volume-versus-efficiency",
+      "categories": [
+        "rushing",
+        "receiving"
+      ],
+      "minimum_prior_observed_games": 5,
+      "forecast": "Next observed YDS = latest-two CAR/REC mean times pooled YDS/CAR-or-REC over latest five observed games, requiring positive denominator and complete inputs.",
+      "comparator": "Unchanged latest-three observed YDS mean on the same eligible future rows.",
+      "endpoint": "Paired absolute YDS errors and method-minus-baseline difference; retain all misses and group by distinct game. This is a preregistered research formula, not an established edge."
+    }
+  ],
+  "missing_data": "No role-change causal claim without pre-event snaps/routes/availability; no targeting of protected NFL2025+ holdouts.",
+  "stopping": "Finite four-run sprint only. No scheduler created. No automated bets or deployment."
+}
