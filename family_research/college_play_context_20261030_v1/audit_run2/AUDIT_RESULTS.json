@@ -1,0 +1,7373 @@
+{
+  "scope": "Retrospective data integrity and paired baseline audit; not a validated forecast.",
+  "source_git_blob": "4a2022e86bbc9ce9c3ee03af14f1cecfe1687a80",
+  "source_sha256": "05e0b40e3a7446338d93065ffa7dd831de620768df0c1731ed9f294c17ff989d",
+  "input_counts": {
+    "input_rows": 1706,
+    "exact_duplicates_ignored": 0,
+    "excluded": {},
+    "observed_rows": 1706
+  },
+  "unique_player_category_histories": 1051,
+  "unique_games": 56,
+  "category_counts": {
+    "rushing": 684,
+    "receiving": 842,
+    "passing": 180
+  },
+  "missing_by_category": {
+    "passing": {
+      "YDS": 0,
+      "opportunities": 0,
+      "TD": 0,
+      "LONG": 180
+    },
+    "rushing": {
+      "YDS": 0,
+      "opportunities": 0,
+      "TD": 0,
+      "LONG": 0
+    },
+    "receiving": {
+      "YDS": 0,
+      "opportunities": 0,
+      "TD": 0,
+      "LONG": 0
+    }
+  },
+  "multiple_team_histories": 0,
+  "paired_cases_reproduced": 262,
+  "paired_summaries": {
+    "rushing": {
+      "cases": 121,
+      "unique_players": 44,
+      "unique_games": 32,
+      "mae_yards": {
+        "last_observed": 24.43801652892562,
+        "last3_median": 20.66115702479339,
+        "last3_mean": 21.856749311294767
+      }
+    },
+    "receiving": {
+      "cases": 141,
+      "unique_players": 59,
+      "unique_games": 32,
+      "mae_yards": {
+        "last_observed": 26.425531914893618,
+        "last3_median": 24.22695035460993,
+        "last3_mean": 23.087470449172578
+      }
+    },
+    "all": {
+      "cases": 262,
+      "unique_players": 86,
+      "unique_games": 32,
+      "mae_yards": {
+        "last_observed": 25.50763358778626,
+        "last3_median": 22.580152671755727,
+        "last3_mean": 22.519083969465647
+      }
+    }
+  },
+  "excluded_from_yardage_evaluation": {
+    "other_category": 180,
+    "insufficient_prior_history": 1264
+  },
+  "claim_checks": [
+    {
+      "player": "Gavin Freeman",
+      "category": "receiving",
+      "observed_rows": 7,
+      "opportunities_range": [
+        6.0,
+        12.0
+      ],
+      "yards_range": [
+        47.0,
+        154.0
+      ],
+      "records": [
+        {
+          "game_id": "401856636",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-09-05T19:30:00+00:00",
+          "raw_statistics": {
+            "REC": "12",
+            "YDS": "154",
+            "AVG": "12.8",
+            "TD": "1",
+            "LONG": "28"
+          },
+          "values": {
+            "YDS": 154.0,
+            "REC": 12.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 28.0,
+            "opportunity_kind": "REC",
+            "opportunities": 12.0
+          }
+        },
+        {
+          "game_id": "401856784",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-09-13T00:08:00+00:00",
+          "raw_statistics": {
+            "REC": "10",
+            "YDS": "104",
+            "AVG": "10.4",
+            "TD": "0",
+            "LONG": "32"
+          },
+          "values": {
+            "YDS": 104.0,
+            "REC": 10.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 32.0,
+            "opportunity_kind": "REC",
+            "opportunities": 10.0
+          }
+        },
+        {
+          "game_id": "401867804",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-09-19T20:00:00+00:00",
+          "raw_statistics": {
+            "REC": "7",
+            "YDS": "47",
+            "AVG": "6.7",
+            "TD": "0",
+            "LONG": "13"
+          },
+          "values": {
+            "YDS": 47.0,
+            "REC": 7.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 13.0,
+            "opportunity_kind": "REC",
+            "opportunities": 7.0
+          }
+        },
+        {
+          "game_id": "401856813",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-09-26T16:00:00+00:00",
+          "raw_statistics": {
+            "REC": "6",
+            "YDS": "59",
+            "AVG": "9.8",
+            "TD": "1",
+            "LONG": "21"
+          },
+          "values": {
+            "YDS": 59.0,
+            "REC": 6.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 21.0,
+            "opportunity_kind": "REC",
+            "opportunities": 6.0
+          }
+        },
+        {
+          "game_id": "401856817",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-10-04T02:30:00+00:00",
+          "raw_statistics": {
+            "REC": "7",
+            "YDS": "115",
+            "AVG": "16.4",
+            "TD": "0",
+            "LONG": "31"
+          },
+          "values": {
+            "YDS": 115.0,
+            "REC": 7.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 31.0,
+            "opportunity_kind": "REC",
+            "opportunities": 7.0
+          }
+        },
+        {
+          "game_id": "401856832",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-10-17T23:00:00+00:00",
+          "raw_statistics": {
+            "REC": "7",
+            "YDS": "76",
+            "AVG": "10.9",
+            "TD": "0",
+            "LONG": "21"
+          },
+          "values": {
+            "YDS": 76.0,
+            "REC": 7.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 21.0,
+            "opportunity_kind": "REC",
+            "opportunities": 7.0
+          }
+        },
+        {
+          "game_id": "401856834",
+          "team_id": "239",
+          "player_id": "4896289",
+          "category": "receiving",
+          "player": "Gavin Freeman",
+          "game_date": "2026-10-24T17:00:00+00:00",
+          "raw_statistics": {
+            "REC": "9",
+            "YDS": "123",
+            "AVG": "13.7",
+            "TD": "0",
+            "LONG": "38"
+          },
+          "values": {
+            "YDS": 123.0,
+            "REC": 9.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 38.0,
+            "opportunity_kind": "REC",
+            "opportunities": 9.0
+          }
+        }
+      ]
+    },
+    {
+      "player": "Henry Rutledge",
+      "category": "rushing",
+      "observed_rows": 7,
+      "opportunities_range": [
+        2.0,
+        17.0
+      ],
+      "yards_range": [
+        5.0,
+        123.0
+      ],
+      "records": [
+        {
+          "game_id": "401862694",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-09-05T19:30:00+00:00",
+          "raw_statistics": {
+            "CAR": "2",
+            "YDS": "5",
+            "AVG": "2.5",
+            "TD": "0",
+            "LONG": "4"
+          },
+          "values": {
+            "YDS": 5.0,
+            "REC": null,
+            "CAR": 2.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 4.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 2.0
+          }
+        },
+        {
+          "game_id": "401856676",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-09-12T23:45:00+00:00",
+          "raw_statistics": {
+            "CAR": "5",
+            "YDS": "11",
+            "AVG": "2.2",
+            "TD": "0",
+            "LONG": "5"
+          },
+          "values": {
+            "YDS": 11.0,
+            "REC": null,
+            "CAR": 5.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 5.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 5.0
+          }
+        },
+        {
+          "game_id": "401864574",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-09-20T01:30:00+00:00",
+          "raw_statistics": {
+            "CAR": "7",
+            "YDS": "29",
+            "AVG": "4.1",
+            "TD": "0",
+            "LONG": "12"
+          },
+          "values": {
+            "YDS": 29.0,
+            "REC": null,
+            "CAR": 7.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 12.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 7.0
+          }
+        },
+        {
+          "game_id": "401862780",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-09-26T22:30:00+00:00",
+          "raw_statistics": {
+            "CAR": "3",
+            "YDS": "14",
+            "AVG": "4.7",
+            "TD": "0",
+            "LONG": "8"
+          },
+          "values": {
+            "YDS": 14.0,
+            "REC": null,
+            "CAR": 3.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 8.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 3.0
+          }
+        },
+        {
+          "game_id": "401862787",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-10-03T15:00:00+00:00",
+          "raw_statistics": {
+            "CAR": "6",
+            "YDS": "111",
+            "AVG": "18.5",
+            "TD": "1",
+            "LONG": "75"
+          },
+          "values": {
+            "YDS": 111.0,
+            "REC": null,
+            "CAR": 6.0,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 75.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 6.0
+          }
+        },
+        {
+          "game_id": "401862796",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-10-10T19:30:00+00:00",
+          "raw_statistics": {
+            "CAR": "12",
+            "YDS": "38",
+            "AVG": "3.2",
+            "TD": "0",
+            "LONG": "6"
+          },
+          "values": {
+            "YDS": 38.0,
+            "REC": null,
+            "CAR": 12.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 6.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 12.0
+          }
+        },
+        {
+          "game_id": "401862803",
+          "team_id": "2429",
+          "player_id": "4879655",
+          "category": "rushing",
+          "player": "Henry Rutledge",
+          "game_date": "2026-10-17T17:00:00+00:00",
+          "raw_statistics": {
+            "CAR": "17",
+            "YDS": "123",
+            "AVG": "7.2",
+            "TD": "0",
+            "LONG": "48"
+          },
+          "values": {
+            "YDS": 123.0,
+            "REC": null,
+            "CAR": 17.0,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 48.0,
+            "opportunity_kind": "CAR",
+            "opportunities": 17.0
+          }
+        }
+      ]
+    },
+    {
+      "player": "Tyren Hornes",
+      "category": "receiving",
+      "observed_rows": 6,
+      "opportunities_range": [
+        1.0,
+        6.0
+      ],
+      "yards_range": [
+        15.0,
+        137.0
+      ],
+      "records": [
+        {
+          "game_id": "401856767",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-09-03T23:00:00+00:00",
+          "raw_statistics": {
+            "REC": "1",
+            "YDS": "15",
+            "AVG": "15.0",
+            "TD": "0",
+            "LONG": "15"
+          },
+          "values": {
+            "YDS": 15.0,
+            "REC": 1.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 15.0,
+            "opportunity_kind": "REC",
+            "opportunities": 1.0
+          }
+        },
+        {
+          "game_id": "401856790",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-09-12T19:30:00+00:00",
+          "raw_statistics": {
+            "REC": "1",
+            "YDS": "21",
+            "AVG": "21.0",
+            "TD": "0",
+            "LONG": "21"
+          },
+          "values": {
+            "YDS": 21.0,
+            "REC": 1.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 21.0,
+            "opportunity_kind": "REC",
+            "opportunities": 1.0
+          }
+        },
+        {
+          "game_id": "401856815",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-09-26T19:30:00+00:00",
+          "raw_statistics": {
+            "REC": "1",
+            "YDS": "16",
+            "AVG": "16.0",
+            "TD": "0",
+            "LONG": "16"
+          },
+          "values": {
+            "YDS": 16.0,
+            "REC": 1.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 16.0,
+            "opportunity_kind": "REC",
+            "opportunities": 1.0
+          }
+        },
+        {
+          "game_id": "401856819",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-10-03T16:00:00+00:00",
+          "raw_statistics": {
+            "REC": "4",
+            "YDS": "34",
+            "AVG": "8.5",
+            "TD": "0",
+            "LONG": "18"
+          },
+          "values": {
+            "YDS": 34.0,
+            "REC": 4.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 18.0,
+            "opportunity_kind": "REC",
+            "opportunities": 4.0
+          }
+        },
+        {
+          "game_id": "401856824",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-10-10T16:00:00+00:00",
+          "raw_statistics": {
+            "REC": "3",
+            "YDS": "25",
+            "AVG": "8.3",
+            "TD": "1",
+            "LONG": "11"
+          },
+          "values": {
+            "YDS": 25.0,
+            "REC": 3.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 11.0,
+            "opportunity_kind": "REC",
+            "opportunities": 3.0
+          }
+        },
+        {
+          "game_id": "401856835",
+          "team_id": "2116",
+          "player_id": "5385726",
+          "category": "receiving",
+          "player": "Tyren Hornes",
+          "game_date": "2026-10-24T19:30:00+00:00",
+          "raw_statistics": {
+            "REC": "6",
+            "YDS": "137",
+            "AVG": "22.8",
+            "TD": "0",
+            "LONG": "56"
+          },
+          "values": {
+            "YDS": 137.0,
+            "REC": 6.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 56.0,
+            "opportunity_kind": "REC",
+            "opportunities": 6.0
+          }
+        }
+      ]
+    },
+    {
+      "player": "Destyn Hill",
+      "category": "receiving",
+      "observed_rows": 6,
+      "opportunities_range": [
+        3.0,
+        5.0
+      ],
+      "yards_range": [
+        11.0,
+        91.0
+      ],
+      "records": [
+        {
+          "game_id": "401858209",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-09-05T19:30:00+00:00",
+          "raw_statistics": {
+            "REC": "5",
+            "YDS": "67",
+            "AVG": "13.4",
+            "TD": "0",
+            "LONG": "39"
+          },
+          "values": {
+            "YDS": 67.0,
+            "REC": 5.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 39.0,
+            "opportunity_kind": "REC",
+            "opportunities": 5.0
+          }
+        },
+        {
+          "game_id": "401864575",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-09-12T23:00:00+00:00",
+          "raw_statistics": {
+            "REC": "4",
+            "YDS": "91",
+            "AVG": "22.8",
+            "TD": "1",
+            "LONG": "61"
+          },
+          "values": {
+            "YDS": 91.0,
+            "REC": 4.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 61.0,
+            "opportunity_kind": "REC",
+            "opportunities": 4.0
+          }
+        },
+        {
+          "game_id": "401862784",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-09-26T23:00:00+00:00",
+          "raw_statistics": {
+            "REC": "3",
+            "YDS": "11",
+            "AVG": "3.7",
+            "TD": "0",
+            "LONG": "7"
+          },
+          "values": {
+            "YDS": 11.0,
+            "REC": 3.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 7.0,
+            "opportunity_kind": "REC",
+            "opportunities": 3.0
+          }
+        },
+        {
+          "game_id": "401862795",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-10-10T16:00:00+00:00",
+          "raw_statistics": {
+            "REC": "5",
+            "YDS": "54",
+            "AVG": "10.8",
+            "TD": "0",
+            "LONG": "17"
+          },
+          "values": {
+            "YDS": 54.0,
+            "REC": 5.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 17.0,
+            "opportunity_kind": "REC",
+            "opportunities": 5.0
+          }
+        },
+        {
+          "game_id": "401862801",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-10-16T23:30:00+00:00",
+          "raw_statistics": {
+            "REC": "4",
+            "YDS": "62",
+            "AVG": "15.5",
+            "TD": "1",
+            "LONG": "38"
+          },
+          "values": {
+            "YDS": 62.0,
+            "REC": 4.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 1.0,
+            "LONG": 38.0,
+            "opportunity_kind": "REC",
+            "opportunities": 4.0
+          }
+        },
+        {
+          "game_id": "401862811",
+          "team_id": "2655",
+          "player_id": "5150834",
+          "category": "receiving",
+          "player": "Destyn Hill",
+          "game_date": "2026-10-25T00:00:00+00:00",
+          "raw_statistics": {
+            "REC": "5",
+            "YDS": "54",
+            "AVG": "10.8",
+            "TD": "0",
+            "LONG": "19"
+          },
+          "values": {
+            "YDS": 54.0,
+            "REC": 5.0,
+            "CAR": null,
+            "C": null,
+            "ATT": null,
+            "TD": 0.0,
+            "LONG": 19.0,
+            "opportunity_kind": "REC",
+            "opportunities": 5.0
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Original release timestamps missing: never label this historically actionable.",
+    "Observed rows omit absent players; never impute absent outcomes as zero.",
+    "No routes, coverage, targets, snaps or proven role changes in this pack.",
+    "No new unseen games acquired or tested; no protected NFL holdouts accessed.",
+    "All baseline methods retained on identical cases, including losing comparisons."
+  ],
+  "cases": [
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "-5327",
+      "player": " Team",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": -1.0,
+      "estimates": {
+        "last_observed": -6.0,
+        "last3_median": -6.0,
+        "last3_mean": -8.0
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 7.0
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "-6130",
+      "player": " Team",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": -3.0,
+      "estimates": {
+        "last_observed": -6.0,
+        "last3_median": -6.0,
+        "last3_mean": -5.0
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 2.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "-7244",
+      "player": " Team",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": -1.0,
+      "estimates": {
+        "last_observed": -17.0,
+        "last3_median": -2.0,
+        "last3_mean": -6.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 16.0,
+        "last3_median": 1.0,
+        "last3_mean": 5.666666666666667
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "4606685",
+      "player": "Logan Mauldin",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 15.0,
+      "estimates": {
+        "last_observed": 4.0,
+        "last3_median": 5.0,
+        "last3_mean": 10.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 10.0,
+        "last3_mean": 4.666666666666666
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "4801306",
+      "player": "Conner Harrell",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401862780",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 22.0,
+      "estimates": {
+        "last_observed": -5.0,
+        "last3_median": -4.0,
+        "last3_mean": -3.3333333333333335
+      },
+      "absolute_errors": {
+        "last_observed": 27.0,
+        "last3_median": 26.0,
+        "last3_mean": 25.333333333333332
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "4837391",
+      "player": "Maurice Turner",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 200.0,
+      "estimates": {
+        "last_observed": 64.0,
+        "last3_median": 15.0,
+        "last3_mean": 25.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 136.0,
+        "last3_median": 185.0,
+        "last3_mean": 174.33333333333334
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "4837391",
+      "player": "Maurice Turner",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 38.0,
+      "estimates": {
+        "last_observed": 200.0,
+        "last3_median": 64.0,
+        "last3_mean": 87.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 162.0,
+        "last3_median": 26.0,
+        "last3_mean": 49.33333333333333
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "4870635",
+      "player": "Anthony Brown-Stephens",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 85.0,
+      "estimates": {
+        "last_observed": 22.0,
+        "last3_median": 21.0,
+        "last3_mean": 19.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 63.0,
+        "last3_median": 64.0,
+        "last3_mean": 65.33333333333333
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "4870635",
+      "player": "Anthony Brown-Stephens",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 85.0,
+        "last3_median": 22.0,
+        "last3_mean": 42.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 59.0,
+        "last3_median": 4.0,
+        "last3_mean": 16.666666666666664
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "4870635",
+      "player": "Anthony Brown-Stephens",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 41.0,
+      "estimates": {
+        "last_observed": 26.0,
+        "last3_median": 26.0,
+        "last3_mean": 44.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 15.0,
+        "last3_mean": 3.3333333333333357
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "4870635",
+      "player": "Anthony Brown-Stephens",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401862784",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 41.0,
+        "last3_median": 41.0,
+        "last3_mean": 50.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 24.0,
+        "last3_median": 24.0,
+        "last3_mean": 33.666666666666664
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 37.0,
+      "estimates": {
+        "last_observed": 28.0,
+        "last3_median": 5.0,
+        "last3_mean": 12.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 32.0,
+        "last3_mean": 24.333333333333336
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 37.0,
+        "last3_median": 28.0,
+        "last3_mean": 23.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 23.0,
+        "last3_median": 14.0,
+        "last3_mean": 9.333333333333332
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 23.0,
+      "estimates": {
+        "last_observed": -2.0,
+        "last3_median": 3.0,
+        "last3_mean": 71.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 25.0,
+        "last3_median": 20.0,
+        "last3_mean": 48.66666666666667
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 5.0,
+      "estimates": {
+        "last_observed": 23.0,
+        "last3_median": 23.0,
+        "last3_mean": 78.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 73.33333333333333
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 13.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 8.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 8.0,
+        "last3_mean": 4.333333333333334
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "4871148",
+      "player": "Jaylin Lucas",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401862784",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 13.0,
+        "last3_median": 13.0,
+        "last3_mean": 13.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 6.666666666666666
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "4875755",
+      "player": "Mason King",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 3.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 8.0,
+        "last3_mean": 6.0
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 5.0,
+        "last3_mean": 3.0
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "4875755",
+      "player": "Mason King",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 0.0,
+      "estimates": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 4.0
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "4875755",
+      "player": "Mason King",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 46.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 26.0,
+        "last3_mean": 35.0
+      },
+      "absolute_errors": {
+        "last_observed": 35.0,
+        "last3_median": 20.0,
+        "last3_mean": 11.0
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "4875755",
+      "player": "Mason King",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 15.0,
+      "estimates": {
+        "last_observed": 46.0,
+        "last3_median": 46.0,
+        "last3_mean": 41.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 31.0,
+        "last3_median": 31.0,
+        "last3_mean": 26.666666666666664
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "4875755",
+      "player": "Mason King",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 36.0,
+      "estimates": {
+        "last_observed": 15.0,
+        "last3_median": 15.0,
+        "last3_mean": 24.0
+      },
+      "absolute_errors": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 12.0
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "4879655",
+      "player": "Henry Rutledge",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 11.0,
+        "last3_mean": 15.0
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 3.0,
+        "last3_mean": 1.0
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "4879655",
+      "player": "Henry Rutledge",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 111.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 14.0,
+        "last3_mean": 18.0
+      },
+      "absolute_errors": {
+        "last_observed": 97.0,
+        "last3_median": 97.0,
+        "last3_mean": 93.0
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "4879655",
+      "player": "Henry Rutledge",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 38.0,
+      "estimates": {
+        "last_observed": 111.0,
+        "last3_median": 29.0,
+        "last3_mean": 51.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 73.0,
+        "last3_median": 9.0,
+        "last3_mean": 13.333333333333336
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "4879655",
+      "player": "Henry Rutledge",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862780",
+        "401862787",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 123.0,
+      "estimates": {
+        "last_observed": 38.0,
+        "last3_median": 38.0,
+        "last3_mean": 54.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 85.0,
+        "last3_median": 85.0,
+        "last3_mean": 68.66666666666666
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "4883774",
+      "player": "Jayden McGowan",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 34.0,
+        "last3_median": 79.0,
+        "last3_mean": 64.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 62.0,
+        "last3_mean": 47.33333333333333
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "4883774",
+      "player": "Jayden McGowan",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 31.0,
+      "estimates": {
+        "last_observed": 17.0,
+        "last3_median": 34.0,
+        "last3_mean": 43.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 14.0,
+        "last3_median": 3.0,
+        "last3_mean": 12.333333333333336
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "4896289",
+      "player": "Gavin Freeman",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 59.0,
+      "estimates": {
+        "last_observed": 47.0,
+        "last3_median": 104.0,
+        "last3_mean": 101.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 12.0,
+        "last3_median": 45.0,
+        "last3_mean": 42.66666666666667
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "4896289",
+      "player": "Gavin Freeman",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 115.0,
+      "estimates": {
+        "last_observed": 59.0,
+        "last3_median": 59.0,
+        "last3_mean": 70.0
+      },
+      "absolute_errors": {
+        "last_observed": 56.0,
+        "last3_median": 56.0,
+        "last3_mean": 45.0
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4896289",
+      "player": "Gavin Freeman",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 76.0,
+      "estimates": {
+        "last_observed": 115.0,
+        "last3_median": 59.0,
+        "last3_mean": 73.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 39.0,
+        "last3_median": 17.0,
+        "last3_mean": 2.3333333333333286
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "4896289",
+      "player": "Gavin Freeman",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 123.0,
+      "estimates": {
+        "last_observed": 76.0,
+        "last3_median": 76.0,
+        "last3_mean": 83.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 47.0,
+        "last3_median": 47.0,
+        "last3_mean": 39.66666666666667
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "4896389",
+      "player": "Louis Brown IV",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 23.0,
+      "estimates": {
+        "last_observed": 79.0,
+        "last3_median": 62.0,
+        "last3_mean": 54.0
+      },
+      "absolute_errors": {
+        "last_observed": 56.0,
+        "last3_median": 39.0,
+        "last3_mean": 31.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "4896389",
+      "player": "Louis Brown IV",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 68.0,
+      "estimates": {
+        "last_observed": 23.0,
+        "last3_median": 23.0,
+        "last3_mean": 41.0
+      },
+      "absolute_errors": {
+        "last_observed": 45.0,
+        "last3_median": 45.0,
+        "last3_mean": 27.0
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4896389",
+      "player": "Louis Brown IV",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 74.0,
+      "estimates": {
+        "last_observed": 68.0,
+        "last3_median": 68.0,
+        "last3_mean": 56.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 17.333333333333336
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "4896389",
+      "player": "Louis Brown IV",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 18.0,
+      "estimates": {
+        "last_observed": 74.0,
+        "last3_median": 68.0,
+        "last3_mean": 55.0
+      },
+      "absolute_errors": {
+        "last_observed": 56.0,
+        "last3_median": 50.0,
+        "last3_mean": 37.0
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "4910222",
+      "player": "Hawkins Polley",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 28.0,
+      "estimates": {
+        "last_observed": 3.0,
+        "last3_median": 4.0,
+        "last3_mean": 9.0
+      },
+      "absolute_errors": {
+        "last_observed": 25.0,
+        "last3_median": 24.0,
+        "last3_mean": 19.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "4910222",
+      "player": "Hawkins Polley",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 18.0,
+      "estimates": {
+        "last_observed": 28.0,
+        "last3_median": 4.0,
+        "last3_mean": 11.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 14.0,
+        "last3_mean": 6.333333333333334
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4910222",
+      "player": "Hawkins Polley",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 34.0,
+      "estimates": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 16.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 16.0,
+        "last3_median": 16.0,
+        "last3_mean": 17.666666666666668
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "4912040",
+      "player": "Jordan Williams",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 42.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 13.0,
+        "last3_mean": 13.0
+      },
+      "absolute_errors": {
+        "last_observed": 33.0,
+        "last3_median": 29.0,
+        "last3_mean": 29.0
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "4912040",
+      "player": "Jordan Williams",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 41.0,
+      "estimates": {
+        "last_observed": 42.0,
+        "last3_median": 13.0,
+        "last3_mean": 21.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 28.0,
+        "last3_mean": 19.666666666666668
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4921305",
+      "player": "Matthew Klopfenstein",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 5.0,
+      "estimates": {
+        "last_observed": 15.0,
+        "last3_median": 9.0,
+        "last3_mean": 9.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 4.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4921517",
+      "player": "Dawson Pendergrass",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": -1.0,
+        "last3_median": 11.0,
+        "last3_mean": 9.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 10.0,
+        "last3_mean": 8.666666666666666
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "4921517",
+      "player": "Dawson Pendergrass",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 84.0,
+      "estimates": {
+        "last_observed": 46.0,
+        "last3_median": 69.0,
+        "last3_mean": 67.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 38.0,
+        "last3_median": 15.0,
+        "last3_mean": 16.33333333333333
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "4921517",
+      "player": "Dawson Pendergrass",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 29.0,
+      "estimates": {
+        "last_observed": 84.0,
+        "last3_median": 69.0,
+        "last3_mean": 66.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 55.0,
+        "last3_median": 40.0,
+        "last3_mean": 37.33333333333333
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "4921517",
+      "player": "Dawson Pendergrass",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 11.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 46.0,
+        "last3_mean": 53.0
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 35.0,
+        "last3_mean": 42.0
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "4921517",
+      "player": "Dawson Pendergrass",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 4.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 29.0,
+        "last3_mean": 41.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 25.0,
+        "last3_mean": 37.333333333333336
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "4922996",
+      "player": "Dylan Wade",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 23.0,
+      "estimates": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 17.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 5.333333333333332
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5027432",
+      "player": "Ardell Banks",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 60.0,
+      "estimates": {
+        "last_observed": 58.0,
+        "last3_median": 36.0,
+        "last3_mean": 35.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 24.0,
+        "last3_mean": 24.333333333333336
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5027432",
+      "player": "Ardell Banks",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 39.0,
+      "estimates": {
+        "last_observed": 60.0,
+        "last3_median": 58.0,
+        "last3_mean": 43.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 21.0,
+        "last3_median": 19.0,
+        "last3_mean": 4.666666666666664
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5027432",
+      "player": "Ardell Banks",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 18.0,
+      "estimates": {
+        "last_observed": 39.0,
+        "last3_median": 58.0,
+        "last3_mean": 52.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 21.0,
+        "last3_median": 40.0,
+        "last3_mean": 34.333333333333336
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5078144",
+      "player": "Landen Chambers",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 27.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 10.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 17.0,
+        "last3_mean": 16.666666666666664
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5078144",
+      "player": "Landen Chambers",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 56.0,
+        "last3_mean": 43.0
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 47.0,
+        "last3_mean": 34.0
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5078144",
+      "player": "Landen Chambers",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 11.0,
+        "last3_mean": 27.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 10.0,
+        "last3_mean": 26.333333333333332
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5078144",
+      "player": "Landen Chambers",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 22.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 9.0,
+        "last3_mean": 7.0
+      },
+      "absolute_errors": {
+        "last_observed": 21.0,
+        "last3_median": 13.0,
+        "last3_mean": 15.0
+      }
+    },
+    {
+      "game_id": "401856815",
+      "date": "2026-09-26T19:30Z",
+      "player_id": "5079386",
+      "player": "Ric'Darious Farmer",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856800"
+      ],
+      "prior_latest_time": "2026-09-19T23:00Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 17.0,
+        "last3_median": 17.0,
+        "last3_mean": 26.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 12.666666666666668
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5079386",
+      "player": "Ric'Darious Farmer",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 17.0,
+        "last3_mean": 27.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 13.0,
+        "last3_median": 16.0,
+        "last3_mean": 26.666666666666668
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5079386",
+      "player": "Ric'Darious Farmer",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 52.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 14.0,
+        "last3_mean": 10.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 51.0,
+        "last3_median": 38.0,
+        "last3_mean": 41.333333333333336
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5079555",
+      "player": "DJ Lagway",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": -17.0,
+      "estimates": {
+        "last_observed": -4.0,
+        "last3_median": -4.0,
+        "last3_mean": -3.6666666666666665
+      },
+      "absolute_errors": {
+        "last_observed": 13.0,
+        "last3_median": 13.0,
+        "last3_mean": 13.333333333333334
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5079555",
+      "player": "DJ Lagway",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 47.0,
+      "estimates": {
+        "last_observed": -17.0,
+        "last3_median": -4.0,
+        "last3_mean": -6.0
+      },
+      "absolute_errors": {
+        "last_observed": 64.0,
+        "last3_median": 51.0,
+        "last3_mean": 53.0
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5079627",
+      "player": "Jadon Porter",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 62.0,
+        "last3_median": 62.0,
+        "last3_mean": 57.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 52.0,
+        "last3_median": 52.0,
+        "last3_mean": 47.333333333333336
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5079627",
+      "player": "Jadon Porter",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 33.0,
+        "last3_mean": 35.0
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 16.0,
+        "last3_mean": 18.0
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "5079686",
+      "player": "Bredell Richardson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 3.0,
+      "estimates": {
+        "last_observed": 40.0,
+        "last3_median": 28.0,
+        "last3_mean": 27.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 37.0,
+        "last3_median": 25.0,
+        "last3_mean": 24.333333333333332
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5079686",
+      "player": "Bredell Richardson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 21.0,
+      "estimates": {
+        "last_observed": 3.0,
+        "last3_median": 14.0,
+        "last3_mean": 19.0
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 7.0,
+        "last3_mean": 2.0
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "5079686",
+      "player": "Bredell Richardson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 21.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 12.0,
+        "last3_median": 12.0,
+        "last3_mean": 12.333333333333332
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "5079686",
+      "player": "Bredell Richardson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401862784",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 30.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 9.0,
+        "last3_mean": 11.0
+      },
+      "absolute_errors": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 19.0
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "5082587",
+      "player": "Matt Coleman",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 95.0,
+      "estimates": {
+        "last_observed": 47.0,
+        "last3_median": 47.0,
+        "last3_mean": 77.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 48.0,
+        "last3_median": 48.0,
+        "last3_mean": 17.66666666666667
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5082587",
+      "player": "Matt Coleman",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 42.0,
+      "estimates": {
+        "last_observed": 95.0,
+        "last3_median": 95.0,
+        "last3_mean": 94.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 53.0,
+        "last3_median": 53.0,
+        "last3_mean": 52.33333333333333
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5082587",
+      "player": "Matt Coleman",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 85.0,
+      "estimates": {
+        "last_observed": 42.0,
+        "last3_median": 47.0,
+        "last3_mean": 61.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 43.0,
+        "last3_median": 38.0,
+        "last3_mean": 23.666666666666664
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5082587",
+      "player": "Matt Coleman",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 85.0,
+        "last3_median": 85.0,
+        "last3_mean": 74.0
+      },
+      "absolute_errors": {
+        "last_observed": 66.0,
+        "last3_median": 66.0,
+        "last3_mean": 55.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5082587",
+      "player": "Matt Coleman",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 19.0,
+        "last3_median": 42.0,
+        "last3_mean": 48.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 23.0,
+        "last3_mean": 29.666666666666664
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5083407",
+      "player": "Hunter Hopperton",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 24.0,
+        "last3_median": 16.0,
+        "last3_mean": 17.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 2.0,
+        "last3_mean": 3.333333333333332
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5083407",
+      "player": "Hunter Hopperton",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401866434",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 16.0,
+        "last3_mean": 18.0
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 9.0,
+        "last3_mean": 11.0
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5083407",
+      "player": "Hunter Hopperton",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 2.0,
+        "last3_mean": 1.6666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 1.0,
+        "last3_mean": 0.6666666666666667
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5083407",
+      "player": "Hunter Hopperton",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 2.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 1.3333333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 0.6666666666666667
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5083571",
+      "player": "Jordan Harris",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 6.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 20.0,
+        "last3_mean": 21.0
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 14.0,
+        "last3_mean": 15.0
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5083848",
+      "player": "Jamar Curtis",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 0.0,
+        "last3_median": 4.0,
+        "last3_mean": 4.0
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 13.0,
+        "last3_mean": 13.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5083848",
+      "player": "Jamar Curtis",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401864507",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": 17.0,
+        "last3_median": 4.0,
+        "last3_mean": 7.0
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 8.0,
+        "last3_mean": 5.0
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "5083848",
+      "player": "Jamar Curtis",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": -7.0,
+      "estimates": {
+        "last_observed": 48.0,
+        "last3_median": 30.0,
+        "last3_mean": 34.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 55.0,
+        "last3_median": 37.0,
+        "last3_mean": 41.333333333333336
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5083848",
+      "player": "Jamar Curtis",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": -7.0,
+        "last3_median": 30.0,
+        "last3_mean": 23.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 29.0,
+        "last3_mean": 22.666666666666668
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5083848",
+      "player": "Jamar Curtis",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 2.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 14.0
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 12.0
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5084459",
+      "player": "Cincere Rhaney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 34.0,
+      "estimates": {
+        "last_observed": 38.0,
+        "last3_median": 35.0,
+        "last3_mean": 28.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 4.0,
+        "last3_median": 1.0,
+        "last3_mean": 5.333333333333332
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5084459",
+      "player": "Cincere Rhaney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 6.0,
+      "estimates": {
+        "last_observed": 34.0,
+        "last3_median": 34.0,
+        "last3_mean": 28.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 28.0,
+        "last3_median": 28.0,
+        "last3_mean": 22.333333333333332
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5084459",
+      "player": "Cincere Rhaney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 47.0,
+      "estimates": {
+        "last_observed": 6.0,
+        "last3_median": 34.0,
+        "last3_mean": 26.0
+      },
+      "absolute_errors": {
+        "last_observed": 41.0,
+        "last3_median": 13.0,
+        "last3_mean": 21.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5084459",
+      "player": "Cincere Rhaney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 47.0,
+        "last3_median": 34.0,
+        "last3_mean": 29.0
+      },
+      "absolute_errors": {
+        "last_observed": 46.0,
+        "last3_median": 33.0,
+        "last3_mean": 28.0
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5085337",
+      "player": "Keyone Jenkins",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": -4.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 9.0,
+        "last3_mean": 10.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 13.0,
+        "last3_median": 13.0,
+        "last3_mean": 14.666666666666666
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5085337",
+      "player": "Keyone Jenkins",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 13.0,
+      "estimates": {
+        "last_observed": -4.0,
+        "last3_median": 9.0,
+        "last3_mean": 10.0
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 4.0,
+        "last3_mean": 3.0
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5085337",
+      "player": "Keyone Jenkins",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 35.0,
+      "estimates": {
+        "last_observed": 13.0,
+        "last3_median": 9.0,
+        "last3_mean": 6.0
+      },
+      "absolute_errors": {
+        "last_observed": 22.0,
+        "last3_median": 26.0,
+        "last3_mean": 29.0
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5088143",
+      "player": "Terik Mulder",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 22.0,
+      "estimates": {
+        "last_observed": 3.0,
+        "last3_median": 11.0,
+        "last3_mean": 13.0
+      },
+      "absolute_errors": {
+        "last_observed": 19.0,
+        "last3_median": 11.0,
+        "last3_mean": 9.0
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "5089540",
+      "player": "Cole Gonzales",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": -5.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 6.0,
+        "last3_mean": 14.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 11.0,
+        "last3_mean": 19.0
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "5089540",
+      "player": "Cole Gonzales",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": -9.0,
+      "estimates": {
+        "last_observed": -5.0,
+        "last3_median": 5.0,
+        "last3_mean": 2.0
+      },
+      "absolute_errors": {
+        "last_observed": 4.0,
+        "last3_median": 14.0,
+        "last3_mean": 11.0
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "5091744",
+      "player": "Garrett Mmahat",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 28.0,
+      "estimates": {
+        "last_observed": -1.0,
+        "last3_median": -1.0,
+        "last3_mean": 12.0
+      },
+      "absolute_errors": {
+        "last_observed": 29.0,
+        "last3_median": 29.0,
+        "last3_mean": 16.0
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "5091744",
+      "player": "Garrett Mmahat",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 62.0,
+      "estimates": {
+        "last_observed": 28.0,
+        "last3_median": 28.0,
+        "last3_mean": 22.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 34.0,
+        "last3_median": 34.0,
+        "last3_mean": 39.66666666666667
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "5091890",
+      "player": "Kadin Semonza",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": -17.0,
+      "estimates": {
+        "last_observed": -27.0,
+        "last3_median": -10.0,
+        "last3_mean": -11.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 7.0,
+        "last3_mean": 5.666666666666666
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5091890",
+      "player": "Kadin Semonza",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": -6.0,
+      "estimates": {
+        "last_observed": -17.0,
+        "last3_median": -17.0,
+        "last3_mean": -13.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 11.0,
+        "last3_mean": 7.666666666666666
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5119841",
+      "player": "Dru DeShields",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 76.0,
+      "estimates": {
+        "last_observed": 6.0,
+        "last3_median": 27.0,
+        "last3_mean": 35.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 70.0,
+        "last3_median": 49.0,
+        "last3_mean": 40.333333333333336
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5119841",
+      "player": "Dru DeShields",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 0.0,
+      "estimates": {
+        "last_observed": 76.0,
+        "last3_median": 74.0,
+        "last3_mean": 52.0
+      },
+      "absolute_errors": {
+        "last_observed": 76.0,
+        "last3_median": 74.0,
+        "last3_mean": 52.0
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5119841",
+      "player": "Dru DeShields",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": -6.0,
+      "estimates": {
+        "last_observed": 0.0,
+        "last3_median": 6.0,
+        "last3_mean": 27.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 12.0,
+        "last3_mean": 33.33333333333333
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5119841",
+      "player": "Dru DeShields",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": -6.0,
+        "last3_median": 0.0,
+        "last3_mean": 23.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 12.0,
+        "last3_mean": 11.333333333333332
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5119841",
+      "player": "Dru DeShields",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866434",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 28.0,
+      "estimates": {
+        "last_observed": 12.0,
+        "last3_median": 0.0,
+        "last3_mean": 2.0
+      },
+      "absolute_errors": {
+        "last_observed": 16.0,
+        "last3_median": 28.0,
+        "last3_mean": 26.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5121893",
+      "player": "Tony Livingston",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 11.0,
+      "estimates": {
+        "last_observed": 3.0,
+        "last3_median": 9.0,
+        "last3_mean": 10.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 2.0,
+        "last3_mean": 0.6666666666666661
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5121893",
+      "player": "Tony Livingston",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 38.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 9.0,
+        "last3_mean": 7.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 27.0,
+        "last3_median": 29.0,
+        "last3_mean": 30.333333333333332
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5121893",
+      "player": "Tony Livingston",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 27.0,
+      "estimates": {
+        "last_observed": 38.0,
+        "last3_median": 11.0,
+        "last3_mean": 17.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 16.0,
+        "last3_mean": 9.666666666666668
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5126524",
+      "player": "Jakorion Caffey",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 0.0,
+      "estimates": {
+        "last_observed": -3.0,
+        "last3_median": 3.0,
+        "last3_mean": 1.3333333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 1.3333333333333333
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5126524",
+      "player": "Jakorion Caffey",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 9.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 9.0,
+        "last3_mean": 4.333333333333334
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5126524",
+      "player": "Jakorion Caffey",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 14.0,
+        "last3_mean": 14.0
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 3.0
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5126524",
+      "player": "Jakorion Caffey",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 16.0,
+      "estimates": {
+        "last_observed": 17.0,
+        "last3_median": 14.0,
+        "last3_mean": 12.0
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 2.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5126524",
+      "player": "Jakorion Caffey",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 16.0,
+        "last3_median": 16.0,
+        "last3_mean": 15.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 5.666666666666666
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": -1.0,
+      "estimates": {
+        "last_observed": 2.0,
+        "last3_median": 2.0,
+        "last3_mean": 2.6666666666666665
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 3.0,
+        "last3_mean": 3.6666666666666665
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 5.0,
+      "estimates": {
+        "last_observed": -1.0,
+        "last3_median": -1.0,
+        "last3_mean": 0.0
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 5.0
+      }
+    },
+    {
+      "game_id": "401856815",
+      "date": "2026-09-26T19:30Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856800"
+      ],
+      "prior_latest_time": "2026-09-19T23:00Z",
+      "actual_yards": 57.0,
+      "estimates": {
+        "last_observed": 177.0,
+        "last3_median": 110.0,
+        "last3_mean": 99.0
+      },
+      "absolute_errors": {
+        "last_observed": 120.0,
+        "last3_median": 53.0,
+        "last3_mean": 42.0
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 50.0,
+      "estimates": {
+        "last_observed": 57.0,
+        "last3_median": 57.0,
+        "last3_mean": 81.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 7.0,
+        "last3_mean": 31.33333333333333
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 79.0,
+      "estimates": {
+        "last_observed": 50.0,
+        "last3_median": 57.0,
+        "last3_mean": 94.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 29.0,
+        "last3_median": 22.0,
+        "last3_mean": 15.666666666666671
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5136049",
+      "player": "Duke Watson",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 94.0,
+      "estimates": {
+        "last_observed": 79.0,
+        "last3_median": 57.0,
+        "last3_mean": 62.0
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 37.0,
+        "last3_mean": 32.0
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5141668",
+      "player": "Taevion Swint",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 3.0,
+      "estimates": {
+        "last_observed": -4.0,
+        "last3_median": 3.0,
+        "last3_mean": 5.0
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 0.0,
+        "last3_mean": 2.0
+      }
+    },
+    {
+      "game_id": "401856815",
+      "date": "2026-09-26T19:30Z",
+      "player_id": "5141668",
+      "player": "Taevion Swint",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856800"
+      ],
+      "prior_latest_time": "2026-09-19T23:00Z",
+      "actual_yards": 29.0,
+      "estimates": {
+        "last_observed": 40.0,
+        "last3_median": 40.0,
+        "last3_mean": 29.0
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 11.0,
+        "last3_mean": 0.0
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5141668",
+      "player": "Taevion Swint",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 29.0,
+        "last3_mean": 22.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 3.666666666666668
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5141668",
+      "player": "Taevion Swint",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 27.0,
+      "estimates": {
+        "last_observed": 19.0,
+        "last3_median": 29.0,
+        "last3_mean": 29.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 2.0,
+        "last3_mean": 2.333333333333332
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5142600",
+      "player": "Waden Charles",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 68.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 41.0,
+        "last3_mean": 33.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 54.0,
+        "last3_median": 27.0,
+        "last3_mean": 34.333333333333336
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5142600",
+      "player": "Waden Charles",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 30.0,
+      "estimates": {
+        "last_observed": 68.0,
+        "last3_median": 46.0,
+        "last3_mean": 42.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 38.0,
+        "last3_median": 16.0,
+        "last3_mean": 12.666666666666664
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5142600",
+      "player": "Waden Charles",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 18.0,
+      "estimates": {
+        "last_observed": 30.0,
+        "last3_median": 30.0,
+        "last3_mean": 37.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 12.0,
+        "last3_median": 12.0,
+        "last3_mean": 19.333333333333336
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5147053",
+      "player": "Wayne Harris",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 38.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 29.0,
+        "last3_mean": 45.0
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 9.0,
+        "last3_mean": 7.0
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5147053",
+      "player": "Wayne Harris",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 31.0,
+      "estimates": {
+        "last_observed": 38.0,
+        "last3_median": 38.0,
+        "last3_mean": 48.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 7.0,
+        "last3_mean": 17.666666666666664
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5147053",
+      "player": "Wayne Harris",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 164.0,
+      "estimates": {
+        "last_observed": 31.0,
+        "last3_median": 31.0,
+        "last3_mean": 32.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 133.0,
+        "last3_median": 133.0,
+        "last3_mean": 131.33333333333334
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5147053",
+      "player": "Wayne Harris",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 28.0,
+      "estimates": {
+        "last_observed": 164.0,
+        "last3_median": 38.0,
+        "last3_mean": 77.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 136.0,
+        "last3_median": 10.0,
+        "last3_mean": 49.66666666666667
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5147053",
+      "player": "Wayne Harris",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866434",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 156.0,
+      "estimates": {
+        "last_observed": 28.0,
+        "last3_median": 31.0,
+        "last3_mean": 74.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 128.0,
+        "last3_median": 125.0,
+        "last3_mean": 81.66666666666667
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5148656",
+      "player": "Caden Piening",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 60.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 30.0,
+        "last3_mean": 29.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 31.0,
+        "last3_median": 30.0,
+        "last3_mean": 30.333333333333332
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5148656",
+      "player": "Caden Piening",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 60.0,
+        "last3_median": 30.0,
+        "last3_mean": 39.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 51.0,
+        "last3_median": 21.0,
+        "last3_mean": 30.666666666666664
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "5148741",
+      "player": "Khamani Alexander",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 23.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 8.0
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 15.0
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "5148741",
+      "player": "Khamani Alexander",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": 8.0,
+      "estimates": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 56.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 48.0
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "5148741",
+      "player": "Khamani Alexander",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 25.0,
+      "estimates": {
+        "last_observed": 8.0,
+        "last3_median": 12.0,
+        "last3_mean": 12.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 13.0,
+        "last3_mean": 12.333333333333334
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5148741",
+      "player": "Khamani Alexander",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 15.0,
+      "estimates": {
+        "last_observed": 25.0,
+        "last3_median": 18.0,
+        "last3_mean": 17.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 3.0,
+        "last3_mean": 2.0
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5148741",
+      "player": "Khamani Alexander",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862780",
+        "401862787",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 20.0,
+      "estimates": {
+        "last_observed": 15.0,
+        "last3_median": 15.0,
+        "last3_mean": 16.0
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5150834",
+      "player": "Destyn Hill",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 54.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 67.0,
+        "last3_mean": 56.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 43.0,
+        "last3_median": 13.0,
+        "last3_mean": 2.3333333333333357
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "5150834",
+      "player": "Destyn Hill",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 62.0,
+      "estimates": {
+        "last_observed": 54.0,
+        "last3_median": 54.0,
+        "last3_mean": 52.0
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 8.0,
+        "last3_mean": 10.0
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "5150834",
+      "player": "Destyn Hill",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401862784",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 54.0,
+      "estimates": {
+        "last_observed": 62.0,
+        "last3_median": 54.0,
+        "last3_mean": 42.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 0.0,
+        "last3_mean": 11.666666666666664
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "5152796",
+      "player": "Onterrio Smith Jr.",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 37.0,
+      "estimates": {
+        "last_observed": 66.0,
+        "last3_median": 66.0,
+        "last3_mean": 57.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 29.0,
+        "last3_median": 29.0,
+        "last3_mean": 20.333333333333336
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5152796",
+      "player": "Onterrio Smith Jr.",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 31.0,
+      "estimates": {
+        "last_observed": 37.0,
+        "last3_median": 37.0,
+        "last3_mean": 41.0
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 10.0
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5152796",
+      "player": "Onterrio Smith Jr.",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 37.0,
+      "estimates": {
+        "last_observed": 31.0,
+        "last3_median": 37.0,
+        "last3_mean": 44.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 0.0,
+        "last3_mean": 7.666666666666664
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5152796",
+      "player": "Onterrio Smith Jr.",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 37.0,
+      "estimates": {
+        "last_observed": 37.0,
+        "last3_median": 37.0,
+        "last3_mean": 35.0
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 0.0,
+        "last3_mean": 2.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5152796",
+      "player": "Onterrio Smith Jr.",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 36.0,
+      "estimates": {
+        "last_observed": 37.0,
+        "last3_median": 37.0,
+        "last3_mean": 35.0
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 1.0
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "5153730",
+      "player": "Jaden Barnes",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": 45.0,
+      "estimates": {
+        "last_observed": 84.0,
+        "last3_median": 84.0,
+        "last3_mean": 64.66666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 39.0,
+        "last3_median": 39.0,
+        "last3_mean": 19.66666666666667
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "5153730",
+      "player": "Jaden Barnes",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 45.0,
+        "last3_median": 45.0,
+        "last3_mean": 48.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 35.0,
+        "last3_median": 35.0,
+        "last3_mean": 38.666666666666664
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5153730",
+      "player": "Jaden Barnes",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 94.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 45.0,
+        "last3_mean": 46.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 84.0,
+        "last3_median": 49.0,
+        "last3_mean": 47.666666666666664
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5153730",
+      "player": "Jaden Barnes",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862780",
+        "401862787",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 53.0,
+      "estimates": {
+        "last_observed": 94.0,
+        "last3_median": 45.0,
+        "last3_mean": 49.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 41.0,
+        "last3_median": 8.0,
+        "last3_mean": 3.3333333333333357
+      }
+    },
+    {
+      "game_id": "401856815",
+      "date": "2026-09-26T19:30Z",
+      "player_id": "5153889",
+      "player": "Josh Derry",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856800"
+      ],
+      "prior_latest_time": "2026-09-19T23:00Z",
+      "actual_yards": 41.0,
+      "estimates": {
+        "last_observed": 24.0,
+        "last3_median": 24.0,
+        "last3_mean": 26.0
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 17.0,
+        "last3_mean": 15.0
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5153889",
+      "player": "Josh Derry",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 101.0,
+      "estimates": {
+        "last_observed": 41.0,
+        "last3_median": 24.0,
+        "last3_mean": 24.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 60.0,
+        "last3_median": 77.0,
+        "last3_mean": 76.33333333333333
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5153889",
+      "player": "Josh Derry",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 84.0,
+      "estimates": {
+        "last_observed": 101.0,
+        "last3_median": 41.0,
+        "last3_mean": 55.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 43.0,
+        "last3_mean": 28.666666666666664
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5153889",
+      "player": "Josh Derry",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 54.0,
+      "estimates": {
+        "last_observed": 84.0,
+        "last3_median": 84.0,
+        "last3_mean": 75.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 30.0,
+        "last3_median": 30.0,
+        "last3_mean": 21.33333333333333
+      }
+    },
+    {
+      "game_id": "401867836",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5155390",
+      "player": "Nick Lemon",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": 56.0,
+        "last3_median": 56.0,
+        "last3_mean": 58.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 44.0,
+        "last3_median": 44.0,
+        "last3_mean": 46.666666666666664
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5155390",
+      "player": "Nick Lemon",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 12.0,
+        "last3_median": 18.0,
+        "last3_mean": 28.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 11.0,
+        "last3_mean": 21.666666666666668
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5155390",
+      "player": "Nick Lemon",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867835",
+        "401867836",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 7.0,
+        "last3_median": 12.0,
+        "last3_mean": 25.0
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 5.0,
+        "last3_mean": 18.0
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5155397",
+      "player": "Chris Roper",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 8.0,
+      "estimates": {
+        "last_observed": 23.0,
+        "last3_median": 20.0,
+        "last3_mean": 18.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 12.0,
+        "last3_mean": 10.666666666666668
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5155397",
+      "player": "Chris Roper",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867835",
+        "401867836",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 8.0,
+      "estimates": {
+        "last_observed": 8.0,
+        "last3_median": 20.0,
+        "last3_mean": 17.0
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 12.0,
+        "last3_mean": 9.0
+      }
+    },
+    {
+      "game_id": "401867836",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5155398",
+      "player": "Grayson Saunier",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": -9.0,
+      "estimates": {
+        "last_observed": 33.0,
+        "last3_median": 33.0,
+        "last3_mean": 40.0
+      },
+      "absolute_errors": {
+        "last_observed": 42.0,
+        "last3_median": 42.0,
+        "last3_mean": 49.0
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5155398",
+      "player": "Grayson Saunier",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 13.0,
+      "estimates": {
+        "last_observed": -9.0,
+        "last3_median": 33.0,
+        "last3_mean": 30.0
+      },
+      "absolute_errors": {
+        "last_observed": 22.0,
+        "last3_median": 20.0,
+        "last3_mean": 17.0
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5155398",
+      "player": "Grayson Saunier",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867835",
+        "401867836",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 96.0,
+      "estimates": {
+        "last_observed": 13.0,
+        "last3_median": 13.0,
+        "last3_mean": 12.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 83.0,
+        "last3_median": 83.0,
+        "last3_mean": 83.66666666666667
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "5156879",
+      "player": "Jaylen Hampton",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 63.0,
+        "last3_median": 63.0,
+        "last3_mean": 68.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 44.0,
+        "last3_median": 44.0,
+        "last3_mean": 49.33333333333333
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5156879",
+      "player": "Jaylen Hampton",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 57.0,
+      "estimates": {
+        "last_observed": 19.0,
+        "last3_median": 25.0,
+        "last3_mean": 35.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 38.0,
+        "last3_median": 32.0,
+        "last3_mean": 21.333333333333336
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5158748",
+      "player": "Jackson Sharman",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": -24.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 1.0,
+        "last3_mean": -0.6666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 29.0,
+        "last3_median": 25.0,
+        "last3_mean": 23.333333333333332
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5158748",
+      "player": "Jackson Sharman",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 0.0,
+      "estimates": {
+        "last_observed": -24.0,
+        "last3_median": -8.0,
+        "last3_mean": -9.0
+      },
+      "absolute_errors": {
+        "last_observed": 24.0,
+        "last3_median": 8.0,
+        "last3_mean": 9.0
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5158748",
+      "player": "Jackson Sharman",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": -5.0,
+      "estimates": {
+        "last_observed": 0.0,
+        "last3_median": 0.0,
+        "last3_mean": -6.333333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 1.333333333333333
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5158748",
+      "player": "Jackson Sharman",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": -19.0,
+      "estimates": {
+        "last_observed": -5.0,
+        "last3_median": -5.0,
+        "last3_mean": -9.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 14.0,
+        "last3_median": 14.0,
+        "last3_mean": 9.333333333333334
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "5158759",
+      "player": "Raiden Brown",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 30.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 11.0,
+        "last3_mean": 19.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 19.0,
+        "last3_median": 19.0,
+        "last3_mean": 10.666666666666668
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5158759",
+      "player": "Raiden Brown",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 61.0,
+      "estimates": {
+        "last_observed": 30.0,
+        "last3_median": 11.0,
+        "last3_mean": 15.0
+      },
+      "absolute_errors": {
+        "last_observed": 31.0,
+        "last3_median": 50.0,
+        "last3_mean": 46.0
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5158759",
+      "player": "Raiden Brown",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 13.0,
+      "estimates": {
+        "last_observed": 61.0,
+        "last3_median": 30.0,
+        "last3_mean": 34.0
+      },
+      "absolute_errors": {
+        "last_observed": 48.0,
+        "last3_median": 17.0,
+        "last3_mean": 21.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5158759",
+      "player": "Raiden Brown",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 20.0,
+      "estimates": {
+        "last_observed": 13.0,
+        "last3_median": 30.0,
+        "last3_mean": 34.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 10.0,
+        "last3_mean": 14.666666666666664
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5159106",
+      "player": "Ryelan Morris",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 84.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 32.0,
+        "last3_mean": 32.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 73.0,
+        "last3_median": 52.0,
+        "last3_mean": 51.333333333333336
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5159106",
+      "player": "Ryelan Morris",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 25.0,
+      "estimates": {
+        "last_observed": 84.0,
+        "last3_median": 55.0,
+        "last3_mean": 50.0
+      },
+      "absolute_errors": {
+        "last_observed": 59.0,
+        "last3_median": 30.0,
+        "last3_mean": 25.0
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5159106",
+      "player": "Ryelan Morris",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 6.0,
+      "estimates": {
+        "last_observed": 25.0,
+        "last3_median": 25.0,
+        "last3_mean": 40.0
+      },
+      "absolute_errors": {
+        "last_observed": 19.0,
+        "last3_median": 19.0,
+        "last3_mean": 34.0
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": 23.0,
+        "last3_median": 17.0,
+        "last3_mean": 16.0
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 5.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 14.0,
+      "estimates": {
+        "last_observed": 12.0,
+        "last3_median": 12.0,
+        "last3_mean": 14.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 2.0,
+        "last3_mean": 0.3333333333333339
+      }
+    },
+    {
+      "game_id": "401864507",
+      "date": "2026-09-20T02:30Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 36.0,
+      "estimates": {
+        "last_observed": 18.0,
+        "last3_median": 22.0,
+        "last3_mean": 28.0
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 14.0,
+        "last3_mean": 8.0
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 21.0,
+      "estimates": {
+        "last_observed": 36.0,
+        "last3_median": 22.0,
+        "last3_mean": 25.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 1.0,
+        "last3_mean": 4.333333333333332
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 46.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 25.0
+      },
+      "absolute_errors": {
+        "last_observed": 25.0,
+        "last3_median": 25.0,
+        "last3_mean": 21.0
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 59.0,
+      "estimates": {
+        "last_observed": 46.0,
+        "last3_median": 36.0,
+        "last3_mean": 34.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 13.0,
+        "last3_median": 23.0,
+        "last3_mean": 24.666666666666664
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5161820",
+      "player": "Isaiah Ene",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 57.0,
+      "estimates": {
+        "last_observed": 59.0,
+        "last3_median": 46.0,
+        "last3_mean": 42.0
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 11.0,
+        "last3_mean": 15.0
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5170865",
+      "player": "Xaviah Bascon",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 59.0,
+      "estimates": {
+        "last_observed": 51.0,
+        "last3_median": 51.0,
+        "last3_mean": 49.0
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 8.0,
+        "last3_mean": 10.0
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5170865",
+      "player": "Xaviah Bascon",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 59.0,
+        "last3_median": 51.0,
+        "last3_mean": 51.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 40.0,
+        "last3_median": 32.0,
+        "last3_mean": 32.666666666666664
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5170865",
+      "player": "Xaviah Bascon",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 8.0,
+      "estimates": {
+        "last_observed": 19.0,
+        "last3_median": 51.0,
+        "last3_mean": 43.0
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 43.0,
+        "last3_mean": 35.0
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5170931",
+      "player": "Logan Reaska",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 29.0,
+      "estimates": {
+        "last_observed": 7.0,
+        "last3_median": 7.0,
+        "last3_mean": 9.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 22.0,
+        "last3_median": 22.0,
+        "last3_mean": 19.333333333333336
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5170931",
+      "player": "Logan Reaska",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 29.0,
+        "last3_median": 16.0,
+        "last3_mean": 17.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 10.0,
+        "last3_mean": 8.666666666666668
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5174080",
+      "player": "Seamus Gilmartin",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 17.0,
+      "estimates": {
+        "last_observed": 2.0,
+        "last3_median": 4.0,
+        "last3_mean": 7.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 13.0,
+        "last3_mean": 9.333333333333332
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5174080",
+      "player": "Seamus Gilmartin",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 62.0,
+      "estimates": {
+        "last_observed": 17.0,
+        "last3_median": 17.0,
+        "last3_mean": 12.0
+      },
+      "absolute_errors": {
+        "last_observed": 45.0,
+        "last3_median": 45.0,
+        "last3_mean": 50.0
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5174080",
+      "player": "Seamus Gilmartin",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 62.0,
+        "last3_median": 17.0,
+        "last3_mean": 27.0
+      },
+      "absolute_errors": {
+        "last_observed": 36.0,
+        "last3_median": 9.0,
+        "last3_mean": 1.0
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5212700",
+      "player": "Jariel Cobb",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": -2.0,
+      "estimates": {
+        "last_observed": 6.0,
+        "last3_median": 7.0,
+        "last3_mean": 7.0
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 9.0,
+        "last3_mean": 9.0
+      }
+    },
+    {
+      "game_id": "401862784",
+      "date": "2026-09-26T23:00Z",
+      "player_id": "5218820",
+      "player": "Johnnie Daniels",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 70.0,
+      "estimates": {
+        "last_observed": 59.0,
+        "last3_median": 31.0,
+        "last3_mean": 32.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 39.0,
+        "last3_mean": 37.333333333333336
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5218820",
+      "player": "Johnnie Daniels",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 67.0,
+      "estimates": {
+        "last_observed": 70.0,
+        "last3_median": 59.0,
+        "last3_mean": 45.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 3.0,
+        "last3_median": 8.0,
+        "last3_mean": 21.333333333333336
+      }
+    },
+    {
+      "game_id": "401862801",
+      "date": "2026-10-16T23:30Z",
+      "player_id": "5218820",
+      "player": "Johnnie Daniels",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 55.0,
+      "estimates": {
+        "last_observed": 67.0,
+        "last3_median": 67.0,
+        "last3_mean": 65.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 12.0,
+        "last3_median": 12.0,
+        "last3_mean": 10.333333333333329
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "5218820",
+      "player": "Johnnie Daniels",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401862784",
+        "401862795",
+        "401862801"
+      ],
+      "prior_latest_time": "2026-10-16T23:30Z",
+      "actual_yards": 104.0,
+      "estimates": {
+        "last_observed": 55.0,
+        "last3_median": 67.0,
+        "last3_mean": 64.0
+      },
+      "absolute_errors": {
+        "last_observed": 49.0,
+        "last3_median": 37.0,
+        "last3_mean": 40.0
+      }
+    },
+    {
+      "game_id": "401862795",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5222239",
+      "player": "Dawson Johnson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784"
+      ],
+      "prior_latest_time": "2026-09-26T23:00Z",
+      "actual_yards": 21.0,
+      "estimates": {
+        "last_observed": 31.0,
+        "last3_median": 11.0,
+        "last3_mean": 14.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 6.333333333333334
+      }
+    },
+    {
+      "game_id": "401862811",
+      "date": "2026-10-25T00:00Z",
+      "player_id": "5222239",
+      "player": "Dawson Johnson",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 3.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 21.0
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 18.0
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5222633",
+      "player": "Nolan Good",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 16.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 17.0,
+        "last3_mean": 16.0
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 1.0,
+        "last3_mean": 0.0
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5225846",
+      "player": "Kyle Koontz",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 11.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 8.0,
+        "last3_mean": 8.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 3.0,
+        "last3_mean": 2.666666666666666
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5225846",
+      "player": "Kyle Koontz",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 4.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 11.0,
+        "last3_mean": 9.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 7.0,
+        "last3_mean": 5.333333333333334
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5226859",
+      "player": "Maddux Reid",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 11.0,
+        "last3_median": 22.0,
+        "last3_mean": 19.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 4.0,
+        "last3_median": 15.0,
+        "last3_mean": 12.333333333333332
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5226859",
+      "player": "Maddux Reid",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 19.0
+      },
+      "absolute_errors": {
+        "last_observed": 20.0,
+        "last3_median": 20.0,
+        "last3_mean": 18.0
+      }
+    },
+    {
+      "game_id": "401862780",
+      "date": "2026-09-26T22:30Z",
+      "player_id": "5228760",
+      "player": "Derrick Eley",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574"
+      ],
+      "prior_latest_time": "2026-09-20T01:30Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 26.0,
+        "last3_median": 56.0,
+        "last3_mean": 48.0
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 47.0,
+        "last3_mean": 39.0
+      }
+    },
+    {
+      "game_id": "401862787",
+      "date": "2026-10-03T15:00Z",
+      "player_id": "5228760",
+      "player": "Derrick Eley",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401864574",
+        "401862780"
+      ],
+      "prior_latest_time": "2026-09-26T22:30Z",
+      "actual_yards": 36.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 26.0,
+        "last3_mean": 30.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 27.0,
+        "last3_median": 10.0,
+        "last3_mean": 5.666666666666668
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5228760",
+      "player": "Derrick Eley",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 79.0,
+      "estimates": {
+        "last_observed": 36.0,
+        "last3_median": 26.0,
+        "last3_mean": 23.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 43.0,
+        "last3_median": 53.0,
+        "last3_mean": 55.33333333333333
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5228760",
+      "player": "Derrick Eley",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862780",
+        "401862787",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 96.0,
+      "estimates": {
+        "last_observed": 79.0,
+        "last3_median": 36.0,
+        "last3_mean": 41.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 17.0,
+        "last3_median": 60.0,
+        "last3_mean": 54.666666666666664
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5229245",
+      "player": "Kyle Meier",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": 3.0,
+      "estimates": {
+        "last_observed": 9.0,
+        "last3_median": 13.0,
+        "last3_mean": 12.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 10.0,
+        "last3_mean": 9.666666666666666
+      }
+    },
+    {
+      "game_id": "401867836",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5229248",
+      "player": "Ky'Dric Fisher",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": 72.0,
+      "estimates": {
+        "last_observed": 39.0,
+        "last3_median": 61.0,
+        "last3_mean": 62.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 33.0,
+        "last3_median": 11.0,
+        "last3_mean": 9.333333333333336
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5229248",
+      "player": "Ky'Dric Fisher",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 6.0,
+      "estimates": {
+        "last_observed": 72.0,
+        "last3_median": 61.0,
+        "last3_mean": 57.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 66.0,
+        "last3_median": 55.0,
+        "last3_mean": 51.333333333333336
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5229248",
+      "player": "Ky'Dric Fisher",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867835",
+        "401867836",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 20.0,
+      "estimates": {
+        "last_observed": 6.0,
+        "last3_median": 39.0,
+        "last3_mean": 39.0
+      },
+      "absolute_errors": {
+        "last_observed": 14.0,
+        "last3_median": 19.0,
+        "last3_mean": 19.0
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5229266",
+      "player": "James Elliott",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": 96.0,
+      "estimates": {
+        "last_observed": 40.0,
+        "last3_median": 24.0,
+        "last3_mean": 28.0
+      },
+      "absolute_errors": {
+        "last_observed": 56.0,
+        "last3_median": 72.0,
+        "last3_mean": 68.0
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5229266",
+      "player": "James Elliott",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 61.0,
+      "estimates": {
+        "last_observed": 96.0,
+        "last3_median": 40.0,
+        "last3_mean": 52.0
+      },
+      "absolute_errors": {
+        "last_observed": 35.0,
+        "last3_median": 21.0,
+        "last3_mean": 9.0
+      }
+    },
+    {
+      "game_id": "401862803",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5272738",
+      "player": "Jaylen White",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862780",
+        "401862787",
+        "401862796"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": -3.0,
+      "estimates": {
+        "last_observed": -3.0,
+        "last3_median": -3.0,
+        "last3_mean": 0.6666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 0.0,
+        "last3_mean": 3.6666666666666665
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5295590",
+      "player": "Da'Realyst Clark",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 73.0,
+      "estimates": {
+        "last_observed": 14.0,
+        "last3_median": 14.0,
+        "last3_mean": 35.0
+      },
+      "absolute_errors": {
+        "last_observed": 59.0,
+        "last3_median": 59.0,
+        "last3_mean": 38.0
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5295590",
+      "player": "Da'Realyst Clark",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 68.0,
+      "estimates": {
+        "last_observed": 73.0,
+        "last3_median": 73.0,
+        "last3_mean": 60.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 7.666666666666664
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5295590",
+      "player": "Da'Realyst Clark",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 7.0,
+      "estimates": {
+        "last_observed": 68.0,
+        "last3_median": 68.0,
+        "last3_mean": 51.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 61.0,
+        "last3_median": 61.0,
+        "last3_mean": 44.666666666666664
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5295590",
+      "player": "Da'Realyst Clark",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 20.0,
+      "estimates": {
+        "last_observed": 7.0,
+        "last3_median": 68.0,
+        "last3_mean": 49.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 13.0,
+        "last3_median": 48.0,
+        "last3_mean": 29.333333333333336
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5295590",
+      "player": "Da'Realyst Clark",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866434",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 5.0,
+      "estimates": {
+        "last_observed": 20.0,
+        "last3_median": 20.0,
+        "last3_mean": 31.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 15.0,
+        "last3_median": 15.0,
+        "last3_mean": 26.666666666666668
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5295723",
+      "player": "Caden Knighten",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 0.0,
+      "estimates": {
+        "last_observed": 8.0,
+        "last3_median": 8.0,
+        "last3_mean": 8.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 8.0,
+        "last3_median": 8.0,
+        "last3_mean": 8.333333333333334
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5295723",
+      "player": "Caden Knighten",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": 19.0,
+      "estimates": {
+        "last_observed": 42.0,
+        "last3_median": 42.0,
+        "last3_mean": 47.0
+      },
+      "absolute_errors": {
+        "last_observed": 23.0,
+        "last3_median": 23.0,
+        "last3_mean": 28.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5295723",
+      "player": "Caden Knighten",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 84.0,
+      "estimates": {
+        "last_observed": 19.0,
+        "last3_median": 42.0,
+        "last3_mean": 42.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 65.0,
+        "last3_median": 42.0,
+        "last3_mean": 41.666666666666664
+      }
+    },
+    {
+      "game_id": "401856832",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5295723",
+      "player": "Caden Knighten",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 35.0,
+      "estimates": {
+        "last_observed": 84.0,
+        "last3_median": 42.0,
+        "last3_mean": 48.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 49.0,
+        "last3_median": 7.0,
+        "last3_mean": 13.333333333333336
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5295723",
+      "player": "Caden Knighten",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 25.0,
+      "estimates": {
+        "last_observed": 35.0,
+        "last3_median": 35.0,
+        "last3_mean": 46.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 21.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5295724",
+      "player": "Michael Turner",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 8.0,
+        "last3_median": 7.0,
+        "last3_mean": 5.0
+      },
+      "absolute_errors": {
+        "last_observed": 2.0,
+        "last3_median": 3.0,
+        "last3_mean": 5.0
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5295724",
+      "player": "Michael Turner",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 8.0,
+        "last3_mean": 6.0
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 2.0,
+        "last3_mean": 4.0
+      }
+    },
+    {
+      "game_id": "401856813",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5295724",
+      "player": "Michael Turner",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856784",
+        "401867804"
+      ],
+      "prior_latest_time": "2026-09-19T20:00Z",
+      "actual_yards": -2.0,
+      "estimates": {
+        "last_observed": 25.0,
+        "last3_median": 25.0,
+        "last3_mean": 24.0
+      },
+      "absolute_errors": {
+        "last_observed": 27.0,
+        "last3_median": 27.0,
+        "last3_mean": 26.0
+      }
+    },
+    {
+      "game_id": "401856817",
+      "date": "2026-10-04T02:30Z",
+      "player_id": "5295724",
+      "player": "Michael Turner",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 51.0,
+      "estimates": {
+        "last_observed": -2.0,
+        "last3_median": 25.0,
+        "last3_mean": 21.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 53.0,
+        "last3_median": 26.0,
+        "last3_mean": 29.666666666666668
+      }
+    },
+    {
+      "game_id": "401856834",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5295724",
+      "player": "Michael Turner",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817"
+      ],
+      "prior_latest_time": "2026-10-04T02:30Z",
+      "actual_yards": 40.0,
+      "estimates": {
+        "last_observed": 51.0,
+        "last3_median": 25.0,
+        "last3_mean": 24.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 15.0,
+        "last3_mean": 15.333333333333332
+      }
+    },
+    {
+      "game_id": "401862796",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5295750",
+      "player": "D'Mariun Perteet",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401856676",
+        "401862780",
+        "401862787"
+      ],
+      "prior_latest_time": "2026-10-03T15:00Z",
+      "actual_yards": 21.0,
+      "estimates": {
+        "last_observed": 22.0,
+        "last3_median": 22.0,
+        "last3_mean": 17.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 3.333333333333332
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5295915",
+      "player": "Kise Flannery",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 1.0,
+      "estimates": {
+        "last_observed": 12.0,
+        "last3_median": 3.0,
+        "last3_mean": 5.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 11.0,
+        "last3_median": 2.0,
+        "last3_mean": 4.666666666666667
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5295915",
+      "player": "Kise Flannery",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 36.0,
+      "estimates": {
+        "last_observed": 1.0,
+        "last3_median": 2.0,
+        "last3_mean": 5.0
+      },
+      "absolute_errors": {
+        "last_observed": 35.0,
+        "last3_median": 34.0,
+        "last3_mean": 31.0
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5295915",
+      "player": "Kise Flannery",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 10.0,
+      "estimates": {
+        "last_observed": 36.0,
+        "last3_median": 12.0,
+        "last3_mean": 16.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 26.0,
+        "last3_median": 2.0,
+        "last3_mean": 6.333333333333332
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5299704",
+      "player": "Myles Craddock",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401867835",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 9.0
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 0.0
+      }
+    },
+    {
+      "game_id": "401867836",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5299704",
+      "player": "Myles Craddock",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835"
+      ],
+      "prior_latest_time": "2026-10-03T17:30Z",
+      "actual_yards": 55.0,
+      "estimates": {
+        "last_observed": 85.0,
+        "last3_median": 85.0,
+        "last3_mean": 86.0
+      },
+      "absolute_errors": {
+        "last_observed": 30.0,
+        "last3_median": 30.0,
+        "last3_mean": 31.0
+      }
+    },
+    {
+      "game_id": "401867837",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5299704",
+      "player": "Myles Craddock",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 62.0,
+      "estimates": {
+        "last_observed": 55.0,
+        "last3_median": 85.0,
+        "last3_mean": 93.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 23.0,
+        "last3_mean": 31.33333333333333
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5299704",
+      "player": "Myles Craddock",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867835",
+        "401867836",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 128.0,
+      "estimates": {
+        "last_observed": 62.0,
+        "last3_median": 62.0,
+        "last3_mean": 67.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 66.0,
+        "last3_median": 66.0,
+        "last3_mean": 60.66666666666667
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5299710",
+      "player": "Jason Bish",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401867835",
+        "401867837"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 31.0,
+      "estimates": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 4.0
+      },
+      "absolute_errors": {
+        "last_observed": 25.0,
+        "last3_median": 25.0,
+        "last3_mean": 27.0
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5299776",
+      "player": "Charlie Smith",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": -4.0,
+      "estimates": {
+        "last_observed": -5.0,
+        "last3_median": -5.0,
+        "last3_mean": -12.0
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 8.0
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5299776",
+      "player": "Charlie Smith",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": -4.0,
+        "last3_median": -5.0,
+        "last3_mean": -12.0
+      },
+      "absolute_errors": {
+        "last_observed": 30.0,
+        "last3_median": 31.0,
+        "last3_mean": 38.0
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5299776",
+      "player": "Charlie Smith",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 6.0,
+      "estimates": {
+        "last_observed": 26.0,
+        "last3_median": -4.0,
+        "last3_mean": 5.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 20.0,
+        "last3_median": 10.0,
+        "last3_mean": 0.33333333333333304
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5299780",
+      "player": "Ryan Tattersall",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 18.0,
+      "estimates": {
+        "last_observed": 22.0,
+        "last3_median": 22.0,
+        "last3_mean": 24.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 4.0,
+        "last3_median": 4.0,
+        "last3_mean": 6.333333333333332
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5299780",
+      "player": "Ryan Tattersall",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 18.0,
+        "last3_median": 22.0,
+        "last3_mean": 25.0
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 13.0,
+        "last3_mean": 16.0
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5299822",
+      "player": "Teigan Pelletier",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 60.0,
+      "estimates": {
+        "last_observed": 54.0,
+        "last3_median": 54.0,
+        "last3_mean": 44.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 15.666666666666664
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5299822",
+      "player": "Teigan Pelletier",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 53.0,
+      "estimates": {
+        "last_observed": 60.0,
+        "last3_median": 60.0,
+        "last3_mean": 60.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 7.0,
+        "last3_mean": 7.666666666666664
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5301029",
+      "player": "Elias Brown",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883"
+      ],
+      "prior_latest_time": "2026-09-13T02:30Z",
+      "actual_yards": 9.0,
+      "estimates": {
+        "last_observed": 10.0,
+        "last3_median": 10.0,
+        "last3_mean": 8.333333333333334
+      },
+      "absolute_errors": {
+        "last_observed": 1.0,
+        "last3_median": 1.0,
+        "last3_mean": 0.6666666666666661
+      }
+    },
+    {
+      "game_id": "401866429",
+      "date": "2026-09-27T01:00Z",
+      "player_id": "5310132",
+      "player": "Daniel Swinney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507"
+      ],
+      "prior_latest_time": "2026-09-20T02:30Z",
+      "actual_yards": 35.0,
+      "estimates": {
+        "last_observed": 15.0,
+        "last3_median": 31.0,
+        "last3_mean": 34.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 20.0,
+        "last3_median": 4.0,
+        "last3_mean": 0.3333333333333357
+      }
+    },
+    {
+      "game_id": "401866436",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5310132",
+      "player": "Daniel Swinney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "prior_latest_time": "2026-09-27T01:00Z",
+      "actual_yards": 45.0,
+      "estimates": {
+        "last_observed": 35.0,
+        "last3_median": 31.0,
+        "last3_mean": 27.0
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 14.0,
+        "last3_mean": 18.0
+      }
+    },
+    {
+      "game_id": "401866445",
+      "date": "2026-10-18T02:00Z",
+      "player_id": "5310132",
+      "player": "Daniel Swinney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 45.0,
+        "last3_median": 35.0,
+        "last3_mean": 31.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 19.0,
+        "last3_median": 9.0,
+        "last3_mean": 5.666666666666668
+      }
+    },
+    {
+      "game_id": "401866447",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5310132",
+      "player": "Daniel Swinney",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "prior_latest_time": "2026-10-18T02:00Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": 26.0,
+        "last3_median": 35.0,
+        "last3_mean": 35.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 14.0,
+        "last3_median": 23.0,
+        "last3_mean": 23.333333333333336
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 5.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 6.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 0.0,
+        "last3_median": 0.0,
+        "last3_mean": 1.666666666666667
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866434",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 67.0,
+      "estimates": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 4.666666666666667
+      },
+      "absolute_errors": {
+        "last_observed": 62.0,
+        "last3_median": 62.0,
+        "last3_mean": 62.333333333333336
+      }
+    },
+    {
+      "game_id": "401866425",
+      "date": "2026-09-26T16:00Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454"
+      ],
+      "prior_latest_time": "2026-09-19T16:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 21.0,
+        "last3_mean": 22.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 5.0,
+        "last3_mean": 3.333333333333332
+      }
+    },
+    {
+      "game_id": "401866434",
+      "date": "2026-10-03T19:30Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425"
+      ],
+      "prior_latest_time": "2026-09-26T16:00Z",
+      "actual_yards": 32.0,
+      "estimates": {
+        "last_observed": 26.0,
+        "last3_median": 26.0,
+        "last3_mean": 26.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 6.0,
+        "last3_median": 6.0,
+        "last3_mean": 5.333333333333332
+      }
+    },
+    {
+      "game_id": "401866439",
+      "date": "2026-10-10T19:30Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434"
+      ],
+      "prior_latest_time": "2026-10-03T19:30Z",
+      "actual_yards": 28.0,
+      "estimates": {
+        "last_observed": 32.0,
+        "last3_median": 26.0,
+        "last3_mean": 26.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 4.0,
+        "last3_median": 2.0,
+        "last3_mean": 1.6666666666666679
+      }
+    },
+    {
+      "game_id": "401862806",
+      "date": "2026-10-17T23:00Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "prior_latest_time": "2026-10-10T19:30Z",
+      "actual_yards": 37.0,
+      "estimates": {
+        "last_observed": 28.0,
+        "last3_median": 28.0,
+        "last3_mean": 28.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 9.0,
+        "last3_mean": 8.333333333333332
+      }
+    },
+    {
+      "game_id": "401866446",
+      "date": "2026-10-24T17:00Z",
+      "player_id": "5327601",
+      "player": "Brandon White",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866434",
+        "401866439",
+        "401862806"
+      ],
+      "prior_latest_time": "2026-10-17T23:00Z",
+      "actual_yards": 44.0,
+      "estimates": {
+        "last_observed": 37.0,
+        "last3_median": 32.0,
+        "last3_mean": 32.333333333333336
+      },
+      "absolute_errors": {
+        "last_observed": 7.0,
+        "last3_median": 12.0,
+        "last3_mean": 11.666666666666664
+      }
+    },
+    {
+      "game_id": "401856819",
+      "date": "2026-10-03T16:00Z",
+      "player_id": "5385726",
+      "player": "Tyren Hornes",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856790",
+        "401856815"
+      ],
+      "prior_latest_time": "2026-09-26T19:30Z",
+      "actual_yards": 34.0,
+      "estimates": {
+        "last_observed": 16.0,
+        "last3_median": 16.0,
+        "last3_mean": 17.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 16.666666666666668
+      }
+    },
+    {
+      "game_id": "401856824",
+      "date": "2026-10-10T16:00Z",
+      "player_id": "5385726",
+      "player": "Tyren Hornes",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856815",
+        "401856819"
+      ],
+      "prior_latest_time": "2026-10-03T16:00Z",
+      "actual_yards": 25.0,
+      "estimates": {
+        "last_observed": 34.0,
+        "last3_median": 21.0,
+        "last3_mean": 23.666666666666668
+      },
+      "absolute_errors": {
+        "last_observed": 9.0,
+        "last3_median": 4.0,
+        "last3_mean": 1.3333333333333321
+      }
+    },
+    {
+      "game_id": "401856835",
+      "date": "2026-10-24T19:30Z",
+      "player_id": "5385726",
+      "player": "Tyren Hornes",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 137.0,
+      "estimates": {
+        "last_observed": 25.0,
+        "last3_median": 25.0,
+        "last3_mean": 25.0
+      },
+      "absolute_errors": {
+        "last_observed": 112.0,
+        "last3_median": 112.0,
+        "last3_mean": 112.0
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 64.0,
+      "estimates": {
+        "last_observed": 187.0,
+        "last3_median": 80.0,
+        "last3_mean": 94.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 123.0,
+        "last3_median": 16.0,
+        "last3_mean": 30.33333333333333
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 38.0,
+      "estimates": {
+        "last_observed": 64.0,
+        "last3_median": 80.0,
+        "last3_mean": 110.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 26.0,
+        "last3_median": 42.0,
+        "last3_mean": 72.33333333333333
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 43.0,
+      "estimates": {
+        "last_observed": 38.0,
+        "last3_median": 64.0,
+        "last3_mean": 96.33333333333333
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 21.0,
+        "last3_mean": 53.33333333333333
+      }
+    },
+    {
+      "game_id": "401867829",
+      "date": "2026-10-10T17:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867840"
+      ],
+      "prior_latest_time": "2026-10-03T23:00Z",
+      "actual_yards": 12.0,
+      "estimates": {
+        "last_observed": 2.0,
+        "last3_median": 21.0,
+        "last3_mean": 17.333333333333332
+      },
+      "absolute_errors": {
+        "last_observed": 10.0,
+        "last3_median": 9.0,
+        "last3_mean": 5.333333333333332
+      }
+    },
+    {
+      "game_id": "401867841",
+      "date": "2026-10-17T17:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829"
+      ],
+      "prior_latest_time": "2026-10-10T17:00Z",
+      "actual_yards": 30.0,
+      "estimates": {
+        "last_observed": 12.0,
+        "last3_median": 12.0,
+        "last3_mean": 11.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 18.0,
+        "last3_median": 18.0,
+        "last3_mean": 18.333333333333336
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5442864",
+      "player": "Nate Bailey",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867840",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 4.0,
+      "estimates": {
+        "last_observed": 30.0,
+        "last3_median": 12.0,
+        "last3_mean": 14.666666666666666
+      },
+      "absolute_errors": {
+        "last_observed": 26.0,
+        "last3_median": 8.0,
+        "last3_mean": 10.666666666666666
+      }
+    },
+    {
+      "game_id": "401867842",
+      "date": "2026-10-24T19:00Z",
+      "player_id": "5442877",
+      "player": "Henry Shoemaker",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867829",
+        "401867841"
+      ],
+      "prior_latest_time": "2026-10-17T17:00Z",
+      "actual_yards": 26.0,
+      "estimates": {
+        "last_observed": 83.0,
+        "last3_median": 42.0,
+        "last3_mean": 52.666666666666664
+      },
+      "absolute_errors": {
+        "last_observed": 57.0,
+        "last3_median": 16.0,
+        "last3_mean": 26.666666666666664
+      }
+    },
+    {
+      "game_id": "401867822",
+      "date": "2026-10-24T17:30Z",
+      "player_id": "5442885",
+      "player": "Kareem Fisher",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836"
+      ],
+      "prior_latest_time": "2026-10-10T16:00Z",
+      "actual_yards": 16.0,
+      "estimates": {
+        "last_observed": 21.0,
+        "last3_median": 14.0,
+        "last3_mean": 14.0
+      },
+      "absolute_errors": {
+        "last_observed": 5.0,
+        "last3_median": 2.0,
+        "last3_mean": 2.0
+      }
+    }
+  ]
+}
