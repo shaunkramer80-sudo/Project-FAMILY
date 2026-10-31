@@ -31,9 +31,9 @@ The report's suggestion to compare2025 is **not executed** and does not authoriz
 
 ## One correction queued; limits unchanged
 
-`college-fix-20261031-01-history` corrects the concrete parsing/shuffle failures with a clarified deterministic contract, max_requests1, max_output_tokens6000, use_webfalse, zero context_paths. Queue commit:58c757bfbdbfc782c8d81052137f081486e959cb. It is only queued until a corresponding receipt demonstrates otherwise. If this corrected branch fails again, stop it; no automatic repeat. No correction to the failed evaluator was queued this run. At initial inspection3 receipts used today's ordinary8-job allowance; no cap exemption, model change, GPU purchase or new schedule.
+`college-fix-20261031-01-history` corrects the concrete parsing/shuffle failures with a clarified deterministic contract, max_requests1, max_output_tokens6000, use_webfalse, zero context_paths. Queue commit:58c757bfbdbfc782c8d81052137f081486e959cb. Its receipt now shows FAILED after one model request: 11 tests ran, six failed and two errored; histories were duplicated, missing means became zero, and duplicate handling raised wrong errors. This correction branch is CLOSED, with no further automatic resubmission. No correction to the failed evaluator was queued this run. At initial inspection3 receipts used today's ordinary8-job allowance; no cap exemption, model change, GPU purchase or new schedule.
 
-Next run: inspect the correction's actual receipt/code; use the same adversarial/data tests if output exists. Then repair the evaluator's zero-test discovery in one distinct bounded request if justified. Third-stage tests require future uninspected college games and real release-time/role evidence. Existing cohort is already inspected and cannot be relabeled unseen.
+Next run: continue from the independently tested local reference; do not requeue the failed history branch. Repair the evaluator's zero-test discovery once with a distinct bounded request if justified, and build/test a paired evaluation locally. No failed generated source was published or executed locally. Third-stage tests require future uninspected college games and real release-time/role evidence. Existing cohort is already inspected and cannot be relabeled unseen.
 
 ## Reproduce
 
