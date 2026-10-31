@@ -1,7 +1,15 @@
 {
   "id": "college-build-20261030-01-features",
   "started_at": "2026-10-31T00:58:13.498378+00:00",
-  "status": "running",
+  "status": "failed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41152966177"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41152966177",
+  "context_sources": [],
+  "model_requests": 1,
+  "finished_at": "2026-10-31T00:58:50.374380+00:00",
+  "error": "Generated tests failed; unverified code was not published",
+  "test_diagnostics": {
+    "exit_code": 1,
+    "log": "test_conflicting_duplicates (test_college_features.TestCollegeFeatures.test_conflicting_duplicates) ... ok\ntest_exact_duplicates (test_college_features.TestCollegeFeatures.test_exact_duplicates) ... ok\ntest_future_record (test_college_features.TestCollegeFeatures.test_future_record) ... ok\ntest_missing_yds (test_college_features.TestCollegeFeatures.test_missing_yds) ... ok\ntest_negative_rushing_yards (test_college_features.TestCollegeFeatures.test_negative_rushing_yards) ... ok\ntest_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input) ... FAIL\ntest_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts) ... ERROR\n\n======================================================================\nERROR: test_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/college_features.py\", line 54, in _parse_value\n    num = float(val)\n          ^^^^^^^^^^\nValueError: could not convert string to float: '20/30'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 118, in test_slash_attempts\n    feats = build_features(recs, self.as_of)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 163, in build_features\n    opp = _parse_value(opp_raw)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 56, in _parse_value\n    raise ValueError(f\"Cannot parse numeric value: {val}\") from exc\nValueError: Cannot parse numeric value: 20/30\n\n======================================================================\nFAIL: test_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 144, in test_shuffled_input\n    self.assertEqual(feats[key][\"observed\"], 2)\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nFAILED (failures=1, errors=1)\n"
+  }
 }
