@@ -1,6 +1,6 @@
 {
   "id": "college-build-sprint-20261030",
-  "status": "QUEUED_NOT_EXECUTED",
+  "status": "RUN_2_LOCAL_REFERENCE_VALIDATED_WORKER_HISTORY_BRANCH_CLOSED",
   "date": "2026-10-30",
   "jobs": [
     {
@@ -25,5 +25,27 @@
   "scope": "College feature construction, honest chronological evaluation and independent challenge. No wagering or production deployment.",
   "budget": "Existing worker controls unchanged. 8 ordinary jobs per UTC day; current date-specific prior sprint allowance unchanged. Each new initial job allows only one model request.",
   "data": "family_research/college_play_context_20261030_v1/COLLEGE_PATTERN_PACK.json",
-  "next": "Daily four-run follow-up checks actual receipts, independently tests outputs on the preserved dataset, then queues at most one justified bounded correction per run. No fabricated completion or calibration."
+  "next": "Daily four-run follow-up checks actual receipts, independently tests outputs on the preserved dataset, then queues at most one justified bounded correction per run. No fabricated completion or calibration.",
+  "run2": {
+    "date": "2026-10-31",
+    "audit_path": "family_research/college_play_context_20261030_v1/audit_run2/README.md",
+    "initial_jobs": {
+      "features": "failed",
+      "evaluation": "failed_zero_tests",
+      "challenge": "completed_with_factual_errors"
+    },
+    "correction": {
+      "id": "college-fix-20261031-01-history",
+      "status": "failed",
+      "branch_closed": true,
+      "model_requests": 1
+    },
+    "local_reference": {
+      "unit_tests_passed": 15,
+      "actual_rows_validated": 1706,
+      "paired_baseline_cases_reproduced": 262
+    },
+    "budget": "Unchanged. Four Oct31 receipts at last observation; one new job only this run.",
+    "next": "Do not retry history branch. Continue tested local reference and paired evaluator; evaluator correction max one distinct attempt if justified. Future hypotheses frozen; no unseen outcomes evaluated."
+  }
 }
