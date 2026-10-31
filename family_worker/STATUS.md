@@ -1,9 +1,9 @@
 # FAMILY background worker
 
-Latest job: family-intent-sprint-v1-shay
+Latest job: college-build-20261030-01-features
 
-Status: completed
+Status: failed
 
-https://l21ah9yj21o9in-8080.proxy.runpod.net/c/fb3957e6-ed56-40a8-8ab1-15786383047d
+Generated tests failed; unverified code was not published
 
 Checks queue on new requests and every 15 minutes. Empty queue makes no model calls. Maximum 8 jobs/day, 2 completion requests/job, 7 minutes/run.
