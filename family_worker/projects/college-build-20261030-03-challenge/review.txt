@@ -1,0 +1,31 @@
+**Research Review – 2026 College Football Player Performance**
+
+**Dataset**
+- 56 completed 2026 college games
+- 9,897 unique play records
+- 1,706 passing/rushing/receiving box‑score rows
+- 43 overtime plays
+- No structured play‑participants, routes, or coverage data
+
+**Key Findings**
+1. **Gavin Freeman** – Consistently high receiving volume (12–15 receptions per game, 10–15 YDS/rec). 1 touchdown recorded on 2026‑09‑05 and 2026‑10‑03. These figures support the headline that Freeman was a high‑volume target.
+2. **Henry Rutledge** – Low carry totals (2–7 per game) and low yardage (2.5–4.7 YDS/avg). No touchdowns. No evidence of a recent carry‑volume surge; the headline suggesting a “recent carries” claim is unsupported.
+3. **Tyren Hornes** – Single‑catch games (1–4 receptions) with 15–21 YDS/rec. No evidence of a dramatic “boom/bust” pattern; yardage per catch remains stable across games.
+4. **Destyn Hill** – Moderate receiving output (4–5 receptions, 10–22 YDS/rec). No outlier performance noted.
+5. **Brandon White** – Primarily a rusher with 5–11 carries per game, 2.6–3.6 YDS/avg. No significant deviations.
+
+**Headline Verification**
+- *Freeman volume*: Confirmed by box‑score data.
+- *Rutledge recent carries*: Not confirmed; carry counts remain low.
+- *Hornes boom/bust*: Not confirmed; performance is consistent.
+
+**Limitations**
+- Absence of play‑level detail (routes, coverage, play type) restricts deeper role‑change analysis.
+- No timestamps for original publication; cannot assess as‑of backtesting.
+
+**Proposed Future Tests (Falsifiable)**
+1. **Freeman Volume Trend** – Compare 2026 receiving totals to 2025 season. Disconfirm if 2026 totals fall below 2025 averages.
+2. **Rutledge Carry Frequency** – Track next 10 games for carry count >10 per game. Disconfirm if count remains ≤10.
+3. **Hornes Reception Count** – Monitor next 5 games for >5 receptions per game. Disconfirm if count stays ≤5.
+
+These tests use the same box‑score format and can be executed without external data or network access.
