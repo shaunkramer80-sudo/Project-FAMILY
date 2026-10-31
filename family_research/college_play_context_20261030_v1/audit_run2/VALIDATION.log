@@ -1,0 +1,21 @@
+kernel seccomp: file opens/writes, sockets and process spawning denied; clean environment; preloaded source/data only
+test_absent_games_not_invented (test_college_history.HistoryTests.test_absent_games_not_invented) ... ok
+test_conflicting_duplicate_rejected (test_college_history.HistoryTests.test_conflicting_duplicate_rejected) ... ok
+test_different_team_same_game_not_deduplicated (test_college_history.HistoryTests.test_different_team_same_game_not_deduplicated) ... ok
+test_equivalent_timezone_cutoff (test_college_history.HistoryTests.test_equivalent_timezone_cutoff) ... ok
+test_exact_cutoff_not_prior (test_college_history.HistoryTests.test_exact_cutoff_not_prior) ... ok
+test_exact_duplicate_does_not_add_evidence (test_college_history.HistoryTests.test_exact_duplicate_does_not_add_evidence) ... ok
+test_future_values_cannot_change_snapshot (test_college_history.HistoryTests.test_future_values_cannot_change_snapshot) ... ok
+test_input_not_mutated (test_college_history.HistoryTests.test_input_not_mutated) ... ok
+test_missing_opportunity_and_no_fake_target (test_college_history.HistoryTests.test_missing_opportunity_and_no_fake_target) ... ok
+test_missing_yards_not_zero_or_skipped (test_college_history.HistoryTests.test_missing_yards_not_zero_or_skipped) ... ok
+test_naive_timestamps_rejected (test_college_history.HistoryTests.test_naive_timestamps_rejected) ... ok
+test_negative_yards_and_zero_retained (test_college_history.HistoryTests.test_negative_yards_and_zero_retained) ... ok
+test_nonfinite_boolean_counts_rejected (test_college_history.HistoryTests.test_nonfinite_boolean_counts_rejected) ... ok
+test_passing_denominator_and_raw_strings (test_college_history.HistoryTests.test_passing_denominator_and_raw_strings) ... ok
+test_shuffle_invariance (test_college_history.HistoryTests.test_shuffle_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
