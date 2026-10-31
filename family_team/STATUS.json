@@ -69,11 +69,11 @@
       ]
     }
   ],
-  "daily_jobs_remaining": 0,
+  "daily_jobs_remaining": 7,
   "limits": {
-    "maximum_jobs_per_day": 12,
+    "maximum_jobs_per_day": 8,
     "ordinary_jobs_per_day": 8,
-    "date_scoped_sprint_jobs": 4,
+    "date_scoped_sprint_jobs": 0,
     "maximum_model_requests_per_job": 2,
     "concurrent_gpu_jobs": 1
   },
