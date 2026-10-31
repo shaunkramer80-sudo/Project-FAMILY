@@ -1,0 +1,69 @@
+{
+  "inspection_date": "2026-10-31",
+  "receipts": [
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-01-features.json",
+      "id": "college-build-20261030-01-features",
+      "started_at": "2026-10-31T00:58:13.498378+00:00",
+      "status": "failed",
+      "model_request_limit": 2,
+      "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41152966177",
+      "context_sources": [],
+      "model_requests": 1,
+      "finished_at": "2026-10-31T00:58:50.374380+00:00",
+      "error": "Generated tests failed; unverified code was not published",
+      "test_diagnostics": {
+        "exit_code": 1,
+        "log": "test_conflicting_duplicates (test_college_features.TestCollegeFeatures.test_conflicting_duplicates) ... ok\ntest_exact_duplicates (test_college_features.TestCollegeFeatures.test_exact_duplicates) ... ok\ntest_future_record (test_college_features.TestCollegeFeatures.test_future_record) ... ok\ntest_missing_yds (test_college_features.TestCollegeFeatures.test_missing_yds) ... ok\ntest_negative_rushing_yards (test_college_features.TestCollegeFeatures.test_negative_rushing_yards) ... ok\ntest_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input) ... FAIL\ntest_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts) ... ERROR\n\n======================================================================\nERROR: test_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/college_features.py\", line 54, in _parse_value\n    num = float(val)\n          ^^^^^^^^^^\nValueError: could not convert string to float: '20/30'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 118, in test_slash_attempts\n    feats = build_features(recs, self.as_of)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 163, in build_features\n    opp = _parse_value(opp_raw)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 56, in _parse_value\n    raise ValueError(f\"Cannot parse numeric value: {val}\") from exc\nValueError: Cannot parse numeric value: 20/30\n\n======================================================================\nFAIL: test_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 144, in test_shuffled_input\n    self.assertEqual(feats[key][\"observed\"], 2)\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nFAILED (failures=1, errors=1)\n"
+      }
+    },
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-02-evaluation.json",
+      "id": "college-build-20261030-02-evaluation",
+      "started_at": "2026-10-31T01:57:21.849156+00:00",
+      "status": "failed",
+      "model_request_limit": 2,
+      "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41157741722",
+      "context_sources": [],
+      "model_requests": 1,
+      "finished_at": "2026-10-31T01:58:00.649749+00:00",
+      "error": "Generated tests failed; unverified code was not published",
+      "test_diagnostics": {
+        "exit_code": 5,
+        "log": "\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n"
+      }
+    },
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-03-challenge.json",
+      "id": "college-build-20261030-03-challenge",
+      "started_at": "2026-10-31T02:49:40.731265+00:00",
+      "status": "completed",
+      "model_request_limit": 2,
+      "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41161700620",
+      "context_sources": [],
+      "model_requests": 1,
+      "tests": null,
+      "source_urls": [],
+      "finished_at": "2026-10-31T02:49:55.929776+00:00",
+      "output_commit": "b6c5b7f496349e0a92e7b3d5c9f316212097db09",
+      "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/college-build-20261030-03-challenge/",
+      "files": [
+        "review.txt"
+      ],
+      "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/99442350-98bb-47c7-a8e0-2ee3f42eb8ff"
+    }
+  ],
+  "correction_queued": {
+    "id": "college-fix-20261031-01-history",
+    "title": "Correct failed college history normalizer once",
+    "role_id": "ned",
+    "mode": "code",
+    "max_requests": 1,
+    "max_output_tokens": 6000,
+    "use_web": false,
+    "context_paths": [],
+    "task": "This is the ONE corrected follow-up to failed college-build-20261030-01-features. Its receipt showed C/ATT='20/30' raised ValueError and shuffled-input observed_count was 1 instead of 2. Do not retry old ID or claim tests ran. Build root-level college_features.py and test_college_features.py with unittest.TestCase test_* methods (unittest discovery; no nested tests). At most 3 files incl README. Pure Python standard library, no file/network/process operations, no wagering. Expose build_features(records,as_of) -> list sorted by (player_id,category), each entry containing player_id,category,observed_count,history,last3_mean_yards,last3_median_yards,last_opportunities,last3_mean_opportunities,missing. Input record keys game_id,game_date,team_id,player_id,player,category,statistics; categories passing/rushing/receiving only. Validate timezone-aware timestamps; only records strictly before aware as_of. Exclude cutoff/future records BEFORE statistics parsing or duplicate conflict checks, so valid-timestamp future rows cannot contaminate earlier snapshots. Dedup identical records by(game_id,team_id,player_id,category), reject conflicting pre-cutoff duplicates. Deterministically sort history by timestamp then game_id/team_id. Group player_id/category; keep different team rows distinct and list team_ids, never invent absent games. Parse finite numbers; missing None/empty/--/N/A/- remains None, preserve raw statistics. C/ATT='20/30' means C=20 ATT=30. Reject nonfinite, booleans, negative/fractional count stats, completed>attempted, or conflict with explicit ATT. Keep negative YDS. Opportunity = CAR rushing, REC receiving (NOT targets), ATT passing. Mean/median use latest up to3 observed rows; if any required value missing return None and a missing-count flag, never silently fill zero or skip missing row. Tests must assert: shuffled two earlier distinct games -> observed_count2; adding future invalid stats leaves earlier snapshot equal; exact cutoff excluded; missing YDS leaves mean unknown; negative yards retained; naive dates rejected; passing denominator30; exact duplicate count1; conflict rejected; different-team-same-game retained; original inputs unchanged. Example three rushing records with YDS -10,0,4 => mean -2 median0. The real pack has1706 offensive player-category rows across56 college games, not1706 unique players; no routes/coverage. Do not infer calibrated confidence. README must state publication timestamps unavailable and observed-only coverage. Return complete JSON summary/files as worker requires.",
+    "commit": "58c757bfbdbfc782c8d81052137f081486e959cb"
+  },
+  "note": "max_request_limit in initial receipts is the worker-wide constant2; current generate() enforces per-job max_requests1; actual receipts show1. No runtime or budget changes."
+}
