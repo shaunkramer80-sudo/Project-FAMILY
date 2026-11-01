@@ -1,3 +1,15 @@
+# College sprint — run3 completed, November1
+
+[Exact evaluator code, tests and results](audit_run3/README.md).
+
+Local paired evaluator:14tests PASS under seccomp file/network/process restrictions. Actual1706-row input produces262eligible cases/32games/86players, same cohort for both methods. Three-game mean vs last-game: MAE22.5191 vs25.5076yards;144lower-error,5ties,113higher-error. Later134-case date partition:66lower,4ties,64higher. These are retrospective already-inspected observations, not unseen validation or winning bets. All losses and1264short-history exclusions retained.
+
+Initial worker states unchanged: featuresFAILED, evaluationFAILED, challengeCOMPLETEDwith documented factual errors. History correctionFAILED and CLOSED. Exactly one evaluator correction this run,college-fix-20261101-02-evaluation:FAILED3of9tests(timezone,invalidnumber,win-count); no codepublished. Evaluator retry branch now CLOSED too. Both local reference components work; neither failed worker branch should be resubmitted. OneNov1attempt; ordinary8/daycap,model,infrastructureunchanged.
+
+Final remaining run: preserve these components; test frozen prospective H1/H2/H3 only against genuinely later uninspected college outcomes if retrievable with provenance, otherwise hand over exact data/timing gap. Existing pack is not unseen. No NFL2025+holdout, COAdesign,wager,productionrelease,creditpurchase,newautomation. Finite series ends afterrun4.
+
+--- Previous status preserved ---
+
 # College sprint — run 2 completed, October 31
 
 [Exact results, tests and failures](audit_run2/README.md).
