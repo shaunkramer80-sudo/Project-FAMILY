@@ -1,0 +1,11 @@
+{
+  "id": "college-fix-20261101-02-evaluation",
+  "title": "Correct zero-test evaluator once",
+  "role_id": "bill",
+  "mode": "code",
+  "max_requests": 1,
+  "max_output_tokens": 6000,
+  "use_web": false,
+  "context_paths": [],
+  "task": "ONE corrected attempt for college-build-20261030-02-evaluation, which failed because unittest discovered zero tests. Output exactly evaluator.py, test_evaluator.py and optionally README.md as root-level files. test_evaluator.py MUST import unittest and define class EvaluatorTests(unittest.TestCase) containing at least 8 test_ methods at class scope. No pytest, nested test classes, or functions-only tests. Pure standard library; no file/network/process use. Build score(rows): input dicts with unique nonempty case_id, forecast_created_at,event_start,actual_known_at timezone-aware ISO strings, predicted_yards,baseline_yards,actual_yards numeric finite or None. Duplicate case_ids raise ValueError even when identical. Missing yard fields exclude the WHOLE paired row with explicit reason; bool/NaN/inf reject with ValueError. Date parse/naive failures raise ValueError; forecast_created_at>=event_start excludes late_forecast; actual_known_at<event_start excludes premature_outcome. Return input_count,eligible_count,excluded list of case_id/reason, cases with both absolute errors and difference=predicted_error-baseline_error, model_mae,baseline_mae, wins/ties/losses. Empty cohort MAEs None; retain losses. build chronological_split(rows, cutoff): UTC date cutoff YYYY-MM-DD, whole date belongs one side (<cutoff vs>=cutoff), sorted deterministic IDs; no random split. OPTIONAL probability metrics only if both probability and binary_actual supplied: enforce p in[0,1], y integer0/1 not bool; Brier score and ten fixed bins (p=1 in last bin), print counts, never claim calibration from small samples. Tests: exact two-row errors, duplicates, missing prediction excludes both, late-at-cutoff forecast, naive dates, premature outcome, NaN and booleans, empty, losses/ties, same-day split. Real dataset is 1706 player-category rows/56 college games with NO original publication times. README must distinguish synthetic timestamp unit tests from retrospective game-history scoring; no fabricated live forecasts, confidence, NFL data, bets or deployment. Return ONLY JSON summary/files and do not claim tests executed."
+}
