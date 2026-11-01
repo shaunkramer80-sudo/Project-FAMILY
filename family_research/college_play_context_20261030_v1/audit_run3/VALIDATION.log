@@ -1,0 +1,20 @@
+kernel seccomp: file opens/writes, sockets and process spawning denied; clean environment; preloaded source/data only
+test_duplicate (test_paired_evaluator.EvaluatorTests.test_duplicate) ... ok
+test_empty (test_paired_evaluator.EvaluatorTests.test_empty) ... ok
+test_exact_arithmetic_and_losses (test_paired_evaluator.EvaluatorTests.test_exact_arithmetic_and_losses) ... ok
+test_invalid_numbers (test_paired_evaluator.EvaluatorTests.test_invalid_numbers) ... ok
+test_late_including_equal (test_paired_evaluator.EvaluatorTests.test_late_including_equal) ... ok
+test_missing_masks_both (test_paired_evaluator.EvaluatorTests.test_missing_masks_both) ... ok
+test_naive (test_paired_evaluator.EvaluatorTests.test_naive) ... ok
+test_premature_outcome (test_paired_evaluator.EvaluatorTests.test_premature_outcome) ... ok
+test_probability_edges (test_paired_evaluator.EvaluatorTests.test_probability_edges) ... ok
+test_probability_invalid (test_paired_evaluator.EvaluatorTests.test_probability_invalid) ... ok
+test_retrospective_requires_strict_history (test_paired_evaluator.EvaluatorTests.test_retrospective_requires_strict_history) ... ok
+test_shuffle (test_paired_evaluator.EvaluatorTests.test_shuffle) ... ok
+test_ties_negative_outcome (test_paired_evaluator.EvaluatorTests.test_ties_negative_outcome) ... ok
+test_utc_same_day (test_paired_evaluator.EvaluatorTests.test_utc_same_day) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
