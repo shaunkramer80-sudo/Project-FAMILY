@@ -1,7 +1,15 @@
 {
   "id": "college-fix-20261101-02-evaluation",
   "started_at": "2026-11-01T21:05:45.085852+00:00",
-  "status": "running",
+  "status": "failed",
   "model_request_limit": 2,
-  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41350189559"
+  "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41350189559",
+  "context_sources": [],
+  "model_requests": 1,
+  "finished_at": "2026-11-01T21:06:22.116015+00:00",
+  "error": "Generated tests failed; unverified code was not published",
+  "test_diagnostics": {
+    "exit_code": 1,
+    "log": "test_chronological_split_same_day (test_evaluator.EvaluatorTests.test_chronological_split_same_day) ... ok\ntest_duplicate_case_id (test_evaluator.EvaluatorTests.test_duplicate_case_id) ... ok\ntest_empty_cohort_mae_none (test_evaluator.EvaluatorTests.test_empty_cohort_mae_none) ... ok\ntest_late_forecast_excluded (test_evaluator.EvaluatorTests.test_late_forecast_excluded) ... ok\ntest_missing_prediction_excludes_both (test_evaluator.EvaluatorTests.test_missing_prediction_excludes_both) ... ok\ntest_naive_dates_raise (test_evaluator.EvaluatorTests.test_naive_dates_raise) ... FAIL\ntest_nan_and_boolean_rejected (test_evaluator.EvaluatorTests.test_nan_and_boolean_rejected) ... FAIL\ntest_premature_outcome_excluded (test_evaluator.EvaluatorTests.test_premature_outcome_excluded) ... ok\ntest_two_row_errors (test_evaluator.EvaluatorTests.test_two_row_errors) ... FAIL\n\n======================================================================\nFAIL: test_naive_dates_raise (test_evaluator.EvaluatorTests.test_naive_dates_raise)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 78, in test_naive_dates_raise\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_nan_and_boolean_rejected (test_evaluator.EvaluatorTests.test_nan_and_boolean_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 101, in test_nan_and_boolean_rejected\n    self.assertEqual(result[\"eligible_count\"], 0)\nAssertionError: 1 != 0\n\n======================================================================\nFAIL: test_two_row_errors (test_evaluator.EvaluatorTests.test_two_row_errors)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 34, in test_two_row_errors\n    self.assertEqual(result[\"wins\"], 1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 9 tests in 0.008s\n\nFAILED (failures=3)\n"
+  }
 }
