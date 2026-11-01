@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-01",
+  "prior_receipts": [
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-01-features.json",
+      "receipt": {
+        "id": "college-build-20261030-01-features",
+        "started_at": "2026-10-31T00:58:13.498378+00:00",
+        "status": "failed",
+        "model_request_limit": 2,
+        "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41152966177",
+        "context_sources": [],
+        "model_requests": 1,
+        "finished_at": "2026-10-31T00:58:50.374380+00:00",
+        "error": "Generated tests failed; unverified code was not published",
+        "test_diagnostics": {
+          "exit_code": 1,
+          "log": "test_conflicting_duplicates (test_college_features.TestCollegeFeatures.test_conflicting_duplicates) ... ok\ntest_exact_duplicates (test_college_features.TestCollegeFeatures.test_exact_duplicates) ... ok\ntest_future_record (test_college_features.TestCollegeFeatures.test_future_record) ... ok\ntest_missing_yds (test_college_features.TestCollegeFeatures.test_missing_yds) ... ok\ntest_negative_rushing_yards (test_college_features.TestCollegeFeatures.test_negative_rushing_yards) ... ok\ntest_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input) ... FAIL\ntest_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts) ... ERROR\n\n======================================================================\nERROR: test_slash_attempts (test_college_features.TestCollegeFeatures.test_slash_attempts)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/college_features.py\", line 54, in _parse_value\n    num = float(val)\n          ^^^^^^^^^^\nValueError: could not convert string to float: '20/30'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 118, in test_slash_attempts\n    feats = build_features(recs, self.as_of)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 163, in build_features\n    opp = _parse_value(opp_raw)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 56, in _parse_value\n    raise ValueError(f\"Cannot parse numeric value: {val}\") from exc\nValueError: Cannot parse numeric value: 20/30\n\n======================================================================\nFAIL: test_shuffled_input (test_college_features.TestCollegeFeatures.test_shuffled_input)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 144, in test_shuffled_input\n    self.assertEqual(feats[key][\"observed\"], 2)\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nFAILED (failures=1, errors=1)\n"
+        }
+      }
+    },
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-02-evaluation.json",
+      "receipt": {
+        "id": "college-build-20261030-02-evaluation",
+        "started_at": "2026-10-31T01:57:21.849156+00:00",
+        "status": "failed",
+        "model_request_limit": 2,
+        "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41157741722",
+        "context_sources": [],
+        "model_requests": 1,
+        "finished_at": "2026-10-31T01:58:00.649749+00:00",
+        "error": "Generated tests failed; unverified code was not published",
+        "test_diagnostics": {
+          "exit_code": 5,
+          "log": "\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n"
+        }
+      }
+    },
+    {
+      "path": "family_worker/receipts/2026-10-31_college-build-20261030-03-challenge.json",
+      "receipt": {
+        "id": "college-build-20261030-03-challenge",
+        "started_at": "2026-10-31T02:49:40.731265+00:00",
+        "status": "completed",
+        "model_request_limit": 2,
+        "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41161700620",
+        "context_sources": [],
+        "model_requests": 1,
+        "tests": null,
+        "source_urls": [],
+        "finished_at": "2026-10-31T02:49:55.929776+00:00",
+        "output_commit": "b6c5b7f496349e0a92e7b3d5c9f316212097db09",
+        "output_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/tree/main/family_worker/projects/college-build-20261030-03-challenge/",
+        "files": [
+          "review.txt"
+        ],
+        "chat_url": "https://l21ah9yj21o9in-8080.proxy.runpod.net/c/99442350-98bb-47c7-a8e0-2ee3f42eb8ff"
+      }
+    },
+    {
+      "path": "family_worker/receipts/2026-10-31_college-fix-20261031-01-history.json",
+      "receipt": {
+        "id": "college-fix-20261031-01-history",
+        "started_at": "2026-10-31T20:20:48.764014+00:00",
+        "status": "failed",
+        "model_request_limit": 2,
+        "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41238464768",
+        "context_sources": [],
+        "model_requests": 1,
+        "finished_at": "2026-10-31T20:21:27.972501+00:00",
+        "error": "Generated tests failed; unverified code was not published",
+        "test_diagnostics": {
+          "exit_code": 1,
+          "log": "test_conflict_rejected (test_college_features.TestCollegeFeatures.test_conflict_rejected) ... ERROR\ntest_different_team_same_game (test_college_features.TestCollegeFeatures.test_different_team_same_game) ... FAIL\ntest_exact_cutoff_excluded (test_college_features.TestCollegeFeatures.test_exact_cutoff_excluded) ... ok\ntest_exact_duplicate_count (test_college_features.TestCollegeFeatures.test_exact_duplicate_count) ... ERROR\ntest_future_invalid_stats (test_college_features.TestCollegeFeatures.test_future_invalid_stats) ... FAIL\ntest_history_order (test_college_features.TestCollegeFeatures.test_history_order) ... FAIL\ntest_missing_yards_mean_unknown (test_college_features.TestCollegeFeatures.test_missing_yards_mean_unknown) ... FAIL\ntest_naive_dates_rejected (test_college_features.TestCollegeFeatures.test_naive_dates_rejected) ... ok\ntest_negative_yards_retained (test_college_features.TestCollegeFeatures.test_negative_yards_retained) ... FAIL\ntest_passing_denominator (test_college_features.TestCollegeFeatures.test_passing_denominator) ... ok\ntest_shuffled_games_observed_count (test_college_features.TestCollegeFeatures.test_shuffled_games_observed_count) ... FAIL\n\n======================================================================\nERROR: test_conflict_rejected (test_college_features.TestCollegeFeatures.test_conflict_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 84, in test_conflict_rejected\n    build_features([r1, r_conflict], self.now)\n  File \"/work/college_features.py\", line 126, in build_features\n    raise ValueError(\"Conflicting duplicate record for %s\" % key)\n                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\nTypeError: not all arguments converted during string formatting\n\n======================================================================\nERROR: test_exact_duplicate_count (test_college_features.TestCollegeFeatures.test_exact_duplicate_count)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 77, in test_exact_duplicate_count\n    out = build_features([r1, r_dup], self.now)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 144, in build_features\n    recs_sorted = sorted(recs, key=lambda r: (r[\"parsed_ts\"], r[\"game_id\"], r[\"team_id\"]))\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/work/college_features.py\", line 144, in <lambda>\n    recs_sorted = sorted(recs, key=lambda r: (r[\"parsed_ts\"], r[\"game_id\"], r[\"team_id\"]))\n                                              ~^^^^^^^^^^^^^\nKeyError: 'parsed_ts'\n\n======================================================================\nFAIL: test_different_team_same_game (test_college_features.TestCollegeFeatures.test_different_team_same_game)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 90, in test_different_team_same_game\n    self.assertEqual(out[0][\"observed_count\"], 2)\nAssertionError: 4 != 2\n\n======================================================================\nFAIL: test_future_invalid_stats (test_college_features.TestCollegeFeatures.test_future_invalid_stats)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 43, in test_future_invalid_stats\n    self.assertEqual(out[0][\"observed_count\"], 1)\nAssertionError: 2 != 1\n\n======================================================================\nFAIL: test_history_order (test_college_features.TestCollegeFeatures.test_history_order)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 98, in test_history_order\n    self.assertEqual([h[\"game_id\"] for h in hist], [\"g1\", \"g2\", \"g3\"])\nAssertionError: Lists differ: ['g1', 'g1', 'g2', 'g2', 'g3', 'g3'] != ['g1', 'g2', 'g3']\n\nFirst differing element 1:\n'g1'\n'g2'\n\nFirst list contains 3 additional elements.\nFirst extra element 3:\n'g2'\n\n- ['g1', 'g1', 'g2', 'g2', 'g3', 'g3']\n+ ['g1', 'g2', 'g3']\n\n======================================================================\nFAIL: test_missing_yards_mean_unknown (test_college_features.TestCollegeFeatures.test_missing_yards_mean_unknown)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 54, in test_missing_yards_mean_unknown\n    self.assertIsNone(out[0][\"last3_mean_yards\"])\nAssertionError: 0 is not None\n\n======================================================================\nFAIL: test_negative_yards_retained (test_college_features.TestCollegeFeatures.test_negative_yards_retained)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 61, in test_negative_yards_retained\n    self.assertAlmostEqual(out[0][\"last3_mean_yards\"], -2)\nAssertionError: 2.6666666666666665 != -2 within 7 places (4.666666666666666 difference)\n\n======================================================================\nFAIL: test_shuffled_games_observed_count (test_college_features.TestCollegeFeatures.test_shuffled_games_observed_count)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_college_features.py\", line 37, in test_shuffled_games_observed_count\n    self.assertEqual(out[0][\"observed_count\"], 2)\nAssertionError: 4 != 2\n\n----------------------------------------------------------------------\nRan 11 tests in 0.004s\n\nFAILED (failures=6, errors=2)\n"
+        }
+      }
+    }
+  ],
+  "new_job": {
+    "id": "college-fix-20261101-02-evaluation",
+    "title": "Correct zero-test evaluator once",
+    "role_id": "bill",
+    "mode": "code",
+    "max_requests": 1,
+    "max_output_tokens": 6000,
+    "use_web": false,
+    "context_paths": [],
+    "task": "ONE corrected attempt for college-build-20261030-02-evaluation, which failed because unittest discovered zero tests. Output exactly evaluator.py, test_evaluator.py and optionally README.md as root-level files. test_evaluator.py MUST import unittest and define class EvaluatorTests(unittest.TestCase) containing at least 8 test_ methods at class scope. No pytest, nested test classes, or functions-only tests. Pure standard library; no file/network/process use. Build score(rows): input dicts with unique nonempty case_id, forecast_created_at,event_start,actual_known_at timezone-aware ISO strings, predicted_yards,baseline_yards,actual_yards numeric finite or None. Duplicate case_ids raise ValueError even when identical. Missing yard fields exclude the WHOLE paired row with explicit reason; bool/NaN/inf reject with ValueError. Date parse/naive failures raise ValueError; forecast_created_at>=event_start excludes late_forecast; actual_known_at<event_start excludes premature_outcome. Return input_count,eligible_count,excluded list of case_id/reason, cases with both absolute errors and difference=predicted_error-baseline_error, model_mae,baseline_mae, wins/ties/losses. Empty cohort MAEs None; retain losses. build chronological_split(rows, cutoff): UTC date cutoff YYYY-MM-DD, whole date belongs one side (<cutoff vs>=cutoff), sorted deterministic IDs; no random split. OPTIONAL probability metrics only if both probability and binary_actual supplied: enforce p in[0,1], y integer0/1 not bool; Brier score and ten fixed bins (p=1 in last bin), print counts, never claim calibration from small samples. Tests: exact two-row errors, duplicates, missing prediction excludes both, late-at-cutoff forecast, naive dates, premature outcome, NaN and booleans, empty, losses/ties, same-day split. Real dataset is 1706 player-category rows/56 college games with NO original publication times. README must distinguish synthetic timestamp unit tests from retrospective game-history scoring; no fabricated live forecasts, confidence, NFL data, bets or deployment. Return ONLY JSON summary/files and do not claim tests executed."
+  },
+  "new_receipt": {
+    "id": "college-fix-20261101-02-evaluation",
+    "started_at": "2026-11-01T21:05:45.085852+00:00",
+    "status": "failed",
+    "model_request_limit": 2,
+    "run_url": "https://github.com/shaunkramer80-sudo/Project-FAMILY/actions/runs/41350189559",
+    "context_sources": [],
+    "model_requests": 1,
+    "finished_at": "2026-11-01T21:06:22.116015+00:00",
+    "error": "Generated tests failed; unverified code was not published",
+    "test_diagnostics": {
+      "exit_code": 1,
+      "log": "test_chronological_split_same_day (test_evaluator.EvaluatorTests.test_chronological_split_same_day) ... ok\ntest_duplicate_case_id (test_evaluator.EvaluatorTests.test_duplicate_case_id) ... ok\ntest_empty_cohort_mae_none (test_evaluator.EvaluatorTests.test_empty_cohort_mae_none) ... ok\ntest_late_forecast_excluded (test_evaluator.EvaluatorTests.test_late_forecast_excluded) ... ok\ntest_missing_prediction_excludes_both (test_evaluator.EvaluatorTests.test_missing_prediction_excludes_both) ... ok\ntest_naive_dates_raise (test_evaluator.EvaluatorTests.test_naive_dates_raise) ... FAIL\ntest_nan_and_boolean_rejected (test_evaluator.EvaluatorTests.test_nan_and_boolean_rejected) ... FAIL\ntest_premature_outcome_excluded (test_evaluator.EvaluatorTests.test_premature_outcome_excluded) ... ok\ntest_two_row_errors (test_evaluator.EvaluatorTests.test_two_row_errors) ... FAIL\n\n======================================================================\nFAIL: test_naive_dates_raise (test_evaluator.EvaluatorTests.test_naive_dates_raise)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 78, in test_naive_dates_raise\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_nan_and_boolean_rejected (test_evaluator.EvaluatorTests.test_nan_and_boolean_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 101, in test_nan_and_boolean_rejected\n    self.assertEqual(result[\"eligible_count\"], 0)\nAssertionError: 1 != 0\n\n======================================================================\nFAIL: test_two_row_errors (test_evaluator.EvaluatorTests.test_two_row_errors)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/work/test_evaluator.py\", line 34, in test_two_row_errors\n    self.assertEqual(result[\"wins\"], 1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 9 tests in 0.008s\n\nFAILED (failures=3)\n"
+    }
+  },
+  "branch_status": "EVALUATION_RETRY_CLOSED_AFTER_ONE_FAILED_CORRECTION",
+  "initial_daily_used": 0,
+  "ordinary_cap": 8,
+  "controls_unchanged": true
+}
