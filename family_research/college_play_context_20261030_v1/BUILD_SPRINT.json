@@ -1,6 +1,6 @@
 {
   "id": "college-build-sprint-20261030",
-  "status": "RUN_2_LOCAL_REFERENCE_VALIDATED_WORKER_HISTORY_BRANCH_CLOSED",
+  "status": "RUN_3_LOCAL_EVALUATOR_VALIDATED_BOTH_WORKER_RETRIES_CLOSED",
   "date": "2026-10-30",
   "jobs": [
     {
@@ -47,5 +47,18 @@
     },
     "budget": "Unchanged. Four Oct31 receipts at last observation; one new job only this run.",
     "next": "Do not retry history branch. Continue tested local reference and paired evaluator; evaluator correction max one distinct attempt if justified. Future hypotheses frozen; no unseen outcomes evaluated."
+  },
+  "run3": {
+    "date": "2026-11-01",
+    "audit_path": "family_research/college_play_context_20261030_v1/audit_run3/README.md",
+    "tests_passed": 14,
+    "eligible_cases": 262,
+    "correction": {
+      "id": "college-fix-20261101-02-evaluation",
+      "status": "failed",
+      "requests": 1,
+      "branch_closed": true
+    },
+    "next": "Final run: genuinely unseen later college hypothesis tests if provenance allows; otherwise exact working/failing/data-gap handover. Do not retry either failed correction or extend series."
   }
 }
