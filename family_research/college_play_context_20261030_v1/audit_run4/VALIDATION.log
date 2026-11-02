@@ -1,0 +1,14 @@
+kernel seccomp: file opens/writes, sockets and process spawning denied; clean environment; preloaded source/data only
+test_cutoff_gate (test_hypotheses.HypothesisTests.test_cutoff_gate) ... ok
+test_first_observed_only (test_hypotheses.HypothesisTests.test_first_observed_only) ... ok
+test_formula (test_hypotheses.HypothesisTests.test_formula) ... ok
+test_missing_not_zero (test_hypotheses.HypothesisTests.test_missing_not_zero) ... ok
+test_old_game_gate (test_hypotheses.HypothesisTests.test_old_game_gate) ... ok
+test_short_history (test_hypotheses.HypothesisTests.test_short_history) ... ok
+test_shuffle (test_hypotheses.HypothesisTests.test_shuffle) ... ok
+test_signal_volume (test_hypotheses.HypothesisTests.test_signal_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
