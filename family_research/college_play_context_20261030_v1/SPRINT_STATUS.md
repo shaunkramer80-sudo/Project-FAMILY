@@ -1,3 +1,11 @@
+# Finite college sprint finished — November 2
+
+[Final handover](audit_run4/HANDOVER.md). Local normalizer15checks, paired evaluator14checks, frozen hypothesis scorer8checks passed. Eight fresh public team schedules checked: ZERO eligible completed games after protocol freeze. Four unique completed games excluded as pre-freeze. All raw schedule responses preserved in source archive libfile_31acf38269fc8191930bcdaf89e90fa8. No unseen performance/calibration claim.
+
+Worker receipts:4failed attempts,1completed factually flawed report; all actual model_requests1. Both allowed correction branches remain closed; no pending/running college job. Zero new jobs/modelcalls today. Model,cap,infrastructure and protected NFL holdouts unchanged. Series ends here, no replacement recurrence. Next separate research step: frozen predictions and eligible later outcomes with provenance.
+
+--- Earlier statuses preserved ---
+
 # College sprint — run3 completed, November1
 
 [Exact evaluator code, tests and results](audit_run3/README.md).
