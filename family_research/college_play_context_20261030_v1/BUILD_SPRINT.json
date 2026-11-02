@@ -1,6 +1,6 @@
 {
   "id": "college-build-sprint-20261030",
-  "status": "RUN_3_LOCAL_EVALUATOR_VALIDATED_BOTH_WORKER_RETRIES_CLOSED",
+  "status": "FINITE_SPRINT_FINISHED_LOCAL_TOOLS_TESTED_NO_ELIGIBLE_UNSEEN_RESULTS",
   "date": "2026-10-30",
   "jobs": [
     {
@@ -25,7 +25,7 @@
   "scope": "College feature construction, honest chronological evaluation and independent challenge. No wagering or production deployment.",
   "budget": "Existing worker controls unchanged. 8 ordinary jobs per UTC day; current date-specific prior sprint allowance unchanged. Each new initial job allows only one model request.",
   "data": "family_research/college_play_context_20261030_v1/COLLEGE_PATTERN_PACK.json",
-  "next": "Daily four-run follow-up checks actual receipts, independently tests outputs on the preserved dataset, then queues at most one justified bounded correction per run. No fabricated completion or calibration.",
+  "next": "Finite series ended. For separately authorized future work: add intervening games to history, freeze explicit predictions, then evaluate eligible later college outcomes; do not relabel prior cases unseen or reopen failed retries.",
   "run2": {
     "date": "2026-10-31",
     "audit_path": "family_research/college_play_context_20261030_v1/audit_run2/README.md",
@@ -60,5 +60,18 @@
       "branch_closed": true
     },
     "next": "Final run: genuinely unseen later college hypothesis tests if provenance allows; otherwise exact working/failing/data-gap handover. Do not retry either failed correction or extend series."
+  },
+  "run4": {
+    "date": "2026-11-02",
+    "handover": "family_research/college_play_context_20261030_v1/audit_run4/HANDOVER.md",
+    "hypothesis_tests_passed": 8,
+    "candidate_histories": 76,
+    "eligible_post_freeze_completed_games": 0,
+    "raw_schedule_responses": 8,
+    "new_model_requests": 0,
+    "new_jobs": 0,
+    "retry_branches": "closed",
+    "unresolved": "Later uninspected results and original availability timestamps needed; no validated predictive edge.",
+    "source_archive_library_id": "libfile_31acf38269fc8191930bcdaf89e90fa8"
   }
 }
