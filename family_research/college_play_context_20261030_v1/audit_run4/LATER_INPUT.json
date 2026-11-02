@@ -1,0 +1,98 @@
+{
+  "protocol_freeze": "2026-10-31T20:20:36.305627+00:00",
+  "events": [],
+  "excluded": [
+    {
+      "game_id": "401862813",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401862813",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401856844",
+      "date": "2026-10-30T23:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401856844",
+      "date": "2026-10-30T23:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401866451",
+      "date": "2026-10-31T02:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401866451",
+      "date": "2026-10-31T02:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401867838",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401867838",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    }
+  ],
+  "failures": [],
+  "player_boxscores": [],
+  "receipts": [
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2429/schedule?season=2026&seasontype=2",
+      "sha256": "05edcfa58b069c2bc9f647d66c4959fcbaba22622861d4bd8cf3d9e5d548b597",
+      "bytes": 409718,
+      "retrieved_at": "2026-11-02T21:21:56.350224+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2116/schedule?season=2026&seasontype=2",
+      "sha256": "7e892adcfd71b281954e63541c900c9b4921fd4528ca185ce8e9c14c06743ebb",
+      "bytes": 433722,
+      "retrieved_at": "2026-11-02T21:21:56.370534+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2655/schedule?season=2026&seasontype=2",
+      "sha256": "f60cc6af4c44d82f27664ca2e2bf60394a1f9d62b4cc8169ce2bec39127ab224",
+      "bytes": 430846,
+      "retrieved_at": "2026-11-02T21:21:56.439149+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/239/schedule?season=2026&seasontype=2",
+      "sha256": "b6b8a1b86d524089200b8f6b88fd2e09bcfa6b8306b03b25cd3c054fb85f9ef5",
+      "bytes": 428893,
+      "retrieved_at": "2026-11-02T21:21:56.507367+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2309/schedule?season=2026&seasontype=2",
+      "sha256": "590f231b041ab8b2d5adf7f8e18b33f3c7898d2c6a6aded48e39f36a8ee3350a",
+      "bytes": 448642,
+      "retrieved_at": "2026-11-02T21:22:01.348031+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/108/schedule?season=2026&seasontype=2",
+      "sha256": "ea2a0cee37f0c9677c2d2487830eb3f70b29e3e752ffc17fe9a86138f457295a",
+      "bytes": 371181,
+      "retrieved_at": "2026-11-02T21:22:01.355084+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/16/schedule?season=2026&seasontype=2",
+      "sha256": "b178b1c01e0a467b19696998164368acdb301e4af2e5377bba4a8ef27b63057f",
+      "bytes": 456237,
+      "retrieved_at": "2026-11-02T21:22:01.366055+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/159/schedule?season=2026&seasontype=2",
+      "sha256": "83e60885e5473e8a2faddf4736b452bd67715abf04bd11a5fc627e771a239cf9",
+      "bytes": 349166,
+      "retrieved_at": "2026-11-02T21:22:01.372149+00:00"
+    }
+  ]
+}
