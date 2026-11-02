@@ -1,0 +1,3091 @@
+{
+  "protocol_freeze": "2026-10-31T20:20:36.305627+00:00",
+  "forecasts": [
+    {
+      "player_id": "4837391",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792",
+        "401862784",
+        "401862801"
+      ],
+      "history_latest": "2026-10-16T23:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 11.5,
+          "baseline": 10.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 97.9054054054054,
+          "baseline": 100.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4870635",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.5,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 36.73076923076923,
+          "baseline": 28.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4871148",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 14.833333333333334,
+          "baseline": 26.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4871148",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.0,
+          "baseline": 2.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 6.571428571428571,
+          "baseline": 8.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4875755",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401858454",
+        "401866434",
+        "401866439"
+      ],
+      "history_latest": "2026-10-10T19:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.0,
+          "baseline": 1.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 4.2,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4875755",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866416",
+        "401858454",
+        "401866425",
+        "401866434",
+        "401866439"
+      ],
+      "history_latest": "2026-10-10T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 10.5,
+          "baseline": 10.666666666666666,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 42.0,
+          "baseline": 32.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4879655",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787",
+        "401862796",
+        "401862803"
+      ],
+      "history_latest": "2026-10-17T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 14.5,
+          "baseline": 11.666666666666666,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 101.5,
+          "baseline": 90.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4883774",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.5,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 46.34615384615385,
+          "baseline": 27.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4896289",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 8.0,
+          "baseline": 7.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 93.33333333333333,
+          "baseline": 104.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4896389",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 4.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 57.3125,
+          "baseline": 53.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4910222",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832"
+      ],
+      "history_latest": "2026-10-17T23:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 2.0,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 24.857142857142858,
+          "baseline": 26.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4912040",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401860883",
+        "401864507",
+        "401866429"
+      ],
+      "history_latest": "2026-09-27T01:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 4.0,
+          "baseline": 3.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 32.53333333333333,
+          "baseline": 30.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "4921517",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 6.5,
+          "baseline": 7.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 20.944444444444443,
+          "baseline": 14.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5027432",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 2.5,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 47.0,
+          "baseline": 39.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5078144",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 5.5,
+          "baseline": 4.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 19.913793103448278,
+          "baseline": 10.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5079386",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "history_latest": "2026-10-10T16:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.5,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 30.90909090909091,
+          "baseline": 22.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5079555",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 9.0,
+          "baseline": 7.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 6.576923076923077,
+          "baseline": 8.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5079627",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856636",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 24.875,
+          "baseline": 29.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5079686",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 20.6,
+          "baseline": 20.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5082587",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 4.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 36.4,
+          "baseline": 41.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5083407",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401856665",
+        "401866416",
+        "401866434",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 11.23076923076923,
+          "baseline": 15.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5083407",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866434",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.0,
+          "baseline": 1.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 1.1428571428571428,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5083848",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866408",
+        "401866411",
+        "401864507",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 9.11111111111111,
+          "baseline": 9.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5083848",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401864507",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.5,
+          "baseline": 3.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 7.115384615384615,
+          "baseline": -1.3333333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5084459",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 10.08,
+          "baseline": 18.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5085337",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 10.5,
+          "baseline": 8.666666666666666,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 19.975609756097562,
+          "baseline": 14.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5089540",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574",
+        "401862780",
+        "401862787"
+      ],
+      "history_latest": "2026-10-03T15:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.5,
+          "baseline": 2.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 3.6842105263157894,
+          "baseline": -3.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5091744",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 28.0,
+          "baseline": 29.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5091890",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401858209",
+        "401864575",
+        "401856792",
+        "401862784",
+        "401862795"
+      ],
+      "history_latest": "2026-10-10T16:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 5.0,
+          "baseline": 6.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": -9.193548387096774,
+          "baseline": -16.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5119841",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 8.5,
+          "baseline": 9.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 18.333333333333332,
+          "baseline": 11.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5121893",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 19.555555555555557,
+          "baseline": 25.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5126524",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401858454",
+        "401866425",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 5.5,
+          "baseline": 4.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 15.5,
+          "baseline": 14.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5136049",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.0,
+          "baseline": 1.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 1.7142857142857142,
+          "baseline": 2.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5136049",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 18.0,
+          "baseline": 15.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 114.25,
+          "baseline": 74.33333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5141668",
+      "category": "rushing",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824"
+      ],
+      "history_latest": "2026-10-10T16:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 5.0,
+          "baseline": 5.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 20.357142857142858,
+          "baseline": 25.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5142600",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 25.142857142857142,
+          "baseline": 38.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5147053",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 6.5,
+          "baseline": 8.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 90.35,
+          "baseline": 116.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5148656",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856767",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 4.0,
+          "baseline": 4.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 37.1764705882353,
+          "baseline": 32.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5148741",
+      "category": "rushing",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787",
+        "401862796",
+        "401862803"
+      ],
+      "history_latest": "2026-10-17T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 5.5,
+          "baseline": 5.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 13.514285714285714,
+          "baseline": 20.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5150834",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401862784",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 4.5,
+          "baseline": 4.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 58.285714285714285,
+          "baseline": 56.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5152796",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 3.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 36.64705882352941,
+          "baseline": 36.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5153730",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787",
+        "401862796",
+        "401862803"
+      ],
+      "history_latest": "2026-10-17T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 7.0,
+          "baseline": 5.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 69.03448275862068,
+          "baseline": 52.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5153889",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856800",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 8.5,
+          "baseline": 8.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 89.10344827586206,
+          "baseline": 79.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5155390",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.0,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 12.5,
+          "baseline": 8.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5155397",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 5.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 10.5,
+          "baseline": 13.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5155398",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 8.5,
+          "baseline": 7.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 39.33720930232558,
+          "baseline": 33.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5156879",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401862694",
+        "401856676",
+        "401864574",
+        "401862780",
+        "401862803"
+      ],
+      "history_latest": "2026-10-17T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 4.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 42.76086956521739,
+          "baseline": 46.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5158748",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.0,
+          "baseline": 5.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": -5.375,
+          "baseline": -8.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5158759",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 3.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 18.0,
+          "baseline": 31.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5159106",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 6.0,
+          "baseline": 7.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 37.44827586206897,
+          "baseline": 38.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5161820",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401866411",
+        "401860883",
+        "401866429",
+        "401866436",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 13.454545454545455,
+          "baseline": 16.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5161820",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 8.5,
+          "baseline": 9.666666666666666,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 43.2906976744186,
+          "baseline": 54.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5170865",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 4.0,
+          "baseline": 6.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 16.177777777777777,
+          "baseline": 28.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5170931",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 15.75,
+          "baseline": 20.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5174080",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 3.5,
+          "baseline": 2.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 39.45454545454545,
+          "baseline": 35.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5218820",
+      "category": "rushing",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862801",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 7.5,
+          "baseline": 7.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 51.20192307692308,
+          "baseline": 75.33333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5222239",
+      "category": "receiving",
+      "team_id": "2655",
+      "prior_game_ids": [
+        "401864575",
+        "401856792",
+        "401862784",
+        "401862795",
+        "401862811"
+      ],
+      "history_latest": "2026-10-25T00:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 12.75,
+          "baseline": 18.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5225846",
+      "category": "receiving",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401860883",
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445"
+      ],
+      "history_latest": "2026-10-18T02:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 1.5,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 10.0,
+          "baseline": 8.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5228760",
+      "category": "receiving",
+      "team_id": "2429",
+      "prior_game_ids": [
+        "401864574",
+        "401862780",
+        "401862787",
+        "401862796",
+        "401862803"
+      ],
+      "history_latest": "2026-10-17T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 4.0,
+          "baseline": 3.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 70.28571428571429,
+          "baseline": 70.33333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5229248",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 2.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 28.285714285714285,
+          "baseline": 32.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5229266",
+      "category": "receiving",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401867834",
+        "401866647",
+        "401867835",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 3.5,
+          "baseline": 3.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 70.29166666666667,
+          "baseline": 65.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5295590",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 16.21875,
+          "baseline": 10.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5295723",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856832",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 8.5,
+          "baseline": 7.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 41.48809523809524,
+          "baseline": 48.0,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5295724",
+      "category": "receiving",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.5,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 7.5,
+          "baseline": 9.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5295724",
+      "category": "rushing",
+      "team_id": "239",
+      "prior_game_ids": [
+        "401856784",
+        "401867804",
+        "401856813",
+        "401856817",
+        "401856834"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 9.5,
+          "baseline": 6.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 44.621212121212125,
+          "baseline": 29.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5295915",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 5.0,
+          "baseline": 3.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 20.333333333333332,
+          "baseline": 15.666666666666666,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5299704",
+      "category": "rushing",
+      "team_id": "159",
+      "prior_game_ids": [
+        "401866647",
+        "401867835",
+        "401867836",
+        "401867837",
+        "401867822"
+      ],
+      "history_latest": "2026-10-24T17:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 19.5,
+          "baseline": 18.333333333333332,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 93.5204081632653,
+          "baseline": 81.66666666666667,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5299776",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 4.5,
+          "baseline": 4.0,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": -0.782608695652174,
+          "baseline": 9.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5299780",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401866639",
+        "401867806",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 1.0,
+          "baseline": 1.3333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 9.090909090909092,
+          "baseline": 16.333333333333332,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5299822",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 3.5,
+          "baseline": 3.6666666666666665,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 50.64705882352941,
+          "baseline": 55.666666666666664,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5310132",
+      "category": "rushing",
+      "team_id": "16",
+      "prior_game_ids": [
+        "401864507",
+        "401866429",
+        "401866436",
+        "401866445",
+        "401866447"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 7,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 4.0,
+          "baseline": 5.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 19.703703703703702,
+          "baseline": 27.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5327601",
+      "category": "receiving",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 5,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 2.0,
+          "baseline": 1.6666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 16.727272727272727,
+          "baseline": 25.666666666666668,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5327601",
+      "category": "rushing",
+      "team_id": "2309",
+      "prior_game_ids": [
+        "401866425",
+        "401866434",
+        "401866439",
+        "401862806",
+        "401866446"
+      ],
+      "history_latest": "2026-10-24T17:00:00+00:00",
+      "history_count": 8,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 10.5,
+          "baseline": 9.333333333333334,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 37.308510638297875,
+          "baseline": 36.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 1,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5385726",
+      "category": "receiving",
+      "team_id": "2116",
+      "prior_game_ids": [
+        "401856790",
+        "401856815",
+        "401856819",
+        "401856824",
+        "401856835"
+      ],
+      "history_latest": "2026-10-24T19:30:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 4.5,
+          "baseline": 4.333333333333333,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 69.9,
+          "baseline": 65.33333333333333,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 1,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5442864",
+      "category": "receiving",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": false,
+          "prediction": 6.5,
+          "baseline": 6.666666666666667,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 59.51111111111111,
+          "baseline": 48.333333333333336,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": false,
+          "prediction": 0,
+          "baseline": 0,
+          "threshold": 20,
+          "outcome_field": "LONG"
+        }
+      }
+    },
+    {
+      "player_id": "5442864",
+      "category": "rushing",
+      "team_id": "108",
+      "prior_game_ids": [
+        "401867806",
+        "401867840",
+        "401867829",
+        "401867841",
+        "401867842"
+      ],
+      "history_latest": "2026-10-24T19:00:00+00:00",
+      "history_count": 6,
+      "hypotheses": {
+        "H1": {
+          "signal": true,
+          "prediction": 3.0,
+          "baseline": 2.3333333333333335,
+          "outcome_field": "opportunities"
+        },
+        "H3": {
+          "prediction": 18.818181818181817,
+          "baseline": 15.333333333333334,
+          "outcome_field": "YDS"
+        },
+        "H2": {
+          "signal": true,
+          "prediction": 1,
+          "baseline": 0,
+          "threshold": 10,
+          "outcome_field": "LONG"
+        }
+      }
+    }
+  ],
+  "rejected": [],
+  "ungraded": [
+    {
+      "player_id": "4837391",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4870635",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4871148",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4871148",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4875755",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4875755",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4879655",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4883774",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4896289",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4896389",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4910222",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4912040",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "4921517",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5027432",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5078144",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5079386",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5079555",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5079627",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5079686",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5082587",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5083407",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5083407",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5083848",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5083848",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5084459",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5085337",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5089540",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5091744",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5091890",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5119841",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5121893",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5126524",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5136049",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5136049",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5141668",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5142600",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5147053",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5148656",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5148741",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5150834",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5152796",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5153730",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5153889",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5155390",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5155397",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5155398",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5156879",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5158748",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5158759",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5159106",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5161820",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5161820",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5170865",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5170931",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5174080",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5218820",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5222239",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5225846",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5228760",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5229248",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5229266",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5295590",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5295723",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5295724",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5295724",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5295915",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5299704",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5299776",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5299780",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5299822",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5310132",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5327601",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5327601",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5385726",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5442864",
+      "category": "receiving",
+      "reason": "no_later_observed_outcome"
+    },
+    {
+      "player_id": "5442864",
+      "category": "rushing",
+      "reason": "no_later_observed_outcome"
+    }
+  ],
+  "graded": [],
+  "summary": {
+    "H1": {
+      "n": 0,
+      "mae": null,
+      "baseline_mae": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0
+    },
+    "H2": {
+      "n": 0,
+      "mae": null,
+      "baseline_mae": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "signal_positive": 0,
+      "signal_negative": 0
+    },
+    "H3": {
+      "n": 0,
+      "mae": null,
+      "baseline_mae": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "note": "Supplied new rows must be verified final results with source receipts. No calibration, role-causality or betting claims.",
+  "source_sha256": "05e0b40e3a7446338d93065ffa7dd831de620768df0c1731ed9f294c17ff989d",
+  "schedule_receipts": [
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2429/schedule?season=2026&seasontype=2",
+      "sha256": "05edcfa58b069c2bc9f647d66c4959fcbaba22622861d4bd8cf3d9e5d548b597",
+      "bytes": 409718,
+      "retrieved_at": "2026-11-02T21:21:56.350224+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2116/schedule?season=2026&seasontype=2",
+      "sha256": "7e892adcfd71b281954e63541c900c9b4921fd4528ca185ce8e9c14c06743ebb",
+      "bytes": 433722,
+      "retrieved_at": "2026-11-02T21:21:56.370534+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2655/schedule?season=2026&seasontype=2",
+      "sha256": "f60cc6af4c44d82f27664ca2e2bf60394a1f9d62b4cc8169ce2bec39127ab224",
+      "bytes": 430846,
+      "retrieved_at": "2026-11-02T21:21:56.439149+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/239/schedule?season=2026&seasontype=2",
+      "sha256": "b6b8a1b86d524089200b8f6b88fd2e09bcfa6b8306b03b25cd3c054fb85f9ef5",
+      "bytes": 428893,
+      "retrieved_at": "2026-11-02T21:21:56.507367+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2309/schedule?season=2026&seasontype=2",
+      "sha256": "590f231b041ab8b2d5adf7f8e18b33f3c7898d2c6a6aded48e39f36a8ee3350a",
+      "bytes": 448642,
+      "retrieved_at": "2026-11-02T21:22:01.348031+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/108/schedule?season=2026&seasontype=2",
+      "sha256": "ea2a0cee37f0c9677c2d2487830eb3f70b29e3e752ffc17fe9a86138f457295a",
+      "bytes": 371181,
+      "retrieved_at": "2026-11-02T21:22:01.355084+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/16/schedule?season=2026&seasontype=2",
+      "sha256": "b178b1c01e0a467b19696998164368acdb301e4af2e5377bba4a8ef27b63057f",
+      "bytes": 456237,
+      "retrieved_at": "2026-11-02T21:22:01.366055+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/159/schedule?season=2026&seasontype=2",
+      "sha256": "83e60885e5473e8a2faddf4736b452bd67715abf04bd11a5fc627e771a239cf9",
+      "bytes": 349166,
+      "retrieved_at": "2026-11-02T21:22:01.372149+00:00"
+    }
+  ],
+  "eligible_completed_games": [],
+  "excluded_schedule_games": [
+    {
+      "game_id": "401862813",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401856844",
+      "date": "2026-10-30T23:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401866451",
+      "date": "2026-10-31T02:30Z",
+      "reason": "before_protocol_freeze"
+    },
+    {
+      "game_id": "401867838",
+      "date": "2026-10-30T23:00Z",
+      "reason": "before_protocol_freeze"
+    }
+  ],
+  "collection_failures": [],
+  "prediction_status": "Computed November2 from frozen pre-October30 history; not a reconstructed original forecast.",
+  "final_status": "NO_ELIGIBLE_POST_FREEZE_OUTCOMES",
+  "limits": [
+    "Eight target team schedules checked; no extension to a cherry-picked replacement cohort.",
+    "Passing the eight synthetic tests proves implementation checks, not predictive skill.",
+    "Routes, snap shares and original publication timestamps remain missing.",
+    "Both failed worker retry branches remain closed; no new model request this run."
+  ]
+}
