@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "note": "Metadata-only inventory. The PNG bytes are not yet in this repository. Approval applies to VISUAL DESIGN ONLY, not to illustrated data, authority or release.",
+  "records": [
+    {
+      "id": "ART-001",
+      "asset_available": false,
+      "title": "FORTRESS SITREP",
+      "filename": "futuristic_fortress_sitrep_dashboard.png",
+      "sha256": "c7ef50154c98e5d11e8c9f195628e70c55a418efdddbd4e4fa745fa7407d1c6c",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-002",
+      "asset_available": false,
+      "title": "Project Diamond Intelligence",
+      "filename": "project_diamond_intelligence_dashboard.png",
+      "sha256": "b325029ccf575629c719e3f9da5281a00736e20b01a89683b9ad02dcb31b6de2",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-003",
+      "asset_available": false,
+      "title": "Brothers Challenge",
+      "filename": "brothers_challenge_disc_golf_dashboard.png",
+      "sha256": "a497f467843ba2bdb2339203eb326b17400fc1fd1ba7c081fe3b81114d98557b",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-004",
+      "asset_available": false,
+      "title": "FAMILY System Map",
+      "filename": "project_family_system_map.png",
+      "sha256": "4331f852d5c9c698d66a0f8267442380501d5c6dde903d8bbc38ff92fe944330",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-005",
+      "asset_available": false,
+      "title": "SHAY Funding Strategy",
+      "filename": "project_family_roadmap_to_tomorrow.png",
+      "sha256": "39fae365b6c8246bc38d3a343da8aff6975c4f75a0a11bc695baf5d4b97ded9c",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-006",
+      "asset_available": false,
+      "title": "Inside FAMILY Node Interiors",
+      "filename": "inside_the_family_node_interiors_atlas.png",
+      "sha256": "4f87807671e85906c5722c8d4e2407691911a4bb53d04f5bb4f7eeb16395f21c",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-007",
+      "asset_available": false,
+      "title": "Intelligence & Research Laboratory",
+      "filename": "joint_base_family_knowledge_fortress.png",
+      "sha256": "42d4afce3edda0b9b68a02e42d758987cb095b9e6e27643039a17b18c740b69a",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-008",
+      "asset_available": false,
+      "title": "FAST LIGHT Competition Center",
+      "filename": "fast_light_competition_center.png",
+      "sha256": "5f3c511981b30d460f23cdc420a4e4621504c5ad0f0b66aef866399784d65607",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-009",
+      "asset_available": false,
+      "title": "PROJECT GOPHER Coaches Command Center",
+      "filename": "project_gopher_command_center.png",
+      "sha256": "27d2ec129d847915c04777332c18cdd1f97cc11158154c0ccdb6a461a368a5c1",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-010",
+      "asset_available": false,
+      "title": "SOUL TREE & Personal Missions",
+      "filename": "project_family_soul_tree_infographic.png",
+      "sha256": "2be8392342100cbe84814da16b6240b12e7d5ebaf1c2928c78e4fc53e1ff15a7",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-011",
+      "asset_available": false,
+      "title": "HUMAN BENEFIT / SCOUT",
+      "filename": "human_benefit_scout_mission_center.png",
+      "sha256": "c9dacd5b1b0eda5423a3a6fde9cc855bce58283722edfa0189060c6c2a4bb3c6",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-012",
+      "asset_available": false,
+      "title": "FORTRESS Security, VAULT & Audit",
+      "filename": "fortress_security_command_infographic.png",
+      "sha256": "414c0da7eda72ddcdf2cb061ccd32d1ef37d7caf574d493e08f6a8b1854e55f4",
+      "status": "APPROVED_VISUAL",
+      "source": "FINAL_GRAPHICS_SPECIALIZED_SIX_APPROVAL_LOCK.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-013",
+      "asset_available": false,
+      "title": "SHAY — Master Movement",
+      "filename": "SHAY_APPROVED_01_MASTER_MOVEMENT_2026-10-18.png",
+      "sha256": "8d318a175b9f36aa70bb246c1aaee6616f96f19f30cca48b77c046a445a9acc5",
+      "status": "APPROVED_VISUAL",
+      "source": "SHAY_APPROVED_VISUAL_MASTER_LOCK_2026-10-18.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-014",
+      "asset_available": false,
+      "title": "SHAY — Key West Reset",
+      "filename": "SHAY_APPROVED_02_KEY_WEST_RESET_2026-10-18.png",
+      "sha256": "3a0affebd6416670a0bf2d436a326209c30c9f3a7ece2b40e267ff30ebeb4300",
+      "status": "APPROVED_VISUAL",
+      "source": "SHAY_APPROVED_VISUAL_MASTER_LOCK_2026-10-18.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-015",
+      "asset_available": false,
+      "title": "SHAY — Road North",
+      "filename": "SHAY_APPROVED_03_ROAD_NORTH_2026-10-18.png",
+      "sha256": "438dadcddd98d8baa7eca24e7816ab1f017a0137488d6ce5bd77582add39f93e",
+      "status": "APPROVED_VISUAL",
+      "source": "SHAY_APPROVED_VISUAL_MASTER_LOCK_2026-10-18.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-016",
+      "asset_available": false,
+      "title": "SHAY — November Legacy",
+      "filename": "SHAY_APPROVED_04_NOVEMBER_LEGACY_2026-10-18.png",
+      "sha256": "c601da83987c925bbfcf38230eae8481d6b8d921c53ad8bff1b47f491a0d00ef",
+      "status": "APPROVED_VISUAL",
+      "source": "SHAY_APPROVED_VISUAL_MASTER_LOCK_2026-10-18.md",
+      "approved_on": "2026-10-18"
+    },
+    {
+      "id": "ART-017",
+      "asset_available": false,
+      "title": "COA Visual Master",
+      "filename": "COA_VISUAL_MASTER_2026-10-17_APPROVED.png",
+      "status": "APPROVED_VISUAL",
+      "source": "COA_APPROVED_MASTER_2026-10-17.md",
+      "approved_on": "2026-10-17"
+    },
+    {
+      "id": "ART-018",
+      "asset_available": false,
+      "title": "COA Perfect Hindsight V2",
+      "filename": "COA_PERFECT_HINDSIGHT_2026-10-16.png",
+      "status": "REJECTED",
+      "source": "COA_APPROVED_MASTER_2026-10-17.md",
+      "approved_on": null
+    },
+    {
+      "id": "ART-019",
+      "asset_available": false,
+      "title": "Older COA V2 geometry",
+      "filename": null,
+      "status": "PREVIOUS_VERSION",
+      "source": "COA_APPROVED_MASTER_2026-10-17.md",
+      "approved_on": null
+    }
+  ]
+}
