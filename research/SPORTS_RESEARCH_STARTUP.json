@@ -117,6 +117,22 @@
       "status": "ARTICLE_READ_SUMMARY_ONLY",
       "coverage": "2 August 2021 reporting on sports-media gambling conflicts",
       "note": "Treat publicity, commercial incentives and anecdotes separately from tested performance. No full article reproduction."
+    },
+    {
+      "id": "paperspast_1913_star",
+      "title": "Suppressing Football Betting \u2014 Evening Star, 1 March 1913, page 5",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ESD19130301.2.39",
+      "status": "SEARCH_OCR_EXCERPT_READ_SCAN_NOT_VERIFIED",
+      "coverage": "Contemporary report on football coupon betting and an Edinburgh fine",
+      "note": "National Library of New Zealand archive. OCR has visible errors. Store historical-report attribution; do not treat as a current rule or performance dataset. Reuse rights require checking; no full text copied."
+    },
+    {
+      "id": "paperspast_1913_telegraph",
+      "title": "Football Betting \u2014 Daily Telegraph (Napier), 26 February 1913, page 5",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/DTN19130226.2.46",
+      "status": "SEARCH_OCR_EXCERPT_READ_SCAN_NOT_VERIFIED",
+      "coverage": "Contemporary report on Football League warnings and coupon-betting prosecutions",
+      "note": "National Library of New Zealand archive. The OCR is imperfect; the source scan was not visually verified. No predictive claim or full text reproduction."
     }
   ],
   "recent_lessons": [
@@ -258,5 +274,6 @@
       "No sizing, additional legs or selected markets driven by daily return targets"
     ],
     "profit_goals": "Daily doubling or dependable 10\u201350% daily returns are not supported by the available evidence."
-  }
+  },
+  "operator_clarification": "SHAUN states frustration and stress about losing, not current money pressure. Do not infer finances from emotion."
 }
