@@ -1,0 +1,266 @@
+{
+  "allocations": {
+    "2026-10-19:PANEL:MONDAY_UNPRICED_SEVEN_LEG": {
+      "date": "2026-10-19",
+      "gross_ceiling_cents": 200,
+      "kind": "PANEL",
+      "selection_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "N01",
+        "N02",
+        "MARKET_SF"
+      ]
+    },
+    "2026-10-19:SINGLE:M04_GOLD": {
+      "date": "2026-10-19",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "M04_GOLD"
+      ]
+    },
+    "2026-10-19:SINGLE:N01": {
+      "date": "2026-10-19",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N01"
+      ]
+    },
+    "2026-10-20:SINGLE:C01": {
+      "date": "2026-10-20",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C01"
+      ]
+    },
+    "2026-10-20:SINGLE:N03": {
+      "date": "2026-10-20",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N03"
+      ]
+    },
+    "2026-10-21:SINGLE:C02": {
+      "date": "2026-10-21",
+      "gross_ceiling_cents": 150,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C02"
+      ]
+    },
+    "2026-10-21:SINGLE:N04": {
+      "date": "2026-10-21",
+      "gross_ceiling_cents": 150,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N04"
+      ]
+    },
+    "2026-10-22:SINGLE:C03": {
+      "date": "2026-10-22",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C03"
+      ]
+    },
+    "2026-10-22:SINGLE:N05": {
+      "date": "2026-10-22",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N05"
+      ]
+    },
+    "2026-10-23:SINGLE:C04": {
+      "date": "2026-10-23",
+      "gross_ceiling_cents": 150,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C04"
+      ]
+    },
+    "2026-10-23:SINGLE:N06": {
+      "date": "2026-10-23",
+      "gross_ceiling_cents": 150,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N06"
+      ]
+    },
+    "2026-10-24:SINGLE:C05": {
+      "date": "2026-10-24",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C05"
+      ]
+    },
+    "2026-10-24:SINGLE:C06": {
+      "date": "2026-10-24",
+      "gross_ceiling_cents": 100,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "C06"
+      ]
+    },
+    "2026-10-24:SINGLE:N07": {
+      "date": "2026-10-24",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N07"
+      ]
+    },
+    "2026-10-25:SINGLE:N08": {
+      "date": "2026-10-25",
+      "gross_ceiling_cents": 300,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "N08"
+      ]
+    },
+    "2026-10-25:SINGLE:S02_GOLD": {
+      "date": "2026-10-25",
+      "gross_ceiling_cents": 200,
+      "kind": "SINGLE",
+      "selection_ids": [
+        "S02_GOLD"
+      ]
+    }
+  },
+  "baseline_sha256": "b67fc682715a55a6ce3ab48b0963044c4904e83135def58bd542798a0b926f5b",
+  "candidate_rows": [
+    {
+      "candidate_id": "M04_GOLD",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "N01",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "M01",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "M02",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "M03",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "M04",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "N02",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "MARKET_SF",
+      "date": "2026-10-19"
+    },
+    {
+      "candidate_id": "C01",
+      "date": "2026-10-20"
+    },
+    {
+      "candidate_id": "N03",
+      "date": "2026-10-20"
+    },
+    {
+      "candidate_id": "N04",
+      "date": "2026-10-21"
+    },
+    {
+      "candidate_id": "C02",
+      "date": "2026-10-21"
+    },
+    {
+      "candidate_id": "C03",
+      "date": "2026-10-22"
+    },
+    {
+      "candidate_id": "N05",
+      "date": "2026-10-22"
+    },
+    {
+      "candidate_id": "T01",
+      "date": "2026-10-22"
+    },
+    {
+      "candidate_id": "N06",
+      "date": "2026-10-23"
+    },
+    {
+      "candidate_id": "C04",
+      "date": "2026-10-23"
+    },
+    {
+      "candidate_id": "C05",
+      "date": "2026-10-24"
+    },
+    {
+      "candidate_id": "C06",
+      "date": "2026-10-24"
+    },
+    {
+      "candidate_id": "N07",
+      "date": "2026-10-24"
+    },
+    {
+      "candidate_id": "S02_GOLD",
+      "date": "2026-10-25"
+    },
+    {
+      "candidate_id": "N08",
+      "date": "2026-10-25"
+    },
+    {
+      "candidate_id": "S01",
+      "date": "2026-10-25"
+    },
+    {
+      "candidate_id": "S03_GOLD",
+      "date": "2026-10-25"
+    },
+    {
+      "candidate_id": "S04",
+      "date": "2026-10-25"
+    }
+  ],
+  "id": "FL3291_COVERAGE_POLICY_01",
+  "registered_at": "2026-10-18T18:55:45.359572+00:00",
+  "required_artifacts": {
+    "PREACTION_FL328": {
+      "path": "PREACTION_FL328.json",
+      "sha256": "0e93fb14834abbd9a383a6939027cecb6de1ee92d8127f16412ac6114c57742b"
+    },
+    "TURNOVER_DNA_001": {
+      "path": "TURNOVER_DNA_001.json",
+      "sha256": "f9a842a8e7cb632a7d71770199cecc8c82f195ea6d76bfb4cd129979a7f2bfc1"
+    }
+  },
+  "required_panels": {
+    "MONDAY_UNPRICED_SEVEN_LEG": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N01",
+      "N02",
+      "MARKET_SF"
+    ]
+  },
+  "valid_until": "2026-10-19T18:55:45.359572+00:00",
+  "validity_scope": "Local research-artifact acceptance window, not model freshness or publisher authentication"
+}

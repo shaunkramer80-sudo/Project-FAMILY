@@ -47,6 +47,19 @@ def main(argv=None):
     sub.add_parser("init", help="Create ledger if missing; never overwrite")
     sub.add_parser("status", help="Show evidence/release status as JSON")
     sub.add_parser("verify", help="Verify SHA chain (local integrity only)")
+    mine = sub.add_parser('mine', help='Execute preserved historical workers, verification and knowledge import')
+    mine.add_argument('--archive', type=Path, required=True)
+    mine.add_argument('--output-root', type=Path, default=Path('runtime/mining'))
+    mine.add_argument('--store', type=Path, default=Path('runtime/genesis'))
+    run = sub.add_parser('run', help='Execute original historical research, EDGE, RED TEAM and learning')
+    run.add_argument('--archive', type=Path, required=True)
+    run.add_argument('--output-root', type=Path, default=Path('runtime/family-runs'))
+    run.add_argument('--store', type=Path, default=Path('runtime/genesis'))
+    run.add_argument('--verified-mining-run', type=Path, help='Reuse an already executed, integrity-checked mining stage')
+    verify_run = sub.add_parser('run-verify', help='Verify required stages and artifact hashes')
+    verify_run.add_argument('--receipt', type=Path, required=True)
+    footer = sub.add_parser('run-footer', help='Render every registered person/role and system from actual proof')
+    footer.add_argument('--receipt', type=Path, required=True)
     ev = sub.add_parser("evidence", help="Record provenance without claiming verification")
     ev.add_argument("--source", required=True, help="Human-readable original locator / filename / URL")
     ev.add_argument("--description", required=True)
@@ -103,6 +116,7 @@ def main(argv=None):
         if name == 'forecast-board':
             cmd.add_argument('--board', required=True)
             cmd.add_argument('--output', type=Path, required=True)
+            cmd.add_argument('--execution-receipt', type=Path)
         if name in {'parlay-search','parlay-freeze'}:
             if name == 'parlay-search':cmd.add_argument('--decision-at', required=True)
             cmd.add_argument('--minimum-return', type=float, default=2.0)
@@ -120,6 +134,21 @@ def main(argv=None):
         elif args.command == "verify":
             records = ledger.read()
             print(f"LOCAL_CHAIN_PASS: {len(records)} entries (not external authentication)")
+        elif args.command == 'mine':
+            from .mining import replay
+            print(json.dumps(replay(args.archive,args.output_root,args.store),indent=2))
+        elif args.command == 'run':
+            from .full_run import run_family
+            print(json.dumps(run_family(args.archive,args.output_root,args.store,
+                                       verified_mining_run=args.verified_mining_run),indent=2))
+        elif args.command in {'run-verify','run-footer'}:
+            from .full_run import verify_receipt
+            result=verify_receipt(args.receipt)
+            if args.command=='run-footer':
+                from .execution_footer import render_footer
+                registry=read_json(Path(__file__).resolve().parents[1]/'family_edge/organization_registry.json')
+                print(render_footer(result,registry),end='')
+            else:print(json.dumps(result,indent=2))
         elif args.command == "evidence":
             r = ledger.record_evidence(args.source, args.description,
                                        local_file=args.file, observed_at=args.observed_at)
@@ -179,6 +208,8 @@ def main(argv=None):
                 from .decision_board import render_board
                 store.freeze_board(args.board, args.run, read_json(args.file), source_reference=args.source)
                 board = store.board(args.board)
+                if args.execution_receipt:
+                    board['execution_receipt_path']=str(args.execution_receipt)
                 args.output.parent.mkdir(parents=True,exist_ok=True)
                 args.output.write_text(render_board(board),encoding='utf-8')
                 result = {'board_id':args.board, 'selected':len(board['rows']), 'output':str(args.output)}

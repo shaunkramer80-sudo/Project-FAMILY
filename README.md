@@ -1,3 +1,15 @@
+# Run PROJECT FAMILY — restored research execution
+
+`python -m family run --archive /absolute/path/FAMILY_FOUR_SPORT_BACKWARD_03.zip`
+
+This executes the preserved historical workers, original EDGE discovery, original
+RED TEAM checks and persistent learning, with verified stage artifacts and an
+exhaustive person/system footer. Read [the execution contract](docs/RUN_PROJECT_FAMILY.md).
+The original 157-module research source is restored alongside the later forecast
+and ticket tools. Historical execution is separate from a current-slate prediction
+or evidence of betting accuracy. No named person is marked as having reviewed a
+run solely because software assigned to that role exists.
+
 # Forecast and ticket execution repair
 
 The development branch connects reproducible team-game forecasts, chronological

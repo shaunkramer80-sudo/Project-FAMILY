@@ -2,6 +2,23 @@
 from html import escape
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from pathlib import Path
+import json
+from .execution_footer import render_footer
+
+
+def board_execution_footer(board):
+    path=board.get('execution_receipt_path')
+    if path:
+        from .full_run import verify_receipt
+        receipt=verify_receipt(path)
+        if receipt['run_id']!=board['run_id']:
+            raise ValueError('Execution receipt belongs to a different run')
+    else:
+        receipt={'run_id':board['run_id'],'scope':'NO MATCHING EXECUTION RECEIPT',
+                 'stages':[],'coverage':{},'receipt_path':'Not supplied'}
+    registry=json.loads((Path(__file__).resolve().parents[1]/'family_edge/organization_registry.json').read_text())
+    return render_footer(receipt,registry)
 
 def render_board(board):
     esc=lambda value:escape(str(value),quote=True)
@@ -22,6 +39,7 @@ def render_board(board):
           <p>Event {esc(r['event_id'])} • model agreement: {esc(r['agrees_with_model'])}</p></details>
         </article>""")
     content=''.join(cards)
+    execution_text=board_execution_footer(board)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <title>FAMILY decision board</title><style>
@@ -36,7 +54,8 @@ def render_board(board):
     </style></head><body><h1>COMMAND DECISION BOARD</h1>
     <p class="intro">{esc(board['board_id'])} • {len(board['rows'])} analyst selections<br>Frozen {esc(board['frozen_at'])}</p>
     {content}<p>Run: {esc(board['run_id'])} • model {esc(board['model']['model_id'])}<br>
-    Model forecasts and analyst selections are separate. No automatic wagering or validated-edge claim.</p></body></html>"""
+    Model forecasts and analyst selections are separate. No automatic wagering or validated-edge claim.</p>
+    <pre style="white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 system-ui;border-top:1px solid #77907b;padding-top:14px">{esc(execution_text)}</pre></body></html>"""
 
 
 
