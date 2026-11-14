@@ -1,0 +1,19 @@
+[
+  {
+    "player_id": "4870736",
+    "player": "Mark Fletcher Jr.",
+    "event_id": "401858291",
+    "date": "2026-11-08T00:30Z",
+    "category": "receiving",
+    "stats": {
+      "REC": "1",
+      "YDS": "6",
+      "AVG": "6.0",
+      "TD": "0",
+      "LONG": "4"
+    },
+    "integrity_flags": [
+      "Source yards exceed count multiplied by longest gain; verify original box score"
+    ]
+  }
+]

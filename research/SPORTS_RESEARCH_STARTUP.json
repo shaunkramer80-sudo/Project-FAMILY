@@ -244,6 +244,7 @@
   },
   "startup_order": [
     "Load current MATCHUP_HANDOFF.md and this sports research front.",
+    "For the next NCAA batch, load latest_ncaa_batch: 14NOV2026 slate, player cards, observed film and pending verification.",
     "Read recent lessons and preserve exact original contracts.",
     "Read the current source register and its acquisition status.",
     "Recover and execute the relevant actual program with receipts.",
@@ -293,5 +294,20 @@
       "retain disagreements and unavailable evidence"
     ],
     "notes": "Real frame-sampled clips are separate from the synthetic demo. No automatic video model, independent reviewer execution, forecast update or current betting recommendation."
+  },
+  "latest_ncaa_batch": {
+    "id": "NCAA_20261114_B02",
+    "target_date": "2026-11-14",
+    "timezone": "America/Los_Angeles",
+    "receipt": "research/video_library/ncaa_20261114/BATCH_RECEIPT.json",
+    "players": "research/video_library/ncaa_20261114/PLAYER_CARDS.json",
+    "priority": "Read the 56-game slate and 12-team player/film packet before the next NCAA batch. Review failures and full drives, resolve the flagged stat line, and verify current availability.",
+    "counts": {
+      "slate_games": 56,
+      "teams": 12,
+      "player_cards": 48,
+      "new_frame_sampled_clips": 24
+    },
+    "status": "Single-review frame samples; no validated predictive or recurring pattern claim."
   }
 }

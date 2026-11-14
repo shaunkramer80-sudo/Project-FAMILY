@@ -1,4 +1,12 @@
-# PROJECT FAMILY film library — first real batch
+# PROJECT FAMILY film library
+
+## Latest: NCAA 14NOV2026
+
+The second batch maps the 56-game Saturday FBS slate and studies six matchups / 12 teams. It contains 1,398 captured current-roster entries, 48 descriptive player cards, 21 recent game summaries, 93 matching clip entries and 24 actual frame-sample reviews. There are now 114 catalog entries and 33 frame-sampled clips across all batches.
+
+Read `ncaa_20261114/BATCH_RECEIPT.json`, `ncaa_20261114/README.md`, and the player cards before the next NCAA batch. The existing original historical run is not rerun or replaced by this focused film work.
+
+## First batch
 
 Scope: **NBA, NFL and NCAA football**. The commander requested large existing
 archives, quick batch acquisition, actual visual review and reusable lessons.

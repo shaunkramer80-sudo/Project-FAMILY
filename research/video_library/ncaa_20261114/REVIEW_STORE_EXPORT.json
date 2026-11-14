@@ -1,0 +1,1784 @@
+{
+  "review_case": [
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401858282",
+      "configuration_hash": "897e46101adddfe64569113651468f84671d9cc713e312b4c917849bd3153e84",
+      "created_at": "2026-11-14T06:51:28.569802+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401858282",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "07:49",
+          "clock_start": "07:53",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T23:30Z; source caption Mark Fletcher Jr. runs for 2-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. Ball location is partly obscured in the pile. This scoring clip supplies no denominator for conversion reliability.",
+          "end_seconds": 11.818957,
+          "item_id": "play-50343526",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50343526",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50343526",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "05:14",
+          "clock_start": "05:19",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T23:30Z; source caption Mark Fletcher Jr. punches it in for a Miami rushing TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The pile conceals individual contacts; the source provides a broadcast angle, not complete assignment evidence.",
+          "end_seconds": 16,
+          "item_id": "play-50343176",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50343176",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50343176",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 11.818957,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50343526.mp4",
+          "protected": false,
+          "sha256": "81ea8b203eb461bbdbd8d122a221ee547e4846dc4ebde81a6c542533eb6e8c5c",
+          "source_id": "clip-50343526"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 24.404172,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50343176.mp4",
+          "protected": false,
+          "sha256": "d9c18a58e98325878c7e7d68e456d2cb7aa5d131e385b6fe7109d93429ef490b",
+          "source_id": "clip-50343176"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401858282"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401858286",
+      "configuration_hash": "bfe186335c84722a77b125257d2588cf6c1389d665029d566f3c620f04f8e067",
+      "created_at": "2026-11-14T06:51:28.970324+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401858286",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "03:52",
+          "clock_start": "03:57",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T17:30Z; source caption Nate Sheppard runs it up the middle for a Duke touchdown. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. One snap does not establish the coach's blowout substitution rule or tomorrow's workload.",
+          "end_seconds": 16,
+          "item_id": "play-50411051",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50411051",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50411051",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "12:06",
+          "clock_start": "12:16",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T17:30Z; source caption Nate Sheppard runs it in for a Duke TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. Blocking responsibility and the exact contact sequence need a closer angle. A touchdown highlight is not representative run efficiency.",
+          "end_seconds": 16,
+          "item_id": "play-50410291",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50410291",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50410291",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 20.020022,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50411051.mp4",
+          "protected": false,
+          "sha256": "f8ee39d0765b098fb7ff93e0791dbd1a59a4eee2da72dc85647c65646a022d3f",
+          "source_id": "clip-50411051"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 24.7414,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50410291.mp4",
+          "protected": false,
+          "sha256": "ed91ddafc7386d82f14822e8e4596f957535ce2c916a138975b8b8470780665e",
+          "source_id": "clip-50410291"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401858286"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856742",
+      "configuration_hash": "f6ddd90c0db78c3f1c68242cec73ca53934d5794b154f467e38216b848f0d394",
+      "created_at": "2026-11-14T06:51:29.193737+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856742",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "06:18",
+          "clock_start": "06:25",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T21:15Z; source caption Sedrick Alexander runs for 2-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The ball and several contacts are hidden in traffic; no exact broken-tackle count or repeatable conversion rate is assigned.",
+          "end_seconds": 16,
+          "item_id": "play-50412772",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50412772",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50412772",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 23.591474,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50412772.mp4",
+          "protected": false,
+          "sha256": "e419054c47dba46d5607f0070a34ed8f7e6823c0ebc2ffef6f2562da22aab259",
+          "source_id": "clip-50412772"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856742"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856729",
+      "configuration_hash": "4e0b4f8adc1a0ae5acac4ea0de8a28ca12eb341a20dfa8ef5d7e2dd057aa77f2",
+      "created_at": "2026-11-14T06:51:29.421024+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856729",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "05:45",
+          "clock_start": "05:53",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-24T23:30Z; source caption Jared Curtis throws 34-yard touchdown. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. Intermediate route detail is off screen. The completion does not prove the same separation will exist against Alabama.",
+          "end_seconds": 16,
+          "item_id": "play-50272835",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50272835",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50272835",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 25.913469,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50272835.mp4",
+          "protected": false,
+          "sha256": "65e14ccb4f501764b0ca69c6c45aeb895a844b75cca0ad24842a0a2c2bf28eb1",
+          "source_id": "clip-50272835"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856729"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856740",
+      "configuration_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+      "created_at": "2026-11-14T06:51:29.684083+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856740",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "06:23",
+          "clock_start": "06:29",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T20:30Z; source caption Keelon Russell connects with Kaleb Edwards for an Alabama TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The broadcast does not establish each LSU coverage assignment or the play call. Player identity follows the source caption and roster ID.",
+          "end_seconds": 16,
+          "item_id": "play-50413952",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50413952",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50413952",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "09:44",
+          "clock_start": "09:49",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T20:30Z; source caption Keelon Russell throws to Cederian Morgan for a 25-yard Alabama TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The receiver route leaves the initial frame. A successful deep attempt does not establish full-game accuracy or tomorrow’s protection.",
+          "end_seconds": 16,
+          "item_id": "play-50413901",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50413901",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50413901",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "02:44",
+          "clock_start": "02:48",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T20:30Z; source caption Dilin Jones walks it in for an LSU TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. Exact blocking assignments and the defender responsibilities are not established from this angle.",
+          "end_seconds": 13.258594,
+          "item_id": "play-50413470",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50413470",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50413470",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 23.080635,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50413952.mp4",
+          "protected": false,
+          "sha256": "40f5e2b7796300464cbe45342af5a310fe4469f6fdc1ca641bad49fa57c1cffa",
+          "source_id": "clip-50413952"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 18.529524,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50413901.mp4",
+          "protected": false,
+          "sha256": "2f7339653eb15287332cd9cbe902e1d2bfe30213477c269fde8a2a9a2b0a0a9d",
+          "source_id": "clip-50413901"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 13.258594,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50413470.mp4",
+          "protected": false,
+          "sha256": "2e7a217470287260f8a07806a8d7a6f769728be7f326c03f248777f0bcb1804d",
+          "source_id": "clip-50413470"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856740"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856745",
+      "configuration_hash": "7565905ee0073eef2de866b9f56778211f6fc3a8c3478b83c77281fe5fa4a7ce",
+      "created_at": "2026-11-14T06:51:29.960606+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856745",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "01:06",
+          "clock_start": "01:13",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T23:15Z; source caption DeSean Bishop barrels into end zone again for Tennessee's fourth TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. A single snap does not establish a coaching tendency or tell us whether he will receive late carries tomorrow.",
+          "end_seconds": 16,
+          "item_id": "play-50415805",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50415805",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50415805",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 21.246259,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50415805.mp4",
+          "protected": false,
+          "sha256": "79fedfe4ec38009e4ffec4b00b70be9aa85b0ae372e481e70485350e917175fa",
+          "source_id": "clip-50415805"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856745"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856741",
+      "configuration_hash": "3c6dfd32a63182ef71b0406a5f4b151b02b939553406e6a6aefda13d20e2726d",
+      "created_at": "2026-11-14T06:51:30.242623+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856741",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "00:07",
+          "clock_start": "00:19",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-08T00:30Z; source caption Gunner Stockton tosses 65-yard touchdown. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The clip does not establish coaching intent, the full substitution history, or a repeatable rule across games.",
+          "end_seconds": 16,
+          "item_id": "play-50416546",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50416546",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50416546",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "06:19",
+          "clock_start": "06:29",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-08T00:30Z; source caption Gunner Stockton dimes Talyn Taylor for a 58-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The camera leaves parts of the route off screen. No coverage call, player speed measurement or repeatability is established.",
+          "end_seconds": 16,
+          "item_id": "play-50414882",
+          "period": "Q1",
+          "possession_id": "broadcast-play-50414882",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50414882",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 25.007891,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50416546.mp4",
+          "protected": false,
+          "sha256": "97fe591518b43edc059add8ec0a64b112d238e8cf12b25f8dcb50538133b93d2",
+          "source_id": "clip-50416546"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 17.205986,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50414882.mp4",
+          "protected": false,
+          "sha256": "33fb19822ef2883891ba7a947c62de1f9aedf340908bb8b58f9e821ff0b5ef20",
+          "source_id": "clip-50414882"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856741"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401858514",
+      "configuration_hash": "1a8f08b1970e84169eceaed3cf99453903953dedb29bdf222e25faf35cbb8ef6",
+      "created_at": "2026-11-14T06:51:30.522197+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401858514",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "13:11",
+          "clock_start": "13:25",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T20:30Z; source caption Oregon's Dierre Hill Jr. takes off down field for 48-yard touchdown. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The samples do not identify every block or determine why a defender missed. This is a selected successful run.",
+          "end_seconds": 16,
+          "item_id": "play-50413421",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50413421",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50413421",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "06:37",
+          "clock_start": "06:44",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T20:30Z; source caption Oregon's Dakorien Moore reaches out for sensational corner TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The source reports a touchdown, but the two-second samples do not resolve both feet and continuous ball control. Do not infer a route assignment from the result.",
+          "end_seconds": 16,
+          "item_id": "play-50413658",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50413658",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50413658",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 26.447528,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50413421.mp4",
+          "protected": false,
+          "sha256": "1513d893b7a7e99b448c6bcd64caf91400b6c3877607f0e90b3410d45669dcbf",
+          "source_id": "clip-50413421"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50413658.mp4",
+          "protected": false,
+          "sha256": "77176fe88e7b28ec8b87896f26c5fd4c8cfb58ae9d7881e9b33050959d39b55b",
+          "source_id": "clip-50413658"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401858514"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401858507",
+      "configuration_hash": "599462666198a249de72fb1e4ae9dabfb21770136d6e4405f6bdcffe773a0cf9",
+      "created_at": "2026-11-14T06:51:30.732115+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401858507",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "04:25",
+          "clock_start": "04:37",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T16:30Z; source caption Tommy Carr finds the end zone for 9-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The broadcast angle does not reveal the full route progression or the play call.",
+          "end_seconds": 16,
+          "item_id": "play-50338703",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50338703",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50338703",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "13:16",
+          "clock_start": "13:22",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T16:30Z; source caption Jordan Marshall rushes in for 2-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The current roster also includes other backs, and the most recent game shows a different carry distribution.",
+          "end_seconds": 16,
+          "item_id": "play-50337407",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50337407",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50337407",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 18.227664,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50338703.mp4",
+          "protected": false,
+          "sha256": "631bf33dcb89f3a30f63e5151d153d53b182209c01bc54973865992663ad8e00",
+          "source_id": "clip-50338703"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 17.693605,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50337407.mp4",
+          "protected": false,
+          "sha256": "e7b874ea10c06157058930df65e989c0b75505087f22a2b6aa3426aa3f551768",
+          "source_id": "clip-50337407"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401858507"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856743",
+      "configuration_hash": "5ede156759fb942ea424b042eb4d80700359e4571a7f56833d35e1025844032e",
+      "created_at": "2026-11-14T06:51:30.944197+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856743",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "05:03",
+          "clock_start": "05:11",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T17:00Z; source caption Arch Manning throws 23-yard TD pass to Texas Longhorns. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The source caption identifies Manning but not the recipient; receiver identity and route assignment are not inferred from this clip alone.",
+          "end_seconds": 16,
+          "item_id": "play-50410931",
+          "period": "Q4",
+          "possession_id": "broadcast-play-50410931",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50410931",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "04:54",
+          "clock_start": "05:04",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-11-07T17:00Z; source caption Naeshaun Montgomery breaks free, electrifies the Mizzou crowd with a 72-yard TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The catch instant is between samples. The source identifies the play as a 72-yard touchdown; the samples alone do not measure that distance or establish a repeatable speed advantage.",
+          "end_seconds": 16,
+          "item_id": "play-50410532",
+          "period": "Q3",
+          "possession_id": "broadcast-play-50410532",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50410532",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 21.757098,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/media/50410931.mp4",
+          "protected": false,
+          "sha256": "690b25f23260199fef2e64f63a1e5c380f3a322c1e3d0197213ff4ab557f0d08",
+          "source_id": "clip-50410931"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50410532.mp4",
+          "protected": false,
+          "sha256": "66c7ddf5a857fae84260429a2bd11ca2a5188cf3f32d9d0440866e313910c81f",
+          "source_id": "clip-50410532"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856743"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856727",
+      "configuration_hash": "908908183b53a12a8b15ac68f0605a363909df7d88018536456a0b642f00e1e0",
+      "created_at": "2026-11-14T06:51:31.087429+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856727",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "10:15",
+          "clock_start": "10:23",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-24T19:30Z; source caption Marcel Reed keeps it himself and runs it in for an Aggies TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The samples do not establish the private play call or whether this was a prescribed keep versus a read. One goal-line play does not establish workload.",
+          "end_seconds": 16,
+          "item_id": "play-50269600",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50269600",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50269600",
+          "start_seconds": 0
+        },
+        {
+          "category": "lineup_interaction",
+          "clock_end": "03:37",
+          "clock_start": "03:45",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-24T19:30Z; source caption Marcel Reeds connects with Mario Craver for an Aggies touchdown. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The source caption misspells the quarterback as Marcel Reeds. The exact-name roster match binds Mario Craver only. Parts of the route are outside the broadcast frame.",
+          "end_seconds": 16,
+          "item_id": "play-50269377",
+          "period": "Q1",
+          "possession_id": "broadcast-play-50269377",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50269377",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50269600.mp4",
+          "protected": false,
+          "sha256": "c05a5c84f979d86edf4b18fc43706083611be233fcb91b31f4ce041197c5095b",
+          "source_id": "clip-50269600"
+        },
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50269377.mp4",
+          "protected": false,
+          "sha256": "bad2b325301b4001324db657d5481860609c1d9a42bac1d10e636743163b127b",
+          "source_id": "clip-50269377"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856727"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856731",
+      "configuration_hash": "a4f8a179a0bfc3cfd7018ea8186bd6574e6ccd25d98c8458d3a141f26ae39341",
+      "created_at": "2026-11-14T06:51:31.159742+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856731",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "13:19",
+          "clock_start": "13:27",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-24T19:30Z; source caption Tj Metcalf grabs interception vs. South Carolina Gamecocks. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The exact first contact with the ball and the defensive assignment are not resolved by these samples. The player name is attributed to the source caption and current roster.",
+          "end_seconds": 16,
+          "item_id": "play-50269602",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50269602",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50269602",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50269602.mp4",
+          "protected": false,
+          "sha256": "48ee0f9bc58904e5f12245638e20476663a61e7bce978b3301a87a0d3c263f2a",
+          "source_id": "clip-50269602"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856731"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856733",
+      "configuration_hash": "df4a068f5e61a93499f181051bdd34d7fc074c7e19ff864d726789be95489474",
+      "created_at": "2026-11-14T06:51:31.204519+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856733",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "00:24",
+          "clock_start": "00:37",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T23:45Z; source caption Trajen Greco grabs interception vs. Arkansas Razorbacks. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The broadcast down label changes between third-and-nine and second-and-nine; the down is therefore unresolved. These samples do not establish a disguised coverage or private assignment.",
+          "end_seconds": 16,
+          "item_id": "play-50342082",
+          "period": "Q1",
+          "possession_id": "broadcast-play-50342082",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50342082",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50342082.mp4",
+          "protected": false,
+          "sha256": "5dc6e4327ae9ca351e550e23a3bcccd836a8ce65538bd41c57a6a07168b341f0",
+          "source_id": "clip-50342082"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856733"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856728",
+      "configuration_hash": "91854336f6d40213599797ecb1fdcafde3598488af8caa535bfdcc69e34c7337",
+      "created_at": "2026-11-14T06:51:31.264645+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856728",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "00:17",
+          "clock_start": "00:21",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-24T16:00Z; source caption Sam Leavitt bricks a dunk attempt after running in a TD. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. Only the first 16 seconds were acquired. The play call and exact read are not visible. No character, motivation or conditioning inference is drawn from the celebration.",
+          "end_seconds": 16,
+          "item_id": "play-50267661",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50267661",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50267661",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50267661.mp4",
+          "protected": false,
+          "sha256": "6632e7bb67572f3f331aedd4a04b1f284fea6993c75129a3903a07e8713a2fa2",
+          "source_id": "clip-50267661"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856728"
+    },
+    {
+      "automatic_video_analysis": false,
+      "case_id": "ncaa-b02-401856737",
+      "configuration_hash": "9fbebf3dade64218aae427a3949fb405d1556caf560380dac3de5231e0a7df9a",
+      "created_at": "2026-11-14T06:51:31.316251+00:00",
+      "event_ended_at": "2026-11-14T06:44:26.495362+00:00",
+      "event_id": "401856737",
+      "forecast_eligible": false,
+      "identity_status": "REVIEWER_LABELS_NOT_AUTHENTICATED",
+      "items": [
+        {
+          "category": "lineup_interaction",
+          "clock_end": "01:13",
+          "clock_start": "01:27",
+          "clock_status": "VISIBLE",
+          "context": "Game date 2026-10-31T23:30Z; source caption Big Man TD! Maraad Watson takes the fumble recovery to the house for UT. First 16 seconds sampled about every two seconds. This is not a full-play continuous review. The case event_ended_at is the acquisition-time upper bound from a source marked final, not the actual final-whistle time. The source calls this a fumble recovery touchdown. The exact strip and recovery are not resolved by the sampled frames; do not credit number 28 with forcing the fumble from this evidence.",
+          "end_seconds": 16,
+          "item_id": "play-50342896",
+          "period": "Q2",
+          "possession_id": "broadcast-play-50342896",
+          "question": "What movement, personnel use and ball action are directly visible?",
+          "source_id": "clip-50342896",
+          "start_seconds": 0
+        }
+      ],
+      "lane": "RETROSPECTIVE_REVIEW",
+      "reviewers": [
+        "ASSISTANT_VISUAL_SAMPLE",
+        "SECOND_REVIEW_PENDING"
+      ],
+      "schema": "PF_FILM_REVIEW_V1",
+      "season": 2026,
+      "sources": [
+        {
+          "duration_basis": "OPERATOR_DECLARED_NOT_MEDIA_PROBED",
+          "duration_seconds": 16.016,
+          "kind": "VIDEO",
+          "path": "/workspace/scratch/66280d4dcea3/ncaa-next-batch/windows/50342896.mp4",
+          "protected": false,
+          "sha256": "b8cb0217b4561baf12e5fd4753aff5b6763c069ca4ec3cbb852983eaa4b64086",
+          "source_id": "clip-50342896"
+        }
+      ],
+      "sport": "CFB",
+      "title": "NCAA 2026 source-bound game samples: 401856737"
+    }
+  ],
+  "review_observation": [
+    {
+      "alternative_explanation": "Ball location is partly obscured in the pile. This scoring clip supplies no denominator for conversion reliability.",
+      "case_hash": "897e46101adddfe64569113651468f84671d9cc713e312b4c917849bd3153e84",
+      "case_id": "ncaa-b02-401858282",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "On fourth-and-one near the goal line, Miami hands to number 4 from a compact backfield. The run enters interior traffic and finishes across the goal line.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "cc935dff7b255434b9623aa23df8b628655d04b08291d7b9b56ff90f1dd347ae",
+      "item_id": "play-50343526",
+      "locator": {
+        "clock_end": "07:49",
+        "clock_start": "07:53",
+        "end_seconds": 11.818957,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50343526",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50343526",
+      "outcome": "Source labels play: Mark Fletcher Jr. runs for 2-yard TD",
+      "recorded_at": "2026-11-14T06:51:28.607770+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50343526",
+      "source_sha256": "81ea8b203eb461bbdbd8d122a221ee547e4846dc4ebde81a6c542533eb6e8c5c"
+    },
+    {
+      "alternative_explanation": "The pile conceals individual contacts; the source provides a broadcast angle, not complete assignment evidence.",
+      "case_hash": "897e46101adddfe64569113651468f84671d9cc713e312b4c917849bd3153e84",
+      "case_id": "ncaa-b02-401858282",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Miami uses a compact formation on first-and-goal. The runner follows the interior blocking into a crowded line and the scoring graphic follows the play.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "ea0c8448c3382c8fc55a1d6a5cc911e0269c36698aa8f820a94159113799850a",
+      "item_id": "play-50343176",
+      "locator": {
+        "clock_end": "05:14",
+        "clock_start": "05:19",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50343176",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50343176",
+      "outcome": "Source labels play: Mark Fletcher Jr. punches it in for a Miami rushing TD",
+      "recorded_at": "2026-11-14T06:51:28.645753+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50343176",
+      "source_sha256": "d9c18a58e98325878c7e7d68e456d2cb7aa5d131e385b6fe7109d93429ef490b"
+    },
+    {
+      "alternative_explanation": "One snap does not establish the coach's blowout substitution rule or tomorrow's workload.",
+      "case_hash": "bfe186335c84722a77b125257d2588cf6c1389d665029d566f3c620f04f8e067",
+      "case_id": "ncaa-b02-401858286",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Duke leads 31-3 on second-and-goal. Number 20 receives the handoff and runs into the interior, reaching the end zone as several defenders close.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "66809afa562ab7bf81baa948b35d4b8886d2d39a9664bd2a877e5873dcd7dea5",
+      "item_id": "play-50411051",
+      "locator": {
+        "clock_end": "03:52",
+        "clock_start": "03:57",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50411051",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50411051",
+      "outcome": "Source labels play: Nate Sheppard runs it up the middle for a Duke touchdown",
+      "recorded_at": "2026-11-14T06:51:29.019517+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50411051",
+      "source_sha256": "f8ee39d0765b098fb7ff93e0791dbd1a59a4eee2da72dc85647c65646a022d3f"
+    },
+    {
+      "alternative_explanation": "Blocking responsibility and the exact contact sequence need a closer angle. A touchdown highlight is not representative run efficiency.",
+      "case_hash": "bfe186335c84722a77b125257d2588cf6c1389d665029d566f3c620f04f8e067",
+      "case_id": "ncaa-b02-401858286",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Number 20 takes the handoff, cuts toward the near sideline and advances outside the clustered interior defenders. Teammates continue downfield ahead of the runner as he reaches the goal line.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "604622e5e38b2b4c35ff2d54135edf3700c661bea1ac79e23e088e7960ec74dd",
+      "item_id": "play-50410291",
+      "locator": {
+        "clock_end": "12:06",
+        "clock_start": "12:16",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50410291",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50410291",
+      "outcome": "Source labels play: Nate Sheppard runs it in for a Duke TD",
+      "recorded_at": "2026-11-14T06:51:29.068154+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50410291",
+      "source_sha256": "ed91ddafc7386d82f14822e8e4596f957535ce2c916a138975b8b8470780665e"
+    },
+    {
+      "alternative_explanation": "The ball and several contacts are hidden in traffic; no exact broken-tackle count or repeatable conversion rate is assigned.",
+      "case_hash": "f6ddd90c0db78c3f1c68242cec73ca53934d5794b154f467e38216b848f0d394",
+      "case_id": "ncaa-b02-401856742",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Vanderbilt runs from shotgun on second-and-goal. The runner enters the interior beside engaged linemen and reaches the goal line amid converging defenders.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "78e1b17d5a5d646540c97811bd03843daaf14c9c4a8b84494230e7a4efc07c34",
+      "item_id": "play-50412772",
+      "locator": {
+        "clock_end": "06:18",
+        "clock_start": "06:25",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50412772",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50412772",
+      "outcome": "Source labels play: Sedrick Alexander runs for 2-yard TD",
+      "recorded_at": "2026-11-14T06:51:29.222176+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50412772",
+      "source_sha256": "e419054c47dba46d5607f0070a34ed8f7e6823c0ebc2ffef6f2562da22aab259"
+    },
+    {
+      "alternative_explanation": "Intermediate route detail is off screen. The completion does not prove the same separation will exist against Alabama.",
+      "case_hash": "4e0b4f8adc1a0ae5acac4ea0de8a28ca12eb341a20dfa8ef5d7e2dd057aa77f2",
+      "case_id": "ncaa-b02-401856729",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "On fourth-and-three, Curtis drops back behind a formed pocket and sends a pass down the far sideline. A receiver catches near the goal line with a defender trailing.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "2ec9bd3e6a2d480a54a6cfd73a7fae20fa5e764551bbc671c71c807ae65c1bf1",
+      "item_id": "play-50272835",
+      "locator": {
+        "clock_end": "05:45",
+        "clock_start": "05:53",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50272835",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50272835",
+      "outcome": "Source labels play: Jared Curtis throws 34-yard touchdown",
+      "recorded_at": "2026-11-14T06:51:29.449819+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50272835",
+      "source_sha256": "65e14ccb4f501764b0ca69c6c45aeb895a844b75cca0ad24842a0a2c2bf28eb1"
+    },
+    {
+      "alternative_explanation": "The broadcast does not establish each LSU coverage assignment or the play call. Player identity follows the source caption and roster ID.",
+      "case_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+      "case_id": "ncaa-b02-401856740",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Alabama releases receivers from a compact goal-line set. Russell throws toward the near side; number 81 receives with space before contact and finishes into the end zone.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "eddad9d066d7ebe3413d20bcfa649a87065c4db59301853f6d719bcc33f7a753",
+      "item_id": "play-50413952",
+      "locator": {
+        "clock_end": "06:23",
+        "clock_start": "06:29",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50413952",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50413952",
+      "outcome": "Source labels play: Keelon Russell connects with Kaleb Edwards for an Alabama TD",
+      "recorded_at": "2026-11-14T06:51:29.739529+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50413952",
+      "source_sha256": "40f5e2b7796300464cbe45342af5a310fe4469f6fdc1ca641bad49fa57c1cffa"
+    },
+    {
+      "alternative_explanation": "The receiver route leaves the initial frame. A successful deep attempt does not establish full-game accuracy or tomorrow’s protection.",
+      "case_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+      "case_id": "ncaa-b02-401856740",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Russell sets behind the protection and releases downfield. The targeted receiver runs between trailing and closing defenders and receives in the end zone.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "51935940f705db1416f4f91c1de2132049c7563a260df72f75108a546888fb05",
+      "item_id": "play-50413901",
+      "locator": {
+        "clock_end": "09:44",
+        "clock_start": "09:49",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50413901",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50413901",
+      "outcome": "Source labels play: Keelon Russell throws to Cederian Morgan for a 25-yard Alabama TD",
+      "recorded_at": "2026-11-14T06:51:29.796075+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50413901",
+      "source_sha256": "2f7339653eb15287332cd9cbe902e1d2bfe30213477c269fde8a2a9a2b0a0a9d"
+    },
+    {
+      "alternative_explanation": "Exact blocking assignments and the defender responsibilities are not established from this angle.",
+      "case_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+      "case_id": "ncaa-b02-401856740",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Jones takes the handoff on second-and-goal, moves through the interior behind engaged blockers and reaches an open lane into the end zone.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "ffe2ba6b44af10bc87c732bc7e1a9f13d9057267064428dc9bf39a9906dfd3e0",
+      "item_id": "play-50413470",
+      "locator": {
+        "clock_end": "02:44",
+        "clock_start": "02:48",
+        "end_seconds": 13.258594,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50413470",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50413470",
+      "outcome": "Source labels play: Dilin Jones walks it in for an LSU TD",
+      "recorded_at": "2026-11-14T06:51:29.851948+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50413470",
+      "source_sha256": "2e7a217470287260f8a07806a8d7a6f769728be7f326c03f248777f0bcb1804d"
+    },
+    {
+      "alternative_explanation": "A single snap does not establish a coaching tendency or tell us whether he will receive late carries tomorrow.",
+      "case_hash": "7565905ee0073eef2de866b9f56778211f6fc3a8c3478b83c77281fe5fa4a7ce",
+      "case_id": "ncaa-b02-401856745",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Tennessee leads 27-6 late in the fourth quarter. Bishop takes a goal-line carry through the interior while blockers and defenders remain engaged at the line.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "62038baaee85e4b9bd6c79e15a55b9ceb887242deb63bb57b6392497de94bbac",
+      "item_id": "play-50415805",
+      "locator": {
+        "clock_end": "01:06",
+        "clock_start": "01:13",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50415805",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50415805",
+      "outcome": "Source labels play: DeSean Bishop barrels into end zone again for Tennessee's fourth TD",
+      "recorded_at": "2026-11-14T06:51:29.983019+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50415805",
+      "source_sha256": "79fedfe4ec38009e4ffec4b00b70be9aa85b0ae372e481e70485350e917175fa"
+    },
+    {
+      "alternative_explanation": "The clip does not establish coaching intent, the full substitution history, or a repeatable rule across games.",
+      "case_hash": "3c6dfd32a63182ef71b0406a5f4b151b02b939553406e6a6aefda13d20e2726d",
+      "case_id": "ncaa-b02-401856741",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "With Georgia ahead 35-7 and 19 seconds displayed, Stockton stays in and throws downfield. The receiver gets beyond trailing defenders and crosses the goal line.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "bca995a5dd9eda07e5bc64a334893a7b06da9134f5ff447e115c7be2ea7fa9d0",
+      "item_id": "play-50416546",
+      "locator": {
+        "clock_end": "00:07",
+        "clock_start": "00:19",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50416546",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50416546",
+      "outcome": "Source labels play: Gunner Stockton tosses 65-yard touchdown",
+      "recorded_at": "2026-11-14T06:51:30.286385+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50416546",
+      "source_sha256": "97fe591518b43edc059add8ec0a64b112d238e8cf12b25f8dcb50538133b93d2"
+    },
+    {
+      "alternative_explanation": "The camera leaves parts of the route off screen. No coverage call, player speed measurement or repeatability is established.",
+      "case_hash": "3c6dfd32a63182ef71b0406a5f4b151b02b939553406e6a6aefda13d20e2726d",
+      "case_id": "ncaa-b02-401856741",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Stockton takes the shotgun snap and releases downfield from the pocket. Taylor receives near the far sideline with a defender trailing and continues into the end zone.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "6083d04bdbb3ba13c5a2a195ac57a7d94d68ac120d633080f19ec174048e42f7",
+      "item_id": "play-50414882",
+      "locator": {
+        "clock_end": "06:19",
+        "clock_start": "06:29",
+        "end_seconds": 16,
+        "period": "Q1",
+        "possession_id": "broadcast-play-50414882",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50414882",
+      "outcome": "Source labels play: Gunner Stockton dimes Talyn Taylor for a 58-yard TD",
+      "recorded_at": "2026-11-14T06:51:30.329786+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50414882",
+      "source_sha256": "33fb19822ef2883891ba7a947c62de1f9aedf340908bb8b58f9e821ff0b5ef20"
+    },
+    {
+      "alternative_explanation": "The samples do not identify every block or determine why a defender missed. This is a selected successful run.",
+      "case_hash": "1a8f08b1970e84169eceaed3cf99453903953dedb29bdf222e25faf35cbb8ef6",
+      "case_id": "ncaa-b02-401858514",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "On second-and-twelve, Hill takes the handoff through traffic near midfield, emerges into open space and runs outside trailing defenders. A teammate stays engaged with a defender downfield.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "7413fe9f085434d4cff682ec122545d2a37d98d28c9f57383c8e8d2f53c68c72",
+      "item_id": "play-50413421",
+      "locator": {
+        "clock_end": "13:11",
+        "clock_start": "13:25",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50413421",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50413421",
+      "outcome": "Source labels play: Oregon's Dierre Hill Jr. takes off down field for 48-yard touchdown",
+      "recorded_at": "2026-11-14T06:51:30.556549+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50413421",
+      "source_sha256": "1513d893b7a7e99b448c6bcd64caf91400b6c3877607f0e90b3410d45669dcbf"
+    },
+    {
+      "alternative_explanation": "The source reports a touchdown, but the two-second samples do not resolve both feet and continuous ball control. Do not infer a route assignment from the result.",
+      "case_hash": "1a8f08b1970e84169eceaed3cf99453903953dedb29bdf222e25faf35cbb8ef6",
+      "case_id": "ncaa-b02-401858514",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Oregon leads Ohio State 24-14 on second-and-10 near the end zone. The quarterback throws to the far corner, where number 1 and a close defender extend upward toward the ball and then land near the boundary.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "1c88773524a866a968489571eb079095f753671d6f0264841cf8ad0da99ef1a7",
+      "item_id": "play-50413658",
+      "locator": {
+        "clock_end": "06:37",
+        "clock_start": "06:44",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50413658",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50413658",
+      "outcome": "Source labels play: Oregon's Dakorien Moore reaches out for sensational corner TD",
+      "recorded_at": "2026-11-14T06:51:30.589807+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50413658",
+      "source_sha256": "77176fe88e7b28ec8b87896f26c5fd4c8cfb58ae9d7881e9b33050959d39b55b"
+    },
+    {
+      "alternative_explanation": "The broadcast angle does not reveal the full route progression or the play call.",
+      "case_hash": "599462666198a249de72fb1e4ae9dabfb21770136d6e4405f6bdcffe773a0cf9",
+      "case_id": "ncaa-b02-401858507",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "On third-and-seven with the score tied 21-21, Carr takes the snap and drops back. He then runs through an open near-side lane into the end zone while receivers and defenders are spread across the field.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "c7b7211f924bcb08b647799780cb00a2a324692719a1441fd56378f5558b0215",
+      "item_id": "play-50338703",
+      "locator": {
+        "clock_end": "04:25",
+        "clock_start": "04:37",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50338703",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50338703",
+      "outcome": "Source labels play: Tommy Carr finds the end zone for 9-yard TD",
+      "recorded_at": "2026-11-14T06:51:30.769208+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50338703",
+      "source_sha256": "631bf33dcb89f3a30f63e5151d153d53b182209c01bc54973865992663ad8e00"
+    },
+    {
+      "alternative_explanation": "The current roster also includes other backs, and the most recent game shows a different carry distribution.",
+      "case_hash": "599462666198a249de72fb1e4ae9dabfb21770136d6e4405f6bdcffe773a0cf9",
+      "case_id": "ncaa-b02-401858507",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "Marshall receives a shotgun handoff on first-and-goal, follows blocking toward the left half of the line and finishes at the goal line with defenders closing.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "703ab5169774937869f83e292916af32868dc8d982a0f9cdc96fcf614fb3328a",
+      "item_id": "play-50337407",
+      "locator": {
+        "clock_end": "13:16",
+        "clock_start": "13:22",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50337407",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50337407",
+      "outcome": "Source labels play: Jordan Marshall rushes in for 2-yard TD",
+      "recorded_at": "2026-11-14T06:51:30.805384+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50337407",
+      "source_sha256": "e7b874ea10c06157058930df65e989c0b75505087f22a2b6aa3426aa3f551768"
+    },
+    {
+      "alternative_explanation": "The source caption identifies Manning but not the recipient; receiver identity and route assignment are not inferred from this clip alone.",
+      "case_hash": "5ede156759fb942ea424b042eb4d80700359e4571a7f56833d35e1025844032e",
+      "case_id": "ncaa-b02-401856743",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "With the game tied 20-20, Manning sets in the pocket and throws toward a receiver advancing down the near sideline. The receiver has space near the goal line before completing the score.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "33eab445d0466886957ab2a0772fc7f218bbd1f8a6b64433a021445fc48e602b",
+      "item_id": "play-50410931",
+      "locator": {
+        "clock_end": "05:03",
+        "clock_start": "05:11",
+        "end_seconds": 16,
+        "period": "Q4",
+        "possession_id": "broadcast-play-50410931",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50410931",
+      "outcome": "Source labels play: Arch Manning throws 23-yard TD pass to Texas Longhorns",
+      "recorded_at": "2026-11-14T06:51:30.975745+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50410931",
+      "source_sha256": "690b25f23260199fef2e64f63a1e5c380f3a322c1e3d0197213ff4ab557f0d08"
+    },
+    {
+      "alternative_explanation": "The catch instant is between samples. The source identifies the play as a 72-yard touchdown; the samples alone do not measure that distance or establish a repeatable speed advantage.",
+      "case_hash": "5ede156759fb942ea424b042eb4d80700359e4571a7f56833d35e1025844032e",
+      "case_id": "ncaa-b02-401856743",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "With Missouri and Texas tied 13-13, the quarterback throws toward the near sideline. Number 0 advances outside along that boundary with the ball while a defender pursues from inside and behind; he reaches the end zone.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "ce335ddfa30897cb54d51ec400c881181332ab51f0ac43252d30ba2d77cede24",
+      "item_id": "play-50410532",
+      "locator": {
+        "clock_end": "04:54",
+        "clock_start": "05:04",
+        "end_seconds": 16,
+        "period": "Q3",
+        "possession_id": "broadcast-play-50410532",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50410532",
+      "outcome": "Source labels play: Naeshaun Montgomery breaks free, electrifies the Mizzou crowd with a 72-yard TD",
+      "recorded_at": "2026-11-14T06:51:31.009059+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50410532",
+      "source_sha256": "66c7ddf5a857fae84260429a2bd11ca2a5188cf3f32d9d0440866e313910c81f"
+    },
+    {
+      "alternative_explanation": "The samples do not establish the private play call or whether this was a prescribed keep versus a read. One goal-line play does not establish workload.",
+      "case_hash": "908908183b53a12a8b15ac68f0605a363909df7d88018536456a0b642f00e1e0",
+      "case_id": "ncaa-b02-401856727",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "On second-and-goal with Texas A&M trailing 10-7, number 10 keeps the ball from shotgun and runs outside the interior traffic toward the far corner of the goal line.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "33bf767026f99a3f54b8c1a0e5ad282c4c9d718682480ca44b75cb72c87d9374",
+      "item_id": "play-50269600",
+      "locator": {
+        "clock_end": "10:15",
+        "clock_start": "10:23",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50269600",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50269600",
+      "outcome": "Source labels play: Marcel Reed keeps it himself and runs it in for an Aggies TD",
+      "recorded_at": "2026-11-14T06:51:31.103523+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50269600",
+      "source_sha256": "c05a5c84f979d86edf4b18fc43706083611be233fcb91b31f4ce041197c5095b"
+    },
+    {
+      "alternative_explanation": "The source caption misspells the quarterback as Marcel Reeds. The exact-name roster match binds Mario Craver only. Parts of the route are outside the broadcast frame.",
+      "case_hash": "908908183b53a12a8b15ac68f0605a363909df7d88018536456a0b642f00e1e0",
+      "case_id": "ncaa-b02-401856727",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "With Texas A&M trailing 7-0, a shotgun pass reaches number 7 near the front of the end zone. The receiver secures the ball during close defender contact; the defender falls after contact.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "1ce568a744e2f852f6c404db9cc2d77956842b9f1c11323087b2d40410a122be",
+      "item_id": "play-50269377",
+      "locator": {
+        "clock_end": "03:37",
+        "clock_start": "03:45",
+        "end_seconds": 16,
+        "period": "Q1",
+        "possession_id": "broadcast-play-50269377",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50269377",
+      "outcome": "Source labels play: Marcel Reeds connects with Mario Craver for an Aggies touchdown",
+      "recorded_at": "2026-11-14T06:51:31.119121+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50269377",
+      "source_sha256": "bad2b325301b4001324db657d5481860609c1d9a42bac1d10e636743163b127b"
+    },
+    {
+      "alternative_explanation": "The exact first contact with the ball and the defensive assignment are not resolved by these samples. The player name is attributed to the source caption and current roster.",
+      "case_hash": "a4f8a179a0bfc3cfd7018ea8186bd6574e6ccd25d98c8458d3a141f26ae39341",
+      "case_id": "ncaa-b02-401856731",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "South Carolina throws toward the near sideline on second-and-15. A Tennessee defender in white and orange ends the play with possession near the boundary and begins returning the ball.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "4b8562b29a81145ef702348e6da7bb8380d1ca4b45fdcd84d7b7399d67cd6dcf",
+      "item_id": "play-50269602",
+      "locator": {
+        "clock_end": "13:19",
+        "clock_start": "13:27",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50269602",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50269602",
+      "outcome": "Source labels play: Tj Metcalf grabs interception vs. South Carolina Gamecocks",
+      "recorded_at": "2026-11-14T06:51:31.169783+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50269602",
+      "source_sha256": "48ee0f9bc58904e5f12245638e20476663a61e7bce978b3301a87a0d3c263f2a"
+    },
+    {
+      "alternative_explanation": "The broadcast down label changes between third-and-nine and second-and-nine; the down is therefore unresolved. These samples do not establish a disguised coverage or private assignment.",
+      "case_hash": "df4a068f5e61a93499f181051bdd34d7fc074c7e19ff864d726789be95489474",
+      "case_id": "ncaa-b02-401856733",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "In a scoreless Missouri-Arkansas game, the quarterback throws toward the middle. A Missouri defender in white rises to secure possession near midfield and moves toward the far boundary.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "6e017ca3968e122c995add52f50c8b256b9fee1db9aa046d2a45ed665125ce8c",
+      "item_id": "play-50342082",
+      "locator": {
+        "clock_end": "00:24",
+        "clock_start": "00:37",
+        "end_seconds": 16,
+        "period": "Q1",
+        "possession_id": "broadcast-play-50342082",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50342082",
+      "outcome": "Source labels play: Trajen Greco grabs interception vs. Arkansas Razorbacks",
+      "recorded_at": "2026-11-14T06:51:31.221192+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50342082",
+      "source_sha256": "5dc6e4327ae9ca351e550e23a3bcccd836a8ce65538bd41c57a6a07168b341f0"
+    },
+    {
+      "alternative_explanation": "Only the first 16 seconds were acquired. The play call and exact read are not visible. No character, motivation or conditioning inference is drawn from the celebration.",
+      "case_hash": "91854336f6d40213599797ecb1fdcafde3598488af8caa535bfdcc69e34c7337",
+      "case_id": "ncaa-b02-401856728",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "LSU leads Auburn 24-10 on second-and-goal. From shotgun, number 10 carries through a gap beyond the interior traffic and reaches the goal line with defenders closing.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "777519336c8c721e42ccb64cdc237ea3e9ff9e47a21785a1f550853498fec3e7",
+      "item_id": "play-50267661",
+      "locator": {
+        "clock_end": "00:17",
+        "clock_start": "00:21",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50267661",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50267661",
+      "outcome": "Source labels play: Sam Leavitt bricks a dunk attempt after running in a TD",
+      "recorded_at": "2026-11-14T06:51:31.275719+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50267661",
+      "source_sha256": "6632e7bb67572f3f331aedd4a04b1f284fea6993c75129a3903a07e8713a2fa2"
+    },
+    {
+      "alternative_explanation": "The source calls this a fumble recovery touchdown. The exact strip and recovery are not resolved by the sampled frames; do not credit number 28 with forcing the fumble from this evidence.",
+      "case_hash": "9fbebf3dade64218aae427a3949fb405d1556caf560380dac3de5231e0a7df9a",
+      "case_id": "ncaa-b02-401856737",
+      "causal_status": "NOT_ESTABLISHED",
+      "confidence": "MEDIUM",
+      "contrary_evidence_item_ids": [],
+      "decision_quality": "UNASSESSABLE",
+      "description": "With Texas leading Mississippi State 10-0, the pocket compresses around the passer. Texas number 28 subsequently has possession and runs down the near side toward the opposite end zone as teammates and opponents trail.",
+      "evidence_state": "OBSERVED",
+      "finding": "PRESENT",
+      "forecast_eligible": false,
+      "input_hash": "5350063000b3c9feb95213bf2a01d177429b01baf5382c34000156dac75f6728",
+      "item_id": "play-50342896",
+      "locator": {
+        "clock_end": "01:13",
+        "clock_start": "01:27",
+        "end_seconds": 16,
+        "period": "Q2",
+        "possession_id": "broadcast-play-50342896",
+        "start_seconds": 0
+      },
+      "observation_id": "note-50342896",
+      "outcome": "Source labels play: Big Man TD! Maraad Watson takes the fumble recovery to the house for UT",
+      "recorded_at": "2026-11-14T06:51:31.326107+00:00",
+      "review_basis": "RETROSPECTIVE_REVIEW",
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "source_id": "clip-50342896",
+      "source_sha256": "b8cb0217b4561baf12e5fd4753aff5b6763c069ca4ec3cbb852983eaa4b64086"
+    }
+  ],
+  "review_seal": [
+    {
+      "case_hash": "897e46101adddfe64569113651468f84671d9cc713e312b4c917849bd3153e84",
+      "case_id": "ncaa-b02-401858282",
+      "notes_hash": "2a3fd2a18901ef9c7bc0d33b4531cff497f5177fc51b7df2776e1c1f9cd56f72",
+      "observation_ids": [
+        "note-50343176",
+        "note-50343526"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:28.684140+00:00"
+    },
+    {
+      "case_hash": "bfe186335c84722a77b125257d2588cf6c1389d665029d566f3c620f04f8e067",
+      "case_id": "ncaa-b02-401858286",
+      "notes_hash": "142cdda64b2e358c19d309df1c83e096edd4c0839c475e94c0892774d0476203",
+      "observation_ids": [
+        "note-50410291",
+        "note-50411051"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:29.115842+00:00"
+    },
+    {
+      "case_hash": "f6ddd90c0db78c3f1c68242cec73ca53934d5794b154f467e38216b848f0d394",
+      "case_id": "ncaa-b02-401856742",
+      "notes_hash": "9b2486e8215f8c888d9d839853c49dfa8d1cbea3bf8161cb3ff898342e5eb98d",
+      "observation_ids": [
+        "note-50412772"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:29.248653+00:00"
+    },
+    {
+      "case_hash": "4e0b4f8adc1a0ae5acac4ea0de8a28ca12eb341a20dfa8ef5d7e2dd057aa77f2",
+      "case_id": "ncaa-b02-401856729",
+      "notes_hash": "2e8b2ecceb3c935af7d92c0f87a4050ebe0850e9d42ee3f9f23775953be06be5",
+      "observation_ids": [
+        "note-50272835"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:29.480455+00:00"
+    },
+    {
+      "case_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+      "case_id": "ncaa-b02-401856740",
+      "notes_hash": "abbdb1675c3e1b4d63c3a17ebe35addbd6d111ee1c573c8fc0f797bd7270b954",
+      "observation_ids": [
+        "note-50413470",
+        "note-50413901",
+        "note-50413952"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:29.906671+00:00"
+    },
+    {
+      "case_hash": "7565905ee0073eef2de866b9f56778211f6fc3a8c3478b83c77281fe5fa4a7ce",
+      "case_id": "ncaa-b02-401856745",
+      "notes_hash": "f1af28360edd73c25a07b5bd71d9bd228758ca9a7e85172deceb6a78184ad45e",
+      "observation_ids": [
+        "note-50415805"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:30.007259+00:00"
+    },
+    {
+      "case_hash": "3c6dfd32a63182ef71b0406a5f4b151b02b939553406e6a6aefda13d20e2726d",
+      "case_id": "ncaa-b02-401856741",
+      "notes_hash": "4f46e21b930a0bb12c8a5680ebb1913f6272876bf446dbf414cc80fd93ab1e5b",
+      "observation_ids": [
+        "note-50414882",
+        "note-50416546"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:30.373415+00:00"
+    },
+    {
+      "case_hash": "1a8f08b1970e84169eceaed3cf99453903953dedb29bdf222e25faf35cbb8ef6",
+      "case_id": "ncaa-b02-401858514",
+      "notes_hash": "82adec91bf0c6e97b91776120660403e2d44e070d4c1a9a51c328ed9f64ec0cc",
+      "observation_ids": [
+        "note-50413421",
+        "note-50413658"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:30.622938+00:00"
+    },
+    {
+      "case_hash": "599462666198a249de72fb1e4ae9dabfb21770136d6e4405f6bdcffe773a0cf9",
+      "case_id": "ncaa-b02-401858507",
+      "notes_hash": "832a1eacae9afc3fedebdd7ad5c57f1ca6270f2e39f7ed2e73b9a607f6f48c4c",
+      "observation_ids": [
+        "note-50337407",
+        "note-50338703"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:30.841068+00:00"
+    },
+    {
+      "case_hash": "5ede156759fb942ea424b042eb4d80700359e4571a7f56833d35e1025844032e",
+      "case_id": "ncaa-b02-401856743",
+      "notes_hash": "5318aac753132b7c3a5e7c635a1861c63da5bc3b98ef462156ac6e25936fd0e8",
+      "observation_ids": [
+        "note-50410532",
+        "note-50410931"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.039217+00:00"
+    },
+    {
+      "case_hash": "908908183b53a12a8b15ac68f0605a363909df7d88018536456a0b642f00e1e0",
+      "case_id": "ncaa-b02-401856727",
+      "notes_hash": "24d0a9ab5a3c81a944425fa5370f9e89e6b08b54b1abf598eb451d00d85a03d3",
+      "observation_ids": [
+        "note-50269377",
+        "note-50269600"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.134522+00:00"
+    },
+    {
+      "case_hash": "a4f8a179a0bfc3cfd7018ea8186bd6574e6ccd25d98c8458d3a141f26ae39341",
+      "case_id": "ncaa-b02-401856731",
+      "notes_hash": "ed85c70703f9c798507b37bab43bdebf41b65fc03fb4a6fd108765456c13d8bb",
+      "observation_ids": [
+        "note-50269602"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.179276+00:00"
+    },
+    {
+      "case_hash": "df4a068f5e61a93499f181051bdd34d7fc074c7e19ff864d726789be95489474",
+      "case_id": "ncaa-b02-401856733",
+      "notes_hash": "1b7496aeb1024c95df6966b89fc6293b144ff41871dabb8cb79b07eff923de29",
+      "observation_ids": [
+        "note-50342082"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.233734+00:00"
+    },
+    {
+      "case_hash": "91854336f6d40213599797ecb1fdcafde3598488af8caa535bfdcc69e34c7337",
+      "case_id": "ncaa-b02-401856728",
+      "notes_hash": "c4879cd1b007048aff7c10814078937ef9de8958d009ec901478534f1fede0b1",
+      "observation_ids": [
+        "note-50267661"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.287479+00:00"
+    },
+    {
+      "case_hash": "9fbebf3dade64218aae427a3949fb405d1556caf560380dac3de5231e0a7df9a",
+      "case_id": "ncaa-b02-401856737",
+      "notes_hash": "8e1090573e5c199a390d5bce40b24dcfa94bc8fe55030fde102357babf462a09",
+      "observation_ids": [
+        "note-50342896"
+      ],
+      "reviewer": "ASSISTANT_VISUAL_SAMPLE",
+      "sealed_at": "2026-11-14T06:51:31.336316+00:00"
+    }
+  ]
+}

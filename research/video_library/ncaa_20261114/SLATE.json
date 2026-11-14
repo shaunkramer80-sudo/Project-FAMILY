@@ -1,0 +1,1356 @@
+{
+  "date": "2026-11-14",
+  "timezone": "America/Los_Angeles",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261114&groups=80&limit=100",
+  "games": [
+    {
+      "id": "401856859",
+      "name": "Cincinnati Bearcats at Iowa State Cyclones",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "66",
+          "name": "Iowa State Cyclones",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2132",
+          "name": "Cincinnati Bearcats",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "TNT"
+      ]
+    },
+    {
+      "id": "401858296",
+      "name": "Duke Blue Devils at Miami Hurricanes",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "2390",
+          "name": "Miami Hurricanes",
+          "side": "home",
+          "rank": 7
+        },
+        {
+          "id": "150",
+          "name": "Duke Blue Devils",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ABC"
+      ]
+    },
+    {
+      "id": "401861967",
+      "name": "James Madison Dukes at UConn Huskies",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "41",
+          "name": "UConn Huskies",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "256",
+          "name": "James Madison Dukes",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CBSSN"
+      ]
+    },
+    {
+      "id": "401858522",
+      "name": "Northwestern Wildcats at Ohio State Buckeyes",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "194",
+          "name": "Ohio State Buckeyes",
+          "side": "home",
+          "rank": 20
+        },
+        {
+          "id": "77",
+          "name": "Northwestern Wildcats",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "401858300",
+      "name": "Syracuse Orange at NC State Wolfpack",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "152",
+          "name": "NC State Wolfpack",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "183",
+          "name": "Syracuse Orange",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ACC Network"
+      ]
+    },
+    {
+      "id": "401858301",
+      "name": "Wake Forest Demon Deacons at SMU Mustangs",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "2567",
+          "name": "SMU Mustangs",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "154",
+          "name": "Wake Forest Demon Deacons",
+          "side": "away",
+          "rank": 13
+        }
+      ],
+      "networks": [
+        "ESPN",
+        "Disney+"
+      ]
+    },
+    {
+      "id": "401858520",
+      "name": "Wisconsin Badgers at Maryland Terrapins",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "120",
+          "name": "Maryland Terrapins",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "275",
+          "name": "Wisconsin Badgers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "FS1"
+      ]
+    },
+    {
+      "id": "401858297",
+      "name": "Georgia Tech Yellow Jackets at Clemson Tigers",
+      "date": "2026-11-14T17:30Z",
+      "time_pt": "9:30 AM",
+      "time_et": "12:30 PM",
+      "teams": [
+        {
+          "id": "228",
+          "name": "Clemson Tigers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "59",
+          "name": "Georgia Tech Yellow Jackets",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CW"
+      ]
+    },
+    {
+      "id": "401858525",
+      "name": "Nebraska Cornhuskers at Rutgers Scarlet Knights",
+      "date": "2026-11-14T17:30Z",
+      "time_pt": "9:30 AM",
+      "time_et": "12:30 PM",
+      "teams": [
+        {
+          "id": "164",
+          "name": "Rutgers Scarlet Knights",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "158",
+          "name": "Nebraska Cornhuskers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "BTN"
+      ]
+    },
+    {
+      "id": "401856889",
+      "name": "Alabama Crimson Tide at Vanderbilt Commodores",
+      "date": "2026-11-14T17:45Z",
+      "time_pt": "9:45 AM",
+      "time_et": "12:45 PM",
+      "teams": [
+        {
+          "id": "238",
+          "name": "Vanderbilt Commodores",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "333",
+          "name": "Alabama Crimson Tide",
+          "side": "away",
+          "rank": 3
+        }
+      ],
+      "networks": [
+        "SEC Network"
+      ]
+    },
+    {
+      "id": "401869937",
+      "name": "Arkansas State Red Wolves at Coastal Carolina Chanticleers",
+      "date": "2026-11-14T18:00Z",
+      "time_pt": "10:00 AM",
+      "time_et": "1:00 PM",
+      "teams": [
+        {
+          "id": "324",
+          "name": "Coastal Carolina Chanticleers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2032",
+          "name": "Arkansas State Red Wolves",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401862825",
+      "name": "East Carolina Pirates at Charlotte 49ers",
+      "date": "2026-11-14T18:00Z",
+      "time_pt": "10:00 AM",
+      "time_et": "1:00 PM",
+      "teams": [
+        {
+          "id": "2429",
+          "name": "Charlotte 49ers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "151",
+          "name": "East Carolina Pirates",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401862829",
+      "name": "UAB Blazers at Temple Owls",
+      "date": "2026-11-14T18:00Z",
+      "time_pt": "10:00 AM",
+      "time_et": "1:00 PM",
+      "teams": [
+        {
+          "id": "218",
+          "name": "Temple Owls",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "5",
+          "name": "UAB Blazers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401856862",
+      "name": "Kansas State Wildcats at TCU Horned Frogs",
+      "date": "2026-11-14T19:00Z",
+      "time_pt": "11:00 AM",
+      "time_et": "2:00 PM",
+      "teams": [
+        {
+          "id": "2628",
+          "name": "TCU Horned Frogs",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2306",
+          "name": "Kansas State Wildcats",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPNU"
+      ]
+    },
+    {
+      "id": "401870769",
+      "name": "Kennesaw State Owls at Sam Houston Bearkats",
+      "date": "2026-11-14T19:00Z",
+      "time_pt": "11:00 AM",
+      "time_et": "2:00 PM",
+      "teams": [
+        {
+          "id": "2534",
+          "name": "Sam Houston Bearkats",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "338",
+          "name": "Kennesaw State Owls",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401871060",
+      "name": "Florida International Panthers at Delaware Blue Hens",
+      "date": "2026-11-14T20:00Z",
+      "time_pt": "12:00 PM",
+      "time_et": "3:00 PM",
+      "teams": [
+        {
+          "id": "48",
+          "name": "Delaware Blue Hens",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2229",
+          "name": "Florida International Panthers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401870796",
+      "name": "New Mexico State Aggies at Missouri State Bears",
+      "date": "2026-11-14T20:00Z",
+      "time_pt": "12:00 PM",
+      "time_et": "3:00 PM",
+      "teams": [
+        {
+          "id": "2623",
+          "name": "Missouri State Bears",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "166",
+          "name": "New Mexico State Aggies",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401856888",
+      "name": "Tennessee Volunteers at Texas A&M Aggies",
+      "date": "2026-11-14T20:00Z",
+      "time_pt": "12:00 PM",
+      "time_et": "3:00 PM",
+      "teams": [
+        {
+          "id": "245",
+          "name": "Texas A&M Aggies",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2633",
+          "name": "Tennessee Volunteers",
+          "side": "away",
+          "rank": 8
+        }
+      ],
+      "networks": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "401858294",
+      "name": "Boston College Eagles at Notre Dame Fighting Irish",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "87",
+          "name": "Notre Dame Fighting Irish",
+          "side": "home",
+          "rank": 5
+        },
+        {
+          "id": "103",
+          "name": "Boston College Eagles",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "401858295",
+      "name": "California Golden Bears at Virginia Cavaliers",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "258",
+          "name": "Virginia Cavaliers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "25",
+          "name": "California Golden Bears",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ACC Network"
+      ]
+    },
+    {
+      "id": "401869952",
+      "name": "Georgia Southern Eagles at Georgia State Panthers",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "2247",
+          "name": "Georgia State Panthers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "290",
+          "name": "Georgia Southern Eagles",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401870752",
+      "name": "Jacksonville State Gamecocks at Western Kentucky Hilltoppers",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "98",
+          "name": "Western Kentucky Hilltoppers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "55",
+          "name": "Jacksonville State Gamecocks",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401856861",
+      "name": "Kansas Jayhawks at West Virginia Mountaineers",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "277",
+          "name": "West Virginia Mountaineers",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2305",
+          "name": "Kansas Jayhawks",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": []
+    },
+    {
+      "id": "401858523",
+      "name": "Michigan Wolverines at Oregon Ducks",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "2483",
+          "name": "Oregon Ducks",
+          "side": "home",
+          "rank": 16
+        },
+        {
+          "id": "130",
+          "name": "Michigan Wolverines",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "FS1"
+      ]
+    },
+    {
+      "id": "401871061",
+      "name": "Middle Tennessee Blue Raiders at Liberty Flames",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "2335",
+          "name": "Liberty Flames",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2393",
+          "name": "Middle Tennessee Blue Raiders",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CBSSN"
+      ]
+    },
+    {
+      "id": "401856883",
+      "name": "Missouri Tigers at Georgia Bulldogs",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "61",
+          "name": "Georgia Bulldogs",
+          "side": "home",
+          "rank": 1
+        },
+        {
+          "id": "142",
+          "name": "Missouri Tigers",
+          "side": "away",
+          "rank": 22
+        }
+      ],
+      "networks": [
+        "ABC",
+        "Disney+"
+      ]
+    },
+    {
+      "id": "401864536",
+      "name": "Nevada Wolf Pack at Northern Illinois Huskies",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "2459",
+          "name": "Northern Illinois Huskies",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2440",
+          "name": "Nevada Wolf Pack",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "MW+"
+      ]
+    },
+    {
+      "id": "401858518",
+      "name": "USC Trojans at Indiana Hoosiers",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "84",
+          "name": "Indiana Hoosiers",
+          "side": "home",
+          "rank": 9
+        },
+        {
+          "id": "30",
+          "name": "USC Trojans",
+          "side": "away",
+          "rank": 18
+        }
+      ],
+      "networks": [
+        "CBS"
+      ]
+    },
+    {
+      "id": "401860916",
+      "name": "Fresno State Bulldogs at Texas State Bobcats",
+      "date": "2026-11-14T21:00Z",
+      "time_pt": "1:00 PM",
+      "time_et": "4:00 PM",
+      "teams": [
+        {
+          "id": "326",
+          "name": "Texas State Bobcats",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "278",
+          "name": "Fresno State Bulldogs",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CW"
+      ]
+    },
+    {
+      "id": "401856886",
+      "name": "Auburn Tigers at Mississippi State Bulldogs",
+      "date": "2026-11-14T21:15Z",
+      "time_pt": "1:15 PM",
+      "time_et": "4:15 PM",
+      "teams": [
+        {
+          "id": "344",
+          "name": "Mississippi State Bulldogs",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2",
+          "name": "Auburn Tigers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": []
+    },
+    {
+      "id": "401856887",
+      "name": "Ole Miss Rebels at Oklahoma Sooners",
+      "date": "2026-11-14T21:15Z",
+      "time_pt": "1:15 PM",
+      "time_et": "4:15 PM",
+      "teams": [
+        {
+          "id": "201",
+          "name": "Oklahoma Sooners",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "145",
+          "name": "Ole Miss Rebels",
+          "side": "away",
+          "rank": 19
+        }
+      ],
+      "networks": [
+        "SEC Network"
+      ],
+      "feed_correction": {
+        "original_date": "2026-11-14T21:15Z",
+        "sources": [
+          "https://soonersports.com/news/2026/11/11/football-game-primer-ou-vs-ole-miss",
+          "https://olemisssports.com/news/2026/11/9/football-kick-time-at-network-set-for-game-at-oklahoma"
+        ]
+      }
+    },
+    {
+      "id": "401862828",
+      "name": "Tulane Green Wave at Rice Owls",
+      "date": "2026-11-14T21:30Z",
+      "time_pt": "1:30 PM",
+      "time_et": "4:30 PM",
+      "teams": [
+        {
+          "id": "242",
+          "name": "Rice Owls",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2655",
+          "name": "Tulane Green Wave",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401871099",
+      "name": "Southern Miss Golden Eagles at Louisiana Tech Bulldogs",
+      "date": "2026-11-14T22:00Z",
+      "time_pt": "2:00 PM",
+      "time_et": "5:00 PM",
+      "teams": [
+        {
+          "id": "2348",
+          "name": "Louisiana Tech Bulldogs",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2572",
+          "name": "Southern Miss Golden Eagles",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401856857",
+      "name": "Arizona State Sun Devils at UCF Knights",
+      "date": "2026-11-14T22:30Z",
+      "time_pt": "2:30 PM",
+      "time_et": "5:30 PM",
+      "teams": [
+        {
+          "id": "2116",
+          "name": "UCF Knights",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "9",
+          "name": "Arizona State Sun Devils",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": []
+    },
+    {
+      "id": "401858521",
+      "name": "Washington Huskies at Michigan State Spartans",
+      "date": "2026-11-14T22:30Z",
+      "time_pt": "2:30 PM",
+      "time_et": "5:30 PM",
+      "teams": [
+        {
+          "id": "127",
+          "name": "Michigan State Spartans",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "264",
+          "name": "Washington Huskies",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "BTN"
+      ]
+    },
+    {
+      "id": "401869928",
+      "name": "App State Mountaineers at Marshall Thundering Herd",
+      "date": "2026-11-14T23:00Z",
+      "time_pt": "3:00 PM",
+      "time_et": "6:00 PM",
+      "teams": [
+        {
+          "id": "276",
+          "name": "Marshall Thundering Herd",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2026",
+          "name": "App State Mountaineers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401860914",
+      "name": "Oregon State Beavers at Boise State Broncos",
+      "date": "2026-11-14T23:00Z",
+      "time_pt": "3:00 PM",
+      "time_et": "6:00 PM",
+      "teams": [
+        {
+          "id": "68",
+          "name": "Boise State Broncos",
+          "side": "home",
+          "rank": 24
+        },
+        {
+          "id": "204",
+          "name": "Oregon State Beavers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "USA Net"
+      ]
+    },
+    {
+      "id": "401856884",
+      "name": "Florida Gators at Kentucky Wildcats",
+      "date": "2026-11-14T23:15Z",
+      "time_pt": "3:15 PM",
+      "time_et": "6:15 PM",
+      "teams": [
+        {
+          "id": "96",
+          "name": "Kentucky Wildcats",
+          "side": "home",
+          "rank": 11
+        },
+        {
+          "id": "57",
+          "name": "Florida Gators",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "401856858",
+      "name": "Baylor Bears at BYU Cougars",
+      "date": "2026-11-15T00:00Z",
+      "time_pt": "4:00 PM",
+      "time_et": "7:00 PM",
+      "teams": [
+        {
+          "id": "252",
+          "name": "BYU Cougars",
+          "side": "home",
+          "rank": 10
+        },
+        {
+          "id": "239",
+          "name": "Baylor Bears",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "401858298",
+      "name": "Louisville Cardinals at North Carolina Tar Heels",
+      "date": "2026-11-15T00:00Z",
+      "time_pt": "4:00 PM",
+      "time_et": "7:00 PM",
+      "teams": [
+        {
+          "id": "153",
+          "name": "North Carolina Tar Heels",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "97",
+          "name": "Louisville Cardinals",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN2"
+      ]
+    },
+    {
+      "id": "401858524",
+      "name": "Minnesota Golden Gophers at Penn State Nittany Lions",
+      "date": "2026-11-15T00:00Z",
+      "time_pt": "4:00 PM",
+      "time_et": "7:00 PM",
+      "teams": [
+        {
+          "id": "213",
+          "name": "Penn State Nittany Lions",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "135",
+          "name": "Minnesota Golden Gophers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "FS1"
+      ]
+    },
+    {
+      "id": "401864538",
+      "name": "San José State Spartans at Air Force Falcons",
+      "date": "2026-11-15T00:00Z",
+      "time_pt": "4:00 PM",
+      "time_et": "7:00 PM",
+      "teams": [
+        {
+          "id": "2005",
+          "name": "Air Force Falcons",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "23",
+          "name": "San José State Spartans",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CBSSN"
+      ]
+    },
+    {
+      "id": "401871100",
+      "name": "Troy Trojans at South Alabama Jaguars",
+      "date": "2026-11-15T00:00Z",
+      "time_pt": "4:00 PM",
+      "time_et": "7:00 PM",
+      "teams": [
+        {
+          "id": "6",
+          "name": "South Alabama Jaguars",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2653",
+          "name": "Troy Trojans",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401862826",
+      "name": "Florida Atlantic Owls at Tulsa Golden Hurricane",
+      "date": "2026-11-15T00:15Z",
+      "time_pt": "4:15 PM",
+      "time_et": "7:15 PM",
+      "teams": [
+        {
+          "id": "202",
+          "name": "Tulsa Golden Hurricane",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2226",
+          "name": "Florida Atlantic Owls",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPN+"
+      ]
+    },
+    {
+      "id": "401858519",
+      "name": "Purdue Boilermakers at Iowa Hawkeyes",
+      "date": "2026-11-15T00:30Z",
+      "time_pt": "4:30 PM",
+      "time_et": "7:30 PM",
+      "teams": [
+        {
+          "id": "2294",
+          "name": "Iowa Hawkeyes",
+          "side": "home",
+          "rank": 15
+        },
+        {
+          "id": "2509",
+          "name": "Purdue Boilermakers",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "NBC"
+      ]
+    },
+    {
+      "id": "401858299",
+      "name": "Stanford Cardinal at Virginia Tech Hokies",
+      "date": "2026-11-15T00:30Z",
+      "time_pt": "4:30 PM",
+      "time_et": "7:30 PM",
+      "teams": [
+        {
+          "id": "259",
+          "name": "Virginia Tech Hokies",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "24",
+          "name": "Stanford Cardinal",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ACC Network"
+      ]
+    },
+    {
+      "id": "401856885",
+      "name": "Texas Longhorns at LSU Tigers",
+      "date": "2026-11-15T00:30Z",
+      "time_pt": "4:30 PM",
+      "time_et": "7:30 PM",
+      "teams": [
+        {
+          "id": "99",
+          "name": "LSU Tigers",
+          "side": "home",
+          "rank": 21
+        },
+        {
+          "id": "251",
+          "name": "Texas Longhorns",
+          "side": "away",
+          "rank": 6
+        }
+      ],
+      "networks": [
+        "ABC"
+      ]
+    },
+    {
+      "id": "401864539",
+      "name": "UNLV Rebels at New Mexico Lobos",
+      "date": "2026-11-15T00:30Z",
+      "time_pt": "4:30 PM",
+      "time_et": "7:30 PM",
+      "teams": [
+        {
+          "id": "167",
+          "name": "New Mexico Lobos",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2439",
+          "name": "UNLV Rebels",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CW"
+      ]
+    },
+    {
+      "id": "401856882",
+      "name": "South Carolina Gamecocks at Arkansas Razorbacks",
+      "date": "2026-11-15T00:45Z",
+      "time_pt": "4:45 PM",
+      "time_et": "7:45 PM",
+      "teams": [
+        {
+          "id": "8",
+          "name": "Arkansas Razorbacks",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2579",
+          "name": "South Carolina Gamecocks",
+          "side": "away",
+          "rank": 17
+        }
+      ],
+      "networks": [
+        "SEC Network"
+      ]
+    },
+    {
+      "id": "401862827",
+      "name": "North Texas Mean Green at UTSA Roadrunners",
+      "date": "2026-11-15T02:00Z",
+      "time_pt": "6:00 PM",
+      "time_et": "9:00 PM",
+      "teams": [
+        {
+          "id": "2636",
+          "name": "UTSA Roadrunners",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "249",
+          "name": "North Texas Mean Green",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ESPNU"
+      ]
+    },
+    {
+      "id": "401856863",
+      "name": "Texas Tech Red Raiders at Oklahoma State Cowboys",
+      "date": "2026-11-15T02:30Z",
+      "time_pt": "6:30 PM",
+      "time_et": "9:30 PM",
+      "teams": [
+        {
+          "id": "197",
+          "name": "Oklahoma State Cowboys",
+          "side": "home",
+          "rank": 25
+        },
+        {
+          "id": "2641",
+          "name": "Texas Tech Red Raiders",
+          "side": "away",
+          "rank": 12
+        }
+      ],
+      "networks": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "401860915",
+      "name": "Utah State Aggies at San Diego State Aztecs",
+      "date": "2026-11-15T02:30Z",
+      "time_pt": "6:30 PM",
+      "time_et": "9:30 PM",
+      "teams": [
+        {
+          "id": "21",
+          "name": "San Diego State Aztecs",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "328",
+          "name": "Utah State Aggies",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "USA Net"
+      ]
+    },
+    {
+      "id": "401864540",
+      "name": "Wyoming Cowboys at UTEP Miners",
+      "date": "2026-11-15T03:00Z",
+      "time_pt": "7:00 PM",
+      "time_et": "10:00 PM",
+      "teams": [
+        {
+          "id": "2638",
+          "name": "UTEP Miners",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2751",
+          "name": "Wyoming Cowboys",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "FS1"
+      ]
+    },
+    {
+      "id": "401860917",
+      "name": "Colorado State Rams at Washington State Cougars",
+      "date": "2026-11-15T03:30Z",
+      "time_pt": "7:30 PM",
+      "time_et": "10:30 PM",
+      "teams": [
+        {
+          "id": "265",
+          "name": "Washington State Cougars",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "36",
+          "name": "Colorado State Rams",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CBSSN"
+      ]
+    },
+    {
+      "id": "401856864",
+      "name": "Utah Utes at Arizona Wildcats",
+      "date": "2026-11-15T03:30Z",
+      "time_pt": "7:30 PM",
+      "time_et": "10:30 PM",
+      "teams": [
+        {
+          "id": "12",
+          "name": "Arizona Wildcats",
+          "side": "home",
+          "rank": 23
+        },
+        {
+          "id": "254",
+          "name": "Utah Utes",
+          "side": "away",
+          "rank": 2
+        }
+      ],
+      "networks": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "401864537",
+      "name": "North Dakota State Bison at Hawai'i Rainbow Warriors",
+      "date": "2026-11-15T04:00Z",
+      "time_pt": "8:00 PM",
+      "time_et": "11:00 PM",
+      "teams": [
+        {
+          "id": "62",
+          "name": "Hawai'i Rainbow Warriors",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2449",
+          "name": "North Dakota State Bison",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "CW"
+      ]
+    }
+  ],
+  "count": 56,
+  "independent_schedule_source": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview"
+}

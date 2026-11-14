@@ -1,0 +1,3019 @@
+[
+  {
+    "team_id": "2390",
+    "team": "Miami Hurricanes",
+    "id": "5121169",
+    "name": "Darian Mensah",
+    "jersey": "10",
+    "position": "QB",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "24/43",
+          "YDS": "269",
+          "AVG": "6.3",
+          "TD": "3",
+          "INT": "1",
+          "QBR": "76.8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "11",
+          "YDS": "28",
+          "AVG": "2.5",
+          "TD": "0",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "22/29",
+          "YDS": "274",
+          "AVG": "9.4",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "94.0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "4",
+          "YDS": "36",
+          "AVG": "9.0",
+          "TD": "0",
+          "LONG": "24"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2390",
+    "team": "Miami Hurricanes",
+    "id": "4870736",
+    "name": "Mark Fletcher Jr.",
+    "jersey": "4",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "13",
+          "YDS": "57",
+          "AVG": "4.4",
+          "TD": "0",
+          "LONG": "29"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "integrity_flags": [
+          "Source yards exceed count multiplied by longest gain; verify original box score"
+        ]
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "13",
+          "YDS": "43",
+          "AVG": "3.3",
+          "TD": "2",
+          "LONG": "6"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "43",
+          "AVG": "21.5",
+          "TD": "1",
+          "LONG": "31"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2390",
+    "team": "Miami Hurricanes",
+    "id": "4804878",
+    "name": "Cooper Barkate",
+    "jersey": "18",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "9",
+          "YDS": "75",
+          "AVG": "8.3",
+          "TD": "2",
+          "LONG": "35"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "71",
+          "AVG": "17.8",
+          "TD": "0",
+          "LONG": "40"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2390",
+    "team": "Miami Hurricanes",
+    "id": "5079503",
+    "name": "Elija Lofton",
+    "jersey": "9",
+    "position": "TE",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "7",
+          "YDS": "113",
+          "AVG": "16.1",
+          "TD": "1",
+          "LONG": "41"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858291",
+        "date": "2026-11-08T00:30Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "1",
+          "SOLO": "1",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858282",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "48",
+          "AVG": "16.0",
+          "TD": "0",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "150",
+    "team": "Duke Blue Devils",
+    "id": "4694149",
+    "name": "Walker Eget",
+    "jersey": "2",
+    "position": "QB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858286",
+        "date": "2026-11-07T17:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "22/31",
+          "YDS": "208",
+          "AVG": "6.7",
+          "TD": "1",
+          "INT": "0",
+          "QBR": "85.3"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "11/18",
+          "YDS": "201",
+          "AVG": "11.2",
+          "TD": "1",
+          "INT": "0",
+          "QBR": "81.7"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "2",
+          "YDS": "-8",
+          "AVG": "-4.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "150",
+    "team": "Duke Blue Devils",
+    "id": "5164332",
+    "name": "Nate Sheppard",
+    "jersey": "20",
+    "position": "RB",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858286",
+        "date": "2026-11-07T17:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "18",
+          "YDS": "217",
+          "AVG": "12.1",
+          "TD": "3",
+          "LONG": "69"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858286",
+        "date": "2026-11-07T17:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "4",
+          "AVG": "4.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "20",
+          "YDS": "97",
+          "AVG": "4.9",
+          "TD": "5",
+          "LONG": "54"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "32",
+          "AVG": "32.0",
+          "TD": "0",
+          "LONG": "32"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "150",
+    "team": "Duke Blue Devils",
+    "id": "5200108",
+    "name": "Jaivon Solomon",
+    "jersey": "4",
+    "position": "WR",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858286",
+        "date": "2026-11-07T17:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "71",
+          "AVG": "14.2",
+          "TD": "1",
+          "LONG": "20"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "31",
+          "AVG": "31.0",
+          "TD": "0",
+          "LONG": "31"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "150",
+    "team": "Duke Blue Devils",
+    "id": "4879192",
+    "name": "Jonah Burton",
+    "jersey": "6",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858286",
+        "date": "2026-11-07T17:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "52",
+          "AVG": "10.4",
+          "TD": "0",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858279",
+        "date": "2026-10-31T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "10",
+          "AVG": "10.0",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "238",
+    "team": "Vanderbilt Commodores",
+    "id": "5158948",
+    "name": "Jared Curtis",
+    "jersey": "2",
+    "position": "QB",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "17/27",
+          "YDS": "168",
+          "AVG": "6.2",
+          "TD": "0",
+          "INT": "0",
+          "QBR": "40.9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "13",
+          "YDS": "22",
+          "AVG": "1.7",
+          "TD": "0",
+          "LONG": "22"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "27/36",
+          "YDS": "247",
+          "AVG": "6.9",
+          "TD": "2",
+          "INT": "1",
+          "QBR": "75.2"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "8",
+          "YDS": "6",
+          "AVG": "0.8",
+          "TD": "0",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "238",
+    "team": "Vanderbilt Commodores",
+    "id": "5030333",
+    "name": "Sedrick Alexander",
+    "jersey": "28",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "21",
+          "YDS": "59",
+          "AVG": "2.8",
+          "TD": "1",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "30",
+          "AVG": "10.0",
+          "TD": "0",
+          "LONG": "20"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "3",
+          "YDS": "4",
+          "AVG": "1.3",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "29",
+          "AVG": "9.7",
+          "TD": "0",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "1",
+          "SOLO": "1",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "238",
+    "team": "Vanderbilt Commodores",
+    "id": "5078165",
+    "name": "Junior Sherrill",
+    "jersey": "0",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "7",
+          "YDS": "41",
+          "AVG": "5.9",
+          "TD": "0",
+          "LONG": "22"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "2",
+          "AVG": "2.0",
+          "TD": "0",
+          "LONG": "2"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "8",
+          "YDS": "78",
+          "AVG": "9.8",
+          "TD": "0",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "238",
+    "team": "Vanderbilt Commodores",
+    "id": "5149910",
+    "name": "Tristen Brown",
+    "jersey": "5",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856742",
+        "date": "2026-11-07T21:15Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "52",
+          "AVG": "26.0",
+          "TD": "0",
+          "LONG": "33"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856729",
+        "date": "2026-10-24T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "31",
+          "AVG": "10.3",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "333",
+    "team": "Alabama Crimson Tide",
+    "id": "5141629",
+    "name": "Keelon Russell",
+    "jersey": "12",
+    "position": "QB",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "17/24",
+          "YDS": "206",
+          "AVG": "8.6",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "90.3"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "8",
+          "YDS": "25",
+          "AVG": "3.1",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "19/30",
+          "YDS": "311",
+          "AVG": "10.4",
+          "TD": "3",
+          "INT": "1",
+          "QBR": "79.1"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "9",
+          "YDS": "20",
+          "AVG": "2.2",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "333",
+    "team": "Alabama Crimson Tide",
+    "id": "5327659",
+    "name": "Trae'shawn Brown",
+    "jersey": "17",
+    "position": "RB",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "11",
+          "YDS": "35",
+          "AVG": "3.2",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "4",
+          "AVG": "4.0",
+          "TD": "0",
+          "LONG": "4"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "7",
+          "YDS": "11",
+          "AVG": "1.6",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "0",
+          "AVG": "0.0",
+          "TD": "0",
+          "LONG": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "333",
+    "team": "Alabama Crimson Tide",
+    "id": "5079714",
+    "name": "Rico Scott",
+    "jersey": "7",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "67",
+          "AVG": "22.3",
+          "TD": "0",
+          "LONG": "57"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "6",
+          "YDS": "156",
+          "AVG": "26.0",
+          "TD": "0",
+          "LONG": "48"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "333",
+    "team": "Alabama Crimson Tide",
+    "id": "5142591",
+    "name": "Kaleb Edwards",
+    "jersey": "81",
+    "position": "TE",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "50",
+          "AVG": "16.7",
+          "TD": "1",
+          "LONG": "25"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "24",
+          "AVG": "12.0",
+          "TD": "1",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "kickReturns",
+        "stats": {
+          "NO": "1",
+          "YDS": "9",
+          "AVG": "9.0",
+          "LONG": "9",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "245",
+    "team": "Texas A&M Aggies",
+    "id": "4870971",
+    "name": "Marcel Reed",
+    "jersey": "10",
+    "position": "QB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "25/43",
+          "YDS": "251",
+          "AVG": "5.8",
+          "TD": "0",
+          "INT": "0",
+          "QBR": "54.8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "9",
+          "YDS": "8",
+          "AVG": "0.9",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "14/21",
+          "YDS": "163",
+          "AVG": "7.8",
+          "TD": "1",
+          "INT": "2",
+          "QBR": "23.9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "17",
+          "YDS": "23",
+          "AVG": "1.4",
+          "TD": "1",
+          "LONG": "11"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "3",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "245",
+    "team": "Texas A&M Aggies",
+    "id": "4870934",
+    "name": "Rueben Owens II",
+    "jersey": "4",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "19",
+          "YDS": "137",
+          "AVG": "7.2",
+          "TD": "0",
+          "LONG": "44"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "2",
+          "YDS": "18",
+          "AVG": "9.0",
+          "TD": "0",
+          "LONG": "11"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "245",
+    "team": "Texas A&M Aggies",
+    "id": "4685383",
+    "name": "Isaiah Horton",
+    "jersey": "7",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "78",
+          "AVG": "15.6",
+          "TD": "0",
+          "LONG": "20"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "puntReturns",
+        "stats": {
+          "NO": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "LONG": "6",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "34",
+          "AVG": "11.3",
+          "TD": "0",
+          "LONG": "17"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "245",
+    "team": "Texas A&M Aggies",
+    "id": "5158998",
+    "name": "Aaron Gregory",
+    "jersey": "3",
+    "position": "WR",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856744",
+        "date": "2026-11-07T20:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "48",
+          "AVG": "9.6",
+          "TD": "0",
+          "LONG": "21"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856727",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "31",
+          "AVG": "31.0",
+          "TD": "0",
+          "LONG": "31"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2633",
+    "team": "Tennessee Volunteers",
+    "id": "5141571",
+    "name": "George MacIntyre",
+    "jersey": "12",
+    "position": "QB",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "9/14",
+          "YDS": "125",
+          "AVG": "8.9",
+          "TD": "0",
+          "INT": "0",
+          "QBR": "61.1"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "2",
+          "YDS": "1",
+          "AVG": "0.5",
+          "TD": "0",
+          "LONG": "8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "16/23",
+          "YDS": "136",
+          "AVG": "5.9",
+          "TD": "0",
+          "INT": "0",
+          "QBR": "18.8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "7",
+          "YDS": "9",
+          "AVG": "1.3",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2633",
+    "team": "Tennessee Volunteers",
+    "id": "4921108",
+    "name": "DeSean Bishop",
+    "jersey": "18",
+    "position": "RB",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "25",
+          "YDS": "109",
+          "AVG": "4.4",
+          "TD": "2",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "32",
+          "YDS": "120",
+          "AVG": "3.8",
+          "TD": "1",
+          "LONG": "20"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "10",
+          "AVG": "10.0",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2633",
+    "team": "Tennessee Volunteers",
+    "id": "5132629",
+    "name": "Braylon Staley",
+    "jersey": "14",
+    "position": "WR",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "9",
+          "AVG": "9.0",
+          "TD": "0",
+          "LONG": "9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "50",
+          "AVG": "12.5",
+          "TD": "0",
+          "LONG": "34"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "6",
+          "YDS": "56",
+          "AVG": "9.3",
+          "TD": "0",
+          "LONG": "27"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2633",
+    "team": "Tennessee Volunteers",
+    "id": "5079580",
+    "name": "Mike Matthews",
+    "jersey": "4",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856745",
+        "date": "2026-11-07T23:15Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "38",
+          "AVG": "12.7",
+          "TD": "1",
+          "LONG": "24"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "8",
+          "AVG": "8.0",
+          "TD": "1",
+          "LONG": "8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856731",
+        "date": "2026-10-24T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "47",
+          "AVG": "9.4",
+          "TD": "0",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "61",
+    "team": "Georgia Bulldogs",
+    "id": "4685578",
+    "name": "Gunner Stockton",
+    "jersey": "14",
+    "position": "QB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "9/15",
+          "YDS": "186",
+          "AVG": "12.4",
+          "TD": "4",
+          "INT": "0",
+          "QBR": "95.1"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "6",
+          "YDS": "28",
+          "AVG": "4.7",
+          "TD": "1",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "13/23",
+          "YDS": "101",
+          "AVG": "4.4",
+          "TD": "0",
+          "INT": "0",
+          "QBR": "24.0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "12",
+          "YDS": "45",
+          "AVG": "3.8",
+          "TD": "0",
+          "LONG": "17"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "1",
+          "SOLO": "1",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "61",
+    "team": "Georgia Bulldogs",
+    "id": "5084047",
+    "name": "Nate Frazier",
+    "jersey": "3",
+    "position": "RB",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "16",
+          "YDS": "107",
+          "AVG": "6.7",
+          "TD": "0",
+          "LONG": "46"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "12",
+          "YDS": "67",
+          "AVG": "5.6",
+          "TD": "1",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "10",
+          "AVG": "10.0",
+          "TD": "0",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "61",
+    "team": "Georgia Bulldogs",
+    "id": "5141671",
+    "name": "Talyn Taylor",
+    "jersey": "1",
+    "position": "WR",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "140",
+          "AVG": "35.0",
+          "TD": "3",
+          "LONG": "65"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "TD": "0",
+          "LONG": "6"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "3",
+          "AVG": "1.5",
+          "TD": "0",
+          "LONG": "2"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "61",
+    "team": "Georgia Bulldogs",
+    "id": "5218582",
+    "name": "Jaden Reddell",
+    "jersey": "23",
+    "position": "TE",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "2",
+          "YDS": "18",
+          "AVG": "9.0",
+          "TD": "0",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856741",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "25",
+          "AVG": "12.5",
+          "TD": "0",
+          "LONG": "23"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "15",
+          "AVG": "7.5",
+          "TD": "0",
+          "LONG": "17"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856734",
+        "date": "2026-10-31T19:30Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "2",
+          "SOLO": "2",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "142",
+    "team": "Missouri Tigers",
+    "id": "5141684",
+    "name": "Austin Simmons",
+    "jersey": "13",
+    "position": "QB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "23/43",
+          "YDS": "252",
+          "AVG": "5.9",
+          "TD": "2",
+          "INT": "0",
+          "QBR": "75.6"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "3",
+          "YDS": "-1",
+          "AVG": "-0.3",
+          "TD": "0",
+          "LONG": "5"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "20/31",
+          "YDS": "179",
+          "AVG": "5.8",
+          "TD": "2",
+          "INT": "0",
+          "QBR": "55.8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "3",
+          "YDS": "3",
+          "AVG": "1.0",
+          "TD": "0",
+          "LONG": "3"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "142",
+    "team": "Missouri Tigers",
+    "id": "4921116",
+    "name": "Jamal Roberts",
+    "jersey": "20",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "19",
+          "YDS": "66",
+          "AVG": "3.5",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "23",
+          "YDS": "138",
+          "AVG": "6.0",
+          "TD": "1",
+          "LONG": "43"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "20",
+          "AVG": "6.7",
+          "TD": "1",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "142",
+    "team": "Missouri Tigers",
+    "id": "4870858",
+    "name": "Cayden Lee",
+    "jersey": "19",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "9",
+          "YDS": "79",
+          "AVG": "8.8",
+          "TD": "0",
+          "LONG": "22"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "6",
+          "YDS": "78",
+          "AVG": "13.0",
+          "TD": "0",
+          "LONG": "46"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "142",
+    "team": "Missouri Tigers",
+    "id": "5141582",
+    "name": "Donovan Olugbode",
+    "jersey": "1",
+    "position": "WR",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "40",
+          "AVG": "13.3",
+          "TD": "0",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856733",
+        "date": "2026-10-31T23:45Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "50",
+          "AVG": "10.0",
+          "TD": "1",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2483",
+    "team": "Oregon Ducks",
+    "id": "5079572",
+    "name": "Dylan Raiola",
+    "jersey": "8",
+    "position": "QB",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "25/40",
+          "YDS": "257",
+          "AVG": "6.4",
+          "TD": "2",
+          "INT": "0",
+          "QBR": "88.7"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "22/31",
+          "YDS": "336",
+          "AVG": "10.8",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "83.1"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "0",
+          "AVG": "0.0",
+          "TD": "0",
+          "LONG": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2483",
+    "team": "Oregon Ducks",
+    "id": "5141499",
+    "name": "Dierre Hill Jr.",
+    "jersey": "6",
+    "position": "RB",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "13",
+          "YDS": "75",
+          "AVG": "5.8",
+          "TD": "2",
+          "LONG": "48"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "31",
+          "AVG": "7.8",
+          "TD": "0",
+          "LONG": "20"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "4",
+          "YDS": "21",
+          "AVG": "5.3",
+          "TD": "0",
+          "LONG": "17"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "kickReturns",
+        "stats": {
+          "NO": "3",
+          "YDS": "99",
+          "AVG": "33.0",
+          "LONG": "54",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2483",
+    "team": "Oregon Ducks",
+    "id": "5141586",
+    "name": "Dakorien Moore",
+    "jersey": "1",
+    "position": "WR",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "7",
+          "YDS": "56",
+          "AVG": "8.0",
+          "TD": "1",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "puntReturns",
+        "stats": {
+          "NO": "2",
+          "YDS": "14",
+          "AVG": "7.0",
+          "LONG": "10",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "0",
+          "AVG": "0.0",
+          "TD": "0",
+          "LONG": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "7",
+          "YDS": "128",
+          "AVG": "18.3",
+          "TD": "2",
+          "LONG": "75"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "puntReturns",
+        "stats": {
+          "NO": "2",
+          "YDS": "8",
+          "AVG": "4.0",
+          "LONG": "5",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "2483",
+    "team": "Oregon Ducks",
+    "id": "4685565",
+    "name": "Evan Stewart",
+    "jersey": "7",
+    "position": "WR",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858514",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "47",
+          "AVG": "11.8",
+          "TD": "0",
+          "LONG": "19"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858505",
+        "date": "2026-10-31T19:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "71",
+          "AVG": "17.8",
+          "TD": "0",
+          "LONG": "37"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "130",
+    "team": "Michigan Wolverines",
+    "id": "5269403",
+    "name": "Tommy Carr",
+    "jersey": "14",
+    "position": "QB",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "14/26",
+          "YDS": "138",
+          "AVG": "5.3",
+          "TD": "0",
+          "INT": "2",
+          "QBR": "38.9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "7",
+          "YDS": "-19",
+          "AVG": "-2.7",
+          "TD": "0",
+          "LONG": "9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858507",
+        "date": "2026-10-31T16:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "22/27",
+          "YDS": "266",
+          "AVG": "9.9",
+          "TD": "1",
+          "INT": "0",
+          "QBR": "92.2"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858507",
+        "date": "2026-10-31T16:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "12",
+          "YDS": "54",
+          "AVG": "4.5",
+          "TD": "2",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "130",
+    "team": "Michigan Wolverines",
+    "id": "5156348",
+    "name": "Bryson Kuzdzal",
+    "jersey": "24",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "9",
+          "YDS": "49",
+          "AVG": "5.4",
+          "TD": "0",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "7",
+          "AVG": "3.5",
+          "TD": "0",
+          "LONG": "6"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "kickReturns",
+        "stats": {
+          "NO": "1",
+          "YDS": "21",
+          "AVG": "21.0",
+          "LONG": "21",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858507",
+        "date": "2026-10-31T16:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "6",
+          "YDS": "37",
+          "AVG": "6.2",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858507",
+        "date": "2026-10-31T16:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "1",
+          "YDS": "3",
+          "AVG": "3.0",
+          "TD": "0",
+          "LONG": "3"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "130",
+    "team": "Michigan Wolverines",
+    "id": "5141572",
+    "name": "Andrew Marsh",
+    "jersey": "3",
+    "position": "WR",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "38",
+          "AVG": "9.5",
+          "TD": "0",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401858507",
+        "date": "2026-10-31T16:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "8",
+          "YDS": "66",
+          "AVG": "8.3",
+          "TD": "0",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "130",
+    "team": "Michigan Wolverines",
+    "id": "5209314",
+    "name": "Travis Johnson",
+    "jersey": "13",
+    "position": "WR",
+    "class": "Freshman",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401858511",
+        "date": "2026-11-08T00:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "38",
+          "AVG": "12.7",
+          "TD": "0",
+          "LONG": "21"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "99",
+    "team": "LSU Tigers",
+    "id": "5078810",
+    "name": "Sam Leavitt",
+    "jersey": "10",
+    "position": "QB",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "35/47",
+          "YDS": "380",
+          "AVG": "8.1",
+          "TD": "0",
+          "INT": "1",
+          "QBR": "77.4"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "15",
+          "YDS": "16",
+          "AVG": "1.1",
+          "TD": "0",
+          "LONG": "8"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "1",
+          "SOLO": "1",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "32/45",
+          "YDS": "388",
+          "AVG": "8.6",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "95.1"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "8",
+          "YDS": "54",
+          "AVG": "6.8",
+          "TD": "1",
+          "LONG": "14"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "99",
+    "team": "LSU Tigers",
+    "id": "5079482",
+    "name": "Dilin Jones",
+    "jersey": "13",
+    "position": "RB",
+    "class": "Sophomore",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "17",
+          "YDS": "56",
+          "AVG": "3.3",
+          "TD": "1",
+          "LONG": "10"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "7",
+          "YDS": "36",
+          "AVG": "5.1",
+          "TD": "0",
+          "LONG": "9"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "21",
+          "YDS": "91",
+          "AVG": "4.3",
+          "TD": "1",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "27",
+          "AVG": "6.8",
+          "TD": "0",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "99",
+    "team": "LSU Tigers",
+    "id": "5114311",
+    "name": "Jackson Harris",
+    "jersey": "4",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "11",
+          "YDS": "166",
+          "AVG": "15.1",
+          "TD": "0",
+          "LONG": "32"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "9",
+          "YDS": "178",
+          "AVG": "19.8",
+          "TD": "2",
+          "LONG": "70"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "99",
+    "team": "LSU Tigers",
+    "id": "5079420",
+    "name": "Trey'Dez Green",
+    "jersey": "7",
+    "position": "TE",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "10",
+          "YDS": "85",
+          "AVG": "8.5",
+          "TD": "0",
+          "LONG": "16"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856740",
+        "date": "2026-11-07T20:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856728",
+        "date": "2026-10-24T16:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "50",
+          "AVG": "10.0",
+          "TD": "1",
+          "LONG": "15"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "251",
+    "team": "Texas Longhorns",
+    "id": "4870906",
+    "name": "Arch Manning",
+    "jersey": "16",
+    "position": "QB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "28/38",
+          "YDS": "297",
+          "AVG": "7.8",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "78.2"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "6",
+          "YDS": "-29",
+          "AVG": "-4.8",
+          "TD": "0",
+          "LONG": "14"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "0",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "passing",
+        "stats": {
+          "C/ATT": "16/20",
+          "YDS": "220",
+          "AVG": "11.0",
+          "TD": "3",
+          "INT": "0",
+          "QBR": "67.5"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "13",
+          "YDS": "10",
+          "AVG": "0.8",
+          "TD": "0",
+          "LONG": "12"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "251",
+    "team": "Texas Longhorns",
+    "id": "4685268",
+    "name": "Raleek Brown",
+    "jersey": "0",
+    "position": "RB",
+    "class": "Senior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "17",
+          "YDS": "85",
+          "AVG": "5.0",
+          "TD": "1",
+          "LONG": "13"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "6",
+          "YDS": "48",
+          "AVG": "8.0",
+          "TD": "1",
+          "LONG": "23"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "8",
+          "YDS": "30",
+          "AVG": "3.8",
+          "TD": "0",
+          "LONG": "11"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "2",
+          "YDS": "26",
+          "AVG": "13.0",
+          "TD": "1",
+          "LONG": "22"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "251",
+    "team": "Texas Longhorns",
+    "id": "5218633",
+    "name": "Ryan Wingo",
+    "jersey": "1",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "rushing",
+        "stats": {
+          "CAR": "1",
+          "YDS": "6",
+          "AVG": "6.0",
+          "TD": "0",
+          "LONG": "6"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "6",
+          "YDS": "53",
+          "AVG": "8.8",
+          "TD": "0",
+          "LONG": "22"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "defensive",
+        "stats": {
+          "TOT": "1",
+          "SOLO": "0",
+          "SACKS": "0",
+          "TFL": "0",
+          "PD": "0",
+          "QB HUR": "0",
+          "TD": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "3",
+          "YDS": "14",
+          "AVG": "4.7",
+          "TD": "0",
+          "LONG": "8"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+    "team_id": "251",
+    "team": "Texas Longhorns",
+    "id": "5079613",
+    "name": "Emmett Mosley V",
+    "jersey": "3",
+    "position": "WR",
+    "class": "Junior",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/roster?season=2026&limit=200",
+    "roster_season": 2026,
+    "role_basis": "Recent recorded participation and volume, not a confirmed starting lineup",
+    "availability": "Game-day availability not independently confirmed",
+    "appearances": [
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "5",
+          "YDS": "85",
+          "AVG": "17.0",
+          "TD": "0",
+          "LONG": "31"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856743",
+        "date": "2026-11-07T17:00Z",
+        "category": "fumbles",
+        "stats": {
+          "FUM": "1",
+          "LOST": "1",
+          "REC": "0"
+        },
+        "integrity_flags": []
+      },
+      {
+        "event_id": "401856737",
+        "date": "2026-10-31T23:30Z",
+        "category": "receiving",
+        "stats": {
+          "REC": "4",
+          "YDS": "98",
+          "AVG": "24.5",
+          "TD": "1",
+          "LONG": "42"
+        },
+        "integrity_flags": []
+      }
+    ],
+    "stats_verification": "SOURCE_REPORTED_NOT_INDEPENDENTLY_VERIFIED"
+  }
+]

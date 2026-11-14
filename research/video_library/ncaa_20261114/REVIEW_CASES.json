@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "ncaa-b02-401858282",
+    "event_id": "401858282",
+    "clips": [
+      "50343526",
+      "50343176"
+    ],
+    "configuration_hash": "897e46101adddfe64569113651468f84671d9cc713e312b4c917849bd3153e84",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401858286",
+    "event_id": "401858286",
+    "clips": [
+      "50411051",
+      "50410291"
+    ],
+    "configuration_hash": "bfe186335c84722a77b125257d2588cf6c1389d665029d566f3c620f04f8e067",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856742",
+    "event_id": "401856742",
+    "clips": [
+      "50412772"
+    ],
+    "configuration_hash": "f6ddd90c0db78c3f1c68242cec73ca53934d5794b154f467e38216b848f0d394",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856729",
+    "event_id": "401856729",
+    "clips": [
+      "50272835"
+    ],
+    "configuration_hash": "4e0b4f8adc1a0ae5acac4ea0de8a28ca12eb341a20dfa8ef5d7e2dd057aa77f2",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856740",
+    "event_id": "401856740",
+    "clips": [
+      "50413952",
+      "50413901",
+      "50413470"
+    ],
+    "configuration_hash": "c0a8c5572c1573ed33d8f0124a4eb3b59f585e82d81108ff04c6422e70f6ed70",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856745",
+    "event_id": "401856745",
+    "clips": [
+      "50415805"
+    ],
+    "configuration_hash": "7565905ee0073eef2de866b9f56778211f6fc3a8c3478b83c77281fe5fa4a7ce",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856741",
+    "event_id": "401856741",
+    "clips": [
+      "50416546",
+      "50414882"
+    ],
+    "configuration_hash": "3c6dfd32a63182ef71b0406a5f4b151b02b939553406e6a6aefda13d20e2726d",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401858514",
+    "event_id": "401858514",
+    "clips": [
+      "50413421",
+      "50413658"
+    ],
+    "configuration_hash": "1a8f08b1970e84169eceaed3cf99453903953dedb29bdf222e25faf35cbb8ef6",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401858507",
+    "event_id": "401858507",
+    "clips": [
+      "50338703",
+      "50337407"
+    ],
+    "configuration_hash": "599462666198a249de72fb1e4ae9dabfb21770136d6e4405f6bdcffe773a0cf9",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856743",
+    "event_id": "401856743",
+    "clips": [
+      "50410931",
+      "50410532"
+    ],
+    "configuration_hash": "5ede156759fb942ea424b042eb4d80700359e4571a7f56833d35e1025844032e",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856727",
+    "event_id": "401856727",
+    "clips": [
+      "50269600",
+      "50269377"
+    ],
+    "configuration_hash": "908908183b53a12a8b15ac68f0605a363909df7d88018536456a0b642f00e1e0",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856731",
+    "event_id": "401856731",
+    "clips": [
+      "50269602"
+    ],
+    "configuration_hash": "a4f8a179a0bfc3cfd7018ea8186bd6574e6ccd25d98c8458d3a141f26ae39341",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856733",
+    "event_id": "401856733",
+    "clips": [
+      "50342082"
+    ],
+    "configuration_hash": "df4a068f5e61a93499f181051bdd34d7fc074c7e19ff864d726789be95489474",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856728",
+    "event_id": "401856728",
+    "clips": [
+      "50267661"
+    ],
+    "configuration_hash": "91854336f6d40213599797ecb1fdcafde3598488af8caa535bfdcc69e34c7337",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  },
+  {
+    "case_id": "ncaa-b02-401856737",
+    "event_id": "401856737",
+    "clips": [
+      "50342896"
+    ],
+    "configuration_hash": "9fbebf3dade64218aae427a3949fb405d1556caf560380dac3de5231e0a7df9a",
+    "first_review_sealed": true,
+    "second_review": "PENDING",
+    "completion_time_basis": "Upper bound: game marked final by acquisition cutoff"
+  }
+]

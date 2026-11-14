@@ -1,0 +1,225 @@
+{
+  "as_of": "2026-11-14T06:44:26.495362+00:00",
+  "games": [
+    {
+      "id": "401858296",
+      "name": "Duke Blue Devils at Miami Hurricanes",
+      "date": "2026-11-14T17:00Z",
+      "time_pt": "9:00 AM",
+      "time_et": "12:00 PM",
+      "teams": [
+        {
+          "id": "2390",
+          "name": "Miami Hurricanes",
+          "side": "home",
+          "rank": 7
+        },
+        {
+          "id": "150",
+          "name": "Duke Blue Devils",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "ABC"
+      ]
+    },
+    {
+      "id": "401856889",
+      "name": "Alabama Crimson Tide at Vanderbilt Commodores",
+      "date": "2026-11-14T17:45Z",
+      "time_pt": "9:45 AM",
+      "time_et": "12:45 PM",
+      "teams": [
+        {
+          "id": "238",
+          "name": "Vanderbilt Commodores",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "333",
+          "name": "Alabama Crimson Tide",
+          "side": "away",
+          "rank": 3
+        }
+      ],
+      "networks": [
+        "SEC Network"
+      ]
+    },
+    {
+      "id": "401856888",
+      "name": "Tennessee Volunteers at Texas A&M Aggies",
+      "date": "2026-11-14T20:00Z",
+      "time_pt": "12:00 PM",
+      "time_et": "3:00 PM",
+      "teams": [
+        {
+          "id": "245",
+          "name": "Texas A&M Aggies",
+          "side": "home",
+          "rank": 99
+        },
+        {
+          "id": "2633",
+          "name": "Tennessee Volunteers",
+          "side": "away",
+          "rank": 8
+        }
+      ],
+      "networks": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "401856883",
+      "name": "Missouri Tigers at Georgia Bulldogs",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "61",
+          "name": "Georgia Bulldogs",
+          "side": "home",
+          "rank": 1
+        },
+        {
+          "id": "142",
+          "name": "Missouri Tigers",
+          "side": "away",
+          "rank": 22
+        }
+      ],
+      "networks": [
+        "ABC",
+        "Disney+"
+      ]
+    },
+    {
+      "id": "401858523",
+      "name": "Michigan Wolverines at Oregon Ducks",
+      "date": "2026-11-14T20:30Z",
+      "time_pt": "12:30 PM",
+      "time_et": "3:30 PM",
+      "teams": [
+        {
+          "id": "2483",
+          "name": "Oregon Ducks",
+          "side": "home",
+          "rank": 16
+        },
+        {
+          "id": "130",
+          "name": "Michigan Wolverines",
+          "side": "away",
+          "rank": 99
+        }
+      ],
+      "networks": [
+        "FS1"
+      ]
+    },
+    {
+      "id": "401856885",
+      "name": "Texas Longhorns at LSU Tigers",
+      "date": "2026-11-15T00:30Z",
+      "time_pt": "4:30 PM",
+      "time_et": "7:30 PM",
+      "teams": [
+        {
+          "id": "99",
+          "name": "LSU Tigers",
+          "side": "home",
+          "rank": 21
+        },
+        {
+          "id": "251",
+          "name": "Texas Longhorns",
+          "side": "away",
+          "rank": 6
+        }
+      ],
+      "networks": [
+        "ABC"
+      ]
+    }
+  ],
+  "selection": "Six stated matchups across early and late windows for film coverage; no betting ranking.",
+  "teams": [
+    {
+      "id": "2390",
+      "name": "Miami Hurricanes",
+      "side": "home",
+      "rank": 7
+    },
+    {
+      "id": "150",
+      "name": "Duke Blue Devils",
+      "side": "away",
+      "rank": 99
+    },
+    {
+      "id": "238",
+      "name": "Vanderbilt Commodores",
+      "side": "home",
+      "rank": 99
+    },
+    {
+      "id": "333",
+      "name": "Alabama Crimson Tide",
+      "side": "away",
+      "rank": 3
+    },
+    {
+      "id": "245",
+      "name": "Texas A&M Aggies",
+      "side": "home",
+      "rank": 99
+    },
+    {
+      "id": "2633",
+      "name": "Tennessee Volunteers",
+      "side": "away",
+      "rank": 8
+    },
+    {
+      "id": "61",
+      "name": "Georgia Bulldogs",
+      "side": "home",
+      "rank": 1
+    },
+    {
+      "id": "142",
+      "name": "Missouri Tigers",
+      "side": "away",
+      "rank": 22
+    },
+    {
+      "id": "2483",
+      "name": "Oregon Ducks",
+      "side": "home",
+      "rank": 16
+    },
+    {
+      "id": "130",
+      "name": "Michigan Wolverines",
+      "side": "away",
+      "rank": 99
+    },
+    {
+      "id": "99",
+      "name": "LSU Tigers",
+      "side": "home",
+      "rank": 21
+    },
+    {
+      "id": "251",
+      "name": "Texas Longhorns",
+      "side": "away",
+      "rank": 6
+    }
+  ]
+}
