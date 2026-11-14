@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-11-14T03:39:40.034680+00:00",
+  "status": "DEVELOPMENT_ONLY",
+  "tests_passed_local": 110,
+  "features": [
+    "Immutable pregame forecast runs",
+    "Source-bound final-result collection",
+    "Explicit selection-only board",
+    "Frozen target-return paper comparisons"
+  ],
+  "actual_forward_run": {
+    "run_id": "nba-20261114-baseline-v1",
+    "frozen_at": "2026-11-14T03:36:38.295885+00:00",
+    "input_sha256": "49bd69e737419ec24adcbe8552b37d582a200bd2fb06ba813ecb92e953ebd5ca",
+    "model_sha256": "cf4aee238ba36344a90ca052325135b637f10593a734f52838c3507a1dd82b42",
+    "games": 5,
+    "graded": 0,
+    "pending": 5,
+    "source_refresh_errors": 0,
+    "original_forecasts_unchanged": true
+  },
+  "target_semantics": {
+    "total_return_per_unit": 2.0,
+    "net_profit_on_exact_double": 1.0,
+    "default_max_legs": 2,
+    "maximum_legs": 3,
+    "most_negative_price": -700,
+    "independence_default": false,
+    "automatic_wagering": false
+  },
+  "limitations": [
+    "No live Circa quote feed or verified executable parlay provided.",
+    "Baseline probabilities remain unvalidated; positive scenario EV is not proven edge.",
+    "The five captured NBA events are future/pending, not a success sample.",
+    "Paper comparisons may overlap; do not treat them as independent actual tickets.",
+    "Loopback HTTP and escaped HTML tests passed. Browser visual check could not run because Chromium socket creation was blocked.",
+    "Main branch and production remain unchanged."
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "schema": "PF_SPORTS_RESEARCH_STARTUP_V1",
+  "priority": 1,
+  "created_at": "2026-11-14T06:22:41.314Z",
+  "owner": "SHAUN",
+  "scope": "Sports history, research integrity, source provenance and recent lessons; not recovery-bet selection",
+  "history_claim": "A source register and retained-data inventory, not all historical sports-betting material acquired.",
+  "source_register": [
+    {
+      "id": "retained_multisport",
+      "title": "FAMILY four-sport historical archive",
+      "locator": "libfile_3797b7021ab88191bb14224255f70ba5",
+      "status": "ACQUIRED_AND_REPLAYED",
+      "coverage": "7,369 games; 491,187 threshold observations; historical NBA/NFL/NHL/CFB",
+      "note": "Original frozen predictions and failed methods retained. Not a complete history of sports or accepted betting prices."
+    },
+    {
+      "id": "retained_nfl",
+      "title": "FAMILY NFL information pack",
+      "locator": "family_research/nfl_information_v1/README.md",
+      "status": "ACQUIRED_PREVIOUSLY_DOCUMENTATION_VERIFIED",
+      "coverage": "106,069 source rows in 2023\u20132024 development data",
+      "note": "Player, tracking-summary and participation rows are not independent games. Protected later holdouts remain closed."
+    },
+    {
+      "id": "retained_college",
+      "title": "FAMILY college play-context pack",
+      "locator": "family_research/college_play_context_20261030_v1/README.md",
+      "status": "ACQUIRED_PREVIOUSLY_DOCUMENTATION_VERIFIED",
+      "coverage": "56 games; 9,897 play records; 1,706 player-category rows",
+      "note": "No all-player routes or individual coverage assignments."
+    },
+    {
+      "id": "nba_official",
+      "title": "NBA official statistical history",
+      "url": "https://pr.nba.com/nba-stats-sap/",
+      "status": "OFFICIAL_RELEASE_READ_NOT_NEW_DATA_IMPORT",
+      "coverage": "2013 release describes historical NBA box scores from 1946\u201347",
+      "note": "Verify exact endpoint coverage and usage terms separately; no bulk data acquisition claimed."
+    },
+    {
+      "id": "nflverse",
+      "title": "nflverse data and tools",
+      "url": "https://nflverse.nflverse.com/",
+      "status": "INDEX_READ_NOT_NEW_DATA_IMPORT",
+      "coverage": "Documentation describes play-by-play back to 1999",
+      "note": "Code license differs from underlying data rights. Do not open protected cohorts automatically."
+    },
+    {
+      "id": "retrosheet",
+      "title": "Retrosheet event-file index",
+      "url": "https://www.retrosheet.org/game.htm",
+      "status": "INDEX_READ_NOT_NEW_DATA_IMPORT",
+      "coverage": "Year-labelled event files and box-score sources; completeness varies",
+      "note": "Record discrepancies, reconstruction status and attribution before any later import."
+    },
+    {
+      "id": "loc_collection",
+      "title": "Chronicling America collection",
+      "url": "https://www.loc.gov/collections/chronicling-america/about-this-collection/",
+      "status": "SEARCH_METADATA_VERIFIED_DIRECT_PAGE_BLOCKED",
+      "coverage": "Selected historic newspapers through 1963",
+      "note": "Collection is not every newspaper; no full corpus acquisition or OCR review claimed."
+    },
+    {
+      "id": "loc_blacksox",
+      "title": "Chicago Black Sox newspaper research guide",
+      "url": "https://guides.loc.gov/chronicling-america-chicago-black-sox-scandal",
+      "status": "FINDING_AID_READ",
+      "coverage": "1919\u20131921 event chronology and source pointers",
+      "note": "Useful historical context; not evidence for a current match prediction."
+    },
+    {
+      "id": "loc_worldseries",
+      "title": "World Series newspaper articles, 1903\u20131922",
+      "url": "https://guides.loc.gov/chronicling-america-baseball-world-series/selected-articles",
+      "status": "FINDING_AID_READ",
+      "coverage": "Dated newspaper-title/page references",
+      "note": "Headline metadata is not full article text or numerical game data."
+    },
+    {
+      "id": "paper_1903",
+      "title": "The Evening World, 2 October 1903, page 12",
+      "url": "https://www.loc.gov/resource/sn83030193/1903-10-02/ed-1/?sp=12",
+      "status": "CATALOGUED_PAGE_FETCH_BLOCKED",
+      "coverage": "Pregame newspaper reference",
+      "note": "Host returned 403. Article pixels/OCR not read."
+    },
+    {
+      "id": "paper_1912",
+      "title": "Honolulu Star-Bulletin, 10 October 1912, page 7",
+      "url": "https://www.loc.gov/resource/sn82014682/1912-10-10/ed-2/?sp=7",
+      "status": "CATALOGUED_PAGE_FETCH_BLOCKED",
+      "coverage": "Contemporary World Series reporting",
+      "note": "Host returned 403. Article pixels/OCR not read."
+    },
+    {
+      "id": "paper_1921",
+      "title": "The Evening World, 4 August 1921, page 18",
+      "url": "https://www.loc.gov/resource/sn83030193/1921-08-04/ed-1/?sp=18",
+      "status": "CATALOGUED_PAGE_FETCH_BLOCKED",
+      "coverage": "Black Sox ban illustration cited by LOC",
+      "note": "Host returned 403. No image or OCR acquisition claimed."
+    },
+    {
+      "id": "hall_blacksox",
+      "title": "Black Sox Scandal\u2014American League Records, BA MSS 16",
+      "url": "https://baseballhall.org/discover-more/digital-collection/ba-mss-16",
+      "status": "FINDING_AID_READ_COLLECTION_NOT_COPIED",
+      "coverage": "1914\u20131969; bulk 1919\u20131921; correspondence, trial material and clippings",
+      "note": "Finding aid states written permission required for copying. No collection copied and nobody contacted."
+    },
+    {
+      "id": "cjr_media",
+      "title": "All In\u2014Columbia Journalism Review",
+      "url": "https://www.cjr.org/special_report/sports-betting.php",
+      "status": "ARTICLE_READ_SUMMARY_ONLY",
+      "coverage": "2 August 2021 reporting on sports-media gambling conflicts",
+      "note": "Treat publicity, commercial incentives and anecdotes separately from tested performance. No full article reproduction."
+    },
+    {
+      "id": "paperspast_1913_star",
+      "title": "Suppressing Football Betting \u2014 Evening Star, 1 March 1913, page 5",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ESD19130301.2.39",
+      "status": "SEARCH_OCR_EXCERPT_READ_SCAN_NOT_VERIFIED",
+      "coverage": "Contemporary report on football coupon betting and an Edinburgh fine",
+      "note": "National Library of New Zealand archive. OCR has visible errors. Store historical-report attribution; do not treat as a current rule or performance dataset. Reuse rights require checking; no full text copied."
+    },
+    {
+      "id": "paperspast_1913_telegraph",
+      "title": "Football Betting \u2014 Daily Telegraph (Napier), 26 February 1913, page 5",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/DTN19130226.2.46",
+      "status": "SEARCH_OCR_EXCERPT_READ_SCAN_NOT_VERIFIED",
+      "coverage": "Contemporary report on Football League warnings and coupon-betting prosecutions",
+      "note": "National Library of New Zealand archive. The OCR is imperfect; the source scan was not visually verified. No predictive claim or full text reproduction."
+    }
+  ],
+  "recent_lessons": [
+    {
+      "id": "execution_not_presence",
+      "lesson": "Code and data being present is not proof they were executed.",
+      "evidence": "13NOV branch/data-flow audit; 174-game NBA run bypassed retained EDGE/RED TEAM."
+    },
+    {
+      "id": "fixed_contracts",
+      "lesson": "Preserve exact markets and thresholds across revisions.",
+      "evidence": "13NOV Wembanyama 2+ blocks hit, while 20+/30+ points missed; Jerome 15+ hit, 18+ missed."
+    },
+    {
+      "id": "both_controls",
+      "lesson": "Keep removed winners and removed losers in the audit.",
+      "evidence": "13NOV replacements and all 36 distinct recovered contracts retained."
+    },
+    {
+      "id": "money_separate",
+      "lesson": "Selection hit rate, model accuracy and accepted-ticket cash results are different records.",
+      "evidence": "05\u201313NOV selected-edition records and incomplete accepted-ticket receipts; do not infer cash ROI."
+    },
+    {
+      "id": "source_clock",
+      "lesson": "Historical records require honest information timing and cohort labels.",
+      "evidence": "Day-only NBA/NHL archive rows use a labelled conservative ordering bound; no verified kickoff claim."
+    },
+    {
+      "id": "small_sample",
+      "lesson": "Small samples and raw team averages cannot justify precise confidence.",
+      "evidence": "13NOV college selections used 3\u20134-game samples; missing availability and defender tracking persisted."
+    },
+    {
+      "id": "test_not_guarantee",
+      "lesson": "Passing software tests and generating many scenarios do not validate predictions.",
+      "evidence": "Original models, integrity tests and all observed failures kept separate."
+    },
+    {
+      "id": "learn_without_retuning",
+      "lesson": "Log each defect and test its repair; do not silently tune on results already inspected.",
+      "evidence": "Date-adapter failure retained; corrected adapter and subsequent historical run have distinct receipts."
+    },
+    {
+      "id": "research_sides",
+      "lesson": "Keep proposed explanations separate from challenges until both records are frozen.",
+      "evidence": "SHAUN directive 13NOV2026: SHAUN/NED creation versus CLINT/JO challenge. Named roles are assignments, not execution claims."
+    }
+  ],
+  "simulation_teams": {
+    "creation": {
+      "label": "SHAUN / NED",
+      "members": [
+        "SHAUN",
+        "NED",
+        "REILEY",
+        "AYA",
+        "SEAN",
+        "PRESTON",
+        "PONYO",
+        "GOYA",
+        "DAN",
+        "JOSH",
+        "SHAY",
+        "KELLAN",
+        "MYKENNA",
+        "VERNON"
+      ],
+      "tasks": [
+        "Develop testable alternative explanations for observed errors",
+        "Identify data-quality, missingness and execution defects",
+        "Keep every proposed change frozen before evaluation"
+      ]
+    },
+    "challenge": {
+      "label": "CLINT / JO",
+      "members": [
+        "CLINT",
+        "JO",
+        "JERRY",
+        "JONNY",
+        "PAULA",
+        "NANDO",
+        "RUBY",
+        "ROCKY",
+        "STAN",
+        "LULU",
+        "CHILI",
+        "HOP",
+        "BILL",
+        "NOAH",
+        "BRANDON",
+        "AP",
+        "JIRA",
+        "MOM"
+      ],
+      "tasks": [
+        "Challenge evidence timing, comparability, leakage and counterexamples",
+        "Apply the same declared checks to both successful and failed cases",
+        "Evaluate sealed outputs without rewriting original hypotheses"
+      ]
+    },
+    "notes": [
+      "Simulation/research assignment overlay only; permanent organizational parents preserved.",
+      "BILL and NOAH perform fixed post-seal checks, not advocacy for a preferred result.",
+      "JO is the existing named role; no new Jo Ann identity created from dictation.",
+      "Assignments do not claim named people or independent agents executed."
+    ]
+  },
+  "startup_order": [
+    "Load current MATCHUP_HANDOFF.md and this sports research front.",
+    "For the next NCAA batch, load latest_ncaa_batch: 14NOV2026 slate, player cards, observed film and pending verification.",
+    "Read recent lessons and preserve exact original contracts.",
+    "Read the current source register and its acquisition status.",
+    "Recover and execute the relevant actual program with receipts.",
+    "Keep named roles, source access, software execution and predictive validation separate.",
+    "Append the complete operational roster after each command sheet."
+  ],
+  "boundaries": [
+    "No wagers, purchases, outreach, calendar changes or paid workers.",
+    "No claimed complete corpus, guaranteed winners or validated betting edge.",
+    "No protected holdout opened by a broad request for all history.",
+    "Old newspaper narratives are historical evidence, not automatic predictive features."
+  ],
+  "sheet_information_contract": {
+    "purpose": "Transparent sports research and paper-result evaluation; no promised daily return or recovery staking",
+    "required_sections": [
+      "Exact event, league, start time, timezone, market and settlement contract",
+      "Source links, publication/capture times, evidence cutoff and missing/conflicting facts",
+      "Verified lineup and workload facts kept separate from inferred scenarios",
+      "Opponent/unit evidence and explicit sample/comparability limits",
+      "Original model version, input hashes, execution receipts and uncertainty labels",
+      "Frozen original forecasts, all outcomes, corrections and excluded/ungraded cases",
+      "Selection, ticket and cash records kept separate; unknown prices or payouts remain unknown",
+      "Full person/role/system execution roster with evidence-backed colors"
+    ],
+    "validation_only": [
+      "Forward paper evaluation before financial reliance",
+      "No invented win probabilities or certainty labels",
+      "No sizing, additional legs or selected markets driven by daily return targets"
+    ],
+    "profit_goals": "Daily doubling or dependable 10\u201350% daily returns are not supported by the available evidence."
+  },
+  "operator_clarification": "SHAUN states frustration and stress about losing, not current money pressure. Do not infer finances from emotion.",
+  "film_review_workbench": {
+    "command": "python -m family film-review",
+    "documentation": "docs/FILM_REVIEW.md",
+    "catalog": "research/video_library/CATALOG.json",
+    "scope": [
+      "NBA",
+      "NFL",
+      "NCAA football"
+    ],
+    "stages": [
+      "source hash and exact clip locator",
+      "separate observation and interpretation",
+      "two labeled reviewer submissions",
+      "seal before comparison",
+      "retain disagreements and unavailable evidence"
+    ],
+    "notes": "Real frame-sampled clips are separate from the synthetic demo. No automatic video model, independent reviewer execution, forecast update or current betting recommendation."
+  },
+  "latest_ncaa_batch": {
+    "id": "NCAA_20261114_B02",
+    "target_date": "2026-11-14",
+    "timezone": "America/Los_Angeles",
+    "receipt": "research/video_library/ncaa_20261114/BATCH_RECEIPT.json",
+    "players": "research/video_library/ncaa_20261114/PLAYER_CARDS.json",
+    "priority": "Read the 56-game slate and 12-team player/film packet before the next NCAA batch. Review failures and full drives, resolve the flagged stat line, and verify current availability.",
+    "counts": {
+      "slate_games": 56,
+      "teams": 12,
+      "player_cards": 48,
+      "new_frame_sampled_clips": 24
+    },
+    "status": "Single-review frame samples; no validated predictive or recurring pattern claim."
+  }
+}

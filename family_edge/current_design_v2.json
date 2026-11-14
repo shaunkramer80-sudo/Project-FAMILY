@@ -1,0 +1,150 @@
+{
+  "mission": "PROJECT_DIAMOND_COA_V2_DESIGN_LOCK",
+  "action": "REGISTER_APPROVED_REFERENCE",
+  "status": "DESIGN_APPROVED",
+  "version": "V2.0",
+  "target": "/TREE_OF_KNOWLEDGE/PROJECT_DIAMOND/COA/V2/",
+  "visual_design": "LOCKED_V2",
+  "authority": "Explicit SHOTIME directive 2026-10-18",
+  "reference": {
+    "original_name": "Project Diamond Analytics Dashboard(2).png",
+    "library_file_id": "libfile_6ecb83c33dcc8191b83da1a0064689a7",
+    "file_id": "file_00000000649881f582e98ae018557392",
+    "registered_copy": "PROJECT_DIAMOND_COA_V2_MASTER.png",
+    "sha256": "194de5efd1fdde5cdcbb254d5560f4af8c81f7ec19550d113a73fc24288f94dc",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "visually_inspected": true
+  },
+  "identity": {
+    "project": "PROJECT DIAMOND",
+    "document": "DAILY PREDICTIVE INTELLIGENCE",
+    "layout": "IPHONE_PORTRAIT",
+    "style": "CINEMATIC_METALLIC_VAULT",
+    "background": "DARK_NAVY_BLACK",
+    "player_photographs": "PROHIBITED"
+  },
+  "visual_lock": [
+    "Gold Vault with actual bank-vault architecture",
+    "Prominent blue Diamond of the Day",
+    "Light brushed silver bars",
+    "Bright metallic gold bars",
+    "Darker polished platinum bars",
+    "Bold three-dimensional projection markers",
+    "Maximum usable space and readable text",
+    "Minimal decorative dead space",
+    "Team insignia permitted; player images prohibited"
+  ],
+  "sections": {
+    "01": "GOLD_VAULT",
+    "02": "PLATINUM_PICKS",
+    "03": "PLAYER_PROP_BOARD",
+    "04": "PARLAY_BUILDER",
+    "feature": "ONE_DIAMOND_OF_THE_DAY",
+    "support": "WHAT_PROJECT_DIAMOND_SEES"
+  },
+  "gold_vault": {
+    "count": 12,
+    "requirements": [
+      "Separate projected team and opponent scores",
+      "Identify matchup and sport",
+      "Model fair moneyline and win probability",
+      "Public moneyline and watch/hold status",
+      "Explain all abbreviations",
+      "Preserve evidence and source timestamps"
+    ]
+  },
+  "platinum_picks": {
+    "count": 3
+  },
+  "player_prop_board": {
+    "player_count": 20,
+    "tiers": [
+      "SILVER",
+      "GOLD",
+      "PLATINUM"
+    ],
+    "retain": [
+      "Player and team",
+      "Statistical category",
+      "Projected result",
+      "Historical sample size",
+      "Tier thresholds",
+      "Estimated hit percentages"
+    ],
+    "slider_rules": [
+      "Exactly one bold projection marker per player inside corresponding tier",
+      "Position by progress within explicit tier range",
+      "Mahomes example 251 yards: platinum near left edge",
+      "Stafford example 334 yards: platinum farther right",
+      "Preserve numerical projection and threshold data",
+      "No separate marker column",
+      "Clearly distinguish silver from platinum"
+    ],
+    "threshold_rules": [
+      "Verified sportsbook ladders where available",
+      "Never assume identical market increments",
+      "25-yard passing bands when applicable",
+      "Flag unavailable or unverified sportsbook lines",
+      "Do not invent an upper range for open-ended tiers; require explicit display scale and disclose overflow"
+    ]
+  },
+  "parlay_builder": {
+    "leg_counts": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "labels": {
+      "5": "SAFEST_TICKET",
+      "6": "SOLID_VALUE",
+      "7": "BALANCED_PLAY",
+      "8": "AGGRESSIVE",
+      "9": "VERY_AGGRESSIVE",
+      "10": "MOONSHOT"
+    },
+    "construction": [
+      "Prefer stronger supported probabilities",
+      "Use all tiers strategically",
+      "Avoid unnecessary low-probability platinum legs",
+      "Avoid duplicated selections; preserve existing distinct-leg requirements",
+      "Check shared-game and player correlations",
+      "Joint probabilities only where defensible",
+      "Never blindly multiply dependent probabilities",
+      "Payout only with verified odds and supported combination pricing",
+      "Never promise a million-dollar return",
+      "Labels are comparative design categories, not safety guarantees"
+    ]
+  },
+  "data_integrity": [
+    "Approved image is design only, not predictive evidence",
+    "Do not invent odds, outcomes or hit probabilities",
+    "Preserve original verified data",
+    "Flag mismatches and unknowns",
+    "No automatic calibration claims",
+    "No release of unverified picks as confirmed",
+    "Experimental predictions remain explicitly experimental",
+    "Existing market restrictions remain in force, including no college player props"
+  ],
+  "change_control": {
+    "future_game_data": "DYNAMIC",
+    "projection_markers": "DATA_DRIVEN",
+    "modification": "REQUIRES_USER_APPROVAL",
+    "historical_versions": "PRESERVE",
+    "independent_validation": "REQUIRED_FOR_RELEASE",
+    "precedence": "Written V2 rules govern dynamic data and marker placement; reference governs visual structure and styling",
+    "previous_reference_preserved": "libfile_20219d3947288191829d81b970c658f2"
+  },
+  "implementation_status": "REFERENCE_AND_CONTRACT_REGISTERED; no renderer implementation or release certification in this task",
+  "observed_example_limitations": [
+    "Illustrated probabilities and payouts not validated",
+    "Example marker/threshold mismatches must not become rendering rules",
+    "Example leg IDs and counts must be validated from structured records in future output"
+  ],
+  "activation_scope": "Sessions loading this registry and updated handoff; no automatic account-wide synchronization claimed"
+}

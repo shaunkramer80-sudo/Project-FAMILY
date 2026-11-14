@@ -1,5 +1,6 @@
 """Read-only LOCAL dashboard. No auth; intentionally listens on loopback ONLY."""
 import json
+import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from html import escape
 from pathlib import Path
@@ -19,11 +20,58 @@ def render(state):
 </style></head><body><header><div class="kicker">JOINT BASE FAMILY / ENGINEERING</div><h1>PROJECT FAMILY</h1><small>Research prototype • local read-only dashboard • refresh 30 seconds</small></header><div class="status"><div class="tile"><label>FORTRESS</label><strong>HOLD</strong></div><div class="tile"><label>VAULT</label><strong>NO PROMOTION</strong></div><div class="tile"><label>LEDGER ENTRIES</label><strong>{events if events is not None else 'UNKNOWN'}</strong></div><div class="tile"><label>CHAIN CHECK</label><strong style="font-size:13px">{escape(integrity)}</strong></div></div><p class="note">Source records are not automatically verified. Named personnel are organizational assignments, not active software agents or authenticated signers. This page does not place wagers, publish forecasts, or release assets.</p><h2>Release gates — default deny</h2>{gates}<p class="footer">Data stays in the local ledger. Do not expose this unauthenticated dashboard to the public internet.</p></body></html>'''
 
 
-def create_local_server(ledger: Ledger, port: int = 0):
+def create_local_server(ledger: Ledger, port: int = 0, ticket_store=None, forecast_store=None):
     """Create an unauthenticated loopback-only server for local development/testing."""
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
+            allowed = {f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}'}
+            host = self.headers.get('Host', '').lower()
+            origin = self.headers.get('Origin')
+            if host not in allowed or origin is not None and origin not in {'http://' + value for value in allowed}:
+                self.send_error(403, 'Local host and origin required')
+                return
             path = urlparse(self.path).path
+            if path in {'/forecasts', '/api/forecasts'} or path.startswith('/board/'):
+                from .forecast_store import ForecastStore
+                from .decision_board import render_runs, render_board
+                try:
+                    store = ForecastStore(forecast_store or Path('runtime/forecasts'))
+                    if path.startswith('/board/'):
+                        body = render_board(store.board(path[len('/board/'):])).encode()
+                    else:
+                        reports = store.summaries()
+                        body = json.dumps(reports).encode() if path=='/api/forecasts' else render_runs(reports).encode()
+                except (ValueError, OSError, sqlite3.Error):
+                    self.send_error(503, 'Forecast store unavailable or invalid')
+                    return
+                self.send_response(200)
+                self.send_header('Content-Type','application/json; charset=utf-8' if path=='/api/forecasts' else 'text/html; charset=utf-8')
+                self.send_header('Content-Length',str(len(body)))
+                self.send_header('Cache-Control','no-store')
+                self.send_header('X-Content-Type-Options','nosniff')
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            if path in {'/tickets', '/api/tickets'}:
+                from .tickets import TicketStore
+                from .ticket_audit import audit_tickets
+                from .ticket_board import render as render_tickets
+                try:
+                    snapshot = TicketStore(ticket_store or Path('runtime/tickets')).snapshot()
+                    audit = audit_tickets(snapshot)
+                    body = (json.dumps(dict(snapshot, audit=audit), indent=2).encode()
+                            if path == '/api/tickets' else render_tickets(snapshot).encode())
+                except ValueError:
+                    self.send_error(503, 'Ticket integrity or input failure')
+                    return
+                self.send_response(200)
+                self.send_header('Content-Type', 'application/json; charset=utf-8' if path == '/api/tickets' else 'text/html; charset=utf-8')
+                self.send_header('Content-Length', str(len(body)))
+                self.send_header('Cache-Control', 'no-store')
+                self.send_header('X-Content-Type-Options', 'nosniff')
+                self.end_headers()
+                self.wfile.write(body)
+                return
             if path not in {'/', '/api/status'}:
                 self.send_error(404)
                 return
@@ -42,8 +90,8 @@ def create_local_server(ledger: Ledger, port: int = 0):
     return ThreadingHTTPServer(('127.0.0.1', port), Handler)
 
 
-def run(ledger: Ledger, port: int):
-    srv = create_local_server(ledger, port)
+def run(ledger: Ledger, port: int, ticket_store=None, forecast_store=None):
+    srv = create_local_server(ledger, port, ticket_store, forecast_store)
     print(f"LOCAL dashboard: http://127.0.0.1:{port} (Ctrl+C to stop)", flush=True)
     try:
         srv.serve_forever()

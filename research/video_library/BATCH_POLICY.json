@@ -1,0 +1,26 @@
+{
+  "schema": "PF_VIDEO_BATCH_POLICY_V1",
+  "scope": [
+    "NBA",
+    "NFL",
+    "NCAA football"
+  ],
+  "sequence": [
+    "catalog metadata once",
+    "deduplicate media URL and byte hash",
+    "freeze a question and comparison sampling rule",
+    "extract time-stamped frame samples in batches",
+    "inspect actual samples",
+    "record visible actions separately from interpretations",
+    "independent second review before reconciliation"
+  ],
+  "batch_controls": {
+    "maximum_concurrent_transfers": 2,
+    "maximum_clips_per_review_batch": 8,
+    "automatic_predictions": false,
+    "automatic_model_training": false,
+    "scheduled_run_created": false
+  },
+  "selection_bias": "Highlights favor memorable outcomes. Next cases must include failures and full possessions; frequency cannot be inferred from this collection.",
+  "protection": "NFL 2025+ and named protected cohorts remain closed. No calendar, payment, outreach or wager."
+}

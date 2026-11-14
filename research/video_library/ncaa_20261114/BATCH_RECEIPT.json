@@ -1,0 +1,75 @@
+{
+  "schema": "PF_NCAA_FILM_BATCH_V1",
+  "batch_id": "NCAA_20261114_B02",
+  "created_at": "2026-11-14T06:51:28.126510+00:00",
+  "cutoff": "2026-11-14T06:44:26.495362+00:00",
+  "target_date": "2026-11-14",
+  "timezone": "America/Los_Angeles",
+  "slate_games": 56,
+  "research_matchups": 6,
+  "teams": 12,
+  "roster_entries": 1398,
+  "player_cards": 48,
+  "source_game_summaries": 21,
+  "cataloged_clips": 93,
+  "frame_sampled_clips": 24,
+  "review_cases": 15,
+  "sub_batches": [
+    [
+      "50343526",
+      "50343176",
+      "50411051",
+      "50410291",
+      "50412772",
+      "50272835",
+      "50413952",
+      "50413901"
+    ],
+    [
+      "50415805",
+      "50416546",
+      "50414882",
+      "50413421",
+      "50338703",
+      "50337407",
+      "50413470",
+      "50410931"
+    ],
+    [
+      "50269600",
+      "50269377",
+      "50269602",
+      "50342082",
+      "50410532",
+      "50413658",
+      "50267661",
+      "50342896"
+    ]
+  ],
+  "original_source_files": 16,
+  "transcoded_windows": 8,
+  "recovered_acquisition_cap_failures": 8,
+  "source_stat_lines_flagged": 1,
+  "full_games_watched": 0,
+  "second_reviews_completed": 0,
+  "validated_patterns": 0,
+  "current_availability_confirmed": 0,
+  "fixes": [
+    "Requested explicit schedule page size after default cap returned 25",
+    "Corrected Ole Miss-Oklahoma to 14NOV 1:15 PM PT with two school announcements",
+    "Requested explicit current-season roster page size",
+    "Distinct QB/RB/receiver role cards from recent recorded participation",
+    "Exact full-name match rejects surname-only and misspelled near-matches",
+    "Added failed-play word forms for later candidate collection",
+    "Flagged contradictory source stat lines without silently repairing them"
+  ],
+  "unresolved": [
+    "Independent review",
+    "Game-day availability and confirmed starting lineups",
+    "Highlight-selection bias and missing full-drive denominator",
+    "Flagged stat lines require original-box-score verification",
+    "No validated forecast effect or recurring coaching pattern"
+  ],
+  "outcomes": "Completed descriptive film/player research only. No predictions or wager execution.",
+  "next_command": "Run the next NCAA film build for Saturday 14NOV2026: review failed plays and complete drives for these 12 teams, verify current availability, resolve flagged stats, and append source-linked lessons without changing prior records."
+}

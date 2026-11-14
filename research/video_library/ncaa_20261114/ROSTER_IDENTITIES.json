@@ -1,0 +1,8498 @@
+[
+  {
+    "team_id": "2390",
+    "team": "Miami Hurricanes",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster?season=2026&limit=200",
+    "count": 117,
+    "players": [
+      {
+        "id": "5141356",
+        "name": "Seuseu Alofaituli",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5110100",
+        "name": "Judd Anderson",
+        "jersey": "15",
+        "position": "QB"
+      },
+      {
+        "id": "4804878",
+        "name": "Cooper Barkate",
+        "jersey": "18",
+        "position": "WR"
+      },
+      {
+        "id": "5168278",
+        "name": "Joe Borchers",
+        "jersey": "18",
+        "position": "QB"
+      },
+      {
+        "id": "5245125",
+        "name": "Israel Briggs",
+        "jersey": "14",
+        "position": "TE"
+      },
+      {
+        "id": "5156998",
+        "name": "CharMar Brown",
+        "jersey": "6",
+        "position": "RB"
+      },
+      {
+        "id": "5141389",
+        "name": "Max Buchanan",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "5226970",
+        "name": "Brennan Burton",
+        "jersey": "40",
+        "position": "WR"
+      },
+      {
+        "id": "5198250",
+        "name": "Demetrius Campbell",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5158979",
+        "name": "Jackson Cantwell",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5226971",
+        "name": "Hunter Carver",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "4921109",
+        "name": "Jackson Carver",
+        "jersey": "85",
+        "position": "TE"
+      },
+      {
+        "id": "4923056",
+        "name": "Johnathan Cline",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5161816",
+        "name": "Dereon Coleman",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5271182",
+        "name": "Ben Congdon",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5165758",
+        "name": "Brenden Cook",
+        "jersey": "37",
+        "position": "WR"
+      },
+      {
+        "id": "5273716",
+        "name": "Joel Ervin",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5263007",
+        "name": "Tyran Evans",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "4870736",
+        "name": "Mark Fletcher Jr.",
+        "jersey": "4",
+        "position": "RB"
+      },
+      {
+        "id": "5460678",
+        "name": "Micheleau Frederique",
+        "jersey": "38",
+        "position": "WR"
+      },
+      {
+        "id": "5141467",
+        "name": "Luka Gilbert",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5306780",
+        "name": "Vinny Gonzalez",
+        "jersey": "18",
+        "position": "QB"
+      },
+      {
+        "id": "4445579",
+        "name": "Jacob Hawks",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "4870842",
+        "name": "Vandrevius Jacobs",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5079503",
+        "name": "Elija Lofton",
+        "jersey": "9",
+        "position": "TE"
+      },
+      {
+        "id": "5159950",
+        "name": "Kolby Luna",
+        "jersey": "22",
+        "position": "WR"
+      },
+      {
+        "id": "5159947",
+        "name": "Riply Luna",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5079591",
+        "name": "Jordan Lyle",
+        "jersey": "2",
+        "position": "RB"
+      },
+      {
+        "id": "5160496",
+        "name": "Javian Mallory",
+        "jersey": "21",
+        "position": "RB"
+      },
+      {
+        "id": "5146893",
+        "name": "Cole McConathy II",
+        "jersey": "86",
+        "position": "TE"
+      },
+      {
+        "id": "4896339",
+        "name": "Matthew McCoy",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5121169",
+        "name": "Darian Mensah",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "4921440",
+        "name": "Jamal Meriweather",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5142325",
+        "name": "Juan Minaya",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5141593",
+        "name": "Joshua Moore",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5276674",
+        "name": "Gavin Mueller",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "4685484",
+        "name": "Jack Nickel",
+        "jersey": "84",
+        "position": "TE"
+      },
+      {
+        "id": "5141605",
+        "name": "Luke Nickel",
+        "jersey": "5",
+        "position": "QB"
+      },
+      {
+        "id": "4870875",
+        "name": "Samson Okunlola",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "5211183",
+        "name": "Milan Parris",
+        "jersey": "19",
+        "position": "WR"
+      },
+      {
+        "id": "5162723",
+        "name": "Canon Pickett",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "5164331",
+        "name": "Girard Pringle Jr.",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "5226978",
+        "name": "Dylan Reiman",
+        "jersey": "82",
+        "position": "TE"
+      },
+      {
+        "id": "4682510",
+        "name": "Ryan Rodriguez",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "5168292",
+        "name": "Owen Ruskavich",
+        "jersey": "44",
+        "position": "TE"
+      },
+      {
+        "id": "5304420",
+        "name": "Ralph Scroggins",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5210477",
+        "name": "Vance Spafford",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "5162720",
+        "name": "JJ Sparks",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5226983",
+        "name": "Nick Thomas",
+        "jersey": "33",
+        "position": "WR"
+      },
+      {
+        "id": "5159175",
+        "name": "Malachi Toney",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5164365",
+        "name": "Daylyn Upshaw",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5226984",
+        "name": "Yerovi Valdes Alfonso",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "5150904",
+        "name": "Cam Vaughn",
+        "jersey": "17",
+        "position": "WR"
+      },
+      {
+        "id": "5098610",
+        "name": "Terrell Walden II",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "5142321",
+        "name": "Chris Wheatley-Humphrey",
+        "jersey": "25",
+        "position": "RB"
+      },
+      {
+        "id": "5226985",
+        "name": "Jack Whitehouse",
+        "jersey": "35",
+        "position": "RB"
+      },
+      {
+        "id": "5198284",
+        "name": "Jaden Wilkerson",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5200381",
+        "name": "Somourian Wingo",
+        "jersey": "12",
+        "position": "WR"
+      },
+      {
+        "id": "5270907",
+        "name": "Rhys Woodrow",
+        "jersey": "57",
+        "position": "OL"
+      },
+      {
+        "id": "5141368",
+        "name": "Ja'Boree Antoine",
+        "jersey": "16",
+        "position": "DB"
+      },
+      {
+        "id": "5328806",
+        "name": "Takai Azziz",
+        "jersey": "36",
+        "position": "DB"
+      },
+      {
+        "id": "5244036",
+        "name": "Tyson Bacon",
+        "jersey": "44",
+        "position": "DL"
+      },
+      {
+        "id": "5141370",
+        "name": "Armondo Blount",
+        "jersey": "18",
+        "position": "DL"
+      },
+      {
+        "id": "5078098",
+        "name": "Kamal Bonner",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "4870650",
+        "name": "Damari Brown",
+        "jersey": "2",
+        "position": "DB"
+      },
+      {
+        "id": "5271212",
+        "name": "Karsten Busch",
+        "jersey": "38",
+        "position": "LB"
+      },
+      {
+        "id": "5161808",
+        "name": "Jordan Campbell",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5167747",
+        "name": "Jarquez Carter",
+        "jersey": "91",
+        "position": "DL"
+      },
+      {
+        "id": "5161813",
+        "name": "Asharri Charles",
+        "jersey": "13",
+        "position": "DL"
+      },
+      {
+        "id": "5279410",
+        "name": "Isaac Chukwurah",
+        "jersey": "52",
+        "position": "DL"
+      },
+      {
+        "id": "5168282",
+        "name": "Samuel Coufal",
+        "jersey": "92",
+        "position": "DL"
+      },
+      {
+        "id": "5219069",
+        "name": "Keona Davis",
+        "jersey": "97",
+        "position": "DL"
+      },
+      {
+        "id": "5142262",
+        "name": "Dylan Day",
+        "jersey": "23",
+        "position": "DB"
+      },
+      {
+        "id": "5259295",
+        "name": "JJ Dunnigan",
+        "jersey": "25",
+        "position": "DB"
+      },
+      {
+        "id": "5271171",
+        "name": "Justin Edwards",
+        "jersey": "32",
+        "position": "LB"
+      },
+      {
+        "id": "5295127",
+        "name": "Chris Ewald Jr.",
+        "jersey": "20",
+        "position": "DB"
+      },
+      {
+        "id": "5298737",
+        "name": "Bryce Fitzgerald",
+        "jersey": "3",
+        "position": "DB"
+      },
+      {
+        "id": "5226976",
+        "name": "Romanas Frederique Jr.",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5160492",
+        "name": "Brody Jennings",
+        "jersey": "15",
+        "position": "DB"
+      },
+      {
+        "id": "5271176",
+        "name": "DeAnthony Lafayette",
+        "jersey": "88",
+        "position": "DL"
+      },
+      {
+        "id": "5168310",
+        "name": "Braylon Lamar",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "5126999",
+        "name": "Marquise Lightfoot",
+        "jersey": "8",
+        "position": "DL"
+      },
+      {
+        "id": "5127735",
+        "name": "Xavier Lucas",
+        "jersey": "6",
+        "position": "DB"
+      },
+      {
+        "id": "5079564",
+        "name": "Ryan Mack",
+        "jersey": "27",
+        "position": "DB"
+      },
+      {
+        "id": "5141569",
+        "name": "Ezekiel Marcelin Jr.",
+        "jersey": "17",
+        "position": "LB"
+      },
+      {
+        "id": "4916996",
+        "name": "Ahmad Moten Sr.",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5289268",
+        "name": "Logan Nagle",
+        "jersey": "42",
+        "position": "DL"
+      },
+      {
+        "id": "5198317",
+        "name": "Mykah Newton",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "4919038",
+        "name": "Ethan O'Connor",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5079565",
+        "name": "Booker Pickett Jr.",
+        "jersey": "33",
+        "position": "DL"
+      },
+      {
+        "id": "5217147",
+        "name": "Camdin Portis",
+        "jersey": "21",
+        "position": "DB"
+      },
+      {
+        "id": "5150903",
+        "name": "Zechariah Poyser",
+        "jersey": "7",
+        "position": "DB"
+      },
+      {
+        "id": "5132631",
+        "name": "Cam Pruitt",
+        "jersey": "4",
+        "position": "LB"
+      },
+      {
+        "id": "5181240",
+        "name": "Cortez Redding",
+        "jersey": "37",
+        "position": "DB"
+      },
+      {
+        "id": "5226979",
+        "name": "Casey Rizzi",
+        "jersey": "39",
+        "position": "LB"
+      },
+      {
+        "id": "4840127",
+        "name": "Tyler Rowe",
+        "jersey": "43",
+        "position": "DB"
+      },
+      {
+        "id": "5295891",
+        "name": "Fred Sainteus",
+        "jersey": "93",
+        "position": "DL"
+      },
+      {
+        "id": "5079678",
+        "name": "Justin Scott",
+        "jersey": "5",
+        "position": "DL"
+      },
+      {
+        "id": "5214513",
+        "name": "Herbert Scroggins III",
+        "jersey": "31",
+        "position": "DL"
+      },
+      {
+        "id": "4682490",
+        "name": "Chase Smith",
+        "jersey": "9",
+        "position": "LB"
+      },
+      {
+        "id": "5212622",
+        "name": "Keshawn Stancil",
+        "jersey": "40",
+        "position": "DL"
+      },
+      {
+        "id": "5226981",
+        "name": "Stone Stroud",
+        "jersey": "47",
+        "position": "DB"
+      },
+      {
+        "id": "4712326",
+        "name": "Isaiah Taylor",
+        "jersey": "28",
+        "position": "DB"
+      },
+      {
+        "id": "5196025",
+        "name": "Omar Thornton",
+        "jersey": "0",
+        "position": "DB"
+      },
+      {
+        "id": "5377922",
+        "name": "Monroe Toney",
+        "jersey": "35",
+        "position": "DB"
+      },
+      {
+        "id": "4430604",
+        "name": "Mohamed Toure",
+        "jersey": "1",
+        "position": "LB"
+      },
+      {
+        "id": "5163001",
+        "name": "Jaelen Waters",
+        "jersey": "19",
+        "position": "DB"
+      },
+      {
+        "id": "5236220",
+        "name": "Kellen Wiley Jr.",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5226986",
+        "name": "Andres Williams",
+        "jersey": "48",
+        "position": "DB"
+      },
+      {
+        "id": "4871089",
+        "name": "Damon Wilson II",
+        "jersey": "10",
+        "position": "DL"
+      },
+      {
+        "id": "5081246",
+        "name": "Adam Booker",
+        "jersey": "46",
+        "position": "LS"
+      },
+      {
+        "id": "5446985",
+        "name": "Vance Diepenbrock",
+        "jersey": "59",
+        "position": "LS"
+      },
+      {
+        "id": "5121892",
+        "name": "Dylan Joyce",
+        "jersey": "94",
+        "position": "P"
+      },
+      {
+        "id": "4566164",
+        "name": "Jack Olsen",
+        "jersey": "82",
+        "position": "PK"
+      },
+      {
+        "id": "5170143",
+        "name": "Will Rocha",
+        "jersey": "97",
+        "position": "PK"
+      },
+      {
+        "id": "5226982",
+        "name": "Tucker Tevepaugh",
+        "jersey": "96",
+        "position": "P"
+      },
+      {
+        "id": "5123219",
+        "name": "Jake Weinberg",
+        "jersey": "22",
+        "position": "PK"
+      }
+    ]
+  },
+  {
+    "team_id": "150",
+    "team": "Duke Blue Devils",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/roster?season=2026&limit=200",
+    "count": 102,
+    "players": [
+      {
+        "id": "5214461",
+        "name": "Cole Allen",
+        "jersey": "62",
+        "position": "OL"
+      },
+      {
+        "id": "5146825",
+        "name": "Gemyel Allen",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "5150581",
+        "name": "Tony Boggs",
+        "jersey": "46",
+        "position": "TE"
+      },
+      {
+        "id": "5218645",
+        "name": "Daniel Boyd",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5195064",
+        "name": "Jamin Brown",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "4879192",
+        "name": "Jonah Burton",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "4873588",
+        "name": "CJ Campbell Jr.",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "5266901",
+        "name": "Kavon Conciauro",
+        "jersey": "9",
+        "position": "WR"
+      },
+      {
+        "id": "4702899",
+        "name": "Matt Craycraft",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5094035",
+        "name": "Wilhelm Daal II",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5218796",
+        "name": "Ryan Daly",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "4832848",
+        "name": "Nick Del Grande",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5218790",
+        "name": "Cole Denson",
+        "jersey": "28",
+        "position": "RB"
+      },
+      {
+        "id": "5078065",
+        "name": "Caleb Dorris",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "4694149",
+        "name": "Walker Eget",
+        "jersey": "2",
+        "position": "QB"
+      },
+      {
+        "id": "5146267",
+        "name": "Brett Elliott",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5215617",
+        "name": "Roman Fina",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5297369",
+        "name": "Lawrence Gardner",
+        "jersey": "16",
+        "position": "QB"
+      },
+      {
+        "id": "5372139",
+        "name": "Jack Gaskins",
+        "jersey": "84",
+        "position": "TE"
+      },
+      {
+        "id": "5290560",
+        "name": "CJ Givers",
+        "jersey": "26",
+        "position": "RB"
+      },
+      {
+        "id": "4869728",
+        "name": "Jeremiah Hasley",
+        "jersey": "85",
+        "position": "TE"
+      },
+      {
+        "id": "4816095",
+        "name": "Blaine Hipa",
+        "jersey": "12",
+        "position": "QB"
+      },
+      {
+        "id": "5083146",
+        "name": "Paul Holyfield Jr.",
+        "jersey": "83",
+        "position": "RB"
+      },
+      {
+        "id": "5209010",
+        "name": "Kai Jacobowitz",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5201874",
+        "name": "Qeanu Johnson",
+        "jersey": "21",
+        "position": "WR"
+      },
+      {
+        "id": "5161004",
+        "name": "Brody Keefe",
+        "jersey": "18",
+        "position": "WR"
+      },
+      {
+        "id": "5218795",
+        "name": "Paxon Kettering",
+        "jersey": "88",
+        "position": "WR"
+      },
+      {
+        "id": "4816323",
+        "name": "Nate Kurisky",
+        "jersey": "44",
+        "position": "TE"
+      },
+      {
+        "id": "5222255",
+        "name": "Nathan Kutufaris",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5088431",
+        "name": "Jordan Larsen",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5208403",
+        "name": "Jamien Little",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5372140",
+        "name": "Jackson Maggiore",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5185699",
+        "name": "Dan Mahan",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5075473",
+        "name": "Reagan McCranie",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "4816326",
+        "name": "Braden Miller",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5079610",
+        "name": "Jayden Moore",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5290582",
+        "name": "Benjamin Moseley",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "5081131",
+        "name": "Javen Nicholas",
+        "jersey": "5",
+        "position": "WR"
+      },
+      {
+        "id": "4592531",
+        "name": "Ari Patu",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5084409",
+        "name": "Jared Richardson",
+        "jersey": "17",
+        "position": "WR"
+      },
+      {
+        "id": "5372137",
+        "name": "Blake Rohrer",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "4694412",
+        "name": "Micah Sahakian",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5164332",
+        "name": "Nate Sheppard",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "5216844",
+        "name": "Kavon Simmons",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5126204",
+        "name": "Bradley Smith",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "5200108",
+        "name": "Jaivon Solomon",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5162722",
+        "name": "Sean Stover",
+        "jersey": "60",
+        "position": "OL"
+      },
+      {
+        "id": "5272781",
+        "name": "Jayvian Tanelus",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "3949586",
+        "name": "Jake Taylor",
+        "jersey": "15",
+        "position": "TE"
+      },
+      {
+        "id": "5211205",
+        "name": "Terry Walker III",
+        "jersey": "13",
+        "position": "QB"
+      },
+      {
+        "id": "4923041",
+        "name": "David Anderson",
+        "jersey": "44",
+        "position": "DT"
+      },
+      {
+        "id": "5148807",
+        "name": "Derrick Brown Jr.",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "5209956",
+        "name": "Ayden Cain",
+        "jersey": "97",
+        "position": "DT"
+      },
+      {
+        "id": "5124964",
+        "name": "Landan Callahan",
+        "jersey": "3",
+        "position": "CB"
+      },
+      {
+        "id": "5271160",
+        "name": "Chadwicke Cannon Jr.",
+        "jersey": "50",
+        "position": "DT"
+      },
+      {
+        "id": "5218797",
+        "name": "Jaylen Carl",
+        "jersey": "98",
+        "position": "DE"
+      },
+      {
+        "id": "5208949",
+        "name": "Julius Columbus",
+        "jersey": "55",
+        "position": "DT"
+      },
+      {
+        "id": "5290784",
+        "name": "KD Cotton",
+        "jersey": "21",
+        "position": "S"
+      },
+      {
+        "id": "5141404",
+        "name": "Bryce Davis",
+        "jersey": "12",
+        "position": "DE"
+      },
+      {
+        "id": "5197251",
+        "name": "Will Felder Jr.",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "4602921",
+        "name": "Dylan Flowers",
+        "jersey": "0",
+        "position": "CB"
+      },
+      {
+        "id": "5276969",
+        "name": "Colsen Gatten",
+        "jersey": "33",
+        "position": "LB"
+      },
+      {
+        "id": "5215542",
+        "name": "Bradley Gompers",
+        "jersey": "24",
+        "position": "LB"
+      },
+      {
+        "id": "4923278",
+        "name": "Leon Griffin III",
+        "jersey": "6",
+        "position": "S"
+      },
+      {
+        "id": "5372138",
+        "name": "Tony Grimmer",
+        "jersey": "32",
+        "position": "LB"
+      },
+      {
+        "id": "5166796",
+        "name": "Kolbe Harmon",
+        "jersey": "23",
+        "position": "CB"
+      },
+      {
+        "id": "4923294",
+        "name": "Kendall Johnson",
+        "jersey": "42",
+        "position": "LB"
+      },
+      {
+        "id": "5217869",
+        "name": "Bariate Kara",
+        "jersey": "88",
+        "position": "DT"
+      },
+      {
+        "id": "5200189",
+        "name": "Kaleb Lanier",
+        "jersey": "28",
+        "position": "CB"
+      },
+      {
+        "id": "5225215",
+        "name": "Kyon Loud",
+        "jersey": "1",
+        "position": "CB"
+      },
+      {
+        "id": "5077267",
+        "name": "Luke Mergott",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5148825",
+        "name": "Jon Morris",
+        "jersey": "19",
+        "position": "LB"
+      },
+      {
+        "id": "4707209",
+        "name": "Nick Morris Jr.",
+        "jersey": "7",
+        "position": "LB"
+      },
+      {
+        "id": "5078552",
+        "name": "Kevin O'Connor",
+        "jersey": "15",
+        "position": "DE"
+      },
+      {
+        "id": "5125153",
+        "name": "Che Ojarikre",
+        "jersey": "9",
+        "position": "CB"
+      },
+      {
+        "id": "5208567",
+        "name": "Sampson Onuoha",
+        "jersey": "93",
+        "position": "DE"
+      },
+      {
+        "id": "5257397",
+        "name": "Andrew Pellicciotta",
+        "jersey": "35",
+        "position": "S"
+      },
+      {
+        "id": "5276996",
+        "name": "Lyrik Pettis",
+        "jersey": "37",
+        "position": "S"
+      },
+      {
+        "id": "5085514",
+        "name": "Dakota Quinonez",
+        "jersey": "99",
+        "position": "DT"
+      },
+      {
+        "id": "5146906",
+        "name": "Tyshon Reed",
+        "jersey": "10",
+        "position": "DE"
+      },
+      {
+        "id": "5077406",
+        "name": "Kimari Robinson",
+        "jersey": "5",
+        "position": "CB"
+      },
+      {
+        "id": "5167756",
+        "name": "Tommy Rupley",
+        "jersey": "90",
+        "position": "DE"
+      },
+      {
+        "id": "5291698",
+        "name": "Tyson Sanford",
+        "jersey": "26",
+        "position": "CB"
+      },
+      {
+        "id": "5214935",
+        "name": "Elliott Schaper",
+        "jersey": "31",
+        "position": "LB"
+      },
+      {
+        "id": "4870242",
+        "name": "Evan Smith",
+        "jersey": "4",
+        "position": "CB"
+      },
+      {
+        "id": "5146896",
+        "name": "Kobe Smith",
+        "jersey": "18",
+        "position": "DE"
+      },
+      {
+        "id": "5082164",
+        "name": "Patrick Smith-Young",
+        "jersey": "2",
+        "position": "S"
+      },
+      {
+        "id": "5086842",
+        "name": "DaShawn Stone",
+        "jersey": "8",
+        "position": "S"
+      },
+      {
+        "id": "4954450",
+        "name": "Semaj Turner",
+        "jersey": "43",
+        "position": "DE"
+      },
+      {
+        "id": "5291007",
+        "name": "Obinna Umeh",
+        "jersey": "13",
+        "position": "DE"
+      },
+      {
+        "id": "5079752",
+        "name": "Owen Wafle",
+        "jersey": "91",
+        "position": "DT"
+      },
+      {
+        "id": "5209263",
+        "name": "Asher Wasserman",
+        "jersey": "40",
+        "position": "LB"
+      },
+      {
+        "id": "5127043",
+        "name": "Preston Watson",
+        "jersey": "95",
+        "position": "DT"
+      },
+      {
+        "id": "5297370",
+        "name": "Brady Winter",
+        "jersey": "29",
+        "position": "S"
+      },
+      {
+        "id": "5096902",
+        "name": "Jake Fitzgerald",
+        "jersey": "52",
+        "position": "LS"
+      },
+      {
+        "id": "5227221",
+        "name": "Mika Levy",
+        "jersey": "31",
+        "position": "PK"
+      },
+      {
+        "id": "5193566",
+        "name": "Kade Reynoldson",
+        "jersey": "41",
+        "position": "P"
+      },
+      {
+        "id": "5161366",
+        "name": "Jack Ronilo",
+        "jersey": "49",
+        "position": "LS"
+      },
+      {
+        "id": "5218791",
+        "name": "Cosme Salas",
+        "jersey": "39",
+        "position": "PK"
+      },
+      {
+        "id": "5291821",
+        "name": "Gavin Strange",
+        "jersey": "25",
+        "position": "PK"
+      },
+      {
+        "id": "5092975",
+        "name": "Jack Yates",
+        "jersey": "27",
+        "position": "LS"
+      },
+      {
+        "id": "5223740",
+        "name": "Ashton Zamani",
+        "jersey": "38",
+        "position": "PK"
+      }
+    ]
+  },
+  {
+    "team_id": "238",
+    "team": "Vanderbilt Commodores",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/roster?season=2026&limit=200",
+    "count": 117,
+    "players": [
+      {
+        "id": "4918121",
+        "name": "Cole Adams",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5030333",
+        "name": "Sedrick Alexander",
+        "jersey": "28",
+        "position": "RB"
+      },
+      {
+        "id": "5225447",
+        "name": "Clinton Azubuike",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "5218656",
+        "name": "Jake Balis",
+        "jersey": "42",
+        "position": "RB"
+      },
+      {
+        "id": "5257993",
+        "name": "Kayleb Barnett",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "5121691",
+        "name": "Blaze Berlowitz",
+        "jersey": "1",
+        "position": "QB"
+      },
+      {
+        "id": "5149910",
+        "name": "Tristen Brown",
+        "jersey": "5",
+        "position": "WR"
+      },
+      {
+        "id": "5218653",
+        "name": "Ty Burd",
+        "jersey": "87",
+        "position": "WR"
+      },
+      {
+        "id": "5199865",
+        "name": "Owen Cabell",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "5114594",
+        "name": "Brycen Coleman",
+        "jersey": "9",
+        "position": "WR"
+      },
+      {
+        "id": "5041960",
+        "name": "Jayvontay Conner",
+        "jersey": "8",
+        "position": "TE"
+      },
+      {
+        "id": "4686063",
+        "name": "Lyndon Cooper",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5294261",
+        "name": "Drew Cowart",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5158948",
+        "name": "Jared Curtis",
+        "jersey": "2",
+        "position": "QB"
+      },
+      {
+        "id": "5141424",
+        "name": "Micah DeBose",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5215106",
+        "name": "Cameran Dickson",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5209910",
+        "name": "Jack Elliott",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5215150",
+        "name": "Gabe Fields",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5150504",
+        "name": "Gabe Fisher",
+        "jersey": "44",
+        "position": "FB"
+      },
+      {
+        "id": "5218659",
+        "name": "Max Fisher",
+        "jersey": "57",
+        "position": "OL"
+      },
+      {
+        "id": "5278139",
+        "name": "Nate Fleming",
+        "jersey": "60",
+        "position": "OL"
+      },
+      {
+        "id": "5290581",
+        "name": "Adam Gehm",
+        "jersey": "82",
+        "position": "TE"
+      },
+      {
+        "id": "4685352",
+        "name": "Gunner Givens",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5086466",
+        "name": "Ted Gregoire",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5245128",
+        "name": "Evan Hampton",
+        "jersey": "23",
+        "position": "RB"
+      },
+      {
+        "id": "5211192",
+        "name": "Lebron Hill",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "5083717",
+        "name": "Orion Irving",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5294067",
+        "name": "Wils Jackson",
+        "jersey": "88",
+        "position": "WR"
+      },
+      {
+        "id": "5157020",
+        "name": "Beau Johnson",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5218655",
+        "name": "Jamezell Lassiter",
+        "jersey": "3",
+        "position": "RB"
+      },
+      {
+        "id": "5217180",
+        "name": "Izayah Lee",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "4717726",
+        "name": "Cade McConnell",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5147367",
+        "name": "Joseph McVay",
+        "jersey": "15",
+        "position": "WR"
+      },
+      {
+        "id": "5126473",
+        "name": "Whit Muschamp",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5290654",
+        "name": "Pulelei'ite Primus",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5150895",
+        "name": "Claiborne Richards",
+        "jersey": "80",
+        "position": "WR"
+      },
+      {
+        "id": "5319137",
+        "name": "Palmer Riley",
+        "jersey": "46",
+        "position": "TE"
+      },
+      {
+        "id": "5276675",
+        "name": "Tilden Riley",
+        "jersey": "86",
+        "position": "TE"
+      },
+      {
+        "id": "5261625",
+        "name": "Elijah Rooney",
+        "jersey": "49",
+        "position": "TE"
+      },
+      {
+        "id": "5078165",
+        "name": "Junior Sherrill",
+        "jersey": "0",
+        "position": "WR"
+      },
+      {
+        "id": "5282586",
+        "name": "Tripp Skewes",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5276669",
+        "name": "Kahden Smith",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5375016",
+        "name": "Michael Smith",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5161881",
+        "name": "Mitchell Smith",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "4799991",
+        "name": "Cole Spence",
+        "jersey": "16",
+        "position": "TE"
+      },
+      {
+        "id": "4915713",
+        "name": "Walter Taylor",
+        "jersey": "12",
+        "position": "TE"
+      },
+      {
+        "id": "5295920",
+        "name": "Ja'Cory Thomas",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "5169215",
+        "name": "Maurice Veney",
+        "jersey": "19",
+        "position": "TE"
+      },
+      {
+        "id": "5150501",
+        "name": "Keegan Wechsler",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "4431474",
+        "name": "Kevo Wesley",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5218660",
+        "name": "CJ Williams",
+        "jersey": "62",
+        "position": "OL"
+      },
+      {
+        "id": "5375014",
+        "name": "George Williams-Haseotes",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "4912302",
+        "name": "Makhilyn Young",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "4881838",
+        "name": "Brian Allen Jr.",
+        "jersey": "10",
+        "position": "EDGE"
+      },
+      {
+        "id": "5150500",
+        "name": "Ty Bartholomew",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "5146574",
+        "name": "Simeon Boulware",
+        "jersey": "49",
+        "position": "DL"
+      },
+      {
+        "id": "4875860",
+        "name": "Hayden Bray",
+        "jersey": "97",
+        "position": "DL"
+      },
+      {
+        "id": "5269125",
+        "name": "Bradley Brown",
+        "jersey": "27",
+        "position": "S"
+      },
+      {
+        "id": "5198326",
+        "name": "Josiah Broxton",
+        "jersey": "18",
+        "position": "LB"
+      },
+      {
+        "id": "4801729",
+        "name": "Aaron Bryant",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "5276945",
+        "name": "Daryl Campbell",
+        "jersey": "98",
+        "position": "DT"
+      },
+      {
+        "id": "5446882",
+        "name": "Jiaming Cao",
+        "jersey": "59",
+        "position": "DT"
+      },
+      {
+        "id": "4594336",
+        "name": "Miles Capers",
+        "jersey": "29",
+        "position": "EDGE"
+      },
+      {
+        "id": "5147216",
+        "name": "Dontae Carter",
+        "jersey": "1",
+        "position": "S"
+      },
+      {
+        "id": "5146882",
+        "name": "Mason Carter",
+        "jersey": "32",
+        "position": "EDGE"
+      },
+      {
+        "id": "5226567",
+        "name": "Talan Carter",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5216544",
+        "name": "Davin Chandler",
+        "jersey": "21",
+        "position": "S"
+      },
+      {
+        "id": "4837351",
+        "name": "Bryce Cowan",
+        "jersey": "22",
+        "position": "LB"
+      },
+      {
+        "id": "5146810",
+        "name": "Jamison Curtis",
+        "jersey": "20",
+        "position": "LB"
+      },
+      {
+        "id": "5226974",
+        "name": "Luke D'Alise",
+        "jersey": "43",
+        "position": "LB"
+      },
+      {
+        "id": "5150498",
+        "name": "Payne Daniel",
+        "jersey": "35",
+        "position": "S"
+      },
+      {
+        "id": "5215250",
+        "name": "Cayden Daniels",
+        "jersey": "26",
+        "position": "CB"
+      },
+      {
+        "id": "5092453",
+        "name": "Mustafa Dannett",
+        "jersey": "46",
+        "position": "CB"
+      },
+      {
+        "id": "4432689",
+        "name": "Jaylin Davies",
+        "jersey": "16",
+        "position": "CB"
+      },
+      {
+        "id": "4703023",
+        "name": "Mike Diatta",
+        "jersey": "15",
+        "position": "DT"
+      },
+      {
+        "id": "5207922",
+        "name": "Jeremy Garner II",
+        "jersey": "31",
+        "position": "CB"
+      },
+      {
+        "id": "5085312",
+        "name": "Jalen Gilbert",
+        "jersey": "9",
+        "position": "S"
+      },
+      {
+        "id": "5148879",
+        "name": "Tate Hamby",
+        "jersey": "13",
+        "position": "LB"
+      },
+      {
+        "id": "5079471",
+        "name": "CJ Heard",
+        "jersey": "8",
+        "position": "S"
+      },
+      {
+        "id": "4870744",
+        "name": "Martel Hight",
+        "jersey": "4",
+        "position": "CB"
+      },
+      {
+        "id": "5222251",
+        "name": "Vanzale Hinton",
+        "jersey": "12",
+        "position": "S"
+      },
+      {
+        "id": "5294064",
+        "name": "Austin Howard",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5130412",
+        "name": "CJ Jackson",
+        "jersey": "19",
+        "position": "EDGE"
+      },
+      {
+        "id": "5294069",
+        "name": "Nikhil Jefferson",
+        "jersey": "93",
+        "position": "DL"
+      },
+      {
+        "id": "5079544",
+        "name": "Ricardo Jones",
+        "jersey": "7",
+        "position": "S"
+      },
+      {
+        "id": "5218651",
+        "name": "Thomas Jones",
+        "jersey": "28",
+        "position": "S"
+      },
+      {
+        "id": "5080692",
+        "name": "Edwin Kolenge",
+        "jersey": "17",
+        "position": "EDGE"
+      },
+      {
+        "id": "5146809",
+        "name": "Jaylin Lackey",
+        "jersey": "2",
+        "position": "CB"
+      },
+      {
+        "id": "5148659",
+        "name": "Carson Lawrence",
+        "jersey": "3",
+        "position": "S"
+      },
+      {
+        "id": "5281576",
+        "name": "Mason Lewis",
+        "jersey": "25",
+        "position": "S"
+      },
+      {
+        "id": "5089321",
+        "name": "Bryan Longwell",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "4837384",
+        "name": "Bradley Mann",
+        "jersey": "94",
+        "position": "DL"
+      },
+      {
+        "id": "4870911",
+        "name": "Jordan Matthews",
+        "jersey": "6",
+        "position": "CB"
+      },
+      {
+        "id": "5276933",
+        "name": "Jace McCallum",
+        "jersey": "95",
+        "position": "EDGE"
+      },
+      {
+        "id": "5219172",
+        "name": "Blaine McClure",
+        "jersey": "42",
+        "position": "CB"
+      },
+      {
+        "id": "5375011",
+        "name": "Myles Miller",
+        "jersey": "33",
+        "position": "EDGE"
+      },
+      {
+        "id": "5281490",
+        "name": "Kene Obi",
+        "jersey": "50",
+        "position": "LB"
+      },
+      {
+        "id": "4911912",
+        "name": "Issa Ouattara",
+        "jersey": "5",
+        "position": "DL"
+      },
+      {
+        "id": "5219879",
+        "name": "Khalil Poteat",
+        "jersey": "96",
+        "position": "EDGE"
+      },
+      {
+        "id": "5089173",
+        "name": "Nick Rinaldi",
+        "jersey": "24",
+        "position": "LB"
+      },
+      {
+        "id": "5078548",
+        "name": "Jailen Ruth",
+        "jersey": "14",
+        "position": "S"
+      },
+      {
+        "id": "5139855",
+        "name": "Glenn Seabrooks III",
+        "jersey": "53",
+        "position": "DL"
+      },
+      {
+        "id": "5141667",
+        "name": "Cobey Sellers",
+        "jersey": "0",
+        "position": "CB"
+      },
+      {
+        "id": "5298784",
+        "name": "Noah Sigda",
+        "jersey": "91",
+        "position": "DL"
+      },
+      {
+        "id": "5236377",
+        "name": "Jake Stanish",
+        "jersey": "90",
+        "position": "EDGE"
+      },
+      {
+        "id": "5375010",
+        "name": "Bishop Starling",
+        "jersey": "23",
+        "position": "CB"
+      },
+      {
+        "id": "5375013",
+        "name": "Cameron Stepp",
+        "jersey": "51",
+        "position": "DT"
+      },
+      {
+        "id": "5153504",
+        "name": "Jaylon Stone",
+        "jersey": "92",
+        "position": "DL"
+      },
+      {
+        "id": "5265177",
+        "name": "Daniel Vollmer Jr.",
+        "jersey": "44",
+        "position": "LB"
+      },
+      {
+        "id": "5294066",
+        "name": "Jack Wanzung",
+        "jersey": "37",
+        "position": "CB"
+      },
+      {
+        "id": "5375012",
+        "name": "Joe Daniel",
+        "jersey": "39",
+        "position": "PK"
+      },
+      {
+        "id": "5294068",
+        "name": "Justin Dewers",
+        "jersey": "47",
+        "position": "PK"
+      },
+      {
+        "id": "5088418",
+        "name": "Tyler Ebel",
+        "jersey": "37",
+        "position": "P"
+      },
+      {
+        "id": "5257716",
+        "name": "Stone Owens",
+        "jersey": "53",
+        "position": "LS"
+      },
+      {
+        "id": "4877825",
+        "name": "Kaden Schickel",
+        "jersey": "54",
+        "position": "LS"
+      },
+      {
+        "id": "5087247",
+        "name": "Brock Taylor",
+        "jersey": "88",
+        "position": "PK"
+      },
+      {
+        "id": "5150502",
+        "name": "Conor Weasler",
+        "jersey": "79",
+        "position": "P"
+      }
+    ]
+  },
+  {
+    "team_id": "333",
+    "team": "Alabama Crimson Tide",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/roster?season=2026&limit=200",
+    "count": 128,
+    "players": [
+      {
+        "id": "5269389",
+        "name": "Chris Booker",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5141394",
+        "name": "Lotzeir Brooks",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5141380",
+        "name": "Nick Brooks",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5327659",
+        "name": "Trae'shawn Brown",
+        "jersey": "17",
+        "position": "RB"
+      },
+      {
+        "id": "5164635",
+        "name": "Michael Carroll",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5217049",
+        "name": "Jude Cascone",
+        "jersey": "86",
+        "position": "TE"
+      },
+      {
+        "id": "5100330",
+        "name": "MJ Chirgwin",
+        "jersey": "23",
+        "position": "WR"
+      },
+      {
+        "id": "5141711",
+        "name": "Ryan Coleman-Williams",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5273843",
+        "name": "Bryson Cooley",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "5225235",
+        "name": "John Cooper",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5264688",
+        "name": "EJ Crowell",
+        "jersey": "13",
+        "position": "RB"
+      },
+      {
+        "id": "5141426",
+        "name": "AK Dear",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "5152091",
+        "name": "Racin Delgatty",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5142591",
+        "name": "Kaleb Edwards",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5078100",
+        "name": "Ethan Fields",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5124338",
+        "name": "Josh Ford",
+        "jersey": "40",
+        "position": "TE"
+      },
+      {
+        "id": "5089450",
+        "name": "Peyton Fox",
+        "jersey": "46",
+        "position": "TE"
+      },
+      {
+        "id": "5290631",
+        "name": "Bear Fretwell",
+        "jersey": "57",
+        "position": "OL"
+      },
+      {
+        "id": "5293574",
+        "name": "John Gazzaniga",
+        "jersey": "13",
+        "position": "QB"
+      },
+      {
+        "id": "5369912",
+        "name": "Jared Graham",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "5447172",
+        "name": "Tailan Hall",
+        "jersey": "37",
+        "position": "WR"
+      },
+      {
+        "id": "5141493",
+        "name": "Ty Haywood",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5369907",
+        "name": "Tyler Henderson",
+        "jersey": "14",
+        "position": "WR"
+      },
+      {
+        "id": "5159917",
+        "name": "Baker Hickman",
+        "jersey": "69",
+        "position": "OL"
+      },
+      {
+        "id": "5079506",
+        "name": "Daniel Hill",
+        "jersey": "4",
+        "position": "RB"
+      },
+      {
+        "id": "5293583",
+        "name": "Ben Jackson",
+        "jersey": "42",
+        "position": "WR"
+      },
+      {
+        "id": "5447177",
+        "name": "Jaron Jackson",
+        "jersey": "29",
+        "position": "RB"
+      },
+      {
+        "id": "5120868",
+        "name": "Jayvin James",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5160495",
+        "name": "Tayden-Evan Kaawa",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5078917",
+        "name": "Khalifa Keith",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "5447178",
+        "name": "Preston Landry",
+        "jersey": "33",
+        "position": "WR"
+      },
+      {
+        "id": "4888707",
+        "name": "Danny Lewis Jr.",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5142264",
+        "name": "Jay Lindsey",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5164652",
+        "name": "Jackson Lloyd",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5079508",
+        "name": "Austin Mack",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5225245",
+        "name": "JD Martin",
+        "jersey": "59",
+        "position": "OL"
+      },
+      {
+        "id": "5332570",
+        "name": "Maurice Mathis Jr.",
+        "jersey": "21",
+        "position": "WR"
+      },
+      {
+        "id": "5143923",
+        "name": "Derek Meadows",
+        "jersey": "30",
+        "position": "WR"
+      },
+      {
+        "id": "5369911",
+        "name": "Tyrell Miller",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5225246",
+        "name": "Cooper Mollison",
+        "jersey": "31",
+        "position": "WR"
+      },
+      {
+        "id": "5225238",
+        "name": "Fredrick Moore",
+        "jersey": "29",
+        "position": "RB"
+      },
+      {
+        "id": "5209924",
+        "name": "Cederian Morgan",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5369908",
+        "name": "Elijah Murray",
+        "jersey": "27",
+        "position": "WR"
+      },
+      {
+        "id": "5159915",
+        "name": "Davis Peterson",
+        "jersey": "62",
+        "position": "OL"
+      },
+      {
+        "id": "5079672",
+        "name": "Casey Poe",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5164343",
+        "name": "Marshall Pritchett",
+        "jersey": "9",
+        "position": "TE"
+      },
+      {
+        "id": "5110500",
+        "name": "Kevin Riley",
+        "jersey": "6",
+        "position": "RB"
+      },
+      {
+        "id": "5159918",
+        "name": "Billy Roby",
+        "jersey": "68",
+        "position": "OL"
+      },
+      {
+        "id": "4870929",
+        "name": "Noah Rogers",
+        "jersey": "5",
+        "position": "WR"
+      },
+      {
+        "id": "5369913",
+        "name": "Warner Ross",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "5141629",
+        "name": "Keelon Russell",
+        "jersey": "12",
+        "position": "QB"
+      },
+      {
+        "id": "5159246",
+        "name": "Amari Sabb",
+        "jersey": "24",
+        "position": "WR"
+      },
+      {
+        "id": "5145460",
+        "name": "Jack Sammarco",
+        "jersey": "85",
+        "position": "TE"
+      },
+      {
+        "id": "5153092",
+        "name": "William Sanders",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5079714",
+        "name": "Rico Scott",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5226566",
+        "name": "Jaxon Shuttlesworth",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "5159916",
+        "name": "Mac Smith",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "5141713",
+        "name": "Kaden Strayhorn",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5200378",
+        "name": "Mack Sutter",
+        "jersey": "18",
+        "position": "TE"
+      },
+      {
+        "id": "5278425",
+        "name": "J'Alan Terry",
+        "jersey": "25",
+        "position": "RB"
+      },
+      {
+        "id": "5271184",
+        "name": "Jett Thomalla",
+        "jersey": "15",
+        "position": "QB"
+      },
+      {
+        "id": "5195618",
+        "name": "Mal Waldrep Jr.",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5210021",
+        "name": "Aubrey Walker",
+        "jersey": "26",
+        "position": "WR"
+      },
+      {
+        "id": "5447175",
+        "name": "TC Washington",
+        "jersey": "36",
+        "position": "RB"
+      },
+      {
+        "id": "5079317",
+        "name": "Jeremiah Beaman",
+        "jersey": "92",
+        "position": "DL"
+      },
+      {
+        "id": "4430884",
+        "name": "Kedrick Bingley-Jones",
+        "jersey": "22",
+        "position": "DL"
+      },
+      {
+        "id": "5159499",
+        "name": "Leslie Black",
+        "jersey": "95",
+        "position": "DL"
+      },
+      {
+        "id": "5079344",
+        "name": "Zabien Brown",
+        "jersey": "2",
+        "position": "DB"
+      },
+      {
+        "id": "5447176",
+        "name": "Torin Craig",
+        "jersey": "40",
+        "position": "LB"
+      },
+      {
+        "id": "5209375",
+        "name": "Jorden Edmonds",
+        "jersey": "16",
+        "position": "DB"
+      },
+      {
+        "id": "5159008",
+        "name": "Jireh Edwards",
+        "jersey": "10",
+        "position": "DB"
+      },
+      {
+        "id": "5141800",
+        "name": "Isaia Faga",
+        "jersey": "88",
+        "position": "DL"
+      },
+      {
+        "id": "5313497",
+        "name": "Malique Franklin",
+        "jersey": "93",
+        "position": "DL"
+      },
+      {
+        "id": "5369910",
+        "name": "George French II",
+        "jersey": "31",
+        "position": "DB"
+      },
+      {
+        "id": "5447171",
+        "name": "Camryn Gable",
+        "jersey": "43",
+        "position": "DB"
+      },
+      {
+        "id": "5198503",
+        "name": "Zyan Gibson",
+        "jersey": "17",
+        "position": "DB"
+      },
+      {
+        "id": "5158471",
+        "name": "Terrance Green",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5162732",
+        "name": "Xavier Griffin",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "5291931",
+        "name": "Zay Hall",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5225239",
+        "name": "Griffin Hanson",
+        "jersey": "32",
+        "position": "DB"
+      },
+      {
+        "id": "5293575",
+        "name": "Fatutoa Henry",
+        "jersey": "14",
+        "position": "DL"
+      },
+      {
+        "id": "4870778",
+        "name": "Edric Hill",
+        "jersey": "94",
+        "position": "DL"
+      },
+      {
+        "id": "5141519",
+        "name": "Justin Hill",
+        "jersey": "8",
+        "position": "LB"
+      },
+      {
+        "id": "5293579",
+        "name": "London Hill",
+        "jersey": "34",
+        "position": "DB"
+      },
+      {
+        "id": "5289838",
+        "name": "Corey Howard Jr.",
+        "jersey": "32",
+        "position": "DL"
+      },
+      {
+        "id": "5077638",
+        "name": "Bray Hubbard",
+        "jersey": "18",
+        "position": "DB"
+      },
+      {
+        "id": "5159907",
+        "name": "Jake Ivie",
+        "jersey": "39",
+        "position": "LB"
+      },
+      {
+        "id": "5276934",
+        "name": "Mhari Johnson",
+        "jersey": "26",
+        "position": "DL"
+      },
+      {
+        "id": "5293576",
+        "name": "Duke Johnson II",
+        "jersey": "15",
+        "position": "LB"
+      },
+      {
+        "id": "5079479",
+        "name": "Cayden Jones",
+        "jersey": "23",
+        "position": "LB"
+      },
+      {
+        "id": "5280833",
+        "name": "Rihyael Kelley",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5109274",
+        "name": "Dre Kirkpatrick Jr.",
+        "jersey": "21",
+        "position": "DB"
+      },
+      {
+        "id": "4692044",
+        "name": "Jah-Marien Latham",
+        "jersey": "20",
+        "position": "LB"
+      },
+      {
+        "id": "5141562",
+        "name": "Dijon Lee Jr.",
+        "jersey": "5",
+        "position": "DB"
+      },
+      {
+        "id": "5209952",
+        "name": "Jamarion Matthews",
+        "jersey": "41",
+        "position": "LB"
+      },
+      {
+        "id": "5293577",
+        "name": "Steve Bolo Mboumoua",
+        "jersey": "25",
+        "position": "DL"
+      },
+      {
+        "id": "5293581",
+        "name": "Brody McCutcheon",
+        "jersey": "38",
+        "position": "DB"
+      },
+      {
+        "id": "5141587",
+        "name": "Chuck McDonald III",
+        "jersey": "19",
+        "position": "DB"
+      },
+      {
+        "id": "5176116",
+        "name": "Luke Metz",
+        "jersey": "4",
+        "position": "LB"
+      },
+      {
+        "id": "5079593",
+        "name": "Zavier Mincey",
+        "jersey": "12",
+        "position": "DB"
+      },
+      {
+        "id": "5136836",
+        "name": "Red Morgan",
+        "jersey": "6",
+        "position": "DB"
+      },
+      {
+        "id": "5224236",
+        "name": "Carmelo O'Neal",
+        "jersey": "28",
+        "position": "DB"
+      },
+      {
+        "id": "5225423",
+        "name": "Bubba Odom",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "4870970",
+        "name": "Yhonzae Pierre",
+        "jersey": "0",
+        "position": "LB"
+      },
+      {
+        "id": "5171365",
+        "name": "QB Reese",
+        "jersey": "36",
+        "position": "LB"
+      },
+      {
+        "id": "4685507",
+        "name": "Keon Sabb",
+        "jersey": "3",
+        "position": "DB"
+      },
+      {
+        "id": "5141675",
+        "name": "Abduall Sanders Jr.",
+        "jersey": "35",
+        "position": "LB"
+      },
+      {
+        "id": "5159905",
+        "name": "Walter Sansing III",
+        "jersey": "27",
+        "position": "DB"
+      },
+      {
+        "id": "5369909",
+        "name": "Nick Sherman",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5207596",
+        "name": "London Simmons",
+        "jersey": "90",
+        "position": "DL"
+      },
+      {
+        "id": "5199955",
+        "name": "Caleb Smith",
+        "jersey": "91",
+        "position": "DL"
+      },
+      {
+        "id": "5141728",
+        "name": "Ivan Taylor",
+        "jersey": "13",
+        "position": "DB"
+      },
+      {
+        "id": "4905925",
+        "name": "Devan Thompkins",
+        "jersey": "1",
+        "position": "DL"
+      },
+      {
+        "id": "4899417",
+        "name": "Desmond Umeozulu",
+        "jersey": "9",
+        "position": "LB"
+      },
+      {
+        "id": "5326832",
+        "name": "Josh Underwood",
+        "jersey": "97",
+        "position": "DL"
+      },
+      {
+        "id": "5159919",
+        "name": "Lane Whisenhunt",
+        "jersey": "82",
+        "position": "LB"
+      },
+      {
+        "id": "5240288",
+        "name": "Nolan Wilson",
+        "jersey": "44",
+        "position": "DL"
+      },
+      {
+        "id": "4954509",
+        "name": "Caleb Woodson",
+        "jersey": "7",
+        "position": "LB"
+      },
+      {
+        "id": "5222243",
+        "name": "Alex Asparuhov",
+        "jersey": "32",
+        "position": "P"
+      },
+      {
+        "id": "5225248",
+        "name": "Tucker Cornelius",
+        "jersey": "98",
+        "position": "PK"
+      },
+      {
+        "id": "5296709",
+        "name": "Eli Deutsch",
+        "jersey": "47",
+        "position": "LS"
+      },
+      {
+        "id": "5225247",
+        "name": "Anderson Green",
+        "jersey": "95",
+        "position": "P"
+      },
+      {
+        "id": "5295958",
+        "name": "Lorcan Quinn",
+        "jersey": "90",
+        "position": "PK"
+      },
+      {
+        "id": "4917371",
+        "name": "Alex Rozier",
+        "jersey": "55",
+        "position": "LS"
+      },
+      {
+        "id": "5084848",
+        "name": "Ethan Stangle",
+        "jersey": "61",
+        "position": "LS"
+      },
+      {
+        "id": "5081854",
+        "name": "Conor Talty",
+        "jersey": "31",
+        "position": "PK"
+      },
+      {
+        "id": "5161959",
+        "name": "Adam Watford",
+        "jersey": "33",
+        "position": "P"
+      },
+      {
+        "id": "504059",
+        "name": "Jay Williams",
+        "jersey": "45",
+        "position": "LS"
+      }
+    ]
+  },
+  {
+    "team_id": "245",
+    "team": "Texas A&M Aggies",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/roster?season=2026&limit=200",
+    "count": 125,
+    "players": [
+      {
+        "id": "4870586",
+        "name": "Tyree Adams",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5079291",
+        "name": "Isendre Ahfua",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5078160",
+        "name": "Richie Anderson III",
+        "jersey": "84",
+        "position": "TE"
+      },
+      {
+        "id": "5141358",
+        "name": "Kiotti Armstrong",
+        "jersey": "9",
+        "position": "TE"
+      },
+      {
+        "id": "5199850",
+        "name": "Carsyn Baker",
+        "jersey": "5",
+        "position": "RB"
+      },
+      {
+        "id": "4923031",
+        "name": "Trovon Baugh",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "5139057",
+        "name": "Ashton Bethel-Roman",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5146765",
+        "name": "Robert Bourdon",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5218677",
+        "name": "Luke Braden",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5228138",
+        "name": "Carter Braugh",
+        "jersey": "43",
+        "position": "TE"
+      },
+      {
+        "id": "5161803",
+        "name": "Mike Brown",
+        "jersey": "20",
+        "position": "WR"
+      },
+      {
+        "id": "5160116",
+        "name": "Blake Buntyn",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "5160117",
+        "name": "Chase Burton",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "5079326",
+        "name": "Terry Bussey",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "5158957",
+        "name": "Helaman Casuga",
+        "jersey": "16",
+        "position": "QB"
+      },
+      {
+        "id": "5079345",
+        "name": "Mario Craver",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5146829",
+        "name": "Coen Echols",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5158975",
+        "name": "KJ Edwards",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "4899475",
+        "name": "Wilkin Formby",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5113181",
+        "name": "Ashton Funk",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5195480",
+        "name": "Marcus Garcia",
+        "jersey": "62",
+        "position": "OL"
+      },
+      {
+        "id": "5158998",
+        "name": "Aaron Gregory",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5476626",
+        "name": "Jonas Grimm",
+        "jersey": "57",
+        "position": "OL"
+      },
+      {
+        "id": "5295973",
+        "name": "Will Hargett",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "5295969",
+        "name": "Brady Hart",
+        "jersey": "13",
+        "position": "QB"
+      },
+      {
+        "id": "5476627",
+        "name": "Jackson Hebert",
+        "jersey": "28",
+        "position": "WR"
+      },
+      {
+        "id": "4685383",
+        "name": "Isaiah Horton",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5079453",
+        "name": "Blake Ivy",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5210799",
+        "name": "Evan Jacobson",
+        "jersey": "86",
+        "position": "TE"
+      },
+      {
+        "id": "5164648",
+        "name": "Kelshaun Johnson",
+        "jersey": "11",
+        "position": "WR"
+      },
+      {
+        "id": "5245130",
+        "name": "KK Johnson",
+        "jersey": "19",
+        "position": "TE"
+      },
+      {
+        "id": "5205019",
+        "name": "Zaden Krempin",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "5218671",
+        "name": "Paxton Land",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5215207",
+        "name": "Nelson McGuire",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5327447",
+        "name": "Hunter McKinney",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5207642",
+        "name": "Avery Morcho",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5222556",
+        "name": "Eli Morcos",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5141561",
+        "name": "Jamarion Morrow",
+        "jersey": "2",
+        "position": "RB"
+      },
+      {
+        "id": "5156790",
+        "name": "Joshua Moses",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5258292",
+        "name": "DeDe Murray",
+        "jersey": "23",
+        "position": "RB"
+      },
+      {
+        "id": "5148650",
+        "name": "Jerome Myles",
+        "jersey": "80",
+        "position": "WR"
+      },
+      {
+        "id": "4832816",
+        "name": "Mark Nabou Jr.",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5164360",
+        "name": "TK Norman",
+        "jersey": "18",
+        "position": "WR"
+      },
+      {
+        "id": "4870934",
+        "name": "Rueben Owens II",
+        "jersey": "4",
+        "position": "RB"
+      },
+      {
+        "id": "4870971",
+        "name": "Marcel Reed",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5296720",
+        "name": "Tiger Riden Jr.",
+        "jersey": "5",
+        "position": "RB"
+      },
+      {
+        "id": "5081054",
+        "name": "Micah Riley",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5141622",
+        "name": "Lamont Rogers",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5209317",
+        "name": "Sam Roseborough",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5295974",
+        "name": "Kade Stewart",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5161851",
+        "name": "Caleb Tafua",
+        "jersey": "15",
+        "position": "TE"
+      },
+      {
+        "id": "4801276",
+        "name": "Houston Thomas",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5214413",
+        "name": "Tyler Thomas",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5228130",
+        "name": "Ramarian Tillman",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5245055",
+        "name": "Jayden Warren",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5159094",
+        "name": "Madden Williams",
+        "jersey": "17",
+        "position": "WR"
+      },
+      {
+        "id": "5296722",
+        "name": "Whitaker Williams",
+        "jersey": "38",
+        "position": "WR"
+      },
+      {
+        "id": "4685255",
+        "name": "Bryce Anderson",
+        "jersey": "1",
+        "position": "DB"
+      },
+      {
+        "id": "5179200",
+        "name": "Brandon Arrington",
+        "jersey": "23",
+        "position": "CB"
+      },
+      {
+        "id": "5149472",
+        "name": "Jamar Beal-Goines",
+        "jersey": "16",
+        "position": "CB"
+      },
+      {
+        "id": "5209344",
+        "name": "Qui Beck",
+        "jersey": "46",
+        "position": "LB"
+      },
+      {
+        "id": "5100412",
+        "name": "Nana Boadi-Owusu",
+        "jersey": "12",
+        "position": "DE"
+      },
+      {
+        "id": "4870644",
+        "name": "Dalton Brooks",
+        "jersey": "7",
+        "position": "S"
+      },
+      {
+        "id": "5193903",
+        "name": "Ryan Burtin",
+        "jersey": "86",
+        "position": "CB"
+      },
+      {
+        "id": "4923053",
+        "name": "Tawfiq Byard",
+        "jersey": "4",
+        "position": "S"
+      },
+      {
+        "id": "5218679",
+        "name": "Jesse Chukwu",
+        "jersey": "98",
+        "position": "DE"
+      },
+      {
+        "id": "5160118",
+        "name": "Tommy Colligan",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "5269126",
+        "name": "Chance Collins",
+        "jersey": "28",
+        "position": "S"
+      },
+      {
+        "id": "5153340",
+        "name": "Ray Coney",
+        "jersey": "21",
+        "position": "LB"
+      },
+      {
+        "id": "5141400",
+        "name": "Adonyss Currie",
+        "jersey": "20",
+        "position": "CB"
+      },
+      {
+        "id": "5139087",
+        "name": "Myles Davis",
+        "jersey": "13",
+        "position": "S"
+      },
+      {
+        "id": "5079398",
+        "name": "Brandon Davis-Swain",
+        "jersey": "11",
+        "position": "DT"
+      },
+      {
+        "id": "5229442",
+        "name": "Justin Echols",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5476628",
+        "name": "Scott Fishpaw",
+        "jersey": "36",
+        "position": "CB"
+      },
+      {
+        "id": "5228139",
+        "name": "Kyle Garvis",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5228134",
+        "name": "Peyton Gay",
+        "jersey": "37",
+        "position": "S"
+      },
+      {
+        "id": "5228131",
+        "name": "Layne Gerke",
+        "jersey": "26",
+        "position": "S"
+      },
+      {
+        "id": "4921509",
+        "name": "Rickey Gibson III",
+        "jersey": "9",
+        "position": "CB"
+      },
+      {
+        "id": "5210784",
+        "name": "Tristian Givens",
+        "jersey": "22",
+        "position": "DE"
+      },
+      {
+        "id": "5218673",
+        "name": "Adam Graham",
+        "jersey": "39",
+        "position": "DB"
+      },
+      {
+        "id": "5255239",
+        "name": "Camren Hamiel",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "4895773",
+        "name": "Ryan Henderson",
+        "jersey": "17",
+        "position": "DE"
+      },
+      {
+        "id": "5160111",
+        "name": "DJ Hicks",
+        "jersey": "5",
+        "position": "DT"
+      },
+      {
+        "id": "4685412",
+        "name": "Julio Humphrey",
+        "jersey": "6",
+        "position": "CB"
+      },
+      {
+        "id": "5127032",
+        "name": "Kendall Jackson",
+        "jersey": "42",
+        "position": "DE"
+      },
+      {
+        "id": "5149470",
+        "name": "Tom Tom Johnson Jr.",
+        "jersey": "22",
+        "position": "S"
+      },
+      {
+        "id": "5141540",
+        "name": "Marco Jones",
+        "jersey": "10",
+        "position": "DE"
+      },
+      {
+        "id": "5209315",
+        "name": "Tank King",
+        "jersey": "32",
+        "position": "LB"
+      },
+      {
+        "id": "5161021",
+        "name": "Jermaine Kinsler",
+        "jersey": "98",
+        "position": "DT"
+      },
+      {
+        "id": "5079560",
+        "name": "Jordan Lockhart",
+        "jersey": "54",
+        "position": "LB"
+      },
+      {
+        "id": "4870904",
+        "name": "Sam M'Pemba",
+        "jersey": "15",
+        "position": "DE"
+      },
+      {
+        "id": "5295976",
+        "name": "Nathan Mabon",
+        "jersey": "93",
+        "position": "DT"
+      },
+      {
+        "id": "5142705",
+        "name": "Angelo McCullom",
+        "jersey": "94",
+        "position": "DT"
+      },
+      {
+        "id": "5141596",
+        "name": "Noah Mikhail",
+        "jersey": "0",
+        "position": "LB"
+      },
+      {
+        "id": "5209369",
+        "name": "Storm Miller",
+        "jersey": "33",
+        "position": "LB"
+      },
+      {
+        "id": "4869658",
+        "name": "CJ Mims",
+        "jersey": "92",
+        "position": "DT"
+      },
+      {
+        "id": "5159037",
+        "name": "Samu Moala",
+        "jersey": "55",
+        "position": "DE"
+      },
+      {
+        "id": "5159050",
+        "name": "Bryce Perry-Wright",
+        "jersey": "16",
+        "position": "DE"
+      },
+      {
+        "id": "5141603",
+        "name": "Deyjhon Pettaway",
+        "jersey": "31",
+        "position": "CB"
+      },
+      {
+        "id": "4950396",
+        "name": "Marcus Ratcliffe",
+        "jersey": "3",
+        "position": "S"
+      },
+      {
+        "id": "5079656",
+        "name": "Dezz Ricks",
+        "jersey": "2",
+        "position": "CB"
+      },
+      {
+        "id": "5141651",
+        "name": "Landon Rink",
+        "jersey": "99",
+        "position": "DT"
+      },
+      {
+        "id": "4899422",
+        "name": "Bravion Rogers",
+        "jersey": "19",
+        "position": "DB"
+      },
+      {
+        "id": "4858848",
+        "name": "Anto Saka",
+        "jersey": "14",
+        "position": "DE"
+      },
+      {
+        "id": "5141638",
+        "name": "DJ Sanders",
+        "jersey": "88",
+        "position": "DT"
+      },
+      {
+        "id": "5078108",
+        "name": "Daymion Sanford",
+        "jersey": "27",
+        "position": "LB"
+      },
+      {
+        "id": "5295971",
+        "name": "Jeremiah Searcy",
+        "jersey": "43",
+        "position": "LB"
+      },
+      {
+        "id": "4870990",
+        "name": "T.J. Searcy",
+        "jersey": "18",
+        "position": "DE"
+      },
+      {
+        "id": "4921319",
+        "name": "Jordan Shaw",
+        "jersey": "8",
+        "position": "CB"
+      },
+      {
+        "id": "5214514",
+        "name": "Chace Sims",
+        "jersey": "59",
+        "position": "DT"
+      },
+      {
+        "id": "5209341",
+        "name": "Vic Singleton",
+        "jersey": "21",
+        "position": "CB"
+      },
+      {
+        "id": "5225883",
+        "name": "TJ Smith",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5317144",
+        "name": "Loia Valade",
+        "jersey": "31",
+        "position": "CB"
+      },
+      {
+        "id": "5276993",
+        "name": "Tamarion Watkins",
+        "jersey": "25",
+        "position": "LB"
+      },
+      {
+        "id": "5209351",
+        "name": "Tylan Wilson",
+        "jersey": "14",
+        "position": "S"
+      },
+      {
+        "id": "5219203",
+        "name": "Alex Abbott",
+        "jersey": "95",
+        "position": "P"
+      },
+      {
+        "id": "5295972",
+        "name": "Colton Chmelar",
+        "jersey": "83",
+        "position": "PK"
+      },
+      {
+        "id": "5295970",
+        "name": "Gray Evans",
+        "jersey": "40",
+        "position": "LS"
+      },
+      {
+        "id": "5151151",
+        "name": "Shea Freibaum",
+        "jersey": "31",
+        "position": "LS"
+      },
+      {
+        "id": "5306403",
+        "name": "Boomer Graham",
+        "jersey": "42",
+        "position": "LS"
+      },
+      {
+        "id": "5290551",
+        "name": "Asher Murray",
+        "jersey": "90",
+        "position": "PK"
+      },
+      {
+        "id": "5077223",
+        "name": "David Olano",
+        "jersey": "24",
+        "position": "PK"
+      },
+      {
+        "id": "5327444",
+        "name": "Waylon Peters",
+        "jersey": "96",
+        "position": "P"
+      },
+      {
+        "id": "5306404",
+        "name": "Jared White",
+        "jersey": "38",
+        "position": "P"
+      },
+      {
+        "id": "5027438",
+        "name": "Tyler White",
+        "jersey": "37",
+        "position": "P"
+      }
+    ]
+  },
+  {
+    "team_id": "2633",
+    "team": "Tennessee Volunteers",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/roster?season=2026&limit=200",
+    "count": 112,
+    "players": [
+      {
+        "id": "5158956",
+        "name": "Ed Baker",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5141361",
+        "name": "Justin Baker",
+        "jersey": "2",
+        "position": "RB"
+      },
+      {
+        "id": "5081378",
+        "name": "Hunter Barnes",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "4921108",
+        "name": "DeSean Bishop",
+        "jersey": "18",
+        "position": "RB"
+      },
+      {
+        "id": "5209920",
+        "name": "Kamari Blair",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "5141391",
+        "name": "DaSaahn Brame",
+        "jersey": "7",
+        "position": "TE"
+      },
+      {
+        "id": "5158973",
+        "name": "Faizon Brandon",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5295632",
+        "name": "Brayden Carroll",
+        "jersey": "38",
+        "position": "WR"
+      },
+      {
+        "id": "5333433",
+        "name": "Jacolby Cooper",
+        "jersey": "30",
+        "position": "WR"
+      },
+      {
+        "id": "5374299",
+        "name": "Lane Cope",
+        "jersey": "31",
+        "position": "WR"
+      },
+      {
+        "id": "4870683",
+        "name": "Ethan Davis",
+        "jersey": "0",
+        "position": "TE"
+      },
+      {
+        "id": "5164355",
+        "name": "Joakim Dodson",
+        "jersey": "9",
+        "position": "WR"
+      },
+      {
+        "id": "5158751",
+        "name": "Ian Duarte",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5374301",
+        "name": "Jeremy George-El",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "5132633",
+        "name": "Gage Ginther",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5294293",
+        "name": "Javin Gordon",
+        "jersey": "6",
+        "position": "RB"
+      },
+      {
+        "id": "5293962",
+        "name": "Deon Hardin",
+        "jersey": "88",
+        "position": "WR"
+      },
+      {
+        "id": "5193481",
+        "name": "Cole Harrison",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "5083066",
+        "name": "Donovan Haslam",
+        "jersey": "69",
+        "position": "OL"
+      },
+      {
+        "id": "5142754",
+        "name": "Jeremias Heard",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "5195481",
+        "name": "Radarious Jackson",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5188034",
+        "name": "Jack-Henry Jakobik",
+        "jersey": "29",
+        "position": "WR"
+      },
+      {
+        "id": "5207604",
+        "name": "TK Keys",
+        "jersey": "5",
+        "position": "WR"
+      },
+      {
+        "id": "5161829",
+        "name": "Tyreek King",
+        "jersey": "19",
+        "position": "WR"
+      },
+      {
+        "id": "5230791",
+        "name": "Michael Kostantonov",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5141571",
+        "name": "George MacIntyre",
+        "jersey": "12",
+        "position": "QB"
+      },
+      {
+        "id": "4683137",
+        "name": "Drake Martinez",
+        "jersey": "44",
+        "position": "TE"
+      },
+      {
+        "id": "5079580",
+        "name": "Mike Matthews",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5086640",
+        "name": "Wendell Moe Jr.",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5199950",
+        "name": "Nic Moore",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5141598",
+        "name": "Daune Morris",
+        "jersey": "17",
+        "position": "RB"
+      },
+      {
+        "id": "5213123",
+        "name": "Antoni Ogumoro",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5209384",
+        "name": "Gabriel Osenda",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "4917982",
+        "name": "Sam Pendleton",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5140260",
+        "name": "Jesse Perry",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5293959",
+        "name": "Ben Petermann",
+        "jersey": "35",
+        "position": "WR"
+      },
+      {
+        "id": "5293958",
+        "name": "Mason Phillips",
+        "jersey": "13",
+        "position": "QB"
+      },
+      {
+        "id": "5306231",
+        "name": "Charlie Powell III",
+        "jersey": "59",
+        "position": "OL"
+      },
+      {
+        "id": "5290563",
+        "name": "Will Rajecki",
+        "jersey": "34",
+        "position": "RB"
+      },
+      {
+        "id": "5160245",
+        "name": "Nathan Roberts",
+        "jersey": "36",
+        "position": "WR"
+      },
+      {
+        "id": "5229990",
+        "name": "Doren Sacha",
+        "jersey": "26",
+        "position": "WR"
+      },
+      {
+        "id": "5141662",
+        "name": "David Sanders Jr.",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5179135",
+        "name": "Travis Smith Jr.",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5132629",
+        "name": "Braylon Staley",
+        "jersey": "14",
+        "position": "WR"
+      },
+      {
+        "id": "4917093",
+        "name": "Ryan Staub",
+        "jersey": "8",
+        "position": "QB"
+      },
+      {
+        "id": "5374300",
+        "name": "Thomas Storm",
+        "jersey": "60",
+        "position": "OL"
+      },
+      {
+        "id": "5119659",
+        "name": "Trent Thomas",
+        "jersey": "82",
+        "position": "TE"
+      },
+      {
+        "id": "5290782",
+        "name": "Luke Thompson",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "4917972",
+        "name": "Shamurad Umarov",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "5079747",
+        "name": "Ory Williams",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5290182",
+        "name": "Luca Wolf",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5161858",
+        "name": "Dereon Albert",
+        "jersey": "59",
+        "position": "DL"
+      },
+      {
+        "id": "5276639",
+        "name": "Zay Anderson",
+        "jersey": "34",
+        "position": "DB"
+      },
+      {
+        "id": "5218716",
+        "name": "Mike Bethea II",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "4870146",
+        "name": "DJ Burks",
+        "jersey": "42",
+        "position": "DB"
+      },
+      {
+        "id": "5147141",
+        "name": "Jordan Burns",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "5093333",
+        "name": "Amare Campbell",
+        "jersey": "0",
+        "position": "LB"
+      },
+      {
+        "id": "5141399",
+        "name": "Isaiah Campbell",
+        "jersey": "47",
+        "position": "DL"
+      },
+      {
+        "id": "5081886",
+        "name": "Arion Carter",
+        "jersey": "7",
+        "position": "LB"
+      },
+      {
+        "id": "5374302",
+        "name": "Breeze Carter",
+        "jersey": "95",
+        "position": "DL"
+      },
+      {
+        "id": "5290771",
+        "name": "Jowell Combay",
+        "jersey": "38",
+        "position": "DB"
+      },
+      {
+        "id": "5167702",
+        "name": "Mariyon Dye",
+        "jersey": "9",
+        "position": "DL"
+      },
+      {
+        "id": "5211888",
+        "name": "CJ Edwards",
+        "jersey": "85",
+        "position": "DL"
+      },
+      {
+        "id": "5101128",
+        "name": "Edrees Farooq",
+        "jersey": "15",
+        "position": "DB"
+      },
+      {
+        "id": "5245505",
+        "name": "JJ Finch",
+        "jersey": "26",
+        "position": "DL"
+      },
+      {
+        "id": "5195199",
+        "name": "Christian Gass",
+        "jersey": "44",
+        "position": "DL"
+      },
+      {
+        "id": "5082932",
+        "name": "Carson Gentle",
+        "jersey": "35",
+        "position": "DL"
+      },
+      {
+        "id": "5146422",
+        "name": "Xavier Gilliam",
+        "jersey": "2",
+        "position": "DL"
+      },
+      {
+        "id": "5159242",
+        "name": "Kedric Golston II",
+        "jersey": "37",
+        "position": "DL"
+      },
+      {
+        "id": "5245127",
+        "name": "Carter Gooden",
+        "jersey": "36",
+        "position": "DL"
+      },
+      {
+        "id": "5161818",
+        "name": "Zach Groves",
+        "jersey": "56",
+        "position": "DL"
+      },
+      {
+        "id": "4870710",
+        "name": "Isaiah Hardge",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5141496",
+        "name": "Jaedon Harmon",
+        "jersey": "12",
+        "position": "LB"
+      },
+      {
+        "id": "5158964",
+        "name": "Hezekiah Harris",
+        "jersey": "97",
+        "position": "DL"
+      },
+      {
+        "id": "4923283",
+        "name": "Daevin Hobbs",
+        "jersey": "5",
+        "position": "DL"
+      },
+      {
+        "id": "5201869",
+        "name": "Charles House III",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5079483",
+        "name": "Dejuan Lane",
+        "jersey": "10",
+        "position": "DB"
+      },
+      {
+        "id": "4870855",
+        "name": "Kayin Lee",
+        "jersey": "14",
+        "position": "DB"
+      },
+      {
+        "id": "5166889",
+        "name": "Dylan Lewis",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5218712",
+        "name": "Jackson Mathews",
+        "jersey": "43",
+        "position": "DB"
+      },
+      {
+        "id": "5209411",
+        "name": "KJ McClain",
+        "jersey": "40",
+        "position": "DB"
+      },
+      {
+        "id": "5166886",
+        "name": "Tim Merritt",
+        "jersey": "25",
+        "position": "DB"
+      },
+      {
+        "id": "5142798",
+        "name": "Tevis Metcalf",
+        "jersey": "20",
+        "position": "DB"
+      },
+      {
+        "id": "4870846",
+        "name": "TJ Metcalf",
+        "jersey": "1",
+        "position": "DB"
+      },
+      {
+        "id": "5224708",
+        "name": "Qua Moss",
+        "jersey": "6",
+        "position": "DB"
+      },
+      {
+        "id": "5122104",
+        "name": "Jordan Norman",
+        "jersey": "33",
+        "position": "DL"
+      },
+      {
+        "id": "5141594",
+        "name": "Jadon Perlotte",
+        "jersey": "27",
+        "position": "LB"
+      },
+      {
+        "id": "5141637",
+        "name": "Tre Poteat III",
+        "jersey": "3",
+        "position": "DB"
+      },
+      {
+        "id": "5141645",
+        "name": "Ty Redmond",
+        "jersey": "4",
+        "position": "DB"
+      },
+      {
+        "id": "5089172",
+        "name": "Jadais Richard",
+        "jersey": "8",
+        "position": "DB"
+      },
+      {
+        "id": "5276937",
+        "name": "Darryl Rivers",
+        "jersey": "39",
+        "position": "DL"
+      },
+      {
+        "id": "4920157",
+        "name": "Nathan Robinson",
+        "jersey": "19",
+        "position": "DL"
+      },
+      {
+        "id": "5252593",
+        "name": "Brayden Rouse",
+        "jersey": "28",
+        "position": "LB"
+      },
+      {
+        "id": "5218714",
+        "name": "Ryan Scott",
+        "jersey": "50",
+        "position": "LB"
+      },
+      {
+        "id": "5218715",
+        "name": "Grier Short",
+        "jersey": "57",
+        "position": "LB"
+      },
+      {
+        "id": "5327277",
+        "name": "Nuk Simmons",
+        "jersey": "87",
+        "position": "DL"
+      },
+      {
+        "id": "5210050",
+        "name": "Javonte Smith",
+        "jersey": "30",
+        "position": "DB"
+      },
+      {
+        "id": "5079727",
+        "name": "Edwin Spillman",
+        "jersey": "13",
+        "position": "LB"
+      },
+      {
+        "id": "4921270",
+        "name": "Jeremiah Telander",
+        "jersey": "22",
+        "position": "LB"
+      },
+      {
+        "id": "5276988",
+        "name": "Jamyan Theodore",
+        "jersey": "21",
+        "position": "DB"
+      },
+      {
+        "id": "5141731",
+        "name": "Ethan Utley",
+        "jersey": "17",
+        "position": "DL"
+      },
+      {
+        "id": "5200109",
+        "name": "Sidney Walton",
+        "jersey": "23",
+        "position": "DB"
+      },
+      {
+        "id": "4954447",
+        "name": "Tyree Weathersby",
+        "jersey": "18",
+        "position": "DL"
+      },
+      {
+        "id": "5207616",
+        "name": "TJ White",
+        "jersey": "51",
+        "position": "LB"
+      },
+      {
+        "id": "5200382",
+        "name": "Joel Wyatt",
+        "jersey": "31",
+        "position": "DB"
+      },
+      {
+        "id": "5081384",
+        "name": "Bennett Brady",
+        "jersey": "48",
+        "position": "LS"
+      },
+      {
+        "id": "5293963",
+        "name": "Grady Dangerfield",
+        "jersey": "93",
+        "position": "PK"
+      },
+      {
+        "id": "5327611",
+        "name": "Logan Foley",
+        "jersey": "99",
+        "position": "P"
+      },
+      {
+        "id": "5231956",
+        "name": "Blake Howard",
+        "jersey": "53",
+        "position": "LS"
+      },
+      {
+        "id": "5192420",
+        "name": "Cooper Ranvier",
+        "jersey": "28",
+        "position": "PK"
+      },
+      {
+        "id": "5104813",
+        "name": "Jackson Ross",
+        "jersey": "98",
+        "position": "P"
+      },
+      {
+        "id": "5081400",
+        "name": "Josh Turbyville",
+        "jersey": "94",
+        "position": "PK"
+      }
+    ]
+  },
+  {
+    "team_id": "61",
+    "team": "Georgia Bulldogs",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster?season=2026&limit=200",
+    "count": 128,
+    "players": [
+      {
+        "id": "5141371",
+        "name": "Ethan Barbour",
+        "jersey": "9",
+        "position": "TE"
+      },
+      {
+        "id": "5279260",
+        "name": "Bryson Beaver",
+        "jersey": "18",
+        "position": "QB"
+      },
+      {
+        "id": "5150831",
+        "name": "Jeremy Bell",
+        "jersey": "11",
+        "position": "WR"
+      },
+      {
+        "id": "4899136",
+        "name": "Micah Bell",
+        "jersey": "26",
+        "position": "RB"
+      },
+      {
+        "id": "5149473",
+        "name": "Thomas Blackshear",
+        "jersey": "2",
+        "position": "WR"
+      },
+      {
+        "id": "5160173",
+        "name": "Walter Blanchard",
+        "jersey": "28",
+        "position": "WR"
+      },
+      {
+        "id": "4896304",
+        "name": "Drew Bobo",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "5300518",
+        "name": "Jake Bobo",
+        "jersey": "25",
+        "position": "QB"
+      },
+      {
+        "id": "5079335",
+        "name": "Chauncey Bowens",
+        "jersey": "5",
+        "position": "RB"
+      },
+      {
+        "id": "5079366",
+        "name": "Daniel Calhoun",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5132253",
+        "name": "Isiah Canion",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "5218588",
+        "name": "Danny Curran",
+        "jersey": "46",
+        "position": "WR"
+      },
+      {
+        "id": "5263766",
+        "name": "Craig Dandridge",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5273767",
+        "name": "Dallas Dickerson",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "4923252",
+        "name": "Dante Dowdell",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "5079397",
+        "name": "Waltclaire Flynn Jr.",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5252596",
+        "name": "Brayden Fogle",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5084047",
+        "name": "Nate Frazier",
+        "jersey": "3",
+        "position": "RB"
+      },
+      {
+        "id": "5141457",
+        "name": "Juan Gaston",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5218581",
+        "name": "Colter Ginn",
+        "jersey": "17",
+        "position": "QB"
+      },
+      {
+        "id": "5141474",
+        "name": "Dontrell Glover",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "4685360",
+        "name": "Earnest Greene III",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5145652",
+        "name": "Marcus Harrison",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "5130409",
+        "name": "Colton Heinrich",
+        "jersey": "82",
+        "position": "TE"
+      },
+      {
+        "id": "5159032",
+        "name": "Zykie Helton",
+        "jersey": "55",
+        "position": "C"
+      },
+      {
+        "id": "5217051",
+        "name": "Graham Houston",
+        "jersey": "69",
+        "position": "OL"
+      },
+      {
+        "id": "5078453",
+        "name": "London Humphreys",
+        "jersey": "16",
+        "position": "WR"
+      },
+      {
+        "id": "5218590",
+        "name": "Jahzare Jackson",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5276927",
+        "name": "Tyreek Jemison",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "5217042",
+        "name": "Lincoln Keyes",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5150383",
+        "name": "David Lalaian",
+        "jersey": "41",
+        "position": "TE"
+      },
+      {
+        "id": "5244758",
+        "name": "Jae Lamar",
+        "jersey": "27",
+        "position": "RB"
+      },
+      {
+        "id": "5266888",
+        "name": "Zach Lewis",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "4870874",
+        "name": "Lawson Luckie",
+        "jersey": "7",
+        "position": "TE"
+      },
+      {
+        "id": "5306314",
+        "name": "Benjamin McElreath",
+        "jersey": "37",
+        "position": "WR"
+      },
+      {
+        "id": "5229348",
+        "name": "Hezekiah Millender",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5141602",
+        "name": "Ryan Montgomery",
+        "jersey": "15",
+        "position": "QB"
+      },
+      {
+        "id": "5212652",
+        "name": "Ryan Mosley",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "5218591",
+        "name": "Tate Nelms",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5159021",
+        "name": "Ekene Ogboko",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5160177",
+        "name": "Henry Peagler",
+        "jersey": "60",
+        "position": "OL"
+      },
+      {
+        "id": "5446770",
+        "name": "Nick Peal",
+        "jersey": "30",
+        "position": "RB"
+      },
+      {
+        "id": "5218583",
+        "name": "Wade Penn",
+        "jersey": "31",
+        "position": "RB"
+      },
+      {
+        "id": "5079561",
+        "name": "Dwight Phillips Jr.",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "5182804",
+        "name": "Kaiden Prothro",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "5079679",
+        "name": "Ryan Puglisi",
+        "jersey": "12",
+        "position": "QB"
+      },
+      {
+        "id": "5218582",
+        "name": "Jaden Reddell",
+        "jersey": "23",
+        "position": "TE"
+      },
+      {
+        "id": "5227929",
+        "name": "TyQuez Richardson",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5215017",
+        "name": "Landon Roldan",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5446771",
+        "name": "Tre Shields",
+        "jersey": "86",
+        "position": "WR"
+      },
+      {
+        "id": "5141681",
+        "name": "Mason Short",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5141699",
+        "name": "Cortez Smith",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5306316",
+        "name": "Jackson St. Clair",
+        "jersey": "36",
+        "position": "WR"
+      },
+      {
+        "id": "4685578",
+        "name": "Gunner Stockton",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5141671",
+        "name": "Talyn Taylor",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5160176",
+        "name": "Will Taylor",
+        "jersey": "47",
+        "position": "WR"
+      },
+      {
+        "id": "5300524",
+        "name": "Brody Tolbert",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "5079609",
+        "name": "Malachi Toliver",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "5079617",
+        "name": "Michael Uini",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5217771",
+        "name": "Dennis Uzochukwu",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "5172095",
+        "name": "Bo Walker",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5105269",
+        "name": "Sacovie White-Helton",
+        "jersey": "0",
+        "position": "WR"
+      },
+      {
+        "id": "5141749",
+        "name": "CJ Wiley",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5141756",
+        "name": "Elyiss Williams",
+        "jersey": "10",
+        "position": "TE"
+      },
+      {
+        "id": "5297763",
+        "name": "Tyler J. Williams",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "5245168",
+        "name": "Nick Abrams II",
+        "jersey": "42",
+        "position": "LB"
+      },
+      {
+        "id": "5160178",
+        "name": "Clinton Barlow",
+        "jersey": "67",
+        "position": "DL"
+      },
+      {
+        "id": "5078250",
+        "name": "Khalil Barnes",
+        "jersey": "7",
+        "position": "S"
+      },
+      {
+        "id": "5293623",
+        "name": "Eli Barrow",
+        "jersey": "46",
+        "position": "LB"
+      },
+      {
+        "id": "5079334",
+        "name": "KJ Bolden",
+        "jersey": "4",
+        "position": "DB"
+      },
+      {
+        "id": "4685282",
+        "name": "Zion Branch",
+        "jersey": "2",
+        "position": "S"
+      },
+      {
+        "id": "5245124",
+        "name": "Khamari Brooks",
+        "jersey": "15",
+        "position": "LB"
+      },
+      {
+        "id": "4030388",
+        "name": "Preston Carey",
+        "jersey": "92",
+        "position": "DL"
+      },
+      {
+        "id": "5306295",
+        "name": "Duncan Carpenter",
+        "jersey": "48",
+        "position": "LB"
+      },
+      {
+        "id": "5145410",
+        "name": "Chris Cole",
+        "jersey": "9",
+        "position": "LB"
+      },
+      {
+        "id": "5127726",
+        "name": "Braylon Conley",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5159005",
+        "name": "PJ Dean",
+        "jersey": "33",
+        "position": "DL"
+      },
+      {
+        "id": "5142602",
+        "name": "Rasean Dinkins",
+        "jersey": "14",
+        "position": "S"
+      },
+      {
+        "id": "5159011",
+        "name": "Justice Fitzpatrick",
+        "jersey": "6",
+        "position": "DB"
+      },
+      {
+        "id": "5158958",
+        "name": "Zech Fort",
+        "jersey": "20",
+        "position": "S"
+      },
+      {
+        "id": "4880985",
+        "name": "Terrell Foster",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5142611",
+        "name": "Isaiah Gibson",
+        "jersey": "29",
+        "position": "DE"
+      },
+      {
+        "id": "5141463",
+        "name": "Jontae Gilbert",
+        "jersey": "25",
+        "position": "DB"
+      },
+      {
+        "id": "5161815",
+        "name": "Tyriq Green",
+        "jersey": "23",
+        "position": "S"
+      },
+      {
+        "id": "5079423",
+        "name": "Justin Greene",
+        "jersey": "91",
+        "position": "DE"
+      },
+      {
+        "id": "5141464",
+        "name": "Elijah Griffin",
+        "jersey": "90",
+        "position": "DL"
+      },
+      {
+        "id": "4870779",
+        "name": "Jordan Hall",
+        "jersey": "44",
+        "position": "DL"
+      },
+      {
+        "id": "5209009",
+        "name": "JJ Hanne",
+        "jersey": "96",
+        "position": "DL"
+      },
+      {
+        "id": "5209400",
+        "name": "Caden Harris",
+        "jersey": "18",
+        "position": "DB"
+      },
+      {
+        "id": "4870716",
+        "name": "Gabe Harris Jr.",
+        "jersey": "0",
+        "position": "LB"
+      },
+      {
+        "id": "5218580",
+        "name": "Maurice Hayes",
+        "jersey": "16",
+        "position": "CB"
+      },
+      {
+        "id": "4870822",
+        "name": "Josh Horton",
+        "jersey": "81",
+        "position": "DT"
+      },
+      {
+        "id": "5195293",
+        "name": "Darren Ikinnagbon",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "5146898",
+        "name": "Nasir Johnson",
+        "jersey": "56",
+        "position": "DL"
+      },
+      {
+        "id": "5146897",
+        "name": "Quintavius Johnson",
+        "jersey": "3",
+        "position": "LB"
+      },
+      {
+        "id": "5138756",
+        "name": "Joseph Jonah-Ajonye",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5122447",
+        "name": "Demello Jones",
+        "jersey": "8",
+        "position": "DB"
+      },
+      {
+        "id": "5104150",
+        "name": "Kyron Jones",
+        "jersey": "31",
+        "position": "DB"
+      },
+      {
+        "id": "5210161",
+        "name": "AJ Kruah",
+        "jersey": "13",
+        "position": "LB"
+      },
+      {
+        "id": "5212631",
+        "name": "Chase Linton",
+        "jersey": "85",
+        "position": "LB"
+      },
+      {
+        "id": "5209368",
+        "name": "Elijah Littlejohn",
+        "jersey": "35",
+        "position": "LB"
+      },
+      {
+        "id": "5291727",
+        "name": "Anthony Lonon Jr.",
+        "jersey": "38",
+        "position": "DL"
+      },
+      {
+        "id": "5161020",
+        "name": "Carter Luckie",
+        "jersey": "41",
+        "position": "DL"
+      },
+      {
+        "id": "5293621",
+        "name": "Jaylan Morgan",
+        "jersey": "32",
+        "position": "DB"
+      },
+      {
+        "id": "5146895",
+        "name": "Nnamdi Ogboko",
+        "jersey": "95",
+        "position": "DL"
+      },
+      {
+        "id": "5212701",
+        "name": "Daniel Okonkwo",
+        "jersey": "36",
+        "position": "S"
+      },
+      {
+        "id": "5278577",
+        "name": "Terrence Penick Jr.",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "5158914",
+        "name": "Ja'Marley Riddle",
+        "jersey": "12",
+        "position": "S"
+      },
+      {
+        "id": "5209177",
+        "name": "Todd Robinson",
+        "jersey": "22",
+        "position": "S"
+      },
+      {
+        "id": "5079698",
+        "name": "Ellis Robinson IV",
+        "jersey": "1",
+        "position": "DB"
+      },
+      {
+        "id": "5258446",
+        "name": "London Seymour",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "5209420",
+        "name": "Jordan Smith",
+        "jersey": "28",
+        "position": "DB"
+      },
+      {
+        "id": "5264957",
+        "name": "Valdin Sone",
+        "jersey": "52",
+        "position": "DL"
+      },
+      {
+        "id": "5217095",
+        "name": "Blake Stewart",
+        "jersey": "27",
+        "position": "S"
+      },
+      {
+        "id": "5141739",
+        "name": "Zayden Walker",
+        "jersey": "10",
+        "position": "LB"
+      },
+      {
+        "id": "5139139",
+        "name": "Amaris Williams",
+        "jersey": "17",
+        "position": "LB"
+      },
+      {
+        "id": "4685616",
+        "name": "Gentry Williams",
+        "jersey": "26",
+        "position": "DB"
+      },
+      {
+        "id": "5079767",
+        "name": "Justin Williams",
+        "jersey": "19",
+        "position": "LB"
+      },
+      {
+        "id": "4871074",
+        "name": "Raylen Wilson",
+        "jersey": "5",
+        "position": "LB"
+      },
+      {
+        "id": "4914220",
+        "name": "Henry Bates",
+        "jersey": "94",
+        "position": "PK"
+      },
+      {
+        "id": "5296708",
+        "name": "Colton Dermer",
+        "jersey": "50",
+        "position": "LS"
+      },
+      {
+        "id": "5306297",
+        "name": "Connor Ferguson",
+        "jersey": "98",
+        "position": "PK"
+      },
+      {
+        "id": "5293624",
+        "name": "Carter Horton",
+        "jersey": "93",
+        "position": "P"
+      },
+      {
+        "id": "5145507",
+        "name": "Drew Miller",
+        "jersey": "90",
+        "position": "P"
+      },
+      {
+        "id": "5290816",
+        "name": "Wade Register",
+        "jersey": "97",
+        "position": "P"
+      },
+      {
+        "id": "5150381",
+        "name": "Will Snellings",
+        "jersey": "51",
+        "position": "LS"
+      },
+      {
+        "id": "5077226",
+        "name": "Peyton Woodring",
+        "jersey": "91",
+        "position": "PK"
+      },
+      {
+        "id": "5290851",
+        "name": "Harran Zureikat",
+        "jersey": "99",
+        "position": "PK"
+      }
+    ]
+  },
+  {
+    "team_id": "142",
+    "team": "Missouri Tigers",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/roster?season=2026&limit=200",
+    "count": 113,
+    "players": [
+      {
+        "id": "4612621",
+        "name": "Josh Atkins",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5239858",
+        "name": "Jayden Bolton",
+        "jersey": "80",
+        "position": "WR"
+      },
+      {
+        "id": "5158970",
+        "name": "Jabari Brady",
+        "jersey": "11",
+        "position": "WR"
+      },
+      {
+        "id": "5081162",
+        "name": "Brett Brown",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5161807",
+        "name": "Khalief Canty Jr.",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5225880",
+        "name": "Xai'Shaun Edwards",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5290651",
+        "name": "Braylon Ellison",
+        "jersey": "69",
+        "position": "OL"
+      },
+      {
+        "id": "4755664",
+        "name": "Nick Evers",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5081163",
+        "name": "Anthony Favrow",
+        "jersey": "31",
+        "position": "RB"
+      },
+      {
+        "id": "5332628",
+        "name": "Karsten Fiene",
+        "jersey": "82",
+        "position": "WR"
+      },
+      {
+        "id": "5156088",
+        "name": "Noah Flaskamp",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5225213",
+        "name": "Malae Fonoti",
+        "jersey": "21",
+        "position": "RB"
+      },
+      {
+        "id": "5156379",
+        "name": "DaMarion Fowlkes",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "4682698",
+        "name": "Dominick Giudice",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5120454",
+        "name": "Caleb Goodie Sr.",
+        "jersey": "2",
+        "position": "WR"
+      },
+      {
+        "id": "4870727",
+        "name": "Cayden Green",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5131980",
+        "name": "Whit Hafer",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "5197065",
+        "name": "Ahmad Hardy",
+        "jersey": "29",
+        "position": "RB"
+      },
+      {
+        "id": "5121468",
+        "name": "Jordon Harris",
+        "jersey": "86",
+        "position": "TE"
+      },
+      {
+        "id": "5333436",
+        "name": "Preston Hatfield",
+        "jersey": "28",
+        "position": "RB"
+      },
+      {
+        "id": "5276659",
+        "name": "Devyon Hill-Lomax",
+        "jersey": "12",
+        "position": "WR"
+      },
+      {
+        "id": "5149008",
+        "name": "Gavin Hoffman",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5125780",
+        "name": "Brady Hultman",
+        "jersey": "26",
+        "position": "RB"
+      },
+      {
+        "id": "5158245",
+        "name": "Jude James",
+        "jersey": "89",
+        "position": "TE"
+      },
+      {
+        "id": "5276678",
+        "name": "Isaac Jensen",
+        "jersey": "18",
+        "position": "TE"
+      },
+      {
+        "id": "5209380",
+        "name": "DJ Jones",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5141802",
+        "name": "Ryan Jostes",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5211193",
+        "name": "Will Kemna",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5195295",
+        "name": "Jack Lange",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5078245",
+        "name": "Kenric Lanier II",
+        "jersey": "17",
+        "position": "WR"
+      },
+      {
+        "id": "4870858",
+        "name": "Cayden Lee",
+        "jersey": "19",
+        "position": "WR"
+      },
+      {
+        "id": "5271141",
+        "name": "DJ McBride II",
+        "jersey": "33",
+        "position": "WR"
+      },
+      {
+        "id": "5218802",
+        "name": "Chace Missouri",
+        "jersey": "63",
+        "position": "OL"
+      },
+      {
+        "id": "5218810",
+        "name": "Adam Molitor",
+        "jersey": "84",
+        "position": "TE"
+      },
+      {
+        "id": "5141584",
+        "name": "Naeshaun Montgomery",
+        "jersey": "0",
+        "position": "WR"
+      },
+      {
+        "id": "4870869",
+        "name": "Brett Norfleet",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5141582",
+        "name": "Donovan Olugbode",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "4870882",
+        "name": "Zack Owens",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "4917271",
+        "name": "Curtis Peagler",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "4870985",
+        "name": "Logan Reichert",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "4921116",
+        "name": "Jamal Roberts",
+        "jersey": "20",
+        "position": "RB"
+      },
+      {
+        "id": "5305886",
+        "name": "Joe Schranz",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5217148",
+        "name": "Gavin Sidwar",
+        "jersey": "7",
+        "position": "QB"
+      },
+      {
+        "id": "5141684",
+        "name": "Austin Simmons",
+        "jersey": "13",
+        "position": "QB"
+      },
+      {
+        "id": "5224346",
+        "name": "Colin Sorensen",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5195617",
+        "name": "Shaun Terry II",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5276633",
+        "name": "Max Warner",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "5290939",
+        "name": "Brysen Wessell",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "4810360",
+        "name": "Tristan Wilson",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5146314",
+        "name": "Luke Work",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "5086697",
+        "name": "Gavin Wyatt",
+        "jersey": "32",
+        "position": "WR"
+      },
+      {
+        "id": "5195300",
+        "name": "Matt Zollers",
+        "jersey": "5",
+        "position": "QB"
+      },
+      {
+        "id": "5121688",
+        "name": "Santana Banner",
+        "jersey": "15",
+        "position": "S"
+      },
+      {
+        "id": "5144161",
+        "name": "CJ Bass III",
+        "jersey": "14",
+        "position": "S"
+      },
+      {
+        "id": "5079303",
+        "name": "Jeremiah Beasley",
+        "jersey": "6",
+        "position": "LB"
+      },
+      {
+        "id": "5323115",
+        "name": "Ahmod Billins",
+        "jersey": "35",
+        "position": "DB"
+      },
+      {
+        "id": "5148620",
+        "name": "JaDon Blair",
+        "jersey": "18",
+        "position": "S"
+      },
+      {
+        "id": "4870623",
+        "name": "Malik Bryant",
+        "jersey": "12",
+        "position": "EDGE"
+      },
+      {
+        "id": "5200432",
+        "name": "JJ Bush",
+        "jersey": "33",
+        "position": "LB"
+      },
+      {
+        "id": "5218808",
+        "name": "Jackson Daily",
+        "jersey": "46",
+        "position": "LB"
+      },
+      {
+        "id": "5078045",
+        "name": "Nick DeLoach Jr.",
+        "jersey": "24",
+        "position": "CB"
+      },
+      {
+        "id": "5164690",
+        "name": "Elijah Dotson",
+        "jersey": "22",
+        "position": "S"
+      },
+      {
+        "id": "5141415",
+        "name": "Jason Dowell",
+        "jersey": "92",
+        "position": "DT"
+      },
+      {
+        "id": "5218801",
+        "name": "Aidan Dubbert",
+        "jersey": "96",
+        "position": "EDGE"
+      },
+      {
+        "id": "5333746",
+        "name": "Graham Faust",
+        "jersey": "41",
+        "position": "S"
+      },
+      {
+        "id": "5327051",
+        "name": "Jocques Felix",
+        "jersey": "93",
+        "position": "DT"
+      },
+      {
+        "id": "4880351",
+        "name": "Jahlil Florence",
+        "jersey": "21",
+        "position": "CB"
+      },
+      {
+        "id": "5218809",
+        "name": "Jadon Frick",
+        "jersey": "99",
+        "position": "DT"
+      },
+      {
+        "id": "5256922",
+        "name": "Jaxson Gates",
+        "jersey": "26",
+        "position": "CB"
+      },
+      {
+        "id": "4726007",
+        "name": "Marquis Gracial",
+        "jersey": "3",
+        "position": "DT"
+      },
+      {
+        "id": "4808749",
+        "name": "Chris Graves Jr.",
+        "jersey": "1",
+        "position": "CB"
+      },
+      {
+        "id": "5141973",
+        "name": "Trajen Greco",
+        "jersey": "4",
+        "position": "S"
+      },
+      {
+        "id": "5158244",
+        "name": "Jackson Hancock",
+        "jersey": "34",
+        "position": "S"
+      },
+      {
+        "id": "5160489",
+        "name": "Keenan Harris",
+        "jersey": "38",
+        "position": "LB"
+      },
+      {
+        "id": "5067879",
+        "name": "Mark Hensley",
+        "jersey": "57",
+        "position": "DT"
+      },
+      {
+        "id": "5308082",
+        "name": "Maddux Hermestroff",
+        "jersey": "39",
+        "position": "S"
+      },
+      {
+        "id": "5201870",
+        "name": "Daeden Hopkins",
+        "jersey": "10",
+        "position": "EDGE"
+      },
+      {
+        "id": "5136856",
+        "name": "Brian Huff",
+        "jersey": "17",
+        "position": "LB"
+      },
+      {
+        "id": "5372206",
+        "name": "Demarcus Johnson",
+        "jersey": "52",
+        "position": "EDGE"
+      },
+      {
+        "id": "5290947",
+        "name": "Brody Jones",
+        "jersey": "32",
+        "position": "S"
+      },
+      {
+        "id": "5150836",
+        "name": "Jaden Jones",
+        "jersey": "13",
+        "position": "EDGE"
+      },
+      {
+        "id": "5109866",
+        "name": "Cameron Keys",
+        "jersey": "20",
+        "position": "CB"
+      },
+      {
+        "id": "5210730",
+        "name": "Jason King",
+        "jersey": "25",
+        "position": "LB"
+      },
+      {
+        "id": "5260012",
+        "name": "Langden Kitchen",
+        "jersey": "11",
+        "position": "EDGE"
+      },
+      {
+        "id": "5221314",
+        "name": "Sione Laulea",
+        "jersey": "2",
+        "position": "CB"
+      },
+      {
+        "id": "5219025",
+        "name": "Kensley Louidor-Faustin",
+        "jersey": "7",
+        "position": "S"
+      },
+      {
+        "id": "4872820",
+        "name": "Jalen Marshall",
+        "jersey": "95",
+        "position": "DT"
+      },
+      {
+        "id": "5142592",
+        "name": "CJ May",
+        "jersey": "97",
+        "position": "EDGE"
+      },
+      {
+        "id": "5148622",
+        "name": "Dante McClellan",
+        "jersey": "9",
+        "position": "LB"
+      },
+      {
+        "id": "5159003",
+        "name": "Jayden McGregory",
+        "jersey": "28",
+        "position": "S"
+      },
+      {
+        "id": "5141595",
+        "name": "Kamauryn Morgan",
+        "jersey": "29",
+        "position": "EDGE"
+      },
+      {
+        "id": "5332630",
+        "name": "Trashundon Neal",
+        "jersey": "36",
+        "position": "CB"
+      },
+      {
+        "id": "5209383",
+        "name": "Tajh Overton",
+        "jersey": "98",
+        "position": "DT"
+      },
+      {
+        "id": "4917402",
+        "name": "Nasir Pogue",
+        "jersey": "31",
+        "position": "CB"
+      },
+      {
+        "id": "5156093",
+        "name": "Tommy Reese",
+        "jersey": "53",
+        "position": "LB"
+      },
+      {
+        "id": "5079582",
+        "name": "Nicholas Rodriguez",
+        "jersey": "5",
+        "position": "LB"
+      },
+      {
+        "id": "5172033",
+        "name": "Donta Simpson",
+        "jersey": "8",
+        "position": "DT"
+      },
+      {
+        "id": "4708355",
+        "name": "Darris Smith",
+        "jersey": "19",
+        "position": "EDGE"
+      },
+      {
+        "id": "5290998",
+        "name": "Carter Stewart",
+        "jersey": "30",
+        "position": "S"
+      },
+      {
+        "id": "5092989",
+        "name": "Cavan Tuley",
+        "jersey": "55",
+        "position": "EDGE"
+      },
+      {
+        "id": "5001149",
+        "name": "Bobby Washington Jr.",
+        "jersey": "16",
+        "position": "LB"
+      },
+      {
+        "id": "4917053",
+        "name": "Sterling Webb",
+        "jersey": "90",
+        "position": "DT"
+      },
+      {
+        "id": "5146864",
+        "name": "Elias Williams",
+        "jersey": "91",
+        "position": "DT"
+      },
+      {
+        "id": "4921459",
+        "name": "Sam Williams",
+        "jersey": "94",
+        "position": "DT"
+      },
+      {
+        "id": "4685604",
+        "name": "Robert Woodyard Jr.",
+        "jersey": "0",
+        "position": "LB"
+      },
+      {
+        "id": "5294436",
+        "name": "John Butcher",
+        "jersey": "43",
+        "position": "P"
+      },
+      {
+        "id": "5092219",
+        "name": "Blake Craig",
+        "jersey": "19",
+        "position": "PK"
+      },
+      {
+        "id": "5257730",
+        "name": "Henry Crosby",
+        "jersey": "38",
+        "position": "LS"
+      },
+      {
+        "id": "5306181",
+        "name": "Sean Gross",
+        "jersey": "36",
+        "position": "LS"
+      },
+      {
+        "id": "5092247",
+        "name": "Brett Le Blanc",
+        "jersey": "49",
+        "position": "LS"
+      },
+      {
+        "id": "5216791",
+        "name": "Brunno Reus",
+        "jersey": "40",
+        "position": "PK"
+      },
+      {
+        "id": "5305951",
+        "name": "Oliver Robbins",
+        "jersey": "48",
+        "position": "PK"
+      },
+      {
+        "id": "5160096",
+        "name": "Mark Shenouda",
+        "jersey": "34",
+        "position": "P"
+      }
+    ]
+  },
+  {
+    "team_id": "2483",
+    "team": "Oregon Ducks",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster?season=2026&limit=200",
+    "count": 113,
+    "players": [
+      {
+        "id": "5141350",
+        "name": "Ziyare Addison",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5327431",
+        "name": "Gatlin Bair",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "5158939",
+        "name": "Tradarian Ball",
+        "jersey": "4",
+        "position": "RB"
+      },
+      {
+        "id": "5094030",
+        "name": "Michael Bennett III",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5314898",
+        "name": "Aaron Bidwell",
+        "jersey": "30",
+        "position": "WR"
+      },
+      {
+        "id": "5221319",
+        "name": "Brady Bidwell",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5104741",
+        "name": "Bryce Boulton",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "5126541",
+        "name": "Devin Brooks",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "5221318",
+        "name": "Fox Crader",
+        "jersey": "59",
+        "position": "OL"
+      },
+      {
+        "id": "5158455",
+        "name": "Beau CressAllen",
+        "jersey": "67",
+        "position": "OL"
+      },
+      {
+        "id": "5141423",
+        "name": "Jordon Davison",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "4918442",
+        "name": "Markus Dixon",
+        "jersey": "17",
+        "position": "TE"
+      },
+      {
+        "id": "5141801",
+        "name": "Trent Ferguson",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5079484",
+        "name": "Dillon Gresham",
+        "jersey": "80",
+        "position": "WR"
+      },
+      {
+        "id": "5211889",
+        "name": "Messiah Hampton",
+        "jersey": "15",
+        "position": "WR"
+      },
+      {
+        "id": "5159026",
+        "name": "Kendre Harrison",
+        "jersey": "18",
+        "position": "TE"
+      },
+      {
+        "id": "5221315",
+        "name": "Ryder Hayes",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5141499",
+        "name": "Dierre Hill Jr.",
+        "jersey": "6",
+        "position": "RB"
+      },
+      {
+        "id": "4912286",
+        "name": "Iverson Hooks",
+        "jersey": "2",
+        "position": "WR"
+      },
+      {
+        "id": "5208185",
+        "name": "Immanuel Iheanacho",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "4685392",
+        "name": "Dave Iuli",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "4922988",
+        "name": "Jamari Johnson",
+        "jersey": "9",
+        "position": "TE"
+      },
+      {
+        "id": "5290511",
+        "name": "Koloi Keli",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5391534",
+        "name": "Solomon Kroeker",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "4870845",
+        "name": "Iapani Laloulu",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5391532",
+        "name": "Aiden Lewey",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5282366",
+        "name": "Hudson Lewis",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "5158995",
+        "name": "Jalen Lott",
+        "jersey": "10",
+        "position": "WR"
+      },
+      {
+        "id": "5164654",
+        "name": "Demetri Manning",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5391525",
+        "name": "TC Manumaleuna",
+        "jersey": "16",
+        "position": "QB"
+      },
+      {
+        "id": "5079519",
+        "name": "Jeremiah McClellan",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5296018",
+        "name": "Nathan McCoy II",
+        "jersey": "82",
+        "position": "WR"
+      },
+      {
+        "id": "5296019",
+        "name": "Jovon McRae II",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "5158456",
+        "name": "Auston Mims",
+        "jersey": "68",
+        "position": "OL"
+      },
+      {
+        "id": "5141586",
+        "name": "Dakorien Moore",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "4870921",
+        "name": "Dante Moore",
+        "jersey": "5",
+        "position": "QB"
+      },
+      {
+        "id": "5391535",
+        "name": "Cole Newton",
+        "jersey": "85",
+        "position": "TE"
+      },
+      {
+        "id": "5201878",
+        "name": "Andrew Olesh",
+        "jersey": "19",
+        "position": "TE"
+      },
+      {
+        "id": "4684421",
+        "name": "Simeon Price",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "5079634",
+        "name": "A.J. Pugliano",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5296015",
+        "name": "Zander Quinn",
+        "jersey": "40",
+        "position": "RB"
+      },
+      {
+        "id": "5161843",
+        "name": "Dayton Raiola",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5079572",
+        "name": "Dylan Raiola",
+        "jersey": "8",
+        "position": "QB"
+      },
+      {
+        "id": "5126533",
+        "name": "Jack Ressler",
+        "jersey": "88",
+        "position": "WR"
+      },
+      {
+        "id": "5146711",
+        "name": "Da'Jaun Riggs",
+        "jersey": "21",
+        "position": "RB"
+      },
+      {
+        "id": "4915050",
+        "name": "Kawika Rogers",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5198506",
+        "name": "Brandon Smith",
+        "jersey": "26",
+        "position": "RB"
+      },
+      {
+        "id": "5141659",
+        "name": "Akili Smith Jr.",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5391528",
+        "name": "Killian Sombe",
+        "jersey": "27",
+        "position": "RB"
+      },
+      {
+        "id": "5214475",
+        "name": "Zac Stascausky",
+        "jersey": "57",
+        "position": "OL"
+      },
+      {
+        "id": "4685565",
+        "name": "Evan Stewart",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "5158446",
+        "name": "Brock Thomas",
+        "jersey": "12",
+        "position": "QB"
+      },
+      {
+        "id": "5159088",
+        "name": "Tommy Tofi",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5141733",
+        "name": "Douglas Utu",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5391527",
+        "name": "Hunter Vaughn",
+        "jersey": "24",
+        "position": "WR"
+      },
+      {
+        "id": "5158458",
+        "name": "Gernorris Wilson",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "4685244",
+        "name": "Bear Alexander",
+        "jersey": "1",
+        "position": "DL"
+      },
+      {
+        "id": "5279193",
+        "name": "Azel Banag",
+        "jersey": "16",
+        "position": "DB"
+      },
+      {
+        "id": "5158447",
+        "name": "Xavier Barksdale",
+        "jersey": "30",
+        "position": "DB"
+      },
+      {
+        "id": "5158936",
+        "name": "Davon Benjamin",
+        "jersey": "5",
+        "position": "DB"
+      },
+      {
+        "id": "5079310",
+        "name": "Aydin Breland",
+        "jersey": "42",
+        "position": "DL"
+      },
+      {
+        "id": "5141376",
+        "name": "Dorian Brew",
+        "jersey": "18",
+        "position": "DB"
+      },
+      {
+        "id": "5087328",
+        "name": "Derrick Brown Jr.",
+        "jersey": "91",
+        "position": "DL"
+      },
+      {
+        "id": "5391530",
+        "name": "Hudson Coe",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "5158963",
+        "name": "Tony Cumberland",
+        "jersey": "32",
+        "position": "DL"
+      },
+      {
+        "id": "5237303",
+        "name": "Bleu Dantzler",
+        "jersey": "27",
+        "position": "LB"
+      },
+      {
+        "id": "5179153",
+        "name": "Brandon Finney Jr.",
+        "jersey": "4",
+        "position": "DB"
+      },
+      {
+        "id": "5079428",
+        "name": "Aaron Flowers",
+        "jersey": "21",
+        "position": "DB"
+      },
+      {
+        "id": "5088569",
+        "name": "Zach Grisham",
+        "jersey": "33",
+        "position": "DB"
+      },
+      {
+        "id": "5304041",
+        "name": "Arlo Henderson",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5282603",
+        "name": "Braylon Hodge",
+        "jersey": "19",
+        "position": "LB"
+      },
+      {
+        "id": "5158974",
+        "name": "Dutch Horisk",
+        "jersey": "41",
+        "position": "LB"
+      },
+      {
+        "id": "5198309",
+        "name": "Devin Jackson",
+        "jersey": "22",
+        "position": "DB"
+      },
+      {
+        "id": "4685399",
+        "name": "Devon Jackson",
+        "jersey": "9",
+        "position": "LB"
+      },
+      {
+        "id": "5141533",
+        "name": "Matthew Johnson",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "5209117",
+        "name": "Anthony Jones",
+        "jersey": "90",
+        "position": "DL"
+      },
+      {
+        "id": "5158983",
+        "name": "Anthony Jones Jr.",
+        "jersey": "28",
+        "position": "DL"
+      },
+      {
+        "id": "5160493",
+        "name": "Xavier Lherisse",
+        "jersey": "20",
+        "position": "DB"
+      },
+      {
+        "id": "5141578",
+        "name": "Trey McNutt",
+        "jersey": "8",
+        "position": "DB"
+      },
+      {
+        "id": "5041962",
+        "name": "Jerry Mixon",
+        "jersey": "6",
+        "position": "LB"
+      },
+      {
+        "id": "5141608",
+        "name": "Gavin Nix",
+        "jersey": "13",
+        "position": "LB"
+      },
+      {
+        "id": "5079551",
+        "name": "Ify Obidegwu",
+        "jersey": "7",
+        "position": "DB"
+      },
+      {
+        "id": "5141617",
+        "name": "Na'eem Offord",
+        "jersey": "2",
+        "position": "DB"
+      },
+      {
+        "id": "5142588",
+        "name": "Koi Perich",
+        "jersey": "3",
+        "position": "DB"
+      },
+      {
+        "id": "5210854",
+        "name": "Tristan Phillips",
+        "jersey": "25",
+        "position": "LB"
+      },
+      {
+        "id": "5079670",
+        "name": "Brayden Platt",
+        "jersey": "23",
+        "position": "LB"
+      },
+      {
+        "id": "5079696",
+        "name": "D'Antre Robinson",
+        "jersey": "0",
+        "position": "DL"
+      },
+      {
+        "id": "5081633",
+        "name": "Cruz Rushing",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5079710",
+        "name": "Elijah Rushing",
+        "jersey": "47",
+        "position": "DL"
+      },
+      {
+        "id": "5079680",
+        "name": "Aaron Scott Jr.",
+        "jersey": "14",
+        "position": "DB"
+      },
+      {
+        "id": "5218737",
+        "name": "Jerome Simmons",
+        "jersey": "99",
+        "position": "DL"
+      },
+      {
+        "id": "5327281",
+        "name": "Braxton Singleton",
+        "jersey": "37",
+        "position": "DB"
+      },
+      {
+        "id": "5158449",
+        "name": "Will Straton",
+        "jersey": "38",
+        "position": "LB"
+      },
+      {
+        "id": "5282178",
+        "name": "Prince Tavizon",
+        "jersey": "51",
+        "position": "LB"
+      },
+      {
+        "id": "5298307",
+        "name": "Brody Thomas",
+        "jersey": "35",
+        "position": "LB"
+      },
+      {
+        "id": "5391529",
+        "name": "Cole Thomas",
+        "jersey": "39",
+        "position": "LB"
+      },
+      {
+        "id": "4871005",
+        "name": "Teitum Tuioti",
+        "jersey": "44",
+        "position": "LB"
+      },
+      {
+        "id": "4871052",
+        "name": "Matayo Uiagalelei",
+        "jersey": "10",
+        "position": "LB"
+      },
+      {
+        "id": "4899488",
+        "name": "A'Mauri Washington",
+        "jersey": "52",
+        "position": "DL"
+      },
+      {
+        "id": "5159063",
+        "name": "Jett Washington",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5391526",
+        "name": "Tre Watson",
+        "jersey": "17",
+        "position": "DB"
+      },
+      {
+        "id": "5079642",
+        "name": "Dylan Williams",
+        "jersey": "11",
+        "position": "LB"
+      },
+      {
+        "id": "5077878",
+        "name": "Carl Williams IV",
+        "jersey": "15",
+        "position": "DB"
+      },
+      {
+        "id": "5079753",
+        "name": "Peyton Woodyard",
+        "jersey": "12",
+        "position": "DB"
+      },
+      {
+        "id": "5141730",
+        "name": "Nasir Wyatt",
+        "jersey": "31",
+        "position": "LB"
+      },
+      {
+        "id": "5391533",
+        "name": "Thomas Donkerbrook",
+        "jersey": "64",
+        "position": "LS"
+      },
+      {
+        "id": "5231851",
+        "name": "Keaton Emmett",
+        "jersey": "35",
+        "position": "PK"
+      },
+      {
+        "id": "5296355",
+        "name": "Bailey Ettridge",
+        "jersey": "39",
+        "position": "P"
+      },
+      {
+        "id": "5228661",
+        "name": "Rocco Graziano",
+        "jersey": "25",
+        "position": "PK"
+      },
+      {
+        "id": "5192414",
+        "name": "Gage Hurych",
+        "jersey": "97",
+        "position": "PK"
+      },
+      {
+        "id": "5391531",
+        "name": "Jack Nicoli",
+        "jersey": "49",
+        "position": "P"
+      },
+      {
+        "id": "5098584",
+        "name": "Michael Sbuttoni",
+        "jersey": "36",
+        "position": "P"
+      },
+      {
+        "id": "4917461",
+        "name": "RJ Todd",
+        "jersey": "71",
+        "position": "LS"
+      }
+    ]
+  },
+  {
+    "team_id": "130",
+    "team": "Michigan Wolverines",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster?season=2026&limit=200",
+    "count": 119,
+    "players": [
+      {
+        "id": "5224470",
+        "name": "Braydon Alford",
+        "jersey": "22",
+        "position": "WR"
+      },
+      {
+        "id": "5142589",
+        "name": "Andrew Babalola",
+        "jersey": "65",
+        "position": "OL"
+      },
+      {
+        "id": "4921240",
+        "name": "Brooks Bahr",
+        "jersey": "60",
+        "position": "OL"
+      },
+      {
+        "id": "5081267",
+        "name": "Manuel Beigel",
+        "jersey": "96",
+        "position": "OL"
+      },
+      {
+        "id": "5108220",
+        "name": "Kendrick Bell",
+        "jersey": "0",
+        "position": "WR"
+      },
+      {
+        "id": "5276673",
+        "name": "Mason Bonner",
+        "jersey": "18",
+        "position": "TE"
+      },
+      {
+        "id": "5215236",
+        "name": "Jamar Browder",
+        "jersey": "81",
+        "position": "WR"
+      },
+      {
+        "id": "5281455",
+        "name": "Jonathan Brown",
+        "jersey": "29",
+        "position": "RB"
+      },
+      {
+        "id": "5214557",
+        "name": "JJ Buchanan",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "5269403",
+        "name": "Tommy Carr",
+        "jersey": "14",
+        "position": "QB"
+      },
+      {
+        "id": "5391403",
+        "name": "Peter Donini",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "4870717",
+        "name": "Nathan Efobi",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5141435",
+        "name": "Jaime Ffrench Jr.",
+        "jersey": "10",
+        "position": "WR"
+      },
+      {
+        "id": "5086017",
+        "name": "Logan Forbes",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "4833597",
+        "name": "Brayden Fowler-Nicolosi",
+        "jersey": "16",
+        "position": "QB"
+      },
+      {
+        "id": "5279127",
+        "name": "Tommy Fraumann",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "5110462",
+        "name": "Blake Frazier",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5141453",
+        "name": "Avery Gach",
+        "jersey": "89",
+        "position": "OL"
+      },
+      {
+        "id": "5079417",
+        "name": "Channing Goodwin",
+        "jersey": "9",
+        "position": "WR"
+      },
+      {
+        "id": "5079452",
+        "name": "Jake Guarnera",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "5391402",
+        "name": "Ace Hamilton",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5079487",
+        "name": "Luke Hamilton",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5079494",
+        "name": "Hogan Hansen",
+        "jersey": "80",
+        "position": "TE"
+      },
+      {
+        "id": "5258803",
+        "name": "Chase Herbstreit",
+        "jersey": "15",
+        "position": "QB"
+      },
+      {
+        "id": "5159046",
+        "name": "Savion Hiter",
+        "jersey": "5",
+        "position": "RB"
+      },
+      {
+        "id": "5156349",
+        "name": "Jalen Hoffman",
+        "jersey": "42",
+        "position": "TE"
+      },
+      {
+        "id": "5141530",
+        "name": "Donovan Johnson",
+        "jersey": "26",
+        "position": "RB"
+      },
+      {
+        "id": "5209314",
+        "name": "Travis Johnson",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "5295977",
+        "name": "Houston Ka'aha'aina-Torres",
+        "jersey": "67",
+        "position": "OL"
+      },
+      {
+        "id": "5079546",
+        "name": "Micah Ka'apana",
+        "jersey": "25",
+        "position": "RB"
+      },
+      {
+        "id": "5086022",
+        "name": "James Kavouklis",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5156348",
+        "name": "Bryson Kuzdzal",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "5160491",
+        "name": "Malakai Lee",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "4899479",
+        "name": "Evan Link",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5141572",
+        "name": "Andrew Marsh",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5079574",
+        "name": "Jordan Marshall",
+        "jersey": "23",
+        "position": "RB"
+      },
+      {
+        "id": "5088628",
+        "name": "Zack Marshall",
+        "jersey": "83",
+        "position": "TE"
+      },
+      {
+        "id": "5159013",
+        "name": "Salesi Moa",
+        "jersey": "12",
+        "position": "WR"
+      },
+      {
+        "id": "5152089",
+        "name": "Brady Norton",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "5222269",
+        "name": "Tomas O'Meara",
+        "jersey": "36",
+        "position": "RB"
+      },
+      {
+        "id": "5141588",
+        "name": "Eli Owens",
+        "jersey": "44",
+        "position": "TE"
+      },
+      {
+        "id": "5209416",
+        "name": "Jaylen Pile",
+        "jersey": "20",
+        "position": "WR"
+      },
+      {
+        "id": "5391398",
+        "name": "Jimmy Pisani",
+        "jersey": "40",
+        "position": "TE"
+      },
+      {
+        "id": "5299144",
+        "name": "Crandall Quinn",
+        "jersey": "46",
+        "position": "TE"
+      },
+      {
+        "id": "5222271",
+        "name": "Kaleb Schlecht",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5159073",
+        "name": "Brady Smigiel",
+        "jersey": "17",
+        "position": "QB"
+      },
+      {
+        "id": "5079729",
+        "name": "Andrew Sprague",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5391395",
+        "name": "Gary Stacy",
+        "jersey": "32",
+        "position": "RB"
+      },
+      {
+        "id": "5086023",
+        "name": "Dan Taraboi",
+        "jersey": "66",
+        "position": "OL"
+      },
+      {
+        "id": "4899352",
+        "name": "Deakon Tonielli",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5141741",
+        "name": "Bryce Underwood",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5160473",
+        "name": "Marky Walbridge",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5207806",
+        "name": "Jacob Washington",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "5086018",
+        "name": "Bryce Wilcox",
+        "jersey": "38",
+        "position": "WR"
+      },
+      {
+        "id": "4878106",
+        "name": "Max Alford",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5086016",
+        "name": "Nico Andrighetto",
+        "jersey": "31",
+        "position": "S"
+      },
+      {
+        "id": "5391397",
+        "name": "Sam Baron",
+        "jersey": "38",
+        "position": "CB"
+      },
+      {
+        "id": "5391401",
+        "name": "Adam Bazzi",
+        "jersey": "49",
+        "position": "LB"
+      },
+      {
+        "id": "4794102",
+        "name": "Zeke Berry",
+        "jersey": "10",
+        "position": "CB"
+      },
+      {
+        "id": "5209346",
+        "name": "McHale Blade",
+        "jersey": "51",
+        "position": "DE"
+      },
+      {
+        "id": "5162850",
+        "name": "Tariq Boney",
+        "jersey": "41",
+        "position": "DE"
+      },
+      {
+        "id": "4870632",
+        "name": "Troy Bowles",
+        "jersey": "18",
+        "position": "LB"
+      },
+      {
+        "id": "5078910",
+        "name": "Chris Bracy",
+        "jersey": "7",
+        "position": "S"
+      },
+      {
+        "id": "4923036",
+        "name": "Cam Brandt",
+        "jersey": "9",
+        "position": "DE"
+      },
+      {
+        "id": "5274327",
+        "name": "Kaden Catchings",
+        "jersey": "33",
+        "position": "LB"
+      },
+      {
+        "id": "5391399",
+        "name": "Jeffrey Chukwu",
+        "jersey": "42",
+        "position": "CB"
+      },
+      {
+        "id": "5079392",
+        "name": "Mason Curtis",
+        "jersey": "25",
+        "position": "S"
+      },
+      {
+        "id": "5161819",
+        "name": "Markel Dabney",
+        "jersey": "23",
+        "position": "LB"
+      },
+      {
+        "id": "5160962",
+        "name": "John Henry Daley",
+        "jersey": "90",
+        "position": "DE"
+      },
+      {
+        "id": "5209293",
+        "name": "Titan Davis",
+        "jersey": "97",
+        "position": "DT"
+      },
+      {
+        "id": "5209376",
+        "name": "Jordan Deck",
+        "jersey": "22",
+        "position": "S"
+      },
+      {
+        "id": "4833015",
+        "name": "Jeremiah Earby",
+        "jersey": "26",
+        "position": "CB"
+      },
+      {
+        "id": "5141437",
+        "name": "Shamari Earls",
+        "jersey": "2",
+        "position": "CB"
+      },
+      {
+        "id": "5084045",
+        "name": "Jo'Ziah Edmond",
+        "jersey": "16",
+        "position": "CB"
+      },
+      {
+        "id": "5168274",
+        "name": "Lugard Edokpayi Jr.",
+        "jersey": "88",
+        "position": "DE"
+      },
+      {
+        "id": "4870704",
+        "name": "Enow Etta",
+        "jersey": "17",
+        "position": "DT"
+      },
+      {
+        "id": "5391396",
+        "name": "Ndi Etta",
+        "jersey": "35",
+        "position": "LB"
+      },
+      {
+        "id": "5089325",
+        "name": "Ted Hammond",
+        "jersey": "92",
+        "position": "DT"
+      },
+      {
+        "id": "4918449",
+        "name": "Jyaire Hill",
+        "jersey": "0",
+        "position": "CB"
+      },
+      {
+        "id": "5199856",
+        "name": "Julius Holly",
+        "jersey": "37",
+        "position": "DE"
+      },
+      {
+        "id": "5141554",
+        "name": "Bobby Kanka",
+        "jersey": "99",
+        "position": "DT"
+      },
+      {
+        "id": "4891197",
+        "name": "Jonah Lea'ea",
+        "jersey": "91",
+        "position": "DT"
+      },
+      {
+        "id": "5127729",
+        "name": "Jeremiah Lowe",
+        "jersey": "32",
+        "position": "CB"
+      },
+      {
+        "id": "5141803",
+        "name": "Zach Ludwig",
+        "jersey": "43",
+        "position": "LB"
+      },
+      {
+        "id": "5141534",
+        "name": "Nate Marshall",
+        "jersey": "94",
+        "position": "DE"
+      },
+      {
+        "id": "5209412",
+        "name": "Carter Meadows",
+        "jersey": "14",
+        "position": "DE"
+      },
+      {
+        "id": "4896290",
+        "name": "Aisea Moa",
+        "jersey": "13",
+        "position": "LB"
+      },
+      {
+        "id": "4603101",
+        "name": "Rod Moore Jr.",
+        "jersey": "1",
+        "position": "S"
+      },
+      {
+        "id": "5217105",
+        "name": "Travis Moten",
+        "jersey": "57",
+        "position": "DT"
+      },
+      {
+        "id": "5079636",
+        "name": "Dom Nichols",
+        "jersey": "8",
+        "position": "DE"
+      },
+      {
+        "id": "5086014",
+        "name": "Josh Nichols",
+        "jersey": "36",
+        "position": "CB"
+      },
+      {
+        "id": "5276986",
+        "name": "Ernest Nunley",
+        "jersey": "27",
+        "position": "S"
+      },
+      {
+        "id": "5079644",
+        "name": "Jacob Oden",
+        "jersey": "5",
+        "position": "S"
+      },
+      {
+        "id": "5141620",
+        "name": "Nathaniel Owusu-Boateng",
+        "jersey": "12",
+        "position": "LB"
+      },
+      {
+        "id": "5128064",
+        "name": "Deyvid Palepale",
+        "jersey": "54",
+        "position": "DT"
+      },
+      {
+        "id": "5210185",
+        "name": "Benny Patterson III",
+        "jersey": "93",
+        "position": "DE"
+      },
+      {
+        "id": "4495746",
+        "name": "Christian Pierce",
+        "jersey": "52",
+        "position": "LB"
+      },
+      {
+        "id": "5156353",
+        "name": "Trey Pierce",
+        "jersey": "95",
+        "position": "DT"
+      },
+      {
+        "id": "5276971",
+        "name": "Aden Reeder",
+        "jersey": "15",
+        "position": "LB"
+      },
+      {
+        "id": "5222267",
+        "name": "Max Reyes",
+        "jersey": "39",
+        "position": "S"
+      },
+      {
+        "id": "4918445",
+        "name": "Smith Snowden",
+        "jersey": "3",
+        "position": "CB"
+      },
+      {
+        "id": "5087172",
+        "name": "Nathaniel Staehling",
+        "jersey": "44",
+        "position": "LB"
+      },
+      {
+        "id": "5079731",
+        "name": "I'Marion Stewart",
+        "jersey": "20",
+        "position": "CB"
+      },
+      {
+        "id": "5167194",
+        "name": "Chase Taylor",
+        "jersey": "4",
+        "position": "LB"
+      },
+      {
+        "id": "5290675",
+        "name": "Alister Vallejo",
+        "jersey": "56",
+        "position": "DT"
+      },
+      {
+        "id": "5207605",
+        "name": "Jamarion Vincent",
+        "jersey": "24",
+        "position": "CB"
+      },
+      {
+        "id": "5156351",
+        "name": "John Weidenbach",
+        "jersey": "34",
+        "position": "LB"
+      },
+      {
+        "id": "5141759",
+        "name": "Kainoa Winston",
+        "jersey": "28",
+        "position": "S"
+      },
+      {
+        "id": "5141734",
+        "name": "Jordan Young",
+        "jersey": "6",
+        "position": "S"
+      },
+      {
+        "id": "5391394",
+        "name": "Jacob Baggett",
+        "jersey": "97",
+        "position": "PK"
+      },
+      {
+        "id": "5222268",
+        "name": "Stuart Blake",
+        "jersey": "35",
+        "position": "PK"
+      },
+      {
+        "id": "5265648",
+        "name": "Cam Brown",
+        "jersey": "33",
+        "position": "P"
+      },
+      {
+        "id": "5296243",
+        "name": "Trey Butkowski",
+        "jersey": "99",
+        "position": "PK"
+      },
+      {
+        "id": "5084942",
+        "name": "Nico Crawford",
+        "jersey": "49",
+        "position": "LS"
+      },
+      {
+        "id": "5085243",
+        "name": "Hudson Hollenbeck",
+        "jersey": "90",
+        "position": "P"
+      },
+      {
+        "id": "5295951",
+        "name": "Gavin Magorien",
+        "jersey": "46",
+        "position": "LS"
+      },
+      {
+        "id": "5153627",
+        "name": "Trent Middleton",
+        "jersey": "67",
+        "position": "LS"
+      },
+      {
+        "id": "5299145",
+        "name": "Hunter Robertson",
+        "jersey": "93",
+        "position": "P"
+      },
+      {
+        "id": "5391400",
+        "name": "Jack Treutelaar",
+        "jersey": "43",
+        "position": "LS"
+      }
+    ]
+  },
+  {
+    "team_id": "99",
+    "team": "LSU Tigers",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/roster?season=2026&limit=200",
+    "count": 113,
+    "players": [
+      {
+        "id": "5276651",
+        "name": "Brayden Allen",
+        "jersey": "80",
+        "position": "WR"
+      },
+      {
+        "id": "5209345",
+        "name": "JC Anderson",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "5150414",
+        "name": "Braden Augustus",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "4691816",
+        "name": "Aliou Bah",
+        "jersey": "55",
+        "position": "OL"
+      },
+      {
+        "id": "5266919",
+        "name": "Corey Barber Jr.",
+        "jersey": "83",
+        "position": "WR"
+      },
+      {
+        "id": "5122231",
+        "name": "Harlem Berry",
+        "jersey": "22",
+        "position": "RB"
+      },
+      {
+        "id": "4714298",
+        "name": "Bo Bordelon",
+        "jersey": "67",
+        "position": "OL"
+      },
+      {
+        "id": "5141374",
+        "name": "Brett Bordelon",
+        "jersey": "68",
+        "position": "OL"
+      },
+      {
+        "id": "5121334",
+        "name": "Jayce Brown",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5295918",
+        "name": "Tre' Brown",
+        "jersey": "2",
+        "position": "WR"
+      },
+      {
+        "id": "5447029",
+        "name": "Nolon Buckels",
+        "jersey": "26",
+        "position": "WR"
+      },
+      {
+        "id": "5224789",
+        "name": "Landen Clark",
+        "jersey": "11",
+        "position": "QB"
+      },
+      {
+        "id": "5229443",
+        "name": "Landon Craig",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5110446",
+        "name": "Weston Davis",
+        "jersey": "75",
+        "position": "OT"
+      },
+      {
+        "id": "5079379",
+        "name": "Caden Durham",
+        "jersey": "29",
+        "position": "RB"
+      },
+      {
+        "id": "5218718",
+        "name": "Joseph Ebun",
+        "jersey": "24",
+        "position": "RB"
+      },
+      {
+        "id": "4870696",
+        "name": "Malik Elzy",
+        "jersey": "88",
+        "position": "WR"
+      },
+      {
+        "id": "5294247",
+        "name": "Hayes Fuqua",
+        "jersey": "53",
+        "position": "OL"
+      },
+      {
+        "id": "5079405",
+        "name": "Stacy Gage",
+        "jersey": "23",
+        "position": "RB"
+      },
+      {
+        "id": "5228646",
+        "name": "Rod Gainey Jr.",
+        "jersey": "25",
+        "position": "RB"
+      },
+      {
+        "id": "5158450",
+        "name": "Zach Grace",
+        "jersey": "44",
+        "position": "TE"
+      },
+      {
+        "id": "5079420",
+        "name": "Trey'Dez Green",
+        "jersey": "7",
+        "position": "TE"
+      },
+      {
+        "id": "5196378",
+        "name": "Raycine Guillory Jr.",
+        "jersey": "27",
+        "position": "RB"
+      },
+      {
+        "id": "5142606",
+        "name": "Devin Harper",
+        "jersey": "70",
+        "position": "OT"
+      },
+      {
+        "id": "5114311",
+        "name": "Jackson Harris",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5331747",
+        "name": "Tyree Holloway",
+        "jersey": "84",
+        "position": "WR"
+      },
+      {
+        "id": "5084904",
+        "name": "Josh Jackson",
+        "jersey": "85",
+        "position": "WR"
+      },
+      {
+        "id": "5447030",
+        "name": "Cayden Jones",
+        "jersey": "21",
+        "position": "QB"
+      },
+      {
+        "id": "5079482",
+        "name": "Dilin Jones",
+        "jersey": "13",
+        "position": "RB"
+      },
+      {
+        "id": "5371971",
+        "name": "JaKolby Jones",
+        "jersey": "57",
+        "position": "OT"
+      },
+      {
+        "id": "5299969",
+        "name": "Ja'Mard Jones Jr.",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5141550",
+        "name": "JD LaFleur",
+        "jersey": "47",
+        "position": "TE"
+      },
+      {
+        "id": "5371972",
+        "name": "Adrian Lamb",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5218496",
+        "name": "James Larson",
+        "jersey": "46",
+        "position": "TE"
+      },
+      {
+        "id": "5078810",
+        "name": "Sam Leavitt",
+        "jersey": "10",
+        "position": "QB"
+      },
+      {
+        "id": "5141563",
+        "name": "Husan Longstreet",
+        "jersey": "8",
+        "position": "QB"
+      },
+      {
+        "id": "5159064",
+        "name": "Jabari Mack",
+        "jersey": "86",
+        "position": "WR"
+      },
+      {
+        "id": "5129623",
+        "name": "Kaden Martin",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5159025",
+        "name": "Brysten Martinez",
+        "jersey": "71",
+        "position": "OT"
+      },
+      {
+        "id": "5272609",
+        "name": "Ryan Miret",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "4735845",
+        "name": "Braelin Moore",
+        "jersey": "61",
+        "position": "OL"
+      },
+      {
+        "id": "5227998",
+        "name": "Roman Mothershed",
+        "jersey": "82",
+        "position": "WR"
+      },
+      {
+        "id": "5126574",
+        "name": "William Satterwhite II",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "5079682",
+        "name": "Jordan Seaton",
+        "jersey": "77",
+        "position": "OT"
+      },
+      {
+        "id": "5159182",
+        "name": "Ja'Quan Sprinkle",
+        "jersey": "52",
+        "position": "OL"
+      },
+      {
+        "id": "5160221",
+        "name": "Christian Stamps",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "5214453",
+        "name": "Darrin Strey",
+        "jersey": "69",
+        "position": "OT"
+      },
+      {
+        "id": "5197034",
+        "name": "Malachi Thomas",
+        "jersey": "12",
+        "position": "TE"
+      },
+      {
+        "id": "5141738",
+        "name": "Solomon Thomas",
+        "jersey": "66",
+        "position": "OT"
+      },
+      {
+        "id": "5078054",
+        "name": "Sean Thompkins Jr.",
+        "jersey": "65",
+        "position": "OT"
+      },
+      {
+        "id": "5141697",
+        "name": "Winston Watkins Jr.",
+        "jersey": "6",
+        "position": "WR"
+      },
+      {
+        "id": "4921154",
+        "name": "Eugene Wilson III",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5149484",
+        "name": "Phillip Wright III",
+        "jersey": "15",
+        "position": "WR"
+      },
+      {
+        "id": "5161801",
+        "name": "Richard Anderson",
+        "jersey": "88",
+        "position": "DT"
+      },
+      {
+        "id": "5207618",
+        "name": "Aidan Anding",
+        "jersey": "23",
+        "position": "CB"
+      },
+      {
+        "id": "5218721",
+        "name": "Joey August",
+        "jersey": "87",
+        "position": "DT"
+      },
+      {
+        "id": "5117455",
+        "name": "Ty Benefield",
+        "jersey": "2",
+        "position": "S"
+      },
+      {
+        "id": "5127027",
+        "name": "Malik Blocton",
+        "jersey": "47",
+        "position": "DT"
+      },
+      {
+        "id": "5214492",
+        "name": "Jaiden Braker",
+        "jersey": "15",
+        "position": "LB"
+      },
+      {
+        "id": "5141387",
+        "name": "Brandon Brown",
+        "jersey": "92",
+        "position": "DT"
+      },
+      {
+        "id": "5193504",
+        "name": "Jaylen Brown",
+        "jersey": "93",
+        "position": "DE"
+      },
+      {
+        "id": "5158949",
+        "name": "Lamar Brown",
+        "jersey": "55",
+        "position": "DE"
+      },
+      {
+        "id": "5113179",
+        "name": "Dylan Carpenter",
+        "jersey": "97",
+        "position": "DE"
+      },
+      {
+        "id": "5079384",
+        "name": "Kolaj Cobbins",
+        "jersey": "48",
+        "position": "DE"
+      },
+      {
+        "id": "5078914",
+        "name": "Tamarcus Cooley",
+        "jersey": "0",
+        "position": "S"
+      },
+      {
+        "id": "5141428",
+        "name": "Faheem Delane",
+        "jersey": "13",
+        "position": "S"
+      },
+      {
+        "id": "5079406",
+        "name": "Mason Dossett",
+        "jersey": "34",
+        "position": "S"
+      },
+      {
+        "id": "5229444",
+        "name": "TJ Dottery",
+        "jersey": "6",
+        "position": "LB"
+      },
+      {
+        "id": "5277006",
+        "name": "Dez Ellis",
+        "jersey": "27",
+        "position": "CB"
+      },
+      {
+        "id": "5272005",
+        "name": "Havon Finney Jr.",
+        "jersey": "22",
+        "position": "CB"
+      },
+      {
+        "id": "5158961",
+        "name": "Deuce Geralds",
+        "jersey": "99",
+        "position": "DT"
+      },
+      {
+        "id": "5301493",
+        "name": "Theo Grace",
+        "jersey": "49",
+        "position": "LB"
+      },
+      {
+        "id": "4899347",
+        "name": "Stephiylan Green",
+        "jersey": "90",
+        "position": "DT"
+      },
+      {
+        "id": "5159004",
+        "name": "Aiden Hall",
+        "jersey": "25",
+        "position": "S"
+      },
+      {
+        "id": "5210474",
+        "name": "Trenton Henderson",
+        "jersey": "91",
+        "position": "DE"
+      },
+      {
+        "id": "5081204",
+        "name": "John Hurley",
+        "jersey": "40",
+        "position": "S"
+      },
+      {
+        "id": "5150412",
+        "name": "Jake Ibieta",
+        "jersey": "56",
+        "position": "LB"
+      },
+      {
+        "id": "4870756",
+        "name": "Ja'Keem Jackson",
+        "jersey": "8",
+        "position": "CB"
+      },
+      {
+        "id": "5158867",
+        "name": "Treylan James",
+        "jersey": "30",
+        "position": "CB"
+      },
+      {
+        "id": "5141532",
+        "name": "CJ Jimcoily",
+        "jersey": "31",
+        "position": "LB"
+      },
+      {
+        "id": "5079550",
+        "name": "Davhon Keys",
+        "jersey": "42",
+        "position": "LB"
+      },
+      {
+        "id": "5091730",
+        "name": "Seth Knothe",
+        "jersey": "46",
+        "position": "DB"
+      },
+      {
+        "id": "5127935",
+        "name": "Dominick McKinley",
+        "jersey": "96",
+        "position": "DT"
+      },
+      {
+        "id": "5141564",
+        "name": "Keylan Moses",
+        "jersey": "32",
+        "position": "LB"
+      },
+      {
+        "id": "5271220",
+        "name": "Emari Peterson",
+        "jersey": "36",
+        "position": "CB"
+      },
+      {
+        "id": "5141632",
+        "name": "DJ Pickett",
+        "jersey": "5",
+        "position": "CB"
+      },
+      {
+        "id": "5146862",
+        "name": "Gabriel Reliford",
+        "jersey": "19",
+        "position": "DE"
+      },
+      {
+        "id": "5112647",
+        "name": "Jordan Ross",
+        "jersey": "29",
+        "position": "DE"
+      },
+      {
+        "id": "5201881",
+        "name": "Charles Ross II",
+        "jersey": "26",
+        "position": "LB"
+      },
+      {
+        "id": "5141673",
+        "name": "Damien Shanklin",
+        "jersey": "17",
+        "position": "DE"
+      },
+      {
+        "id": "5079693",
+        "name": "Tylen Singleton",
+        "jersey": "24",
+        "position": "LB"
+      },
+      {
+        "id": "5218723",
+        "name": "Dashawn Spears",
+        "jersey": "10",
+        "position": "S"
+      },
+      {
+        "id": "5209113",
+        "name": "Jhase Thomas",
+        "jersey": "28",
+        "position": "S"
+      },
+      {
+        "id": "5081702",
+        "name": "Junior Tuihalamaka",
+        "jersey": "41",
+        "position": "DE"
+      },
+      {
+        "id": "5146166",
+        "name": "Michael Turner Jr.",
+        "jersey": "21",
+        "position": "CB"
+      },
+      {
+        "id": "4917971",
+        "name": "Princewill Umanmielen",
+        "jersey": "1",
+        "position": "DE"
+      },
+      {
+        "id": "5218719",
+        "name": "Craig Walton Jr.",
+        "jersey": "37",
+        "position": "CB"
+      },
+      {
+        "id": "5292859",
+        "name": "Isaiah Washington",
+        "jersey": "33",
+        "position": "S"
+      },
+      {
+        "id": "4685568",
+        "name": "Shone Washington",
+        "jersey": "95",
+        "position": "DT"
+      },
+      {
+        "id": "4871034",
+        "name": "Whit Weeks",
+        "jersey": "7",
+        "position": "LB"
+      },
+      {
+        "id": "5217149",
+        "name": "Zach Weeks",
+        "jersey": "35",
+        "position": "LB"
+      },
+      {
+        "id": "5274324",
+        "name": "Jackson Williams",
+        "jersey": "38",
+        "position": "S"
+      },
+      {
+        "id": "5371970",
+        "name": "Lavonte Williams",
+        "jersey": "39",
+        "position": "DB"
+      },
+      {
+        "id": "5147354",
+        "name": "PJ Woodland",
+        "jersey": "11",
+        "position": "CB"
+      },
+      {
+        "id": "5148845",
+        "name": "Achilles Woods",
+        "jersey": "98",
+        "position": "DT"
+      },
+      {
+        "id": "5194616",
+        "name": "Grant Chadwick",
+        "jersey": "90",
+        "position": "P"
+      },
+      {
+        "id": "5160219",
+        "name": "Aidan Corbello",
+        "jersey": "36",
+        "position": "PK"
+      },
+      {
+        "id": "5215336",
+        "name": "Hayden Craig",
+        "jersey": "99",
+        "position": "P"
+      },
+      {
+        "id": "5294246",
+        "name": "Silas Hall",
+        "jersey": "43",
+        "position": "LS"
+      },
+      {
+        "id": "5296693",
+        "name": "Gavin Higgins",
+        "jersey": "32",
+        "position": "PK"
+      },
+      {
+        "id": "5257746",
+        "name": "Mack Mulhern",
+        "jersey": "39",
+        "position": "LS"
+      },
+      {
+        "id": "5294245",
+        "name": "Sean Perret",
+        "jersey": "45",
+        "position": "PK"
+      },
+      {
+        "id": "5219533",
+        "name": "Scott Starzyk",
+        "jersey": "80",
+        "position": "PK"
+      }
+    ]
+  },
+  {
+    "team_id": "251",
+    "team": "Texas Longhorns",
+    "season": 2026,
+    "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/roster?season=2026&limit=200",
+    "count": 111,
+    "players": [
+      {
+        "id": "5150773",
+        "name": "Rett Andersen",
+        "jersey": "35",
+        "position": "WR"
+      },
+      {
+        "id": "5079314",
+        "name": "Brandon Baker",
+        "jersey": "73",
+        "position": "OL"
+      },
+      {
+        "id": "5146760",
+        "name": "Ridge Barker",
+        "jersey": "82",
+        "position": "TE"
+      },
+      {
+        "id": "5159112",
+        "name": "Dia Bell",
+        "jersey": "6",
+        "position": "QB"
+      },
+      {
+        "id": "5156053",
+        "name": "Carson Berger",
+        "jersey": "33",
+        "position": "RB"
+      },
+      {
+        "id": "4882122",
+        "name": "Sterling Berkhalter",
+        "jersey": "18",
+        "position": "WR"
+      },
+      {
+        "id": "5161011",
+        "name": "Jermaine Bishop Jr.",
+        "jersey": "4",
+        "position": "WR"
+      },
+      {
+        "id": "5150776",
+        "name": "Ty Boatright",
+        "jersey": "89",
+        "position": "WR"
+      },
+      {
+        "id": "5248197",
+        "name": "Kohen Brown",
+        "jersey": "13",
+        "position": "WR"
+      },
+      {
+        "id": "4685268",
+        "name": "Raleek Brown",
+        "jersey": "0",
+        "position": "RB"
+      },
+      {
+        "id": "5150775",
+        "name": "Bryce Chambers",
+        "jersey": "48",
+        "position": "TE"
+      },
+      {
+        "id": "4899376",
+        "name": "Jaydon Chatman",
+        "jersey": "75",
+        "position": "OL"
+      },
+      {
+        "id": "5212590",
+        "name": "Jackson Christian",
+        "jersey": "76",
+        "position": "OL"
+      },
+      {
+        "id": "4919036",
+        "name": "Andre Cojoe",
+        "jersey": "77",
+        "position": "OL"
+      },
+      {
+        "id": "5079376",
+        "name": "Cam Coleman",
+        "jersey": "8",
+        "position": "WR"
+      },
+      {
+        "id": "5213678",
+        "name": "Devin Coleman",
+        "jersey": "58",
+        "position": "OL"
+      },
+      {
+        "id": "5195700",
+        "name": "Jordan Coleman",
+        "jersey": "78",
+        "position": "OL"
+      },
+      {
+        "id": "5203606",
+        "name": "Derrek Cooper",
+        "jersey": "5",
+        "position": "RB"
+      },
+      {
+        "id": "5293822",
+        "name": "Luke Dunham",
+        "jersey": "25",
+        "position": "QB"
+      },
+      {
+        "id": "5374920",
+        "name": "Evan Enderlin",
+        "jersey": "39",
+        "position": "WR"
+      },
+      {
+        "id": "4918430",
+        "name": "Trevor Goosby",
+        "jersey": "74",
+        "position": "OL"
+      },
+      {
+        "id": "4685735",
+        "name": "Cole Hutson",
+        "jersey": "54",
+        "position": "OL"
+      },
+      {
+        "id": "5278236",
+        "name": "Charlie Jilek",
+        "jersey": "88",
+        "position": "TE"
+      },
+      {
+        "id": "5150778",
+        "name": "Brooks Kieschnick Jr.",
+        "jersey": "69",
+        "position": "OL"
+      },
+      {
+        "id": "5141509",
+        "name": "KJ Lacey",
+        "jersey": "9",
+        "position": "QB"
+      },
+      {
+        "id": "5141524",
+        "name": "Kaliq Lockett",
+        "jersey": "7",
+        "position": "WR"
+      },
+      {
+        "id": "4870906",
+        "name": "Arch Manning",
+        "jersey": "16",
+        "position": "QB"
+      },
+      {
+        "id": "4816104",
+        "name": "Michael Masunas",
+        "jersey": "15",
+        "position": "TE"
+      },
+      {
+        "id": "5141575",
+        "name": "Daylan McCutcheon",
+        "jersey": "17",
+        "position": "WR"
+      },
+      {
+        "id": "4685488",
+        "name": "MJ Morris",
+        "jersey": "19",
+        "position": "QB"
+      },
+      {
+        "id": "5079613",
+        "name": "Emmett Mosley V",
+        "jersey": "3",
+        "position": "WR"
+      },
+      {
+        "id": "5141600",
+        "name": "Jonte Newman",
+        "jersey": "79",
+        "position": "OL"
+      },
+      {
+        "id": "4899367",
+        "name": "Ryan Niblett",
+        "jersey": "21",
+        "position": "RB"
+      },
+      {
+        "id": "4870895",
+        "name": "Paris Patterson",
+        "jersey": "68",
+        "position": "OL"
+      },
+      {
+        "id": "5234259",
+        "name": "Hudson Powell",
+        "jersey": "86",
+        "position": "WR"
+      },
+      {
+        "id": "4870964",
+        "name": "Will Randle",
+        "jersey": "87",
+        "position": "TE"
+      },
+      {
+        "id": "4806290",
+        "name": "Connor Robertson",
+        "jersey": "62",
+        "position": "OL"
+      },
+      {
+        "id": "5162719",
+        "name": "Nicolas Robertson",
+        "jersey": "72",
+        "position": "OL"
+      },
+      {
+        "id": "5290598",
+        "name": "Kaden Scherer",
+        "jersey": "70",
+        "position": "OL"
+      },
+      {
+        "id": "4432763",
+        "name": "Laurence Seymore III",
+        "jersey": "50",
+        "position": "OL"
+      },
+      {
+        "id": "4921318",
+        "name": "Spencer Shannon",
+        "jersey": "83",
+        "position": "TE"
+      },
+      {
+        "id": "5121994",
+        "name": "Melvin Siani",
+        "jersey": "71",
+        "position": "OL"
+      },
+      {
+        "id": "5146863",
+        "name": "Dylan Sikorski",
+        "jersey": "56",
+        "position": "OL"
+      },
+      {
+        "id": "5141686",
+        "name": "James Simon",
+        "jersey": "31",
+        "position": "RB"
+      },
+      {
+        "id": "4871053",
+        "name": "Hollywood Smothers",
+        "jersey": "2",
+        "position": "RB"
+      },
+      {
+        "id": "5209339",
+        "name": "Chris Stewart",
+        "jersey": "14",
+        "position": "WR"
+      },
+      {
+        "id": "4878504",
+        "name": "Robert Sweeney",
+        "jersey": "64",
+        "position": "OL"
+      },
+      {
+        "id": "5141729",
+        "name": "Michael Terry III",
+        "jersey": "11",
+        "position": "RB"
+      },
+      {
+        "id": "5195299",
+        "name": "Nick Townsend",
+        "jersey": "81",
+        "position": "TE"
+      },
+      {
+        "id": "5205020",
+        "name": "John Turntine III",
+        "jersey": "51",
+        "position": "OL"
+      },
+      {
+        "id": "5209431",
+        "name": "Jett Walker",
+        "jersey": "28",
+        "position": "RB"
+      },
+      {
+        "id": "5218633",
+        "name": "Ryan Wingo",
+        "jersey": "1",
+        "position": "WR"
+      },
+      {
+        "id": "5141757",
+        "name": "Emaree Winston",
+        "jersey": "85",
+        "position": "TE"
+      },
+      {
+        "id": "5334035",
+        "name": "Elijah Ali",
+        "jersey": "55",
+        "position": "DL"
+      },
+      {
+        "id": "5158937",
+        "name": "Tyler Atkinson",
+        "jersey": "16",
+        "position": "LB"
+      },
+      {
+        "id": "4922981",
+        "name": "Rasheem Biles",
+        "jersey": "3",
+        "position": "LB"
+      },
+      {
+        "id": "5079331",
+        "name": "Kobe Black",
+        "jersey": "6",
+        "position": "DB"
+      },
+      {
+        "id": "5295181",
+        "name": "Markus Boswell",
+        "jersey": "44",
+        "position": "LB"
+      },
+      {
+        "id": "5218634",
+        "name": "McCoy Bruce",
+        "jersey": "35",
+        "position": "DB"
+      },
+      {
+        "id": "5209292",
+        "name": "Jamarion Carlton",
+        "jersey": "94",
+        "position": "EDGE"
+      },
+      {
+        "id": "5141407",
+        "name": "Myron Charles",
+        "jersey": "33",
+        "position": "DL"
+      },
+      {
+        "id": "5293825",
+        "name": "Isaiah Coleman",
+        "jersey": "53",
+        "position": "DL"
+      },
+      {
+        "id": "4918434",
+        "name": "Justin Cryer",
+        "jersey": "28",
+        "position": "LB"
+      },
+      {
+        "id": "5281522",
+        "name": "Rocky Cummings",
+        "jersey": "30",
+        "position": "LB"
+      },
+      {
+        "id": "5167177",
+        "name": "Jonathan Cunningham",
+        "jersey": "37",
+        "position": "LB"
+      },
+      {
+        "id": "5277096",
+        "name": "Toray Davis",
+        "jersey": "25",
+        "position": "DB"
+      },
+      {
+        "id": "5218637",
+        "name": "Jackson Duffey",
+        "jersey": "48",
+        "position": "DB"
+      },
+      {
+        "id": "5079391",
+        "name": "Xavier Filsaime",
+        "jersey": "17",
+        "position": "DB"
+      },
+      {
+        "id": "5218639",
+        "name": "Eric Garza",
+        "jersey": "43",
+        "position": "LB"
+      },
+      {
+        "id": "4870759",
+        "name": "Ian Geffrard",
+        "jersey": "95",
+        "position": "DL"
+      },
+      {
+        "id": "5159041",
+        "name": "Zelus Hicks",
+        "jersey": "13",
+        "position": "DB"
+      },
+      {
+        "id": "5274303",
+        "name": "Hayward Howard Jr.",
+        "jersey": "21",
+        "position": "DB"
+      },
+      {
+        "id": "5084386",
+        "name": "Nick Hudson",
+        "jersey": "36",
+        "position": "DB"
+      },
+      {
+        "id": "5293823",
+        "name": "Lance Jackson",
+        "jersey": "40",
+        "position": "EDGE"
+      },
+      {
+        "id": "5079504",
+        "name": "Alex January",
+        "jersey": "97",
+        "position": "DL"
+      },
+      {
+        "id": "5245131",
+        "name": "James Johnson",
+        "jersey": "52",
+        "position": "DL"
+      },
+      {
+        "id": "5079540",
+        "name": "Jordon Johnson-Rubell",
+        "jersey": "23",
+        "position": "DB"
+      },
+      {
+        "id": "4868356",
+        "name": "Hero Kanu",
+        "jersey": "93",
+        "position": "DL"
+      },
+      {
+        "id": "5198245",
+        "name": "Graceson Littleton",
+        "jersey": "29",
+        "position": "DB"
+      },
+      {
+        "id": "5079567",
+        "name": "Wardell Mack",
+        "jersey": "27",
+        "position": "DB"
+      },
+      {
+        "id": "5078162",
+        "name": "Bo Mascoe",
+        "jersey": "5",
+        "position": "DB"
+      },
+      {
+        "id": "5159028",
+        "name": "Samari Matthews",
+        "jersey": "11",
+        "position": "DB"
+      },
+      {
+        "id": "4922989",
+        "name": "Jelani McDonald",
+        "jersey": "4",
+        "position": "DB"
+      },
+      {
+        "id": "5446773",
+        "name": "John Meredith III",
+        "jersey": "0",
+        "position": "DB"
+      },
+      {
+        "id": "5207867",
+        "name": "Kosi Okpala",
+        "jersey": "18",
+        "position": "LB"
+      },
+      {
+        "id": "5201880",
+        "name": "Smith Orogbo",
+        "jersey": "46",
+        "position": "EDGE"
+      },
+      {
+        "id": "5166881",
+        "name": "Kade Phillips",
+        "jersey": "8",
+        "position": "DB"
+      },
+      {
+        "id": "5261494",
+        "name": "Yaheim Riley",
+        "jersey": "31",
+        "position": "DB"
+      },
+      {
+        "id": "4950398",
+        "name": "Warren Roberson",
+        "jersey": "24",
+        "position": "DB"
+      },
+      {
+        "id": "5150779",
+        "name": "Brady Sarkisian",
+        "jersey": "32",
+        "position": "LB"
+      },
+      {
+        "id": "5194304",
+        "name": "Josiah Sharma",
+        "jersey": "90",
+        "position": "DL"
+      },
+      {
+        "id": "5079689",
+        "name": "Colin Simmons",
+        "jersey": "1",
+        "position": "EDGE"
+      },
+      {
+        "id": "4432552",
+        "name": "Darius Snow",
+        "jersey": "45",
+        "position": "LB"
+      },
+      {
+        "id": "4921268",
+        "name": "Brad Spence",
+        "jersey": "14",
+        "position": "LB"
+      },
+      {
+        "id": "5141732",
+        "name": "Justus Terry",
+        "jersey": "15",
+        "position": "DL"
+      },
+      {
+        "id": "5374921",
+        "name": "Brinley Tita",
+        "jersey": "80",
+        "position": "EDGE"
+      },
+      {
+        "id": "5218638",
+        "name": "Ziky Umeozulu",
+        "jersey": "41",
+        "position": "DB"
+      },
+      {
+        "id": "5079732",
+        "name": "Zina Umeozulu",
+        "jersey": "19",
+        "position": "EDGE"
+      },
+      {
+        "id": "4918129",
+        "name": "Colton Vasek",
+        "jersey": "92",
+        "position": "EDGE"
+      },
+      {
+        "id": "5189756",
+        "name": "Maraad Watson",
+        "jersey": "88",
+        "position": "DL"
+      },
+      {
+        "id": "5273266",
+        "name": "Richard Wesley",
+        "jersey": "99",
+        "position": "EDGE"
+      },
+      {
+        "id": "5141717",
+        "name": "Jonah Williams",
+        "jersey": "9",
+        "position": "DB"
+      },
+      {
+        "id": "5141765",
+        "name": "Zion Williams",
+        "jersey": "96",
+        "position": "DL"
+      },
+      {
+        "id": "4871044",
+        "name": "Derek Williams Jr.",
+        "jersey": "2",
+        "position": "DB"
+      },
+      {
+        "id": "5218640",
+        "name": "Spencer Barnett",
+        "jersey": "46",
+        "position": "PK"
+      },
+      {
+        "id": "5290696",
+        "name": "Mikey Bukauskas",
+        "jersey": "45",
+        "position": "P"
+      },
+      {
+        "id": "5081075",
+        "name": "Mac Chiumento",
+        "jersey": "43",
+        "position": "P"
+      },
+      {
+        "id": "5290502",
+        "name": "Jake Collett",
+        "jersey": "49",
+        "position": "PK"
+      },
+      {
+        "id": "5121772",
+        "name": "Trey Dubuc",
+        "jersey": "47",
+        "position": "LS"
+      },
+      {
+        "id": "5280990",
+        "name": "Trott O'Neal",
+        "jersey": "42",
+        "position": "LS"
+      },
+      {
+        "id": "5092217",
+        "name": "Gianni Spetic",
+        "jersey": "44",
+        "position": "PK"
+      }
+    ]
+  }
+]

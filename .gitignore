@@ -6,7 +6,9 @@ __pycache__/
 .env.*
 !.env.example
 data/
+runtime/
 private/
 *.key
 *.pem
 .DS_Store
+

@@ -1,0 +1,25 @@
+{
+  "release": "v0.2.0",
+  "created": "2026-10-19",
+  "status": "RESEARCH_ONLY",
+  "tests_passed_local": 18,
+  "web_server_smoke": "PASS_LOOPBACK_HTTP",
+  "files": {
+    ".github/workflows/ci.yml": "f1e38d9cf5e435dc57fa460c848fbc923d3eb0966e66e0305bcec8a61a7c0297",
+    ".gitignore": "fc17b9be1104f4bd710e809a3ee592ccd2e3bdfcc6f91ca7364a3f050adae14e",
+    "README.md": "e8a37fa9b781d271fe3c5268055cb98d1d67dcf59fde9b54a8d0ff9744bc2dab",
+    "docs/RELEASE_DOCTRINE.md": "5aca224d91473932802823c702d9900bd0ca4da1ebd057bd6cf4a6b34cd9475d",
+    "docs/START_HERE.md": "3b986cf558c029c9516e3a1b68fb3f0fcd12f0984743b22668804e791557e2b1",
+    "family/__init__.py": "2e0a228ccf5bfbd0835168189cfeeca0fca50bb02fa3cdf23e29d08add939ae9",
+    "family/__main__.py": "305ac5c855b8f88ff82d5a003a7f94c6cf6b1a337cd78d09eb3ea4c11f9db0e6",
+    "family/core.py": "b5d3728ee9db23a95f1e6a320ae167d5a320ffe0701998d65bc48192c161943b",
+    "family/webapp.py": "52a94cf7c6f38cec305fc7c0c6af2194a43beee890ad9c90ba1ae74346fcc051",
+    "tests/test_engine.py": "7ee83e04b79e9ae846e1ac896a3c168c81e628536073cdb17d29d449175b86d5",
+    "tests/test_http.py": "3c952f7ad57e206b52e54f69fa062cbb1ea3a38cda58b809c2d6f4fd98918773"
+  },
+  "github_repository": "shaunkramer80-sudo/Project-FAMILY",
+  "github_visibility_verified": "private",
+  "github_permissions_verified": "read_and_write",
+  "github_ci": "PENDING_RUN",
+  "provenance_note": "Prepared before GitHub commit; verify actual upload and CI using GitHub"
+}

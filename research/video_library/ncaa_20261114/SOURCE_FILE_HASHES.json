@@ -1,0 +1,297 @@
+[
+  {
+    "file": "game-401856727.json",
+    "sha256": "d19fdb811688a530dbdf26c355844e2e8da00e7ef8735ca183a0e25a0982cb0c",
+    "bytes": 486833
+  },
+  {
+    "file": "game-401856728.json",
+    "sha256": "ec393e509b60ebf7fa47f0c78b555c7ccab4e533206c504a1e34bc74f7e68c18",
+    "bytes": 515204
+  },
+  {
+    "file": "game-401856729.json",
+    "sha256": "9b1b2344f26b5583cbfe2b01c8980b2a732db903a93750645397acfe5d3240ea",
+    "bytes": 460281
+  },
+  {
+    "file": "game-401856731.json",
+    "sha256": "c2327b8b451baa19b59f45a19262c5b29d19a02e5df93790ad5d3226364e679b",
+    "bytes": 512939
+  },
+  {
+    "file": "game-401856733.json",
+    "sha256": "375244e151ebd3c8d4b2c3cbdfa077335f5fe6b305807af778ba871c5e75f14f",
+    "bytes": 476256
+  },
+  {
+    "file": "game-401856734.json",
+    "sha256": "9545e4d778df34f259e5ad70c3e2d6e9497f7d83a312c79727e4e0e51bc0d8bb",
+    "bytes": 469281
+  },
+  {
+    "file": "game-401856737.json",
+    "sha256": "95e8b94687f866100368683d09d2b1609b5f7b7a9cba6219632012733b22f7f6",
+    "bytes": 494645
+  },
+  {
+    "file": "game-401856740.json",
+    "sha256": "af71205a1b0a12bdcd6b5a803a8a9a9f59246004b6c36c835d59003f180caed3",
+    "bytes": 499927
+  },
+  {
+    "file": "game-401856741.json",
+    "sha256": "9a6065e4835a12ed103cc478e9e0104b42f871fd2f72682156c217414155b020",
+    "bytes": 488956
+  },
+  {
+    "file": "game-401856742.json",
+    "sha256": "80184cd08d61a95690aade0c95925175ca36bcd5d5f798f3beace752060bc418",
+    "bytes": 545156
+  },
+  {
+    "file": "game-401856743.json",
+    "sha256": "c1cf70ffaab6f8b25492dd6b7062a4e670e3a91a2b5cd7125fe3fa94eefa4543",
+    "bytes": 535776
+  },
+  {
+    "file": "game-401856744.json",
+    "sha256": "f28336d41b09c861cdec7d65d3db09f198b591458a0e387ad7366fd76592ed01",
+    "bytes": 515476
+  },
+  {
+    "file": "game-401856745.json",
+    "sha256": "0343f698a0b12984ff37e461b45954e3cd453cdbb27db4fd5ba28280823d9d84",
+    "bytes": 474591
+  },
+  {
+    "file": "game-401858279.json",
+    "sha256": "782a63005e994cceef55c2d2f9187e7316a82b0277cf74cd7e61099e9c12e806",
+    "bytes": 472642
+  },
+  {
+    "file": "game-401858282.json",
+    "sha256": "268e49829b09ca98a7468ec5ee628b34e689157c8967eb29d5ca0b64fa59be7e",
+    "bytes": 477106
+  },
+  {
+    "file": "game-401858286.json",
+    "sha256": "aa4e5f2092693054656e1095356959035d0fc498a649f062404f2e14bbb99b13",
+    "bytes": 459970
+  },
+  {
+    "file": "game-401858291.json",
+    "sha256": "4b1c8ed6bfeb79e2c8a634d24b04eb74a87a071f932d470e7ecaccc9e4ec95c9",
+    "bytes": 481630
+  },
+  {
+    "file": "game-401858505.json",
+    "sha256": "712c144474eb844decbd6f8081dd95a48e2d7919938750b7965b45a41f0e3c9a",
+    "bytes": 445335
+  },
+  {
+    "file": "game-401858507.json",
+    "sha256": "224d12ad07065c962ea692f42de2f2fa70be20dd36470a34ff347c8383a174d0",
+    "bytes": 439057
+  },
+  {
+    "file": "game-401858511.json",
+    "sha256": "c50563c7d10fd10541bd623039e895011a0c9072feaf291568119da46cb0c3b1",
+    "bytes": 432559
+  },
+  {
+    "file": "game-401858514.json",
+    "sha256": "b140def64a37245eac6ef434965cf2e9a1656d204f89a6ecb43e0e21ef5c658e",
+    "bytes": 516860
+  },
+  {
+    "file": "scoreboard-20261114.json",
+    "sha256": "55a61754d527cf196d64a07fe62fa9a898c0f5ad17b69d2bd7f2884a4e64b71f",
+    "bytes": 510009
+  },
+  {
+    "file": "scoreboard-limit100.json",
+    "sha256": "fa87e77d5dab47b4220457e9d06debe9a66954460b86062eb78c0cf199f8863a",
+    "bytes": 1135375
+  },
+  {
+    "file": "team-130-roster-full.json",
+    "sha256": "5131b81910053ae5444af7ba9edcc36ab3c61cd9d75dde48e9b81b7e1f15c07f",
+    "bytes": 524681
+  },
+  {
+    "file": "team-130-roster.json",
+    "sha256": "08b73fdfa78d2394ada0a5ba22a0dc3bab3a2a50afd3199f15521bf4fb7b8c3d",
+    "bytes": 440732
+  },
+  {
+    "file": "team-130-schedule.json",
+    "sha256": "87ebd2d12b8f4b96bb4e777fca90c94ed728fa920995d2f12b6c19a9fa433324",
+    "bytes": 450429
+  },
+  {
+    "file": "team-142-roster-full.json",
+    "sha256": "56623fe7d91b464a81809f5ab110e348a938cd43e07da1c32225e46b4a5bb955",
+    "bytes": 497384
+  },
+  {
+    "file": "team-142-roster.json",
+    "sha256": "033289318bd550fcb9ee8e0be9f1bdc982775c4f2cc70856ef6abfb921cc44b9",
+    "bytes": 440243
+  },
+  {
+    "file": "team-142-schedule.json",
+    "sha256": "fb96c23700515a597927be76e8f70a2ac3f5596854461c99b663b75b84f21bde",
+    "bytes": 465767
+  },
+  {
+    "file": "team-150-roster-full.json",
+    "sha256": "ff50b6cd247fbf09a2f00712a7ed2c2735bf48aeec375a45a86edf997333b0d2",
+    "bytes": 448726
+  },
+  {
+    "file": "team-150-roster.json",
+    "sha256": "b7de61dd248d2bd28b35c384a4b10cb96ad4406327abb0ffae8e911fc535953a",
+    "bytes": 439960
+  },
+  {
+    "file": "team-150-schedule.json",
+    "sha256": "78ec678b5ccfc8b71c6719d71fc2ee5299c6a65206ae345e6fbb156e05d0bf1b",
+    "bytes": 454506
+  },
+  {
+    "file": "team-238-roster-full.json",
+    "sha256": "0f0993b2b0b507fd4068fccfc6a059afec4dc3a21011ec38d11b348627c50bba",
+    "bytes": 515386
+  },
+  {
+    "file": "team-238-roster.json",
+    "sha256": "dc2caf622f784ad722b1c0e66fa141f1c2edd78f31901f8ce97a3c6eda7ca991",
+    "bytes": 440435
+  },
+  {
+    "file": "team-238-schedule.json",
+    "sha256": "becf57a43948c1a0f69542688a04ec6bc8fd8dde57d47662f7d11b1899140427",
+    "bytes": 458994
+  },
+  {
+    "file": "team-2390-roster-full.json",
+    "sha256": "00a99b8f264c9dc93d0c68577f95489ea09c511fa4a7f1f137572864c9a85a89",
+    "bytes": 515771
+  },
+  {
+    "file": "team-2390-roster.json",
+    "sha256": "17b52b3bb37bc78e3bcb35e74bfe20827ab792364c351b8dea5258d0505ec0c7",
+    "bytes": 440475
+  },
+  {
+    "file": "team-2390-schedule.json",
+    "sha256": "aac643fbb783e93dbb42a7091399fdb9441c3586279771e2db81db8ab596da85",
+    "bytes": 470626
+  },
+  {
+    "file": "team-245-roster-full.json",
+    "sha256": "b038aeb69d17e180c16788600684552d933d379949cf9010e5529f0155c24c00",
+    "bytes": 547944
+  },
+  {
+    "file": "team-245-roster.json",
+    "sha256": "eb932d7889fb157760eb22fb8b787fbc763e29eaaf75153bd0493c979e50ed6f",
+    "bytes": 438738
+  },
+  {
+    "file": "team-245-schedule.json",
+    "sha256": "f9441083847b81d7aea6aa71426ed761fb6ebb297ef91e05e985056a3700058f",
+    "bytes": 452537
+  },
+  {
+    "file": "team-2483-roster-full.json",
+    "sha256": "66789a2aaf1fe7f8f0bd93ef7803c80753b592769f7dfd49e43f0ffaeef743ee",
+    "bytes": 497610
+  },
+  {
+    "file": "team-2483-roster.json",
+    "sha256": "63d596a65f3d61d5d43068711bb1e55abf408b62397de3a082234fdc79b858a2",
+    "bytes": 440362
+  },
+  {
+    "file": "team-2483-schedule.json",
+    "sha256": "93711be0558568a16c68b684f46d1b39018d929d3113e12d5d668062756a553c",
+    "bytes": 466692
+  },
+  {
+    "file": "team-251-roster-full.json",
+    "sha256": "7d5c88cea79b6919f66ee87cf5300ba3e69787f00b3d4a02b014d03baabd23bb",
+    "bytes": 488957
+  },
+  {
+    "file": "team-251-roster.json",
+    "sha256": "2a8e87a5872bfa753bff4ebc466a10509978159f55eaea8136f0840acc4ec112",
+    "bytes": 440568
+  },
+  {
+    "file": "team-251-schedule.json",
+    "sha256": "7ec63c11de882fc2792b22f8cff78b652df7b7a8dc760280b90e4373dd855d65",
+    "bytes": 466404
+  },
+  {
+    "file": "team-2633-roster-full.json",
+    "sha256": "ca22ec418c565c67f4cfd4914a19c20961d0c87bdaee1d776b20c9ce78db4118",
+    "bytes": 494460
+  },
+  {
+    "file": "team-2633-roster.json",
+    "sha256": "262f27bbc4dde7a4bc31339cd634146e604d8b564beb397b54f6d63dd0e643a3",
+    "bytes": 441656
+  },
+  {
+    "file": "team-2633-schedule.json",
+    "sha256": "58b3930336a901d116fecb1a84f9c4085aefb9f4f360c20c43f537dc11c70a18",
+    "bytes": 456657
+  },
+  {
+    "file": "team-333-roster-full.json",
+    "sha256": "f29995d4d2e770716467207eab7270b8e135d4b90ba621fa629adecba25bdcb4",
+    "bytes": 563171
+  },
+  {
+    "file": "team-333-roster.json",
+    "sha256": "41a2dcf4dce8a0796a3138baddff87219ba53b9763cb8f0af7563ce8d0c6a99a",
+    "bytes": 440179
+  },
+  {
+    "file": "team-333-schedule.json",
+    "sha256": "cb43a62c7439401b0d085a5f623474a1c1dbf7789f5477845d913e2c113be9aa",
+    "bytes": 483878
+  },
+  {
+    "file": "team-61-roster-full.json",
+    "sha256": "c8229d49561c3a569c1311985b651d08387a86857c0ec8dc8adce7b34160811b",
+    "bytes": 563604
+  },
+  {
+    "file": "team-61-roster.json",
+    "sha256": "e5ea561c631a724b2428b1dd68ac71240fc45a2005ebe835ea5fdbec841fda16",
+    "bytes": 440400
+  },
+  {
+    "file": "team-61-schedule.json",
+    "sha256": "1ef039f6d56c8c66cc6c9073dd6dd12e8d4354a6096e28a9d4c8e66ae49996d1",
+    "bytes": 477264
+  },
+  {
+    "file": "team-99-roster-full.json",
+    "sha256": "4105214934f41016a71b626f8b0687cdbb898ac02466a5777d8bfa07ec5212de",
+    "bytes": 496606
+  },
+  {
+    "file": "team-99-roster.json",
+    "sha256": "cceb6ff7784a7eace5d12d71a9bd617b6e02f18bc108ad8ce13516f2e7c86f3e",
+    "bytes": 439145
+  },
+  {
+    "file": "team-99-schedule.json",
+    "sha256": "5a030f22f5f14074d9a127c6c137b2c74ea3b0a0c75c7458d6ab841ec00a6e59",
+    "bytes": 458579
+  }
+]

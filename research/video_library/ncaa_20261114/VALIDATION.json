@@ -1,0 +1,18 @@
+{
+  "unit_tests": 144,
+  "unit_test_result": "PASS",
+  "compile": "PASS",
+  "diff_check": "PASS",
+  "ui": {
+    "static_html": "PASS",
+    "viewport_meta": "PASS",
+    "duplicate_ids": 0,
+    "player_cards": 48,
+    "clip_entries": 114,
+    "internal_links": "PASS",
+    "external_urls": "HTTPS_ONLY",
+    "interactive_browser_check": "BLOCKED: local Chromium cannot create required socket",
+    "visual_mobile_screenshot": "NOT_COMPLETED"
+  },
+  "startup_packet_exact_readback": "PASS"
+}

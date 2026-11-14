@@ -1,0 +1,10 @@
+{
+  "repository": "shaunkramer80-sudo/Project-FAMILY",
+  "source_commit": "68c59a8df8e297536795d23f48c0d75dfb9db838",
+  "byte_identical_modules": {
+    "family/parlay_value.py": "8d8e90b0ffc5fdc05b099baf733d5070625aa8c6",
+    "family/signal_value.py": "71ab49109d2050bd2c89ed1bb2b66edd0d56b5d1",
+    "family/tickets.py": "eb849066d2891de5a9d10dee51ff3fdb56a2f76f"
+  },
+  "ticket_board": "Adapted from same source; adds ticket-level rate and confirmed net display"
+}
