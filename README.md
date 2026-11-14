@@ -5,6 +5,12 @@ evaluation, and whole-ticket results to the CLI and local dashboard. See
 [the repair and its limits](docs/FORECAST_TICKET_REPAIR.md). The new baseline is
 experimental; it is not the legacy ORACLE and has no established betting edge.
 
+Forecast runs can now be frozen before kickoff, refreshed from source-bound
+results and graded without changing the original predictions. Explicit analyst
+selections have their own board. A separate comparison searches one-, two- and
+three-leg moneyline scenarios for a target such as **1U to 2U total return**;
+meeting that payout target does not establish an edge or place a wager.
+
 Run `python -m family --help` to see forecast, backtest, ticket and value commands.
 The existing research packs and original release controls remain intact.
 
@@ -90,5 +96,3 @@ A `FACT` classification requires a reference to an existing evidence sequence: `
 4. Deploy an authenticated phone-accessible application with backups, observability, and secure credential management.
 
 *Source references for doctrine: FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03, Oct 17, 2026; FAMILY_SHAUN_OPERATOR_PROFILE, Oct 19, 2026; latest FAMILY_MODE_HANDOFF_START_HERE, Oct 19, 2026. The doc references are not imported source files.*
-
-

@@ -87,6 +87,28 @@ def main(argv=None):
     obs.add_argument('--cash-returned')
     obs.add_argument('--correction-of', type=int)
     obs.add_argument('--reason')
+    for name in ['forecast-run', 'forecast-status', 'forecast-refresh', 'parlay-search', 'forecast-board', 'parlay-freeze', 'parlay-status']:
+        cmd = sub.add_parser(name, help='Frozen forecast, result tracking and ticket comparison')
+        cmd.add_argument('--store', type=Path, default=Path('runtime/forecasts'))
+        if name != 'parlay-status':
+            cmd.add_argument('--run', required=True)
+        if name in {'parlay-freeze','parlay-status'}:
+            cmd.add_argument('--comparison',required=True)
+        if name in {'forecast-run', 'parlay-search', 'forecast-board','parlay-freeze'}:
+            cmd.add_argument('--file', type=Path, required=True)
+        if name in {'forecast-run', 'forecast-board'}:
+            cmd.add_argument('--source', required=True)
+        if name == 'forecast-run':
+            cmd.add_argument('--as-of')
+        if name == 'forecast-board':
+            cmd.add_argument('--board', required=True)
+            cmd.add_argument('--output', type=Path, required=True)
+        if name in {'parlay-search','parlay-freeze'}:
+            if name == 'parlay-search':cmd.add_argument('--decision-at', required=True)
+            cmd.add_argument('--minimum-return', type=float, default=2.0)
+            cmd.add_argument('--max-legs', type=int, default=2)
+            cmd.add_argument('--independence-scenario', action='store_true')
+    serve.add_argument('--forecasts', type=Path, default=Path('runtime/forecasts'))
     args = p.parse_args(argv)
     ledger = Ledger(args.data)
     try:
@@ -107,7 +129,7 @@ def main(argv=None):
             print(f"RESEARCH_ONLY claim #{r['sequence']} hash={r['hash']}")
         elif args.command == "serve":
             from .webapp import run
-            run(ledger, args.port, args.tickets)
+            run(ledger, args.port, args.tickets, args.forecasts)
         elif args.command in {'game-backtest', 'game-forecast'}:
             from .game_model import replay, forecast
             bundle = read_json(args.file)
@@ -133,6 +155,34 @@ def main(argv=None):
             from .tickets import TicketStore
             from .ticket_audit import audit_tickets
             print(json.dumps(audit_tickets(TicketStore(args.store).snapshot()), indent=2, allow_nan=False))
+        elif args.command in {'forecast-run', 'forecast-status', 'forecast-refresh', 'parlay-search', 'forecast-board', 'parlay-freeze', 'parlay-status'}:
+            from .forecast_store import ForecastStore, refresh_run
+            store = ForecastStore(args.store)
+            if args.command == 'forecast-run':
+                result = store.freeze(args.run, read_json(args.file), source_reference=args.source, as_of=args.as_of)
+            elif args.command == 'forecast-status':
+                result = store.report(args.run)
+            elif args.command == 'forecast-refresh':
+                result = refresh_run(store, args.run)
+            elif args.command == 'parlay-search':
+                from .parlay_search import compare_tickets
+                result = compare_tickets(store.report(args.run), read_json(args.file), decision_at=args.decision_at,
+                                         minimum_return=args.minimum_return, max_legs=args.max_legs,
+                                         independence_scenario=args.independence_scenario)
+            elif args.command == 'parlay-freeze':
+                result=store.freeze_parlays(args.comparison,args.run,read_json(args.file),
+                                            minimum_return=args.minimum_return,max_legs=args.max_legs,
+                                            independence_scenario=args.independence_scenario)
+            elif args.command == 'parlay-status':
+                result=store.parlay_report(args.comparison)
+            else:
+                from .decision_board import render_board
+                store.freeze_board(args.board, args.run, read_json(args.file), source_reference=args.source)
+                board = store.board(args.board)
+                args.output.parent.mkdir(parents=True,exist_ok=True)
+                args.output.write_text(render_board(board),encoding='utf-8')
+                result = {'board_id':args.board, 'selected':len(board['rows']), 'output':str(args.output)}
+            print(json.dumps(result, indent=2, allow_nan=False))
     except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError, KeyError, TypeError, sqlite3.Error) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
@@ -141,4 +191,3 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
-

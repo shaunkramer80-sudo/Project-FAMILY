@@ -1,10 +1,10 @@
 {
-  "release": "forecast-ticket-repair-20261113",
+  "release": "forecast-lifecycle-and-parlay-target-20261113",
   "status": "EXPERIMENTAL_RESEARCH",
   "base_commit": "24a8679f20794e1470f18a53cc9c8d6a85ca5645",
   "scope": "Reviewed foundation files and this repair; other remote base-tree entries preserved unchanged",
   "old_manifest": "reports/FOUNDATION_MANIFEST_20261019.json",
-  "tests_passed_local": 78,
+  "tests_passed_local": 110,
   "model": {
     "model_id": "TEAM_MARGIN_BASELINE_V1",
     "team_penalty": 10.0,
@@ -22,12 +22,12 @@
   },
   "files": {
     ".gitignore": "30e36d029b544ac564aab3bbf56947e7282a2bface64b966dc1efee13706d9bf",
-    "README.md": "c9f886f152b7acc62b88719687653a7b4177ee58479f622a4d8126dd37852bf7",
-    "docs/FORECAST_TICKET_REPAIR.md": "c999c866a70b835075c1b60de724797373b719ebf11e954c510a39b69ff54710",
+    "README.md": "51606d88c72618a611eea088f639ddc502c29730f81204aeae19e7fda00b3b9c",
+    "docs/FORECAST_TICKET_REPAIR.md": "1d7b8c466c24ff94c63ccee17a462ee0ab2b878e178980eb5bfa21e4a57579eb",
     "docs/RELEASE_DOCTRINE.md": "e04ed28652e083d41509a1c8951ccd2b1d6dfa9f8a836e8a20dd2a8d62fc0c76",
     "docs/START_HERE.md": "a0ef2f46f6fabccd49778436499d82622d060dbc5b43edfc06eef2fa01ee372e",
     "family/__init__.py": "158a969ab7b03d559cb9ddf2b07fbfb974a7d82d1161979b5ac0a84cb0d74af1",
-    "family/__main__.py": "b868d71697e7c8545e0d26b5c9b4bdad229fc6227953db53355ba6231b889574",
+    "family/__main__.py": "51fa54672ffdc1a60720b50054c646810fd74a36ec4c81187154e5f5e894390f",
     "family/core.py": "b845237f395cf088880fbe4817d82966cda0632114bdb7b0305f10c1a977a22b",
     "family/game_model.py": "cf4aee238ba36344a90ca052325135b637f10593a734f52838c3507a1dd82b42",
     "family/parlay_value.py": "4e72c0a4b0f645a5deae21836eaa0e04d9d206f2470090cd214a3fc9ded4713a",
@@ -35,7 +35,7 @@
     "family/ticket_audit.py": "2c3712073b67ec8dbeaee427b1ed6e5d9891f95ff2f6ed1607a54da5d3b787a0",
     "family/ticket_board.py": "f27bf0dc102d86e3e8948ccd778a9e81dfcfeb915801c33ffecae68b996ef70e",
     "family/tickets.py": "c14c55c9db46943b884055eda6194064f52594462d1d6b050ff87c9e97bbf711",
-    "family/webapp.py": "cb766639d107941b3bf7f7d7ef14b63d3dd05e157f526f6e86fa87a02a1b3067",
+    "family/webapp.py": "ca2b9029ffef099e406cf422259ccb85046446accd1211868a77c555a1dabb5d",
     "reports/FORECAST_TICKET_REPAIR_DEVELOPMENT.json": "5b890c9f1b63bd1d935563fe36b8b53c28b891b27a008f7221e6aab4dafa9c98",
     "reports/FOUNDATION_MANIFEST_20261019.json": "0c43d4f652310b19ac3b0804a0f5e85a5ba7ae73810fe7ff71dfaab565476970",
     "reports/REUSED_CODE_PROVENANCE.json": "aebc1a580f2f0f777a6587047a4abba2b0b902718b66208300153817e66f65ce",
@@ -44,6 +44,12 @@
     "tests/test_http.py": "9f70395d06c8ba9eb489831c156e90c4e72d34c142a92efeac200484da990db3",
     "tests/test_parlay_value.py": "fb265e7e3d94c135910d09e369841be50917456c5020723f4d6fc22f0cdd8d7a",
     "tests/test_signal_value.py": "303ca58a4a31d1fb05dc504fbb3df00224cb2d8528c02a73fc6853983cd6d174",
-    "tests/test_tickets.py": "9a09677fa8938879a93084d3eb119fd33e19eb454ed91504299453c943549c9f"
-  }
+    "tests/test_tickets.py": "9a09677fa8938879a93084d3eb119fd33e19eb454ed91504299453c943549c9f",
+    "family/decision_board.py": "d5e6473d11786f8779cf7db74fb97dc6f5ed3abbe9374aade061d05fa9965d24",
+    "family/forecast_store.py": "147830c0598eff56bd768c2c6d49f4ae0f44016ba30152a9af370fd22dbff258",
+    "family/parlay_search.py": "92174c2b643421ec2246fcef923767725cc70168e1c189b5114b597abb7382e8",
+    "reports/FORECAST_LIFECYCLE_DEVELOPMENT.json": "9c26826149ce237145295ccf977a090d5d03ab7a3747e623fdeaa460b57bdae6",
+    "tests/test_forecast_lifecycle.py": "6886da14530dd4fdd3f977e08dd3f3b6ede5a6dbac7c31a85900ff74b716f4cf"
+  },
+  "previous_repair_commit": "36480e2e92c02490a502984b94b1cf95987c349a"
 }
