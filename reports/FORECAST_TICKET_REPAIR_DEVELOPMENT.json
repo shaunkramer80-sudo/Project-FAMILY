@@ -1,0 +1,54 @@
+{
+  "model": {
+    "model_id": "TEAM_MARGIN_BASELINE_V1",
+    "team_penalty": 10.0,
+    "home_prior": 3.0,
+    "home_penalty": 10.0,
+    "min_train_games": 60,
+    "min_calibration_games": 20,
+    "method_sha256": "cf4aee238ba36344a90ca052325135b637f10593a734f52838c3507a1dd82b42",
+    "clock_rule": "STRICTLY_EARLIER_AMERICA_NEW_YORK_CALENDAR_DAY",
+    "source_timing": "Historical availability is assumed by prior day; not authenticated publication time",
+    "probability_method": "LAPLACE_SMOOTHED_PRIOR_OUT_OF_SAMPLE_MARGIN_RESIDUALS",
+    "uses_market_prices": false,
+    "uses_player_injury_coefficients": false,
+    "validated_betting_edge": false
+  },
+  "evidence_type": "RETROSPECTIVE_CHRONOLOGICAL_REPLAY",
+  "input_count": 174,
+  "warmup_excluded": 68,
+  "evaluated_games": 106,
+  "probability_paired_games": 86,
+  "winner_accuracy": 0.6509433962264151,
+  "always_home_accuracy": 0.5283018867924528,
+  "margin_mae": 12.198858131280325,
+  "constant_margin_mae": 13.849056603773585,
+  "brier": 0.21779406005847463,
+  "home_rate_baseline_brier": 0.2509468539583231,
+  "limitations": [
+    "Previously observed historical cohort; not a blind forward test.",
+    "Same-day games share training data; results are dependent.",
+    "Injury, matchup tracking, current lineups and odds are not model features.",
+    "No historical price series: profitability cannot be evaluated."
+  ],
+  "method_at_evaluation": {
+    "model_id": "TEAM_MARGIN_BASELINE_V1",
+    "team_penalty": 10.0,
+    "home_prior": 3.0,
+    "home_penalty": 10.0,
+    "min_train_games": 60,
+    "min_calibration_games": 20,
+    "method_sha256": "cf4aee238ba36344a90ca052325135b637f10593a734f52838c3507a1dd82b42",
+    "clock_rule": "STRICTLY_EARLIER_AMERICA_NEW_YORK_CALENDAR_DAY",
+    "source_timing": "Historical availability is assumed by prior day; not authenticated publication time",
+    "probability_method": "LAPLACE_SMOOTHED_PRIOR_OUT_OF_SAMPLE_MARGIN_RESIDUALS",
+    "uses_market_prices": false,
+    "uses_player_injury_coefficients": false,
+    "validated_betting_edge": false
+  },
+  "review_notes": [
+    "69/106 correct versus 56/106 always home, same evaluated games.",
+    "This previously inspected development cohort does not establish forward accuracy or priced ROI.",
+    "Earlier rich-model rest and player coefficients were not transplanted or tuned on these results."
+  ]
+}

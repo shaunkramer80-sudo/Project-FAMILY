@@ -1,9 +1,43 @@
 """CLI: python -m family ..."""
 import argparse
 import json
+import math
+import sqlite3
 import sys
 from pathlib import Path
 from .core import CLASSIFICATIONS, Ledger, LedgerIntegrityError
+
+
+def read_json(path):
+    def reject(value):
+        raise ValueError('Non-finite JSON number: ' + value)
+    def pairs(items):
+        result = {}
+        for key, value in items:
+            if key in result:
+                raise ValueError('Duplicate JSON key: ' + key)
+            result[key] = value
+        return result
+    def finite(value):
+        number = float(value)
+        if not math.isfinite(number):
+            raise ValueError('Non-finite JSON number')
+        return number
+    raw = path.read_bytes()
+    if len(raw) > 10_000_000:
+        raise ValueError('Input exceeds 10 MB')
+    return json.loads(raw, parse_constant=reject, parse_float=finite, object_pairs_hook=pairs)
+
+
+def game_scope(bundle):
+    if not isinstance(bundle, dict) or bundle.get('league') not in {'NBA', 'NFL', 'CFB'}:
+        raise ValueError('Declare one league: NBA, NFL or CFB')
+    for row in bundle.get('games', []) + bundle.get('events', []):
+        if not isinstance(row, dict):
+            raise ValueError('Game rows must be objects')
+        if row.get('league', bundle['league']) != bundle['league']:
+            raise ValueError('Do not mix leagues in one model run')
+    return bundle['league']
 
 
 def main(argv=None):
@@ -24,6 +58,35 @@ def main(argv=None):
     claim.add_argument("--evidence", type=int, nargs="*", default=[])
     serve = sub.add_parser("serve", help="Local read-only iPhone-size dashboard (localhost only)")
     serve.add_argument("--port", type=int, default=8765)
+    serve.add_argument('--tickets', type=Path, default=Path('runtime/tickets'))
+    for name, help_text in [
+        ('game-backtest', 'Replay the team-margin baseline in chronological order'),
+        ('game-forecast', 'Produce traceable future team forecasts; no automatic bet approval'),
+        ('parlay-value', 'Evaluate explicit probability and price scenarios'),
+    ]:
+        cmd = sub.add_parser(name, help=help_text)
+        cmd.add_argument('--file', type=Path, required=True)
+        if name == 'game-forecast':
+            cmd.add_argument('--as-of', required=True)
+    signal = sub.add_parser('signal-value', help='Compare a training-season signal on a later season')
+    signal.add_argument('--file', type=Path, required=True)
+    signal.add_argument('--train-season', type=int, required=True)
+    signal.add_argument('--test-season', type=int, required=True)
+    for name in ['ticket-import', 'ticket-audit']:
+        cmd = sub.add_parser(name, help='Record saved receipts' if name=='ticket-import' else 'Report whole-ticket results and shared exposure')
+        cmd.add_argument('--store', type=Path, default=Path('runtime/tickets'))
+        if name == 'ticket-import':
+            cmd.add_argument('--file', type=Path, required=True)
+    obs = sub.add_parser('ticket-observe', help='Append a result observation to a saved receipt')
+    obs.add_argument('--store', type=Path, default=Path('runtime/tickets'))
+    obs.add_argument('--ticket', required=True)
+    obs.add_argument('--status', required=True)
+    obs.add_argument('--source', required=True)
+    obs.add_argument('--observed-at', required=True)
+    obs.add_argument('--leg', type=int)
+    obs.add_argument('--cash-returned')
+    obs.add_argument('--correction-of', type=int)
+    obs.add_argument('--reason')
     args = p.parse_args(argv)
     ledger = Ledger(args.data)
     try:
@@ -44,8 +107,33 @@ def main(argv=None):
             print(f"RESEARCH_ONLY claim #{r['sequence']} hash={r['hash']}")
         elif args.command == "serve":
             from .webapp import run
-            run(ledger, args.port)
-    except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError) as exc:
+            run(ledger, args.port, args.tickets)
+        elif args.command in {'game-backtest', 'game-forecast'}:
+            from .game_model import replay, forecast
+            bundle = read_json(args.file)
+            league = game_scope(bundle)
+            result = replay(bundle['games']) if args.command=='game-backtest' else forecast(bundle['games'], bundle['events'], as_of=args.as_of)
+            result['league'] = league
+            print(json.dumps(result, indent=2, allow_nan=False))
+        elif args.command == 'parlay-value':
+            from .parlay_value import evaluate_parlay
+            print(json.dumps(evaluate_parlay(read_json(args.file)), indent=2, allow_nan=False))
+        elif args.command == 'signal-value':
+            from .signal_value import evaluate_signal
+            print(json.dumps(evaluate_signal(read_json(args.file), train_season=args.train_season, test_season=args.test_season), indent=2, allow_nan=False))
+        elif args.command == 'ticket-import':
+            from .tickets import TicketStore
+            print(json.dumps(TicketStore(args.store).import_file(args.file), indent=2))
+        elif args.command == 'ticket-observe':
+            from .tickets import TicketStore
+            print(json.dumps(TicketStore(args.store).observe(args.ticket, args.status,
+                observed_at=args.observed_at, source=args.source, leg=args.leg,
+                cash_returned=args.cash_returned, correction_of=args.correction_of, reason=args.reason), indent=2))
+        elif args.command == 'ticket-audit':
+            from .tickets import TicketStore
+            from .ticket_audit import audit_tickets
+            print(json.dumps(audit_tickets(TicketStore(args.store).snapshot()), indent=2, allow_nan=False))
+    except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError, KeyError, TypeError, sqlite3.Error) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     return 0
@@ -53,3 +141,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+

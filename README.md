@@ -1,3 +1,13 @@
+# Forecast and ticket execution repair
+
+The development branch connects reproducible team-game forecasts, chronological
+evaluation, and whole-ticket results to the CLI and local dashboard. See
+[the repair and its limits](docs/FORECAST_TICKET_REPAIR.md). The new baseline is
+experimental; it is not the legacy ORACLE and has no established betting edge.
+
+Run `python -m family --help` to see forecast, backtest, ticket and value commands.
+The existing research packs and original release controls remain intact.
+
 # College pattern-information expansion — Oct 30, 2026
 
 [Read the college data pack](family_research/college_play_context_20261030_v1/README.md) · [Structured pattern inputs](family_research/college_play_context_20261030_v1/COLLEGE_PATTERN_PACK.json)
@@ -16,11 +26,14 @@ Current lineup/price inputs and a validated profitable edge remain unestablished
 
 ---
 
-# PROJECT FAMILY — Engineering Foundation v0.1
+# Original PROJECT FAMILY Engineering Foundation v0.1
 
 **Status:** Runnable local prototype, **RESEARCH_ONLY**. FORTRESS **HOLD**. VAULT **NO PROMOTION**.
 
-This is a new, minimal code foundation. It does **not** claim to import, replace, or deploy the existing FAMILY research work. It does not place bets or make forecasts. Existing verified code/artifacts must be migrated separately and without overwriting source evidence.
+The original foundation below did not place bets or make forecasts. The new
+development commands above add experimental forecasts and reuse selected
+research utilities; they do not deploy or authorize wagers. Original source
+evidence and the separate legacy research branch remain preserved.
 
 ## Start (Python 3.10+)
 
@@ -77,4 +90,5 @@ A `FACT` classification requires a reference to an existing evidence sequence: `
 4. Deploy an authenticated phone-accessible application with backups, observability, and secure credential management.
 
 *Source references for doctrine: FAMILY_ORGANIZATIONAL_COMMAND_BASELINE_03, Oct 17, 2026; FAMILY_SHAUN_OPERATOR_PROFILE, Oct 19, 2026; latest FAMILY_MODE_HANDOFF_START_HERE, Oct 19, 2026. The doc references are not imported source files.*
+
 
