@@ -206,15 +206,21 @@ def forecast(games, events, *, as_of):
     if set(g["id"] for g in history) & set(g["id"] for g in targets):
         raise ValueError("A forecast target is already present in outcomes")
     rows = []
+    # All targets on a calendar day have the same admissible history at this
+    # fixed cutoff. Reuse its fit/replay, keeping event-specific margins separate.
+    day_models = {}
     for event in targets:
         if stamp(event["date"]) <= cutoff:
             raise ValueError("Target has already started")
         usable = [g for g in history if g["day"] < event["day"] and stamp(g["date"]) < cutoff]
         if len(usable) < MIN_TRAIN_GAMES:
             raise ValueError("Insufficient prior-day training history")
-        model = fit(usable)
-        backtest = replay(usable)
-        residuals = [g["actual_home_margin"]-g["predicted_home_margin"] for g in backtest["forecasts"]]
+        if event["day"] not in day_models:
+            model = fit(usable)
+            backtest = replay(usable)
+            residuals = [g["actual_home_margin"]-g["predicted_home_margin"] for g in backtest["forecasts"]]
+            day_models[event["day"]] = (model, residuals)
+        model, residuals = day_models[event["day"]]
         m = margin(model, event)
         p = probability(m, residuals)
         home_pick = p >= .5 if p is not None else m >= 0

@@ -3,6 +3,7 @@ import copy
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from family.game_model import fit, forecast, normalize, probability, replay, solve
 from family.ticket_audit import audit_tickets
@@ -25,6 +26,29 @@ def ticket(ident,states,**kw):
 
 
 class GameModelTests(unittest.TestCase):
+    def test_same_day_forecasts_reuse_replay_without_changing_outputs(self):
+        from family import game_model
+        events = [dict(id='first', date='2026-10-25T00:00Z', home='a', away='b'),
+                  dict(id='second', date='2026-10-25T02:00Z', home='c', away='a')]
+        expected = [forecast(games(), [event], as_of='2026-10-24T12:00Z')['forecasts'][0]
+                    for event in events]
+        with patch.object(game_model, 'replay', wraps=game_model.replay) as replay_spy:
+            actual = forecast(games(), events, as_of='2026-10-24T12:00Z')
+        self.assertEqual(actual['forecasts'], expected)
+        self.assertEqual(replay_spy.call_count, 1)
+
+    def test_different_target_days_keep_separate_histories(self):
+        from family import game_model
+        events = [dict(id='first', date='2026-10-22T20:00Z', home='a', away='b'),
+                  dict(id='second', date='2026-10-23T20:00Z', home='c', away='a')]
+        history = games() + [dict(id='early-game', date='2026-10-22T10:00Z',
+                                  home='a', away='c', home_points=100, away_points=90)]
+        with patch.object(game_model, 'replay', wraps=game_model.replay) as replay_spy:
+            actual = forecast(history, events, as_of='2026-10-22T12:00Z')
+        self.assertEqual(replay_spy.call_count, 2)
+        self.assertEqual(actual['forecasts'][0]['training_max_day'], '2026-10-21')
+        self.assertEqual(actual['forecasts'][1]['training_max_day'], '2026-10-22')
+
     def test_cli_requires_one_declared_league(self):
         with self.assertRaises(ValueError):game_scope({'games':[]})
         with self.assertRaises(ValueError):game_scope({'league':'NBA','games':[{'league':'CFB'}]})
