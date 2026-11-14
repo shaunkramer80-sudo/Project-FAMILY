@@ -60,6 +60,21 @@ def main(argv=None):
     verify_run.add_argument('--receipt', type=Path, required=True)
     footer = sub.add_parser('run-footer', help='Render every registered person/role and system from actual proof')
     footer.add_argument('--receipt', type=Path, required=True)
+    film = sub.add_parser('film-review', help='Source-bound retrospective film review and synthetic demo')
+    film.add_argument('--store', type=Path, default=Path('runtime/film-review'))
+    film_actions = film.add_subparsers(dest='film_action', required=True)
+    for action in ['new', 'submit', 'view', 'seal', 'compare', 'demo']:
+        command = film_actions.add_parser(action)
+        if action in {'new', 'submit'}:
+            command.add_argument('--file', type=Path, required=True)
+        if action in {'submit', 'view', 'seal', 'compare'}:
+            command.add_argument('--case', required=True)
+        if action in {'submit', 'view', 'seal'}:
+            command.add_argument('--reviewer', required=True)
+        if action == 'compare':
+            command.add_argument('--output', type=Path, help='Write portable mobile-readable HTML')
+        if action == 'demo':
+            command.add_argument('--output-root', type=Path, required=True)
     ev = sub.add_parser("evidence", help="Record provenance without claiming verification")
     ev.add_argument("--source", required=True, help="Human-readable original locator / filename / URL")
     ev.add_argument("--description", required=True)
@@ -149,6 +164,29 @@ def main(argv=None):
                 registry=read_json(Path(__file__).resolve().parents[1]/'family_edge/organization_registry.json')
                 print(render_footer(result,registry),end='')
             else:print(json.dumps(result,indent=2))
+        elif args.command == 'film-review':
+            if args.film_action == 'demo':
+                from .film_demo import build_demo
+                result = build_demo(args.output_root)
+            else:
+                from .film_review import FilmReview
+                workbench = FilmReview(args.store)
+                if args.film_action == 'new':
+                    result = workbench.create(read_json(args.file), args.file.resolve().parent)
+                elif args.film_action == 'submit':
+                    result = workbench.submit(args.case, args.reviewer, read_json(args.file))
+                elif args.film_action == 'view':
+                    result = workbench.view(args.case, args.reviewer)
+                elif args.film_action == 'seal':
+                    result = workbench.seal(args.case, args.reviewer)
+                else:
+                    result = workbench.compare(args.case)
+                    if args.output:
+                        from .film_report import render_film_report
+                        args.output.parent.mkdir(parents=True, exist_ok=True)
+                        with args.output.open('x', encoding='utf-8') as handle:
+                            handle.write(render_film_report(result))
+            print(json.dumps(result, indent=2, allow_nan=False))
         elif args.command == "evidence":
             r = ledger.record_evidence(args.source, args.description,
                                        local_file=args.file, observed_at=args.observed_at)
@@ -214,7 +252,7 @@ def main(argv=None):
                 args.output.write_text(render_board(board),encoding='utf-8')
                 result = {'board_id':args.board, 'selected':len(board['rows']), 'output':str(args.output)}
             print(json.dumps(result, indent=2, allow_nan=False))
-    except (ValueError, LedgerIntegrityError, FileNotFoundError, PermissionError, KeyError, TypeError, sqlite3.Error) as exc:
+    except (ValueError, LedgerIntegrityError, FileNotFoundError, FileExistsError, PermissionError, KeyError, TypeError, sqlite3.Error) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     return 0

@@ -275,5 +275,23 @@
     ],
     "profit_goals": "Daily doubling or dependable 10\u201350% daily returns are not supported by the available evidence."
   },
-  "operator_clarification": "SHAUN states frustration and stress about losing, not current money pressure. Do not infer finances from emotion."
+  "operator_clarification": "SHAUN states frustration and stress about losing, not current money pressure. Do not infer finances from emotion.",
+  "film_review_workbench": {
+    "command": "python -m family film-review",
+    "documentation": "docs/FILM_REVIEW.md",
+    "catalog": "research/video_library/CATALOG.json",
+    "scope": [
+      "NBA",
+      "NFL",
+      "NCAA football"
+    ],
+    "stages": [
+      "source hash and exact clip locator",
+      "separate observation and interpretation",
+      "two labeled reviewer submissions",
+      "seal before comparison",
+      "retain disagreements and unavailable evidence"
+    ],
+    "notes": "Real frame-sampled clips are separate from the synthetic demo. No automatic video model, independent reviewer execution, forecast update or current betting recommendation."
+  }
 }

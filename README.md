@@ -1,5 +1,11 @@
 # Run PROJECT FAMILY — restored research execution
 
+The [film review workbench](docs/FILM_REVIEW.md) now provides timecoded,
+source-bound observations, separate reviewer views, sealed submissions and a
+mobile-readable disagreement report. Try `python -m family film-review demo --output-root runtime/film-demo-01`.
+The demo is synthetic; no actual footage
+review or model improvement is claimed.
+
 `python -m family run --archive /absolute/path/FAMILY_FOUR_SPORT_BACKWARD_03.zip`
 
 This executes the preserved historical workers, original EDGE discovery, original
