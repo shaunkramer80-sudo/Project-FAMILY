@@ -398,5 +398,70 @@
       "to": "GENESIS",
       "relationship": "new hypotheses and test designs"
     }
-  ]
+  ],
+  "simulation_research_overlay": {
+    "authority": "SHAUN explicit 13NOV2026 instruction",
+    "scope": "Simulation research roles; permanent organization unchanged",
+    "teams": {
+      "creation": {
+        "label": "SHAUN / NED",
+        "members": [
+          "SHAUN",
+          "NED",
+          "REILEY",
+          "AYA",
+          "SEAN",
+          "PRESTON",
+          "PONYO",
+          "GOYA",
+          "DAN",
+          "JOSH",
+          "SHAY",
+          "KELLAN",
+          "MYKENNA",
+          "VERNON"
+        ],
+        "tasks": [
+          "Develop testable alternative explanations for observed errors",
+          "Identify data-quality, missingness and execution defects",
+          "Keep every proposed change frozen before evaluation"
+        ]
+      },
+      "challenge": {
+        "label": "CLINT / JO",
+        "members": [
+          "CLINT",
+          "JO",
+          "JERRY",
+          "JONNY",
+          "PAULA",
+          "NANDO",
+          "RUBY",
+          "ROCKY",
+          "STAN",
+          "LULU",
+          "CHILI",
+          "HOP",
+          "BILL",
+          "NOAH",
+          "BRANDON",
+          "AP",
+          "JIRA",
+          "MOM"
+        ],
+        "tasks": [
+          "Challenge evidence timing, comparability, leakage and counterexamples",
+          "Apply the same declared checks to both successful and failed cases",
+          "Evaluate sealed outputs without rewriting original hypotheses"
+        ]
+      },
+      "notes": [
+        "Simulation/research assignment overlay only; permanent organizational parents preserved.",
+        "BILL and NOAH perform fixed post-seal checks, not advocacy for a preferred result.",
+        "JO is the existing named role; no new Jo Ann identity created from dictation.",
+        "Assignments do not claim named people or independent agents executed."
+      ]
+    },
+    "not_an_execution_receipt": true
+  }
 }
