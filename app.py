@@ -7,9 +7,26 @@ from sklearn.ensemble import HistGradientBoostingRegressor
 
 st.set_page_config(page_title="Project FAMILY", layout="centered")
 st.title("Project FAMILY | NBA Brain")
-st.caption("1947–2026 ML Engine • Blacklist: 76ers")
+st.caption("1947–2026 ML + Full Box Score & Player Props")
 
-@st.cache_resource(show_spinner="Training on 79 years of NBA history...")
+def parse_minutes(series):
+    def _conv(val):
+        if pd.isna(val):
+            return 0.0
+        s = str(val).strip()
+        if ":" in s:
+            parts = s.split(":")
+            try:
+                return float(parts[0]) + float(parts[1]) / 60.0
+            except ValueError:
+                return 0.0
+        try:
+            return float(s)
+        except ValueError:
+            return 0.0
+    return series.map(_conv)
+
+@st.cache_resource(show_spinner="Loading 79 yrs of games & player box scores...")
 def load_brain():
     path = kagglehub.dataset_download(
         "eoinamoore/historical-nba-data-and-player-box-scores"
@@ -18,6 +35,8 @@ def load_brain():
         os.path.basename(f).lower(): f
         for f in glob.glob(os.path.join(path, "*.csv"))
     }
+
+    # 1. Load 1947-2026 Games
     g = pd.read_csv(files["games.csv"], low_memory=False)
     g.columns = [c.lower() for c in g.columns]
 
@@ -54,7 +73,7 @@ def load_brain():
     tg["rest"] = tg.groupby("team")["dt"].diff().dt.days.clip(upper=7).fillna(3)
     tg["b2b"] = (tg["rest"] == 1).astype(int)
 
-    for side, col, pre in [("h", ht, "h_"), ("a", at, "a_")]:
+    for col, pre in [(ht, "h_"), (at, "a_")]:
         g = g.merge(
             tg[["dt", "team", "pf10", "pa10", "rest", "b2b"]],
             left_on=["dt", col], right_on=["dt", "team"], how="left"
@@ -71,16 +90,104 @@ def load_brain():
     m_tot.fit(g[feats], g["total"])
     m_mar.fit(g[feats], g["margin"])
 
-    recent = tg[tg["dt"] >= tg["dt"].max() - pd.Timedelta(days=120)]
-    teams = sorted([t for t in recent["team"].dropna().unique() if "76ers" not in t])
-    return m_tot, m_mar, tg, teams, len(g)
+    max_dt = tg["dt"].max()
+    recent_t = tg[tg["dt"] >= max_dt - pd.Timedelta(days=120)]
+    teams = sorted([t for t in recent_t["team"].dropna().unique() if "76ers" not in t])
 
-m_tot, m_mar, tg, teams, total_games = load_brain()
-st.success(f"Brain Ready: {total_games:,} NBA games loaded")
+    # 2. Load recent PlayerStatistics.csv (chunked to stay light on RAM)
+    p_df = pd.DataFrame()
+    if "playerstatistics.csv" in files:
+        p_path = files["playerstatistics.csv"]
+        hdr = pd.read_csv(p_path, nrows=0).columns.tolist()
+        low = {c.lower(): c for c in hdr}
 
-def form(team):
+        def pick(keys):
+            for k in keys:
+                for lc, orig in low.items():
+                    if k in lc:
+                        return orig
+            return None
+
+        c_dt = pick(["gamedate", "date"])
+        c_fn = pick(["firstname"])
+        c_ln = pick(["lastname"])
+        c_nm = pick(["playername", "name"])
+        c_tm = pick(["playerteamname", "teamname", "team"])
+        c_min = pick(["numminutes", "minutes", "min"])
+        c_pts = pick(["points", "pts"])
+        c_fga = pick(["fieldgoalsattempted", "fga"])
+        c_3pa = pick(["threepointersattempted", "3pa", "fg3a"])
+        c_reb = pick(["reboundstotal", "reb"])
+        c_ast = pick(["assists", "ast"])
+
+        use = list({c for c in [c_dt, c_fn, c_ln, c_nm, c_tm, c_min, c_pts, c_fga, c_3pa, c_reb, c_ast] if c})
+        cutoff = max_dt - pd.Timedelta(days=60)
+        chunks = []
+        for ch in pd.read_csv(p_path, usecols=use, chunksize=100000, low_memory=False):
+            ch["dt"] = pd.to_datetime(ch[c_dt], errors="coerce", utc=True).dt.tz_localize(None)
+            sub = ch[ch["dt"] >= cutoff].copy()
+            if len(sub):
+                chunks.append(sub)
+        if chunks:
+            p_df = pd.concat(chunks, ignore_index=True)
+            if c_fn and c_ln:
+                p_df["player"] = p_df[c_fn].fillna("") + " " + p_df[c_ln].fillna("")
+            else:
+                p_df["player"] = p_df[c_nm].fillna("Unknown")
+            p_df["player"] = p_df["player"].str.strip()
+            p_df["team"] = p_df[c_tm].astype(str)
+            p_df["min"] = parse_minutes(p_df[c_min]) if c_min else 0.0
+            for tgt, src in [("pts", c_pts), ("fga", c_fga), ("tpa", c_3pa), ("reb", c_reb), ("ast", c_ast)]:
+                p_df[tgt] = pd.to_numeric(p_df[src], errors="coerce").fillna(0) if src else 0.0
+            p_df = p_df[p_df["min"] > 0]
+
+    return m_tot, m_mar, tg, p_df, teams, len(g)
+
+m_tot, m_mar, tg, p_df, teams, total_games = load_brain()
+st.success(f"Brain Ready: {total_games:,} NBA games + Player Box Scores")
+
+def team_form(team):
     sub = tg[tg["team"] == team].tail(10)
     return sub["pf"].mean(), sub["pa"].mean()
+
+def get_rotation(team):
+    if p_df.empty:
+        return pd.DataFrame()
+    sub = p_df[p_df["team"].str.contains(team, case=False, na=False)]
+    if sub.empty:
+        return pd.DataFrame()
+    agg = sub.groupby("player", as_index=False).agg(
+        gp=("min", "count"),
+        min=("min", "mean"),
+        pts=("pts", "mean"),
+        fga=("fga", "mean"),
+        tpa=("tpa", "mean"),
+        reb=("reb", "mean"),
+        ast=("ast", "mean"),
+    )
+    return agg[agg["gp"] >= 2].sort_values("min", ascending=False).head(11)
+
+def project_players(rot_df, out_list, target_pts):
+    if rot_df.empty:
+        return pd.DataFrame()
+    act = rot_df[~rot_df["player"].isin(out_list)].head(9).copy()
+    if act.empty:
+        return pd.DataFrame()
+    min_scale = 240.0 / max(act["min"].sum(), 1.0)
+    act["MIN"] = (act["min"] * min_scale).clip(upper=42.0).round(1)
+    pts_scale = target_pts / max((act["pts"] * min_scale).sum(), 1.0)
+    act["PTS"] = (act["pts"] * min_scale * pts_scale).round(1)
+    act["FGA"] = (act["fga"] * min_scale * pts_scale).round(1)
+    act["3PA"] = (act["tpa"] * min_scale * pts_scale).round(1)
+    act["REB"] = (act["reb"] * min_scale).round(1)
+    act["AST"] = (act["ast"] * min_scale).round(1)
+    return act[["player", "MIN", "PTS", "FGA", "3PA", "REB", "AST"]].rename(columns={"player": "Player"})
+
+def split_quarters(score):
+    weights = [0.256, 0.252, 0.248, 0.244]
+    qs = [int(round(score * w)) for w in weights]
+    qs[3] += int(round(score)) - sum(qs)
+    return qs
 
 away = st.selectbox("Away Team", teams, index=teams.index("Spurs") if "Spurs" in teams else 0)
 home = st.selectbox("Home Team", teams, index=teams.index("Celtics") if "Celtics" in teams else 1)
@@ -88,9 +195,16 @@ neutral = st.checkbox("Neutral Site (e.g. NBA Cup Final)", value=True)
 vegas_tot = st.number_input("Vegas Total", value=214.5, step=0.5)
 vegas_spr = st.number_input("Home Spread (negative = Home fav)", value=2.5, step=0.5)
 
-if st.button("RUN PREDICTION", type="primary", use_container_width=True):
-    a_pf, a_pa = form(away)
-    h_pf, h_pa = form(home)
+a_rot = get_rotation(away)
+h_rot = get_rotation(home)
+
+with st.expander("Injury / OUT List (Redistributes Minutes & Shots)"):
+    a_out = st.multiselect(f"{away} Players OUT", a_rot["player"].tolist() if not a_rot.empty else [])
+    h_out = st.multiselect(f"{home} Players OUT", h_rot["player"].tolist() if not h_rot.empty else [])
+
+if st.button("RUN FULL BOX SCORE", type="primary", use_container_width=True):
+    a_pf, a_pa = team_form(away)
+    h_pf, h_pa = team_form(home)
 
     r1 = pd.DataFrame([{"year": 2026, "h_pf": h_pf, "h_pa": h_pa, "a_pf": a_pf, "a_pa": a_pa, "h_rest": 2, "a_rest": 2, "h_b2b": 0, "a_b2b": 0}])
     if neutral:
@@ -101,12 +215,26 @@ if st.button("RUN PREDICTION", type="primary", use_container_width=True):
         p_tot = m_tot.predict(r1)[0]
         p_mar = m_mar.predict(r1)[0]
 
+    h_score = (p_tot + p_mar) / 2
+    a_score = (p_tot - p_mar) / 2
+    a_qs = split_quarters(a_score)
+    h_qs = split_quarters(h_score)
+
+    st.divider()
+    st.subheader("Projected Box Score")
+    box = pd.DataFrame([
+        {"Team": away, "Q1": a_qs[0], "Q2": a_qs[1], "Q3": a_qs[2], "Q4": a_qs[3], "Final": sum(a_qs)},
+        {"Team": home, "Q1": h_qs[0], "Q2": h_qs[1], "Q3": h_qs[2], "Q4": h_qs[3], "Final": sum(h_qs)},
+    ])
+    st.dataframe(box, hide_index=True, use_container_width=True)
+
     tot_side = "UNDER" if p_tot < vegas_tot else "OVER"
     alt_tot = vegas_tot + 4.5 if tot_side == "UNDER" else vegas_tot - 4.5
     spr_pick = f"{home} {vegas_spr:+.1f}" if (p_mar + vegas_spr) > 0 else f"{away} {-vegas_spr:+.1f}"
+    st.info(f"**TOTAL:** {p_tot:.1f} (Alt {tot_side} {alt_tot:.1f})  |  **SPREAD:** {spr_pick}")
 
-    st.divider()
-    st.metric("Projected Total", f"{p_tot:.1f}", f"{p_tot - vegas_tot:+.1f} vs Vegas")
-    st.metric(f"{home} Margin", f"{p_mar:+.1f}", f"Vegas: {-vegas_spr:+.1f}")
-    st.info(f"**TOTAL LEAN:** Alt {tot_side} {alt_tot:.1f}\n\n**SPREAD LEAN:** {spr_pick}")
-    st.caption(f"{away} L10: {a_pf:.1f} PF / {a_pa:.1f} PA | {home} L10: {h_pf:.1f} PF / {h_pa:.1f} PA")
+    st.subheader(f"{away} Projected Player Props")
+    st.dataframe(project_players(a_rot, a_out, sum(a_qs)), hide_index=True, use_container_width=True)
+
+    st.subheader(f"{home} Projected Player Props")
+    st.dataframe(project_players(h_rot, h_out, sum(h_qs)), hide_index=True, use_container_width=True)
